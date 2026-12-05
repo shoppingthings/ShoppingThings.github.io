@@ -2699,7 +2699,8 @@
     }
     
     function escapeHtml (unsafe) {
-      return unsafe.replace(/[&<"'>]/g, function(m) {
+      if (unsafe === null || unsafe === undefined) return '';
+      return String(unsafe).replace(/[&<"'>]/g, function(m) {
         switch (m) {
           case '&': return '&amp;';
           case '<': return '&lt;';
