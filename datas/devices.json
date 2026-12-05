@@ -4880,6 +4880,1853 @@
         }
       ],
       "category_specs": {}
+    },
+    {
+      "device_id": "sihas_aqm_300_w",
+      "device_type_ids": [
+        "air_quality_sensor"
+      ],
+      "brand": "SiHAS",
+      "model_name": "스마트 공기질 측정기 AQM-300-W 시즌3",
+      "category": "센서/보안",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "local_protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "AQM-300-W",
+      "smartthings_support": {
+        "status": "community_edge_driver",
+        "driver_type": "SiHAS Edge Driver",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "시하스 공식몰",
+          "url": "https://sihas.shop/product/AQM-300-V3",
+          "price_krw": 153000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "sihas_hqm_300_wlv",
+      "device_type_ids": [
+        "boiler"
+      ],
+      "brand": "SiHAS",
+      "model_name": "시하스 네스트 호환조절기 HQM-300-WLV",
+      "category": "에너지",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "local_protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "HQM-300-WLV",
+      "smartthings_support": {
+        "status": "community_edge_driver",
+        "driver_type": "SiHAS Edge Driver",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "시하스 공식몰",
+          "url": "https://sihas.shop/product/HQM-300-WLV-106",
+          "price_krw": 110000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "sihas_ccm_300_wz10",
+      "device_type_ids": [
+        "smart_plug"
+      ],
+      "brand": "SiHAS",
+      "model_name": "시하스 스마트 플러그 시즌2 CCM-300-WZ10",
+      "category": "에너지",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi",
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee",
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "CCM-300-WZ10",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Stock Edge Driver",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "시하스 공식몰",
+          "url": "https://sihas.shop/product/CCM-300-WZ10",
+          "price_krw": 55000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "sihas_wcm_300",
+      "device_type_ids": [
+        "smart_plug"
+      ],
+      "brand": "SiHAS",
+      "model_name": "시하스 노출형 4구 스마트 콘센트 WCM-300",
+      "category": "에너지",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi",
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee",
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "WCM-300",
+      "smartthings_support": {
+        "status": "community_edge_driver",
+        "driver_type": "SiHAS Edge Driver",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "시하스 공식몰",
+          "url": "https://sihas.shop/product/WCM-300-82",
+          "price_krw": 150000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "sihas_ccm_300_w",
+      "device_type_ids": [
+        "smart_plug"
+      ],
+      "brand": "SiHAS",
+      "model_name": "스마트플러그 CCM-300-W",
+      "category": "에너지",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "local_protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "CCM-300-W",
+      "smartthings_support": {
+        "status": "community_edge_driver",
+        "driver_type": "SiHAS Edge Driver",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "시하스 공식몰",
+          "url": "https://sihas.shop/product/CCM-300",
+          "price_krw": 50000,
+          "in_stock": false
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "sihas_acm_300_w",
+      "device_type_ids": [
+        "aircon"
+      ],
+      "brand": "SiHAS",
+      "model_name": "스마트 에어컨 제어기 시즌 3 ACM-300-W",
+      "category": "에어케어 가전",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "local_protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "ACM-300-W",
+      "smartthings_support": {
+        "status": "community_edge_driver",
+        "driver_type": "SiHAS Edge Driver",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "시하스 공식몰",
+          "url": "https://sihas.shop/product/ACM-300",
+          "price_krw": 64000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "sihas_pmm_300_1p",
+      "device_type_ids": [
+        "energy_monitoring"
+      ],
+      "brand": "SiHAS",
+      "model_name": "스마트 전력미터 PMM-300-W/Z 단상형",
+      "category": "에너지",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi",
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee",
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "PMM-300-W/Z",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Stock Edge Driver",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "시하스 공식몰",
+          "url": "https://sihas.shop/product/pmm-300zw",
+          "price_krw": 55000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "sihas_pmm_300_3p",
+      "device_type_ids": [
+        "energy_monitoring"
+      ],
+      "brand": "SiHAS",
+      "model_name": "스마트 전력미터 PMM-300-W/Z 3상형",
+      "category": "에너지",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi",
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee",
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "PMM-300-W/Z",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Stock Edge Driver",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "시하스 공식몰",
+          "url": "https://sihas.shop/product/pmm300z3p",
+          "price_krw": 140000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "sihas_sbm_300_rc",
+      "device_type_ids": [
+        "switch_dimmer"
+      ],
+      "brand": "SiHAS",
+      "model_name": "시하스 스마트 일괄소등 스위치",
+      "category": "조명/스위치",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi",
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee",
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "SBM-300-RC",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Stock Edge Driver",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "시하스 공식몰",
+          "url": "https://sihas.shop/product/SBM-300-RC",
+          "price_krw": 60000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "sihas_sqm_300_wz",
+      "device_type_ids": [
+        "switch_dimmer"
+      ],
+      "brand": "SiHAS",
+      "model_name": "프리미엄 풀버튼 조명 스위치 SQM-300-W/Z",
+      "category": "조명/스위치",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi",
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee",
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "SQM-300-W/Z",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Stock Edge Driver",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "시하스 공식몰",
+          "url": "https://sihas.shop/product/SQM-300",
+          "price_krw": 70000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "sihas_sbm_300_wrzr",
+      "device_type_ids": [
+        "switch_dimmer"
+      ],
+      "brand": "SiHAS",
+      "model_name": "스마트 버튼형 조명 스위치 SBM-300-WR/ZR (대용량)",
+      "category": "조명/스위치",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi",
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee",
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "SBM-300-WR/ZR",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Stock Edge Driver",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "시하스 공식몰",
+          "url": "https://sihas.shop/product/SBM-300-R",
+          "price_krw": 60000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "sihas_sbm_300_wz",
+      "device_type_ids": [
+        "switch_dimmer"
+      ],
+      "brand": "SiHAS",
+      "model_name": "스마트 버튼형 조명 스위치 SBM-300-W/Z",
+      "category": "조명/스위치",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi",
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee",
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "SBM-300-W/Z",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Stock Edge Driver",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "시하스 공식몰",
+          "url": "https://sihas.shop/product/sbm-300_wz",
+          "price_krw": 60000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "sihas_stm_300_w",
+      "device_type_ids": [
+        "switch_dimmer"
+      ],
+      "brand": "SiHAS",
+      "model_name": "스마트 터치형 조명 스위치 STM-300-W",
+      "category": "조명/스위치",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "local_protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "STM-300-W",
+      "smartthings_support": {
+        "status": "community_edge_driver",
+        "driver_type": "SiHAS Edge Driver",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "시하스 공식몰",
+          "url": "https://sihas.shop/product/STM-300",
+          "price_krw": 42000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "sihas_lcm_300_w",
+      "device_type_ids": [
+        "switch_dimmer"
+      ],
+      "brand": "SiHAS",
+      "model_name": "스마트 조명 제어기 LCM-300-W 시즌2",
+      "category": "조명/스위치",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "local_protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "LCM-300-W",
+      "smartthings_support": {
+        "status": "community_edge_driver",
+        "driver_type": "SiHAS Edge Driver",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "시하스 공식몰",
+          "url": "https://sihas.shop/product/LCM-300_V2",
+          "price_krw": 45000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "sihas_ism_300_z",
+      "device_type_ids": [
+        "switch_dimmer"
+      ],
+      "brand": "SiHAS",
+      "model_name": "스마트 이너스위치 ISM-300-Z",
+      "category": "조명/스위치",
+      "country": "South Korea",
+      "protocols": [
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "ISM-300-Z",
+      "smartthings_support": {
+        "status": "community_edge_driver",
+        "driver_type": "SiHAS Edge Driver",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "시하스 공식몰",
+          "url": "https://sihas.shop/product/ISM-300-Z",
+          "price_krw": 40000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "sihas_bcm_300_w",
+      "device_type_ids": [
+        "boiler"
+      ],
+      "brand": "SiHAS",
+      "model_name": "스마트 보일러 조절기 BCM-300-W 시즌2",
+      "category": "에너지",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "local_protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "BCM-300-W",
+      "smartthings_support": {
+        "status": "community_edge_driver",
+        "driver_type": "SiHAS Edge Driver",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "시하스 공식몰",
+          "url": "https://sihas.shop/product/bcm_300_s",
+          "price_krw": 100000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "sihas_fam_300",
+      "device_type_ids": [
+        "smoke_detector"
+      ],
+      "brand": "SiHAS",
+      "model_name": "시하스 지그비 화재감지센서 FAM-300",
+      "category": "센서/보안",
+      "country": "South Korea",
+      "protocols": [
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "FAM-300",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Stock Edge Driver",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "시하스 공식몰",
+          "url": "https://sihas.shop/product/FAM-300-Z",
+          "price_krw": 66000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "sihas_gcm_300w",
+      "device_type_ids": [
+        "valve"
+      ],
+      "brand": "SiHAS",
+      "model_name": "스마트 가스차단기 GCM-300W 시즌2 (WIFI 상시전원형)",
+      "category": "라이프스타일/기타",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "GCM-300W",
+      "smartthings_support": {
+        "status": "community_edge_driver",
+        "driver_type": "Cloud-to-Cloud",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "시하스 공식몰",
+          "url": "https://sihas.shop/product/GCM-300",
+          "price_krw": 100000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "sihas_tcm_300_w",
+      "device_type_ids": [
+        "boiler"
+      ],
+      "brand": "SiHAS",
+      "model_name": "시하스 스마트 전기 난방 조절기 TCM-300-W 시즌2",
+      "category": "에너지",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "local_protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "TCM-300-W",
+      "smartthings_support": {
+        "status": "community_edge_driver",
+        "driver_type": "SiHAS Edge Driver",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "시하스 공식몰",
+          "url": "https://sihas.shop/product/TCM-300-104",
+          "price_krw": 100000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "sihas_tcm_300",
+      "device_type_ids": [
+        "boiler"
+      ],
+      "brand": "SiHAS",
+      "model_name": "스마트 전기 난방 조절기 TCM-300",
+      "category": "에너지",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi",
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee",
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "TCM-300",
+      "smartthings_support": {
+        "status": "community_edge_driver",
+        "driver_type": "SiHAS Edge Driver",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "시하스 공식몰",
+          "url": "https://sihas.shop/product/TCM-300",
+          "price_krw": 80000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "sihas_dlm_300_z",
+      "device_type_ids": [
+        "doorlock"
+      ],
+      "brand": "SiHAS",
+      "model_name": "시하스 IoT 도어락 모듈 DLM-300-Z",
+      "category": "센서/보안",
+      "country": "South Korea",
+      "protocols": [
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "DLM-300-Z",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Stock Edge Driver",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "시하스 공식몰",
+          "url": "https://sihas.shop/product/dlm-300-z",
+          "price_krw": 30000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "sihas_dio_300_z",
+      "device_type_ids": [
+        "other"
+      ],
+      "brand": "SiHAS",
+      "model_name": "시하스 지그비 디지털 입출력 모듈 DIO-300-Z",
+      "category": "라이프스타일/기타",
+      "country": "South Korea",
+      "protocols": [
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "DIO-300-Z",
+      "smartthings_support": {
+        "status": "community_edge_driver",
+        "driver_type": "SiHAS Edge Driver",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "시하스 공식몰",
+          "url": "https://sihas.shop/product/dio-300-z-31",
+          "price_krw": 40000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "sihas_hp_920f_dlm",
+      "device_type_ids": [
+        "doorlock"
+      ],
+      "brand": "SiHAS",
+      "model_name": "시하스 스마트 오토락 도어락 HP-920F 다크그레이 DLM-300 모듈 포함",
+      "category": "센서/보안",
+      "country": "South Korea",
+      "protocols": [
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "HP-920F",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Stock Edge Driver",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "시하스 공식몰",
+          "url": "https://sihas.shop/product/920-z-31-32-54",
+          "price_krw": 260000,
+          "in_stock": false
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "sihas_hk5300msk_dlm",
+      "device_type_ids": [
+        "doorlock"
+      ],
+      "brand": "SiHAS",
+      "model_name": "시하스 스마트 주키 도어락 HK5300MSK 실버 DLM-300 모듈 포함",
+      "category": "센서/보안",
+      "country": "South Korea",
+      "protocols": [
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "HK5300MSK",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Stock Edge Driver",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "시하스 공식몰",
+          "url": "https://sihas.shop/product/7090-z-31-32-33",
+          "price_krw": 190000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "sihas_sdm_300_cg",
+      "device_type_ids": [
+        "switch_dimmer"
+      ],
+      "brand": "SiHAS",
+      "model_name": "스마트 디밍 스위치 SDM-300 CG라이팅 전용",
+      "category": "조명/스위치",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "local_protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "SDM-300",
+      "smartthings_support": {
+        "status": "community_edge_driver",
+        "driver_type": "SiHAS Edge Driver",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "시하스 공식몰",
+          "url": "https://sihas.shop/product/SDM-300_CG",
+          "price_krw": 100000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "sihas_sdm_300_w",
+      "device_type_ids": [
+        "switch_dimmer"
+      ],
+      "brand": "SiHAS",
+      "model_name": "스마트 디밍 스위치 SDM-300-W",
+      "category": "조명/스위치",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "local_protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "SDM-300-W",
+      "smartthings_support": {
+        "status": "community_edge_driver",
+        "driver_type": "SiHAS Edge Driver",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "시하스 공식몰",
+          "url": "https://sihas.shop/product/SDM-300",
+          "price_krw": 70000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "sihas_pim_300_w",
+      "device_type_ids": [
+        "other"
+      ],
+      "brand": "SiHAS",
+      "model_name": "스마트 초소형 I/O 모듈 PIM-300-W",
+      "category": "라이프스타일/기타",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "local_protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "PIM-300-W",
+      "smartthings_support": {
+        "status": "community_edge_driver",
+        "driver_type": "SiHAS Edge Driver",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "시하스 공식몰",
+          "url": "https://sihas.shop/product/PIM-300",
+          "price_krw": 50000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "sihas_rxm_300_w",
+      "device_type_ids": [
+        "other"
+      ],
+      "brand": "SiHAS",
+      "model_name": "스마트 범용 입출력 제어기 RXM-300-W",
+      "category": "라이프스타일/기타",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "RXM-300-W",
+      "smartthings_support": {
+        "status": "community_edge_driver",
+        "driver_type": "Cloud-to-Cloud",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "시하스 공식몰",
+          "url": "https://sihas.shop/product/67fe3e59-0d8a-4ba2-bc9c-1048512d1f98",
+          "price_krw": 150000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "sihas_hpm_300_wz",
+      "device_type_ids": [
+        "presence_sensor"
+      ],
+      "brand": "SiHAS",
+      "model_name": "시하스 재실 센서 HPM-300-WZ",
+      "category": "센서/보안",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi",
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee",
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "HPM-300-WZ",
+      "smartthings_support": {
+        "status": "community_edge_driver",
+        "driver_type": "SiHAS Edge Driver",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "시하스 공식몰",
+          "url": "https://sihas.shop/product/HPM-300-WZ",
+          "price_krw": 99000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "sihas_tqm_300_zb",
+      "device_type_ids": [
+        "temp_hum_sensor"
+      ],
+      "brand": "SiHAS",
+      "model_name": "시하스 온도 습도 센서 TQM-300-ZB",
+      "category": "센서/보안",
+      "country": "South Korea",
+      "protocols": [
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "TQM-300-ZB",
+      "smartthings_support": {
+        "status": "community_edge_driver",
+        "driver_type": "SiHAS Edge Driver",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "시하스 공식몰",
+          "url": "https://sihas.shop/product/TQM-300-ZB",
+          "price_krw": 55000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "sihas_sbm_300_zb",
+      "device_type_ids": [
+        "remote_button"
+      ],
+      "brand": "SiHAS",
+      "model_name": "스위치형 버튼 SBM-300-ZB",
+      "category": "라이프스타일/기타",
+      "country": "South Korea",
+      "protocols": [
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "SBM-300-ZB",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Stock Edge Driver",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "시하스 공식몰",
+          "url": "https://sihas.shop/product/sbm-300-zb",
+          "price_krw": 40000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "sihas_sqm_300_zb4",
+      "device_type_ids": [
+        "remote_button"
+      ],
+      "brand": "SiHAS",
+      "model_name": "시하스 지그비 풀버튼 스위치형 버튼 SQM-300-ZB4",
+      "category": "라이프스타일/기타",
+      "country": "South Korea",
+      "protocols": [
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "SQM-300-ZB4",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Stock Edge Driver",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "시하스 공식몰",
+          "url": "https://sihas.shop/product/sqm-300-zb-77",
+          "price_krw": 46000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "sihas_csm_300_zb",
+      "device_type_ids": [
+        "presence_sensor"
+      ],
+      "brand": "SiHAS",
+      "model_name": "무선 재실 카운터 센서 CSM-300-ZB 시즌2",
+      "category": "센서/보안",
+      "country": "South Korea",
+      "protocols": [
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "CSM-300-ZB",
+      "smartthings_support": {
+        "status": "community_edge_driver",
+        "driver_type": "SiHAS Edge Driver",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "시하스 공식몰",
+          "url": "https://sihas.shop/product/CSM-300-Z",
+          "price_krw": 58000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "sihas_tsm_300_zb",
+      "device_type_ids": [
+        "temp_hum_sensor"
+      ],
+      "brand": "SiHAS",
+      "model_name": "온도 습도 센서 TSM-300-ZB",
+      "category": "센서/보안",
+      "country": "South Korea",
+      "protocols": [
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "TSM-300-ZB",
+      "smartthings_support": {
+        "status": "community_edge_driver",
+        "driver_type": "SiHAS Edge Driver",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "시하스 공식몰",
+          "url": "https://sihas.shop/product/tsm-300-zb",
+          "price_krw": 40000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "sihas_usm_300_zb",
+      "device_type_ids": [
+        "multi_sensor"
+      ],
+      "brand": "SiHAS",
+      "model_name": "다기능 센서(움직임,습도,온도,조도) USM-300-ZB",
+      "category": "센서/보안",
+      "country": "South Korea",
+      "protocols": [
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "USM-300-ZB",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Stock Edge Driver",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "시하스 공식몰",
+          "url": "https://sihas.shop/product/usm-300-zb",
+          "price_krw": 44000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "sihas_osm_300_zb",
+      "device_type_ids": [
+        "motion_sensor"
+      ],
+      "brand": "SiHAS",
+      "model_name": "움직임센서 OSM-300-ZB",
+      "category": "센서/보안",
+      "country": "South Korea",
+      "protocols": [
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "OSM-300-ZB",
+      "smartthings_support": {
+        "status": "community_edge_driver",
+        "driver_type": "SiHAS Edge Driver",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "시하스 공식몰",
+          "url": "https://sihas.shop/product/OSM-300-ZB",
+          "price_krw": 30000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "sihas_dsm_300_zb",
+      "device_type_ids": [
+        "open_close_sensor"
+      ],
+      "brand": "SiHAS",
+      "model_name": "도어센서 DSM-300-ZB",
+      "category": "센서/보안",
+      "country": "South Korea",
+      "protocols": [
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "DSM-300-ZB",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Stock Edge Driver",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "시하스 공식몰",
+          "url": "https://sihas.shop/product/dsm-300-zb-26",
+          "price_krw": 30000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "sihas_bsm_300_zb",
+      "device_type_ids": [
+        "remote_button"
+      ],
+      "brand": "SiHAS",
+      "model_name": "스마트 버튼 BSM-300-ZB",
+      "category": "라이프스타일/기타",
+      "country": "South Korea",
+      "protocols": [
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "BSM-300-ZB",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Stock Edge Driver",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "시하스 공식몰",
+          "url": "https://sihas.shop/product/bsm-300-zb-26-27-28",
+          "price_krw": 30000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "sihas_sgw_300",
+      "device_type_ids": [
+        "bridge"
+      ],
+      "brand": "SiHAS",
+      "model_name": "홈 센서 게이트웨이 SGW-300",
+      "category": "허브/연결",
+      "country": "South Korea",
+      "protocols": [
+        "Zigbee",
+        "Wi-Fi"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "SGW-300",
+      "smartthings_support": {
+        "status": "community_edge_driver",
+        "driver_type": "Cloud-to-Cloud",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "시하스 공식몰",
+          "url": "https://sihas.shop/product/sgw-300-zb-26-27-28-29-30",
+          "price_krw": 70000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "sihas_dms_300_zb",
+      "device_type_ids": [
+        "motion_sensor"
+      ],
+      "brand": "SiHAS",
+      "model_name": "듀얼 모션 센서 DMS-300-ZB",
+      "category": "센서/보안",
+      "country": "South Korea",
+      "protocols": [
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "DMS-300-ZB",
+      "smartthings_support": {
+        "status": "community_edge_driver",
+        "driver_type": "SiHAS Edge Driver",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "시하스 공식몰",
+          "url": "https://sihas.shop/product/dsm300zb",
+          "price_krw": 40000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "sihas_rbm_300_w",
+      "device_type_ids": [
+        "curtain_blind"
+      ],
+      "brand": "SiHAS",
+      "model_name": "솜피 롤 블라인드/커튼 수신기 RBM-300-W",
+      "category": "라이프스타일/기타",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "local_protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "RBM-300-W",
+      "smartthings_support": {
+        "status": "community_edge_driver",
+        "driver_type": "SiHAS Edge Driver",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "시하스 공식몰",
+          "url": "https://sihas.shop/product/RBM-300",
+          "price_krw": 161500,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "sihas_hqm_300_zbrf",
+      "device_type_ids": [
+        "boiler"
+      ],
+      "brand": "SiHAS",
+      "model_name": "시하스 지그비 무선 온도조절기 HQM-300-ZBRF(신형)",
+      "category": "에너지",
+      "country": "South Korea",
+      "protocols": [
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "HQM-300-ZBRF",
+      "smartthings_support": {
+        "status": "community_edge_driver",
+        "driver_type": "SiHAS Edge Driver",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "시하스 공식몰",
+          "url": "https://sihas.shop/product/HQM-300-ZB-110",
+          "price_krw": 90000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "sihas_hvm_300_wrf",
+      "device_type_ids": [
+        "boiler"
+      ],
+      "brand": "SiHAS",
+      "model_name": "스마트 메인밸브 컨트롤러 HVM-300-WRF",
+      "category": "에너지",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "local_protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "HVM-300-WRF",
+      "smartthings_support": {
+        "status": "community_edge_driver",
+        "driver_type": "SiHAS Edge Driver",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "시하스 공식몰",
+          "url": "https://sihas.shop/product/hvm-300-109",
+          "price_krw": 200000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "sihas_hqm_300_zb",
+      "device_type_ids": [
+        "boiler"
+      ],
+      "brand": "SiHAS",
+      "model_name": "시하스 지그비 무선 온도조절기 HQM-300-ZB",
+      "category": "에너지",
+      "country": "South Korea",
+      "protocols": [
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "HQM-300-ZB",
+      "smartthings_support": {
+        "status": "community_edge_driver",
+        "driver_type": "SiHAS Edge Driver",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "시하스 공식몰",
+          "url": "https://sihas.shop/product/HQM-300-ZB",
+          "price_krw": 80000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "sihas_hqm_300wv_vc10",
+      "device_type_ids": [
+        "boiler"
+      ],
+      "brand": "SiHAS",
+      "model_name": "시하스 고급형 구동기 1:1형 스마트 온도 조절기와 제어기 HQM-300WV + VC10",
+      "category": "에너지",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "local_protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "HQM-300WV+VC10",
+      "smartthings_support": {
+        "status": "community_edge_driver",
+        "driver_type": "SiHAS Edge Driver",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "시하스 공식몰",
+          "url": "https://sihas.shop/product/HQM-300-WV",
+          "price_krw": 140000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "sihas_hqm_300wc",
+      "device_type_ids": [
+        "boiler"
+      ],
+      "brand": "SiHAS",
+      "model_name": "고급형 스마트 세대 난방 온도 조절기 HQM-300WC",
+      "category": "에너지",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "local_protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "HQM-300WC",
+      "smartthings_support": {
+        "status": "community_edge_driver",
+        "driver_type": "SiHAS Edge Driver",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "시하스 공식몰",
+          "url": "https://sihas.shop/product/hqm-300wc-84",
+          "price_krw": 110000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "sihas_hcm_300wc",
+      "device_type_ids": [
+        "boiler"
+      ],
+      "brand": "SiHAS",
+      "model_name": "스마트 난방 조절기 HCM-300WC",
+      "category": "에너지",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "local_protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "HCM-300WC",
+      "smartthings_support": {
+        "status": "community_edge_driver",
+        "driver_type": "SiHAS Edge Driver",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "시하스 공식몰",
+          "url": "https://sihas.shop/product/hcm-300wc",
+          "price_krw": 100000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "sihas_hcm_300_wv",
+      "device_type_ids": [
+        "boiler"
+      ],
+      "brand": "SiHAS",
+      "model_name": "스마트 벨브제어 난방 온도조절기 HCM-300-WV 3선식",
+      "category": "에너지",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "local_protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "HCM-300-WV",
+      "smartthings_support": {
+        "status": "community_edge_driver",
+        "driver_type": "SiHAS Edge Driver",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "시하스 공식몰",
+          "url": "https://sihas.shop/product/hcm-300wv3",
+          "price_krw": 100000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "sihas_hcm_300_wv_vc10",
+      "device_type_ids": [
+        "boiler"
+      ],
+      "brand": "SiHAS",
+      "model_name": "스마트 벨브제어 난방 온도조절기 HCM-300-WV+VC10",
+      "category": "에너지",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "local_protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "HCM-300-WV+VC10",
+      "smartthings_support": {
+        "status": "community_edge_driver",
+        "driver_type": "SiHAS Edge Driver",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "시하스 공식몰",
+          "url": "https://sihas.shop/product/hcm-300vc10",
+          "price_krw": 130000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "sihas_hvm_300_w",
+      "device_type_ids": [
+        "boiler"
+      ],
+      "brand": "SiHAS",
+      "model_name": "스마트 메인밸브 컨트롤러 HVM-300-W",
+      "category": "에너지",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "local_protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "HVM-300-W",
+      "smartthings_support": {
+        "status": "community_edge_driver",
+        "driver_type": "SiHAS Edge Driver",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "시하스 공식몰",
+          "url": "https://sihas.shop/product/hvm-300",
+          "price_krw": 150000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
     }
   ]
 }
