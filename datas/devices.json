@@ -1,0 +1,1076 @@
+{
+  "schemaVersion": 2,
+  "devices": [
+    {
+      "id": "dryer",
+      "name": "건조기",
+      "category": "생활 가전",
+      "icon": "dryer",
+      "capabilities": [],
+      "aliases": []
+    },
+    {
+      "id": "robot_vacuum",
+      "name": "로봇청소기",
+      "category": "생활 가전",
+      "icon": "robot_vacuum",
+      "capabilities": [
+        "robot_cleaner",
+        "vacuum",
+        "clean"
+      ],
+      "aliases": [
+        "로봇 청소기"
+      ]
+    },
+    {
+      "id": "microplastic_filter",
+      "name": "미세플라스틱 필터",
+      "category": "생활 가전",
+      "icon": "microplastic_filter",
+      "capabilities": [],
+      "aliases": []
+    },
+    {
+      "id": "washing_machine",
+      "name": "세탁기",
+      "category": "생활 가전",
+      "icon": "washing_machine",
+      "capabilities": [],
+      "aliases": []
+    },
+    {
+      "id": "shoedresser",
+      "name": "슈드레서",
+      "category": "생활 가전",
+      "icon": "shoedresser",
+      "capabilities": [],
+      "aliases": []
+    },
+    {
+      "id": "stick_vacuum_cleaner",
+      "name": "스틱 청소기",
+      "category": "생활 가전",
+      "icon": "stick_vacuum_cleaner",
+      "capabilities": [],
+      "aliases": []
+    },
+    {
+      "id": "airdresser",
+      "name": "에어드레서",
+      "category": "생활 가전",
+      "icon": "airdresser",
+      "capabilities": [],
+      "aliases": []
+    },
+    {
+      "id": "humidifier",
+      "name": "가습기",
+      "category": "에어케어 가전",
+      "icon": "humidifier",
+      "capabilities": [
+        "hvac"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "air_purifier",
+      "name": "공기청정기",
+      "category": "에어케어 가전",
+      "icon": "air_purifier",
+      "capabilities": [],
+      "aliases": [
+        "공청기",
+        "삼성 비스포크 큐브 에어 인피니트라인",
+        "삼성 비스포크 큐브 에어",
+        "삼성 큐브",
+        "삼성 블루스카이",
+        "강제환기 키트",
+        "환기타임",
+        "비스포크 큐브 에어"
+      ]
+    },
+    {
+      "id": "vent",
+      "name": "송풍/환기",
+      "category": "에어케어 가전",
+      "icon": "vent",
+      "capabilities": [
+        "ventilation"
+      ],
+      "aliases": [
+        "휴젠뜨",
+        "삼성 시스템 청정환기",
+        "나비엔 스마트"
+      ]
+    },
+    {
+      "id": "aircon",
+      "name": "에어컨",
+      "category": "에어케어 가전",
+      "icon": "aircon",
+      "capabilities": [
+        "hvac"
+      ],
+      "aliases": [
+        "시스템 에어컨",
+        "벽걸이 에어컨",
+        "비스포크 시스템에어컨 인피니트라인",
+        "삼성 비스포크 무풍에어컨",
+        "삼성 윈도우핏3",
+        "비스포크 무풍에어컨"
+      ]
+    },
+    {
+      "id": "dehumidifier",
+      "name": "제습기",
+      "category": "에어케어 가전",
+      "icon": "dehumidifier",
+      "capabilities": [
+        "hvac"
+      ],
+      "aliases": [
+        "삼성 인버터 제습기",
+        "삼성 인버터제습기",
+        "삼성 제습기"
+      ]
+    },
+    {
+      "id": "refrigerator",
+      "name": "냉장고",
+      "category": "주방 가전",
+      "icon": "refrigerator",
+      "capabilities": [],
+      "aliases": []
+    },
+    {
+      "id": "range",
+      "name": "레인지",
+      "category": "주방 가전",
+      "icon": "range",
+      "capabilities": [
+        "cooktop"
+      ],
+      "aliases": [
+        "삼성 비스포크 인덕션",
+        "비스포크 인덕션",
+        "데이코 인덕션",
+        "인덕션"
+      ]
+    },
+    {
+      "id": "dishwasher",
+      "name": "식기세척기",
+      "category": "주방 가전",
+      "icon": "dishwasher",
+      "capabilities": [],
+      "aliases": [
+        "삼성 비스포크 식기세척기",
+        "비스포크 식기세척기"
+      ]
+    },
+    {
+      "id": "oven",
+      "name": "오븐",
+      "category": "주방 가전",
+      "icon": "oven",
+      "capabilities": [],
+      "aliases": [
+        "광파오븐",
+        "큐커",
+        "큐커 오븐",
+        "큐커 멀티",
+        "비스포크 큐커",
+        "삼성 비스포크 오븐",
+        "비스포크 오븐",
+        "삼성 비스포크 큐커",
+        "비스포크 광파오븐"
+      ]
+    },
+    {
+      "id": "rice_cooker",
+      "name": "전기밥솥",
+      "category": "주방 가전",
+      "icon": "rice_cooker",
+      "capabilities": [],
+      "aliases": []
+    },
+    {
+      "id": "microwave",
+      "name": "전자레인지",
+      "category": "주방 가전",
+      "icon": "microwave",
+      "capabilities": [],
+      "aliases": []
+    },
+    {
+      "id": "water_purifier",
+      "name": "정수기",
+      "category": "주방 가전",
+      "icon": "water_purifier",
+      "capabilities": [],
+      "aliases": [
+        "삼성 비스포크 정수기",
+        "비스포크 정수기"
+      ]
+    },
+    {
+      "id": "cooktop",
+      "name": "쿡탑",
+      "category": "주방 가전",
+      "icon": "cooktop",
+      "capabilities": [
+        "cooktop"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "hood",
+      "name": "후드",
+      "category": "주방 가전",
+      "icon": "hood",
+      "capabilities": [
+        "hood"
+      ],
+      "aliases": [
+        "삼성 비스포크 후드 Air",
+        "비스포크 후드 Air",
+        "데이코 후드"
+      ]
+    },
+    {
+      "id": "av_receiver",
+      "name": "AV 리시버",
+      "category": "TV/엔터테인먼트",
+      "icon": "av_receiver",
+      "capabilities": [],
+      "aliases": []
+    },
+    {
+      "id": "tv",
+      "name": "TV",
+      "category": "TV/엔터테인먼트",
+      "icon": "tv",
+      "capabilities": [],
+      "aliases": [
+        "TV",
+        "텔레비전",
+        "티비",
+        "텔레비젼"
+      ]
+    },
+    {
+      "id": "display",
+      "name": "디스플레이",
+      "category": "TV/엔터테인먼트",
+      "icon": "display",
+      "capabilities": [],
+      "aliases": []
+    },
+    {
+      "id": "monitor",
+      "name": "모니터",
+      "category": "TV/엔터테인먼트",
+      "icon": "monitor",
+      "capabilities": [],
+      "aliases": [
+        "스마트 모니터",
+        "삼성 오디세이",
+        "오디세이",
+        "삼성 뷰피니티",
+        "뷰피니티",
+        "삼성 무빙스타일",
+        "삼성 무빙 스타일",
+        "무빙스타일",
+        "무빙 스타일"
+      ]
+    },
+    {
+      "id": "soundbar",
+      "name": "사운드바",
+      "category": "TV/엔터테인먼트",
+      "icon": "soundbar",
+      "capabilities": [
+        "audio_out"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "speaker",
+      "name": "스피커",
+      "category": "TV/엔터테인먼트",
+      "icon": "speaker",
+      "capabilities": [
+        "audio_out",
+        "speaker",
+        "volume"
+      ],
+      "aliases": [
+        "스마트 스피커",
+        "스마트스피커"
+      ]
+    },
+    {
+      "id": "music_system",
+      "name": "음악 시스템",
+      "category": "TV/엔터테인먼트",
+      "icon": "music_system",
+      "capabilities": [],
+      "aliases": []
+    },
+    {
+      "id": "projector",
+      "name": "프로젝터",
+      "category": "TV/엔터테인먼트",
+      "icon": "projector",
+      "capabilities": [],
+      "aliases": [
+        "삼성 더 프리스타일",
+        "삼성 더프리스타일",
+        "더프리스타일",
+        "삼성 더 프리미어",
+        "삼성 더프리미어",
+        "더 프리미어",
+        "더프리미어"
+      ]
+    },
+    {
+      "id": "switch_dimmer",
+      "name": "스위치/조광기",
+      "category": "조명/스위치",
+      "icon": "switch_dimmer",
+      "capabilities": [
+        "switch"
+      ],
+      "aliases": [
+        "디밍 스위치",
+        "무선 스위치",
+        "투야 스위치",
+        "시하스 스위치",
+        "한샘 스위치",
+        "아카라 H1 노브",
+        "아카라 H1 스위치",
+        "제일전기 통신 스위치",
+        "고퀄 헤이홈 스위치",
+        "Sonoff 미니 스위치"
+      ]
+    },
+    {
+      "id": "lighting",
+      "name": "조명",
+      "category": "조명/스위치",
+      "icon": "lighting",
+      "capabilities": [
+        "light"
+      ],
+      "aliases": [
+        "무드등",
+        "라이트 스트립",
+        "스트립 라이트",
+        "간접조명",
+        "벽부등",
+        "스탠드",
+        "전구",
+        "전등",
+        "램프",
+        "필립스 휴",
+        "필립스 휴 화이트 앰비언스",
+        "필립스 휴 그라디언트",
+        "휴",
+        "필립스 위즈",
+        "위즈",
+        "이케아 트로드프리 전구",
+        "트로드프리 전구",
+        "나노리프",
+        "아카라 T1 스트립",
+        "Yeelight 스마트 전구"
+      ]
+    },
+    {
+      "id": "ceiling_light",
+      "name": "천장 조명",
+      "category": "조명/스위치",
+      "icon": "ceiling_light",
+      "capabilities": [
+        "light"
+      ],
+      "aliases": [
+        "다운라이트",
+        "천정등",
+        "생체리듬 IoT 방등",
+        "삼성 생체리듬 IoT 방등",
+        "삼성 IoT 방등"
+      ]
+    },
+    {
+      "id": "boiler",
+      "name": "보일러",
+      "category": "에너지",
+      "icon": "boiler",
+      "capabilities": [],
+      "aliases": [
+        "echobee 온도조절기",
+        "네스트 온도조절기",
+        "귀뚜라미 온도조절기",
+        "투야 액추에이터"
+      ]
+    },
+    {
+      "id": "smart_plug",
+      "name": "스마트 플러그",
+      "category": "에너지",
+      "icon": "smart_plug",
+      "capabilities": [
+        "smart_plug"
+      ],
+      "aliases": [
+        "스마트 콘센트",
+        "멀티탭",
+        "iot멀티탭",
+        "broadlink mp1",
+        "lellki",
+        "Useelink",
+        "다원 파워매니저 16a SmartThings",
+        "다원 지그비 플러그 16A SmartThings",
+        "이케아 트로드프리 플러그 16a",
+        "아카라 10a 플러그",
+        "싱스원 플러그 16a",
+        "다원 파워매니저 스마트 플러그",
+        "다원 AI 스마트 플러그",
+        "아카라 스마트 플러그",
+        "이케아 트로드프리 플러그",
+        "Tuya 스마트 플러그"
+      ]
+    },
+    {
+      "id": "energy_monitoring",
+      "name": "에너지 모니터링",
+      "category": "에너지",
+      "icon": "energy_monitoring",
+      "capabilities": [
+        "energy_monitor"
+      ],
+      "aliases": [
+        "에너지미터",
+        "전력량계",
+        "시하스 전력량계",
+        "한전 전력량계",
+        "한국전력 전력량계",
+        "다원 파워매니저 에너지미터",
+        "에너지퍼"
+      ]
+    },
+    {
+      "id": "alarm",
+      "name": "경보기",
+      "category": "센서/보안",
+      "icon": "alarm",
+      "capabilities": [],
+      "aliases": []
+    },
+    {
+      "id": "air_quality_sensor",
+      "name": "공기질 센서",
+      "category": "센서/보안",
+      "icon": "air_quality_sensor",
+      "capabilities": [
+        "sensor_air"
+      ],
+      "aliases": [
+        "AEON 멀티센서",
+        "netatmo station",
+        "삼성 에어모니터 플러스",
+        "에어모니터 플러스",
+        "시하스 다기능센서"
+      ]
+    },
+    {
+      "id": "leak_sensor",
+      "name": "누수감지센서",
+      "category": "센서/보안",
+      "icon": "leak_sensor",
+      "capabilities": [],
+      "aliases": [
+        "아카라 누수 감지 센서",
+        "Aeotec 누수 센서"
+      ]
+    },
+    {
+      "id": "multi_sensor",
+      "name": "다목적 센서 (문열림 센서)",
+      "category": "센서/보안",
+      "icon": "multi_sensor",
+      "capabilities": [
+        "sensor_contact"
+      ],
+      "aliases": [
+        "도어 센서",
+        "창문 센서",
+        "문열림 센서",
+        "스마트싱스 문열림 센서",
+        "아카라 도어센서",
+        "아카라 도어 센서 T1",
+        "투야 도어센서",
+        "아카라 열림 감지 센서",
+        "Aeotec 멀티퍼포즈 센서"
+      ]
+    },
+    {
+      "id": "doorlock",
+      "name": "도어록",
+      "category": "센서/보안",
+      "icon": "doorlock",
+      "capabilities": [
+        "doorlock"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "motion_sensor",
+      "name": "동작감지센서",
+      "category": "센서/보안",
+      "icon": "motion_sensor",
+      "capabilities": [
+        "sensor_motion"
+      ],
+      "aliases": [
+        "모션 센서",
+        "모션센서",
+        "PIR 센서",
+        "PIR센서",
+        "아카라 모션 센서 P1",
+        "아카라 고정밀 모션 센서",
+        "Aeotec 모션 센서",
+        "필립스 휴 모션 센서"
+      ]
+    },
+    {
+      "id": "security_window",
+      "name": "방범창",
+      "category": "센서/보안",
+      "icon": "security_window",
+      "capabilities": [],
+      "aliases": []
+    },
+    {
+      "id": "vision_sensor",
+      "name": "비전 센서",
+      "category": "센서/보안",
+      "icon": "vision_sensor",
+      "capabilities": [],
+      "aliases": []
+    },
+    {
+      "id": "smoke_detector",
+      "name": "연기 감지기",
+      "category": "센서/보안",
+      "icon": "smoke_detector",
+      "capabilities": [],
+      "aliases": []
+    },
+    {
+      "id": "open_close_sensor",
+      "name": "열림/닫힘 센서",
+      "category": "센서/보안",
+      "icon": "open_close_sensor",
+      "capabilities": [
+        "sensor_contact"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "temp_hum_sensor",
+      "name": "온도/습도 센서",
+      "category": "센서/보안",
+      "icon": "temp_hum_sensor",
+      "capabilities": [
+        "sensor_temp"
+      ],
+      "aliases": [
+        "온습도계",
+        "아카라 온습도센서",
+        "아카라 온습도 센서 T1",
+        "Sonoff 온습도 센서",
+        "샤오미 온습도계 2 (블루투스)"
+      ]
+    },
+    {
+      "id": "presence_sensor",
+      "name": "재실 감지 센서",
+      "category": "센서/보안",
+      "icon": "presence_sensor",
+      "capabilities": [
+        "sensor_presence"
+      ],
+      "aliases": [
+        "재실 센서",
+        "재실센서",
+        "카운터 센서",
+        "카운터센서",
+        "시하스 재실센서",
+        "시하스 재실 카운터 센서",
+        "시하스 재실 카운터센서",
+        "시하스 카운터재실센서",
+        "시하스 카운터센서",
+        "아카라 재실센서",
+        "아카라 재실센서 fp300",
+        "아카라 fp300",
+        "아카라 재실센서 fp2",
+        "아카라 fp2",
+        "아카라 재실센서 fp1",
+        "아카라 fp1",
+        "아카라 FP2",
+        "아카라 FP1e"
+      ]
+    },
+    {
+      "id": "illuminance_sensor",
+      "name": "조도 센서",
+      "category": "센서/보안",
+      "icon": "illuminance_sensor",
+      "capabilities": [],
+      "aliases": []
+    },
+    {
+      "id": "doorbell",
+      "name": "초인종",
+      "category": "센서/보안",
+      "icon": "doorbell",
+      "capabilities": [
+        "camera"
+      ],
+      "aliases": [
+        "삼성 AI 도어캠"
+      ]
+    },
+    {
+      "id": "camera",
+      "name": "카메라",
+      "category": "센서/보안",
+      "icon": "camera",
+      "capabilities": [
+        "camera"
+      ],
+      "aliases": [
+        "현관 카메라",
+        "CCTV",
+        "홈 카메라",
+        "홈캠",
+        "스마트싱스용 홈카메라360",
+        "스마트싱스용 홈카메라",
+        "스마트싱스용 홈 카메라",
+        "홈카메라360",
+        "Tapo 홈 카메라"
+      ]
+    },
+    {
+      "id": "tag_tracker",
+      "name": "태그/트래커",
+      "category": "센서/보안",
+      "icon": "tag_tracker",
+      "capabilities": [],
+      "aliases": [
+        "스마트태그",
+        "갤럭시 스마트태그1",
+        "갤럭시 스마트태그",
+        "갤럭시 스마트태그 플러스",
+        "갤럭시 스마트태그2",
+        "솔루엠 스마트태그",
+        "솔루엠 스마트태그 플러스",
+        "국민카드 IoT 카드"
+      ]
+    },
+    {
+      "id": "repeater",
+      "name": "리피터/확장기",
+      "category": "허브/연결",
+      "icon": "repeater",
+      "capabilities": [],
+      "aliases": []
+    },
+    {
+      "id": "bridge",
+      "name": "브릿지",
+      "category": "허브/연결",
+      "icon": "bridge",
+      "capabilities": [
+        "hub"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "adapter",
+      "name": "스마트 홈 어댑터(동글)",
+      "category": "허브/연결",
+      "icon": "adapter",
+      "capabilities": [
+        "hub",
+        "hub_zigbee"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "hub",
+      "name": "스마트 홈 허브",
+      "category": "허브/연결",
+      "icon": "hub",
+      "capabilities": [
+        "hub",
+        "hub_zigbee",
+        "hub_thread",
+        "hub_zwave"
+      ],
+      "aliases": [
+        "스마트싱스 스테이션",
+        "스싱스",
+        "스테이션",
+        "스마트싱스 허브 V4",
+        "스마트싱스 V4 허브",
+        "V4허브",
+        "V4 허브",
+        "싱스원 스마트홈 허브",
+        "스마트싱스 허브 V3",
+        "스마트싱스 V3 허브",
+        "V3허브",
+        "V3 허브",
+        "Aeotec 스마트 홈 허브",
+        "삼성 사운드바 (허브 내장)",
+        "삼성 TV (허브 내장)"
+      ]
+    },
+    {
+      "id": "buds",
+      "name": "Buds",
+      "category": "웨어러블",
+      "icon": "buds",
+      "capabilities": [],
+      "aliases": []
+    },
+    {
+      "id": "ring",
+      "name": "링",
+      "category": "웨어러블",
+      "icon": "ring",
+      "capabilities": [],
+      "aliases": []
+    },
+    {
+      "id": "watch",
+      "name": "워치",
+      "category": "웨어러블",
+      "icon": "watch",
+      "capabilities": [],
+      "aliases": []
+    },
+    {
+      "id": "pillow",
+      "name": "베개",
+      "category": "피트니스/헬스",
+      "icon": "pillow",
+      "capabilities": [],
+      "aliases": []
+    },
+    {
+      "id": "thermometer",
+      "name": "체온계",
+      "category": "피트니스/헬스",
+      "icon": "thermometer",
+      "capabilities": [],
+      "aliases": []
+    },
+    {
+      "id": "scale",
+      "name": "체중계",
+      "category": "피트니스/헬스",
+      "icon": "scale",
+      "capabilities": [],
+      "aliases": []
+    },
+    {
+      "id": "fitness_mat",
+      "name": "피트니스 매트",
+      "category": "피트니스/헬스",
+      "icon": "fitness_mat",
+      "capabilities": [],
+      "aliases": []
+    },
+    {
+      "id": "glucometer",
+      "name": "혈당측정기",
+      "category": "피트니스/헬스",
+      "icon": "glucometer",
+      "capabilities": [],
+      "aliases": []
+    },
+    {
+      "id": "blood_pressure",
+      "name": "혈압계",
+      "category": "피트니스/헬스",
+      "icon": "blood_pressure",
+      "capabilities": [],
+      "aliases": []
+    },
+    {
+      "id": "safe",
+      "name": "금고",
+      "category": "라이프스타일/기타",
+      "icon": "safe",
+      "capabilities": [],
+      "aliases": []
+    },
+    {
+      "id": "remote_button",
+      "name": "리모컨/버튼",
+      "category": "라이프스타일/기타",
+      "icon": "remote_button",
+      "capabilities": [],
+      "aliases": [
+        "스마트 버튼",
+        "버튼",
+        "모멘터리 버튼",
+        "스마트싱스 버튼",
+        "투야 노브",
+        "이케아 스튀르바르",
+        "이케아 무선디머",
+        "이케아 로트레트",
+        "투야 씬스위치"
+      ]
+    },
+    {
+      "id": "wireless_charger",
+      "name": "무선 충전기",
+      "category": "라이프스타일/기타",
+      "icon": "wireless_charger",
+      "capabilities": [],
+      "aliases": []
+    },
+    {
+      "id": "pet_feeder",
+      "name": "반려동물 급식기",
+      "category": "라이프스타일/기타",
+      "icon": "pet_feeder",
+      "capabilities": [],
+      "aliases": []
+    },
+    {
+      "id": "valve",
+      "name": "밸브",
+      "category": "라이프스타일/기타",
+      "icon": "valve",
+      "capabilities": [],
+      "aliases": []
+    },
+    {
+      "id": "bidet",
+      "name": "비데",
+      "category": "라이프스타일/기타",
+      "icon": "bidet",
+      "capabilities": [],
+      "aliases": []
+    },
+    {
+      "id": "sprinkler",
+      "name": "스프링클러",
+      "category": "라이프스타일/기타",
+      "icon": "sprinkler",
+      "capabilities": [],
+      "aliases": []
+    },
+    {
+      "id": "heating_mat",
+      "name": "온열매트",
+      "category": "라이프스타일/기타",
+      "icon": "heating_mat",
+      "capabilities": [],
+      "aliases": []
+    },
+    {
+      "id": "car",
+      "name": "자동차",
+      "category": "라이프스타일/기타",
+      "icon": "car",
+      "capabilities": [],
+      "aliases": []
+    },
+    {
+      "id": "ev_charger",
+      "name": "전기차 충전기",
+      "category": "라이프스타일/기타",
+      "icon": "ev_charger",
+      "capabilities": [],
+      "aliases": []
+    },
+    {
+      "id": "garage_door",
+      "name": "차고 문",
+      "category": "라이프스타일/기타",
+      "icon": "garage_door",
+      "capabilities": [],
+      "aliases": []
+    },
+    {
+      "id": "window_opener",
+      "name": "창문 개폐기",
+      "category": "라이프스타일/기타",
+      "icon": "window_opener",
+      "capabilities": [],
+      "aliases": []
+    },
+    {
+      "id": "curtain_blind",
+      "name": "커튼/블라인드",
+      "category": "라이프스타일/기타",
+      "icon": "curtain_blind",
+      "capabilities": [],
+      "aliases": [
+        "아카라 커튼 컨트롤러 E1",
+        "마마바 매터 전동모터",
+        "마마바 matter 전동모터",
+        "아카라 블라인드 모터",
+        "마독스 스마트 커튼",
+        "솜피 커튼 모터",
+        "zemismart 커튼"
+      ]
+    },
+    {
+      "id": "home_robot",
+      "name": "홈 로봇",
+      "category": "라이프스타일/기타",
+      "icon": "home_robot",
+      "capabilities": [],
+      "aliases": []
+    },
+    {
+      "id": "other",
+      "name": "기타",
+      "category": "라이프스타일/기타",
+      "icon": "other",
+      "capabilities": [],
+      "aliases": []
+    }
+  ],
+  "protocols": [
+    "Zigbee",
+    "Z-Wave",
+    "Matter over Wi-Fi",
+    "Matter over Thread",
+    "Wi-Fi",
+    "Bluetooth",
+    "Thread",
+    "Galaxy Find Network"
+  ],
+  "presets": [
+    {
+      "name": "필립스 휴 입문 세트",
+      "device": "필립스 휴 화이트 앰비언스",
+      "deviceId": "lighting",
+      "protocol": "Zigbee",
+      "qty": 3
+    },
+    {
+      "name": "국민 조합: 아카라 센서",
+      "device": "아카라 도어 센서 T1",
+      "deviceId": "multi_sensor",
+      "protocol": "Zigbee",
+      "qty": 2
+    },
+    {
+      "name": "전기 절약: 다원 플러그",
+      "device": "다원 파워매니저 스마트 플러그",
+      "deviceId": "smart_plug",
+      "protocol": "Zigbee",
+      "qty": 4
+    },
+    {
+      "name": "재실 감지 끝판왕",
+      "device": "아카라 FP2",
+      "deviceId": "presence_sensor",
+      "protocol": "Wi-Fi",
+      "qty": 1
+    },
+    {
+      "name": "자동 커튼 (아카라)",
+      "device": "아카라 커튼 컨트롤러 E1",
+      "deviceId": "curtain_blind",
+      "protocol": "Zigbee",
+      "qty": 1
+    },
+    {
+      "name": "스싱 스테이션 허브",
+      "device": "스마트싱스 스테이션",
+      "deviceId": "hub",
+      "protocol": "Matter over Thread",
+      "qty": 1
+    },
+    {
+      "name": "삼성 가전: 무풍 에어컨",
+      "device": "비스포크 무풍에어컨",
+      "deviceId": "aircon",
+      "protocol": "Wi-Fi",
+      "qty": 1
+    },
+    {
+      "name": "보안: 홈 카메라",
+      "device": "Tapo 홈 카메라",
+      "deviceId": "camera",
+      "protocol": "Wi-Fi",
+      "qty": 1
+    },
+    {
+      "name": "스마트홈의 시작",
+      "device": "스마트싱스 스테이션",
+      "deviceId": "hub",
+      "protocol": "Zigbee",
+      "qty": 1
+    },
+    {
+      "name": "고성능 스마트홈 짓기",
+      "device": "스마트싱스 허브 V4",
+      "deviceId": "hub",
+      "protocol": "Zigbee",
+      "qty": 2
+    },
+    {
+      "name": "라인조명 고트",
+      "device": "필립스 휴 그라디언트",
+      "deviceId": "lighting",
+      "protocol": "Zigbee",
+      "qty": 5
+    },
+    {
+      "name": "들어가면 자동으로 불 켜기",
+      "device": "시하스 재실 카운터 센서",
+      "deviceId": "presence_sensor",
+      "protocol": "Zigbee",
+      "qty": 9
+    },
+    {
+      "name": "자동 커튼 (마마바)",
+      "device": "마마바 매터 전동모터",
+      "deviceId": "curtain_blind",
+      "protocol": "Zigbee",
+      "qty": 12
+    },
+    {
+      "name": "빨간약",
+      "device": "삼성 에어모니터 플러스",
+      "deviceId": "air_quality_sensor",
+      "protocol": "Wi-Fi",
+      "qty": 14
+    },
+    {
+      "name": "집 안의 보안 관리",
+      "device": "스마트싱스용 홈카메라360",
+      "deviceId": "camera",
+      "protocol": "Wi-Fi",
+      "qty": 15
+    },
+    {
+      "name": "짚 앞의 택배와 보안 관리",
+      "device": "삼성 AI 도어캠",
+      "deviceId": "doorbell",
+      "protocol": "Wi-Fi",
+      "qty": 16
+    }
+  ]
+}
