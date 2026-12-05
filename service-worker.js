@@ -1,13 +1,14 @@
-const CACHE_NAME = 'shoppingthings-cache-v1';
+const CACHE_NAME = 'shoppingthings-cache-v2';
 // 캐시할 파일 목록: HTML에서 fetch하는 데이터 파일을 포함합니다.
 const urlsToCache = [
   '/',
   'index.html',
   'manifest.json',
+  'datas/devices.json',
+  'datas/app-store.json',
   '/service-worker.js',
   // --- 아이콘 파일 (manifest 및 html에 명시된 모든 파일) ---
   'images/icons/general/logo_shoppingthings_512h.png',
-  'images/icons/general/logo_shoppingthings_192h.png',
   'images/icons/general/symbol_shoppingthings_512h.ico',
   'images/icons/general/symbol_shoppingthings_512h.png',
 
@@ -82,3 +83,5 @@ self.addEventListener('fetch', (event) => {
       })
   );
 });
+
+
