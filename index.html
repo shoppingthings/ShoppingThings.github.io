@@ -100,6 +100,35 @@
     .no-scrollbar::-webkit-scrollbar { display: none; }
     .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
 
+    .catalog-filter, .catalog-sort {
+      display: block;
+      width: 100%;
+      margin-top: 0.45rem;
+      padding: 0.65rem 0.7rem;
+      border: 1px solid rgb(226 232 240);
+      border-radius: 0.75rem;
+      background: white;
+      color: rgb(51 65 85);
+      font-size: 0.8rem;
+      font-weight: 700;
+      outline: none;
+    }
+    .catalog-filter:focus, .catalog-sort:focus { border-color: rgb(14 165 233); box-shadow: 0 0 0 3px rgb(14 165 233 / 12%); }
+    .dark .catalog-filter, .dark .catalog-sort { background: rgb(15 23 42); border-color: rgb(51 65 85); color: rgb(226 232 240); }
+    .catalog-sort { display: inline-block; width: auto; min-width: 8.5rem; margin: 0; }
+    .carousel-arrow-button { width:3rem; height:3rem; display:flex; align-items:center; justify-content:center; border-radius:9999px; background:rgba(255,255,255,.95); color:#475569; border:1px solid rgba(226,232,240,.8); box-shadow:0 12px 28px rgba(15,23,42,.16); transition:transform 150ms ease, background-color 150ms ease; }
+    .dark .carousel-arrow-button { background:rgba(30,41,59,.95); color:#fff; border-color:rgba(71,85,105,.8); }
+    .carousel-arrow-button:hover { scale:1.05; }
+    .carousel-arrow-button:active { scale:.95; }
+    .catalog-image-pager { position:absolute; inset:0; z-index:3; pointer-events:none; }
+    .catalog-image-page-button { position:absolute; top:50%; transform:translateY(-50%); opacity:0; pointer-events:none; transition:opacity 150ms ease, transform 150ms ease; }
+    .catalog-image-frame:hover .catalog-image-page-button, .catalog-image-frame:focus-within .catalog-image-page-button { opacity:1; pointer-events:auto; }
+    .catalog-image-page-button:hover { scale:1.05; }
+    .catalog-image-page-prev { left:.6rem; } .catalog-image-page-next { right:.6rem; }
+    .catalog-image-dots { position:absolute; left:50%; bottom:.65rem; transform:translateX(-50%); display:flex; align-items:center; gap:.42rem; padding:.28rem; pointer-events:auto; }
+    .catalog-image-dot { width:.48rem; height:.48rem; border-radius:9999px; background:rgba(148,163,184,.75); transition:all 150ms ease; }
+    .catalog-image-dot[aria-current="true"] { background:#008DF7; transform:scale(1.15); }
+
     /* Glassmorphism */
     .glass {
       background: rgba(255, 255, 255, 0.65);
@@ -371,6 +400,9 @@
     <aside id="sidebar" class="fixed top-24 bottom-4 bg-transparent transition-all duration-300 z-30 hidden md:flex flex-col gap-2 no-print-target w-48">
       <nav class="flex flex-col gap-1 w-full">
         <button id="nav-device" class="flex items-center gap-3 rounded-xl border shadow-sm transition-all text-left px-4 py-3 bg-white/50 dark:bg-slate-800/50 hover:bg-white dark:hover:bg-slate-800 text-brand border-slate-100 dark:border-slate-700 font-bold">
+          <span>스마트홈</span>
+        </button>
+        <button id="nav-catalog" class="flex items-center gap-3 rounded-xl border border-transparent transition-all text-left px-4 py-3 hover:bg-white/50 dark:hover:bg-slate-800/50 text-slate-500 dark:text-slate-400 hover:border-slate-100 dark:hover:border-slate-700 font-bold">
           <span>기기</span>
         </button>
         <button id="nav-help" class="flex items-center gap-3 rounded-xl border border-transparent transition-all text-left px-4 py-3 hover:bg-white/50 dark:hover:bg-slate-800/50 text-slate-500 dark:text-slate-400 hover:border-slate-100 dark:hover:border-slate-700 font-bold">
@@ -421,6 +453,32 @@
         <div id="rooms-area" class="flex flex-col gap-6"></div>
       </div>
 
+      <!-- View: Device Catalog -->
+      <div id="view-catalog" class="hidden w-full pb-12 animate-fadeIn">
+        
+        <section class="rounded-3xl border border-slate-200 dark:border-slate-700 bg-white/80 dark:bg-slate-900/70 p-4 md:p-5 shadow-sm mb-4">
+          <div id="catalog-filter-controls" class="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-4 gap-3"></div>
+          <div id="catalog-selected-filters" class="hidden mt-4 border-t border-slate-100 dark:border-slate-800 pt-4"></div>
+          <div class="mt-4 border-t border-slate-100 dark:border-slate-800 pt-3"><button id="catalog-filter-reset" type="button" class="text-sm font-bold text-brand hover:underline">필터 초기화</button></div>
+        </section>
+        <div class="mb-6 flex justify-end">
+          <label class="flex items-center gap-2 text-xs font-bold text-slate-500 dark:text-slate-400">정렬
+            <select id="catalog-sort" class="catalog-sort"><option value="name">기기 이름순</option><option value="brand">브랜드순</option><option value="category">카테고리순</option><option value="country">나라순</option></select>
+          </label>
+        </div>
+        <section class="mb-8">
+          
+          <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3">
+            
+            <p id="catalog-result-count" class="text-sm font-bold text-slate-500 dark:text-slate-400"></p>
+          </div>
+        </section>
+        <div id="catalog-grid" class="grid grid-cols-2 md:grid-cols-4 gap-4"></div>
+        <div id="catalog-empty" class="hidden rounded-3xl border border-dashed border-slate-300 dark:border-slate-700 p-10 text-center text-slate-500 dark:text-slate-400">조건에 맞는 기기가 없습니다.</div>
+      </div>
+
+      <div id="view-product-detail" class="hidden w-full pb-12 animate-fadeIn"></div>
+
       <!-- View: Help (One-Page Structure) -->
       <div id="view-help" class="hidden w-full pb-12 space-y-12 animate-fadeIn">
         
@@ -469,16 +527,31 @@
           
           <!-- Horizontal Scroll Grid -->
           <div id="app-store-carousel" class="relative">
-            <button id="app-store-prev" type="button" aria-label="이전 스토어 카드" class="app-store-arrow absolute z-20 left-2 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full flex items-center justify-center bg-white/95 dark:bg-slate-800/95 text-slate-700 dark:text-white shadow-xl border border-slate-200/70 dark:border-slate-600/70 hover:scale-105 active:scale-95 transition-transform" hidden>
+            <button id="app-store-prev" type="button" aria-label="이전 스토어 카드" class="app-store-arrow carousel-arrow-button absolute z-20 left-2 top-1/2 -translate-y-1/2" hidden>
               <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
             </button>
-            <button id="app-store-next" type="button" aria-label="다음 스토어 카드" class="app-store-arrow absolute z-20 right-2 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full flex items-center justify-center bg-white/95 dark:bg-slate-800/95 text-slate-700 dark:text-white shadow-xl border border-slate-200/70 dark:border-slate-600/70 hover:scale-105 active:scale-95 transition-transform" hidden>
+            <button id="app-store-next" type="button" aria-label="다음 스토어 카드" class="app-store-arrow carousel-arrow-button absolute z-20 right-2 top-1/2 -translate-y-1/2" hidden>
               <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
             </button>
             <div id="app-store-grid" class="flex gap-4 overflow-x-auto no-scrollbar pb-6 snap-x snap-mandatory">
               <!-- JS Injected -->
             </div>
           </div>
+        </section>
+
+        <!-- 3. RuleBuilder -->
+        <section class="max-w-6xl mx-auto w-full">
+          <a href="https://rulebuilder.github.io/" target="_blank" rel="noopener noreferrer" class="group relative overflow-hidden rounded-[2rem] p-8 md:p-10 flex flex-col md:flex-row md:items-center md:justify-between gap-8 bg-gradient-to-r from-slate-900 via-blue-950 to-brand-dark text-white shadow-xl shadow-brand/15 hover:shadow-2xl hover:scale-[1.01] transition-all duration-300">
+            <div class="absolute -right-12 -top-16 w-64 h-64 rounded-full bg-blue-400/10 blur-3xl pointer-events-none"></div>
+            <div class="relative z-10 max-w-3xl">
+              <h3 class="text-2xl md:text-3xl font-black mb-3">룰빌더로 스마트싱스 자동화를 만들어보세요</h3>
+              <p class="text-blue-100/90 leading-relaxed">클릭과 복사·붙여넣기만으로 Rules API 자동화 코드를 만들 수 있습니다. IoT 버튼과 노브로 기기를 단계별로 세밀하게 제어하는 루틴을 손쉽게 구성해보세요.</p>
+            </div>
+            <span class="relative z-10 inline-flex shrink-0 items-center justify-center gap-3 self-start md:self-auto px-6 py-3 rounded-full bg-white text-brand-dark font-extrabold shadow-lg group-hover:bg-blue-50 transition-colors">
+              룰빌더 바로가기
+              <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </span>
+          </a>
         </section>
 
         <!-- 3. Community (Redesigned) -->
@@ -600,7 +673,10 @@
   <!-- Mobile Bottom Nav -->
   <nav class="md:hidden fixed bottom-4 left-4 right-4 bg-white/80 dark:bg-slate-900/80 glass border border-white/50 dark:border-slate-700 shadow-2xl rounded-2xl p-2 flex justify-around z-40 no-print-target">
     <button id="mobile-nav-device" class="flex flex-col items-center gap-1 p-2 text-brand">
-      <span class="text-[10px] font-bold">기기</span>
+      <span class="text-[10px] font-bold">스마트홈</span>
+    </button>
+    <button id="mobile-nav-catalog" class="flex flex-col items-center gap-1 p-2 text-slate-400 dark:text-slate-500 active:text-brand">
+      <span class="text-[10px] font-bold">탐색</span>
     </button>
     <button id="mobile-nav-help" class="flex flex-col items-center gap-1 p-2 text-slate-400 dark:text-slate-500 active:text-brand">
       <span class="text-[10px] font-bold">도움말</span>
@@ -627,18 +703,25 @@
     let CATEGORY_DEVICE_MAP = {};
     let PROTOCOLS = [];
     let DEFAULT_PRESETS = [];
+    let CATALOG_DEVICES = [];
+    const CATALOG_IMAGE_PAGES = new Map();
+    const CATALOG_FILTERS = { category: [], type: [], brand: [], protocol: [], connection: [], hub: [], ws: [], clean: [], country: [], color: [] };
+    let CATALOG_OPEN_FILTER = '';
     let APP_LINKS = [];
 
     function initializeCatalog(catalog) {
-      if (!catalog || typeof catalog !== 'object' || catalog.schemaVersion !== 2 ||
-          !Array.isArray(catalog.devices) || !Array.isArray(catalog.protocols) || !Array.isArray(catalog.presets)) {
+      const isLegacyCatalog = catalog && catalog.schemaVersion === 2;
+      const typeRows = isLegacyCatalog ? catalog.devices : catalog?.device_types;
+      if (!catalog || typeof catalog !== 'object' || ![2, 3].includes(catalog.schemaVersion) ||
+          !Array.isArray(typeRows) || (catalog.schemaVersion === 3 && !Array.isArray(catalog.devices)) ||
+          !Array.isArray(catalog.protocols) || !Array.isArray(catalog.presets)) {
         throw new Error('기기 카탈로그 형식이 올바르지 않습니다.');
       }
       const profiles = {};
       const byName = {};
       const categories = [];
       const synonyms = {};
-      for (const device of catalog.devices) {
+      for (const device of typeRows) {
         if (!device || typeof device.id !== 'string' || !/^[a-z0-9_]+$/.test(device.id) ||
             typeof device.name !== 'string' || !device.name.trim() || typeof device.category !== 'string' ||
             typeof device.icon !== 'string' || !/^[a-z0-9_]+$/.test(device.icon) ||
@@ -668,12 +751,14 @@
           synonyms[normalized] = profile.name;
         }
       }
-      if (!catalog.protocols.every(value => typeof value === 'string' && value.trim()) ||
-          new Set(catalog.protocols).size !== catalog.protocols.length) {
+      if (!catalog.protocols.every(value => typeof value === 'string' && value.trim())) {
         throw new Error('프로토콜 목록이 올바르지 않습니다.');
       }
-      if (!catalog.presets.every(p => p && typeof p.name === 'string' && typeof p.device === 'string' &&
-          typeof p.deviceId === 'string' && profiles[p.deviceId] && catalog.protocols.includes(p.protocol) &&
+      const normalizeProtocolName = value => value.replace(/\s+\((?:Local|Cloud)\)$/i, '').trim();
+      const normalizedProtocols = [...new Set(catalog.protocols.map(normalizeProtocolName))];
+      const normalizedPresets = catalog.presets.map(preset => ({...preset, protocol: typeof preset.protocol === 'string' ? normalizeProtocolName(preset.protocol) : ''}));
+      if (!normalizedPresets.every(p => p && typeof p.name === 'string' && typeof p.device === 'string' &&
+          typeof p.deviceId === 'string' && profiles[p.deviceId] && normalizedProtocols.includes(p.protocol) &&
           Number.isInteger(p.qty) && p.qty >= 1 && p.qty <= 99)) {
         throw new Error('프리셋 데이터가 올바르지 않습니다.');
       }
@@ -684,8 +769,12 @@
       DEVICE_SYNONYM_DICTIONARY = synonyms;
       CATEGORY_DEVICE_MAP = Object.fromEntries(categories.map(category =>
         [category, Object.values(profiles).filter(profile => profile.category === category).map(profile => profile.name)]));
-      PROTOCOLS = [...catalog.protocols];
-      DEFAULT_PRESETS = catalog.presets.map(preset => ({...preset}));
+      PROTOCOLS = normalizedProtocols;
+      DEFAULT_PRESETS = normalizedPresets;
+      const deviceRows = isLegacyCatalog ? catalog.products : catalog.devices;
+      CATALOG_DEVICES = Array.isArray(deviceRows) ? deviceRows.filter(product =>
+        product && typeof product.device_id === 'string' && typeof product.model_name === 'string'
+      ).map(product => ({...product})) : [];
     }
     async function loadCatalog() {
       const catalogResponse = await fetch('datas/devices.json', { cache: 'no-cache' });
@@ -737,6 +826,8 @@
         Smartphone: '<rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/>',
         Trash2: '<path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/><line x1="10" x2="10" y1="11" y2="17"/><line x1="14" x2="14" y1="11" y2="17"/>',
         Copy: '<rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/>',
+        ChevronDown: '<path d="m6 9 6 6 6-6"/>',
+        ChevronUp: '<path d="m18 15-6-6-6 6"/>',
         ArrowUp: '<path d="m5 12 7-7 7 7"/><path d="M12 19V5"/>',
         ArrowDown: '<path d="M12 5v14"/><path d="m19 12-7 7-7-7"/>',
         LogOut: '<path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" x2="9" y1="12" y2="12"/>',
@@ -774,6 +865,20 @@
         Globe: '<circle cx="12" cy="12" r="10"/><line x1="2" x2="22" y1="12" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>'
       };
       return `<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="${className}">${paths[name] || ''}</svg>`;
+    }
+
+    function showToast(type, message, duration = 3500, iconHTML = '', actionLabel = '', onAction = null) {
+      let container = document.getElementById('toast-container');
+      if (!container) { container = document.createElement('div'); container.id = 'toast-container'; document.body.appendChild(container); }
+      const toast = document.createElement('div');
+      toast.className = 'st-toast flex items-center gap-3';
+      toast.setAttribute('role', type === 'error' ? 'alert' : 'status');
+      toast.innerHTML = '<div class="flex min-w-0 items-center gap-2">'+(iconHTML||'')+'<span class="text-sm font-medium">'+escapeHtml(message)+'</span></div>'+(actionLabel?'<button type="button" class="shrink-0 rounded-lg bg-white/15 px-3 py-2 text-xs font-bold hover:bg-white/25">'+escapeHtml(actionLabel)+'</button>':'');
+      if (actionLabel && typeof onAction === 'function') toast.querySelector('button')?.addEventListener('click', () => { onAction(); toast.remove(); });
+      container.appendChild(toast);
+      requestAnimationFrame(() => toast.classList.add('show'));
+      window.setTimeout(() => { toast.classList.remove('show'); window.setTimeout(() => toast.remove(), 300); }, Math.max(1000, duration));
+      return toast;
     }
 
     // --- AUTOMATION RULES & ENGINE ---
@@ -1237,6 +1342,17 @@
       return { analyze, computeScore };
     })();
     
+    function getCatalogProductForName(name) { return CATALOG_DEVICES.find(product => product.model_name === name) || null; }
+    function catalogProductUrl(product) { return product ? '?iotdevice=' + encodeURIComponent(product.device_id) : ''; }
+    function renderSmartHomeDeviceWidget(name, count, clickable = false) {
+      const profileName=getProfileName(name), filename=DEVICE_ICON_MAP[profileName]||'other';
+      const img='images/icons/deviceprofiles/'+filename+'.png', webp='images/icons/deviceprofiles/'+filename+'.webp';
+      const product=getCatalogProductForName(name), isLink=clickable&&!!product;
+      const cardClass='flex items-center gap-3 pl-2 pr-3 h-16 rounded-full '+(isLink?'bg-gradient-to-br from-blue-50 to-white dark:from-slate-800 dark:to-slate-700 shadow-md border border-slate-100 dark:border-slate-600 group-hover:scale-[1.02] group-hover:shadow-brand/20 group-hover:border-brand/50':'bg-white/70 dark:bg-slate-800/70 backdrop-blur-sm border border-slate-100 dark:border-slate-700 shadow-sm')+' min-w-0 transition-all';
+      const body='<div class="w-12 h-12 rounded-full bg-blue-50 dark:bg-slate-700 border border-blue-100 dark:border-slate-600 flex items-center justify-center shrink-0 text-brand overflow-hidden p-1 text-lg"><img src="'+img+'" onerror="this.src=\''+webp+'\';this.onerror=()=>{this.parentElement.innerText=\'🔘\'}" class="w-full h-full object-contain"></div><div class="flex-1 overflow-hidden min-w-0"><div class="marquee"><div class="marquee__inner"><span class="marquee-text inline-block text-sm font-bold text-slate-700 dark:text-slate-200">'+escapeHtml(name)+'</span><span class="marquee-text inline-block text-sm font-bold text-slate-700 dark:text-slate-200" aria-hidden="true">'+escapeHtml(name)+'</span></div></div></div><div class="font-bold text-brand-dark dark:text-brand-light text-sm pr-2 shrink-0">'+count+'</div>';
+      return isLink?'<a href="'+catalogProductUrl(product)+'" aria-label="'+escapeHtml(name)+' 상세 페이지" class="group block min-w-0 rounded-full focus:outline-none focus:ring-2 focus:ring-brand/40"><div class="'+cardClass+'">'+body+'</div></a>':'<div class="'+cardClass+'">'+body+'</div>';
+    }
+
     function renderWidgets() {
       const counts = {};
       state.rooms.forEach(r => r.rows.forEach(row => {
@@ -1250,34 +1366,7 @@
         return;
       }
 
-      container.innerHTML = keys.map(key => {
-        // 사용자가 입력한 이름(key)에 대해 매칭되는 프로필 이름을 찾음
-        const profileName = getProfileName(key);
-        // 매칭된 이름으로 아이콘을 찾음
-        const filename = DEVICE_ICON_MAP[profileName] || 'other';
-        
-        const imgSrc = `images/icons/deviceprofiles/${filename}.png`;
-        const webpSrc = `images/icons/deviceprofiles/${filename}.webp`;
-
-        return `
-          <div class="flex items-center gap-3 pl-2 pr-3 h-16 rounded-full bg-white/70 dark:bg-slate-800/70 backdrop-blur-sm border border-slate-100 dark:border-slate-700 shadow-sm min-w-0">
-            <div class="w-12 h-12 rounded-full bg-blue-50 dark:bg-slate-700 border border-blue-100 dark:border-slate-600 flex items-center justify-center shrink-0 text-brand overflow-hidden p-1 text-lg">
-              <img src="${imgSrc}" onerror="this.src='${webpSrc}';this.onerror=()=>{this.parentElement.innerText='🔘'}" class="w-full h-full object-contain">
-            </div>
-
-            <div class="flex-1 overflow-hidden min-w-0">
-              <div class="marquee">
-                <div class="marquee__inner">
-                  <span class="marquee-text inline-block text-sm font-bold text-slate-700 dark:text-slate-200">${escapeHtml(key)}</span>
-                  <span class="marquee-text inline-block text-sm font-bold text-slate-700 dark:text-slate-200" aria-hidden="true">${escapeHtml(key)}</span>
-                </div>
-              </div>
-            </div>
-
-            <div class="font-bold text-brand-dark dark:text-brand-light text-sm pr-2 shrink-0">${counts[key]}</div>
-          </div>
-        `;
-      }).join('');
+      container.innerHTML = keys.map(key => renderSmartHomeDeviceWidget(key, counts[key], true)).join('');
       
       initMarquees();
     }
@@ -1967,6 +2056,25 @@
       
       // 초기 사이드바 상태 반영
       handleResize();
+      const routeParams = new URLSearchParams(window.location.search);
+      const requestedView = routeParams.get('view');
+      if (requestedView === 'catalog' || requestedView === 'help' || requestedView === 'checklist') switchView(requestedView);
+      const productRouteId = (routeParams.get('iotdevice') || routeParams.get('device'));
+      if (productRouteId) {
+        const product = getCatalogItems().find(item => item.productId === productRouteId);
+        if (product) renderCatalogProductDetail(product);
+        else { switchView('catalog'); document.getElementById('catalog-empty').textContent = '요청한 기기를 찾을 수 없습니다.'; document.getElementById('catalog-empty').classList.remove('hidden'); }
+      }
+      window.addEventListener('popstate', () => { const params=new URLSearchParams(location.search); const id=params.get('iotdevice')||params.get('device'); const product=id&&getCatalogItems().find(item=>item.productId===id); if(product)renderCatalogProductDetail(product); else switchView(params.get('view')||'checklist'); });
+      const pendingDeviceId = routeParams.get('addDevice');
+      if (pendingDeviceId) {
+        switchView('catalog');
+        const product = getCatalogItems().find(item => item.productId === pendingDeviceId);
+        if (product) openCatalogRoomPicker(product);
+        routeParams.delete('addDevice');
+        const cleanUrl = window.location.pathname + (routeParams.toString() ? '?' + routeParams.toString() : '') + window.location.hash;
+        window.history.replaceState({}, '', cleanUrl);
+      }
     }
     
     function setupGnbScroll() {
@@ -1990,7 +2098,11 @@
     function switchView(viewName) {
       state.currentView = viewName;
       const checklistView = document.getElementById('view-checklist');
+      const catalogView = document.getElementById('view-catalog');
       const helpView = document.getElementById('view-help');
+      const detailView = document.getElementById('view-product-detail');
+      const menuToggle = document.getElementById('btn-sidebar-toggle');
+      const footerSection = document.getElementById('common-footer-section');
       
       const pcTabs = document.getElementById('pc-tabs-container');
       const mobileTabsWrapper = document.getElementById('mobile-tabs-wrapper');
@@ -2001,18 +2113,24 @@
       const btnExportMob = document.getElementById('btn-export-mobile');
       const btnTutoMob = document.getElementById('btn-tuto-mobile');
 
-      if (viewName === 'help') {
-        checklistView.classList.add('hidden');
-        helpView.classList.remove('hidden');
+      checklistView.classList.toggle('hidden', viewName !== 'checklist');
+      catalogView.classList.toggle('hidden', viewName !== 'catalog');
+      helpView.classList.toggle('hidden', viewName !== 'help');
+      if (detailView) detailView.classList.add('hidden');
+      if (menuToggle) menuToggle.classList.remove('!hidden');
+      if (!window.__preserveProductRoute) history.replaceState({}, '', location.pathname + '?view=' + encodeURIComponent(viewName) + location.hash);
+      if (footerSection) footerSection.classList.toggle('hidden', viewName === 'catalog');
+      const isChecklist = viewName === 'checklist';
+      if (!isChecklist) {
         
         if(pcTabs) pcTabs.parentElement.classList.add('invisible');
         if(mobileTabsWrapper) mobileTabsWrapper.classList.add('hidden');
         if(indicatorArea) indicatorArea.classList.add('hidden');
         
         if(btnExportPc) { btnExportPc.classList.add('hidden'); btnExportPc.classList.remove('md:flex'); }
-        if(btnTutoPc) { btnTutoPc.classList.remove('hidden'); btnTutoPc.classList.add('md:flex'); }
+        if(btnTutoPc) { btnTutoPc.classList.toggle('hidden', viewName !== 'help'); btnTutoPc.classList.toggle('md:flex', viewName === 'help'); }
         if(btnExportMob) btnExportMob.classList.add('hidden');
-        if(btnTutoMob) btnTutoMob.classList.remove('hidden');
+        if(btnTutoMob) btnTutoMob.classList.toggle('hidden', viewName !== 'help');
 
         window.scrollTo({top: 0});
       } else {
@@ -2031,24 +2149,22 @@
       
       renderSidebar();
       renderMobileNav();
+      if (viewName === 'catalog') renderDeviceCatalog();
       if (viewName === 'help') requestAnimationFrame(setupAppStoreArrows);
     }
     
     function renderMobileNav() {
        const mDev = document.getElementById('mobile-nav-device');
+       const mCatalog = document.getElementById('mobile-nav-catalog');
        const mHelp = document.getElementById('mobile-nav-help');
-       if(!mDev || !mHelp) return;
+       if(!mDev || !mCatalog || !mHelp) return;
        
        const activeClass = "flex flex-col items-center gap-1 p-2 text-brand transition-colors";
        const inactiveClass = "flex flex-col items-center gap-1 p-2 text-slate-400 dark:text-slate-500 transition-colors";
        
-       if(state.currentView === 'checklist') {
-           mDev.className = activeClass;
-           mHelp.className = inactiveClass;
-       } else {
-           mDev.className = inactiveClass;
-           mHelp.className = activeClass;
-       }
+       mDev.className = state.currentView === 'checklist' ? activeClass : inactiveClass;
+       mCatalog.className = state.currentView === 'catalog' ? activeClass : inactiveClass;
+       mHelp.className = state.currentView === 'help' ? activeClass : inactiveClass;
     }
 
     function setupAppStoreArrows() {
@@ -2129,6 +2245,278 @@
       setupAppStoreArrows();
     }
 
+    function getCatalogItems() {
+      return CATALOG_DEVICES.map(product => {
+        const productCategory = typeof product.category === 'string' ? product.category : '';
+        const rawTypeIds = Array.isArray(product.device_type_ids) ? product.device_type_ids :
+          (typeof product.device_type_id === 'string' && product.device_type_id ? [product.device_type_id] : []);
+        const deviceTypeIds = [...new Set(rawTypeIds.filter(id => typeof id === 'string' && DEVICE_PROFILE[id]))];
+        const typeProfiles = deviceTypeIds.map(id => DEVICE_PROFILE[id]);
+        const type = typeProfiles[0] || Object.values(DEVICE_PROFILE).find(profile => profile.category === productCategory);
+        const categories = [...new Set((typeProfiles.length ? typeProfiles.map(profile => profile.category) : [productCategory || type?.category]).filter(Boolean))];
+        const support = product.smartthings_support && typeof product.smartthings_support === 'object' ? product.smartthings_support : {};
+        return {
+          id: 'product:' + product.device_id,
+          productId: product.device_id,
+          modelCode: typeof product.model_code === 'string' ? product.model_code : '',
+          colors: Array.isArray(product.colors) ? product.colors.filter(color => color && typeof color.name === 'string' && typeof color.hex === 'string').map(color => ({name:color.name,hex:color.hex,modelCode:typeof color.model_code==='string'?color.model_code:''})) : [],
+          name: product.model_name,
+          category: type?.category || productCategory || '기타',
+          categories,
+          deviceTypeIds,
+          deviceTypeNames: typeProfiles.map(profile => profile.name),
+          brand: typeof product.brand === 'string' ? product.brand : '',
+          country: typeof product.country === 'string' ? product.country : '',
+          protocols: Array.isArray(product.protocols) ? product.protocols.filter(protocol => typeof protocol === 'string').map(protocol => protocol.replace(/ \((?:Local|Cloud)\)/g, '')) : [],
+          localProtocols: Array.isArray(product.local_protocols) ? product.local_protocols : [],
+          cloudProtocols: Array.isArray(product.cloud_protocols) ? product.cloud_protocols : [],
+          requiresHub: typeof support.requires_hub === 'boolean' ? support.requires_hub : null,
+          smartthingsStatus: typeof support.status === 'string' ? support.status : '',
+          cleanGrade: typeof product.clean_things?.grade === 'string' ? product.clean_things.grade : '',
+          images: Array.isArray(product.images) ? product.images.filter(image => typeof image === 'string' && image.trim()) : [],
+          icon: type?.icon || 'other',
+        };
+      });
+    }
+
+    function setCatalogOptions(id, values, label) {
+      const select = document.getElementById(id);
+      if (!select) return;
+      const current = select.value;
+      const options = [...new Set(values.filter(Boolean))].sort((a, b) => a.localeCompare(b, 'ko'));
+      select.innerHTML = `<option value="">전체 ${label}</option>` + options.map(value =>
+        `<option value="${escapeHtml(String(value))}">${escapeHtml(String(value))}</option>`
+      ).join('');
+      if (options.includes(current)) select.value = current;
+    }
+
+    function renderCatalogFilterControls(items) {
+      const defs = [
+        {key:'category', title:'카테고리', values: [...new Set([...DEVICE_CATEGORIES, ...items.flatMap(item=>item.categories)])].map(value=>({value,label:value}))},
+        {key:'type', title:'디바이스 타입', values:Object.entries(DEVICE_PROFILE).map(([id,p])=>({value:id,label:p.name}))},
+        {key:'brand', title:'브랜드', values:[...new Set(items.map(item=>item.brand||'정보 없음'))].map(value=>({value,label:value}))},
+        {key:'protocol', title:'프로토콜', values:[...new Set(items.flatMap(item=>item.protocols.length?item.protocols:['정보 없음']))].map(value=>({value,label:value}))},
+        {key:'connection', title:'연결 방식', values:[{value:'local',label:'Local'},{value:'cloud',label:'Cloud'}]},
+        {key:'hub', title:'허브 필요 여부', values:[...new Set(items.map(item=>item.requiresHub===null?'정보 없음':item.requiresHub?'필요':'불필요'))].map(value=>({value,label:value}))},
+        {key:'ws', title:'Works with SmartThings', values:[{value:'supported',label:'지원'},{value:'unsupported',label:'미지원'},{value:'unknown',label:'정보 없음'}]},
+        {key:'clean', title:'CleanThings', values:[{value:'CleanThings',label:'CleanThings'},{value:'SpeciousThings',label:'SpeciousThings'},{value:'InfectedThings',label:'InfectedThings'},{value:'unknown',label:'정보 없음'}]},
+        {key:'country', title:'나라', values:[...new Set(items.map(item=>item.country||'정보 없음'))].map(value=>({value,label:value}))},
+        {key:'color', title:'컬러', values:[...new Set(items.flatMap(item=>item.colors.map(color=>color.name)))].map(value=>({value,label:value}))}
+      ];
+      const controls=document.getElementById('catalog-filter-controls');
+      if(controls) controls.innerHTML=defs.map(def=>{
+        const selected=CATALOG_FILTERS[def.key]; const open=CATALOG_OPEN_FILTER===def.key;
+        const title=selected.length?def.title+' ('+selected.length+')':def.title;
+        return '<div class="relative"><button type="button" data-filter-toggle="'+def.key+'" aria-expanded="'+open+'" class="flex w-full items-center justify-between gap-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-3 py-3 text-left text-sm font-bold text-slate-700 dark:text-slate-200 shadow-sm hover:border-brand focus:outline-none focus:ring-2 focus:ring-brand/20"><span class="truncate">'+escapeHtml(title)+'</span>'+getIcon(open?'ChevronUp':'ChevronDown',16,'shrink-0 text-slate-400')+'</button>'+(open?'<div class="absolute left-0 right-0 top-full z-30 mt-2 max-h-64 overflow-auto rounded-xl border border-slate-100 dark:border-slate-700 bg-white dark:bg-slate-800 p-1.5 shadow-xl">'+def.values.map(option=>'<button type="button" data-filter-option="'+def.key+'" data-filter-value="'+escapeHtml(option.value)+'" class="flex w-full items-center justify-between gap-2 rounded-lg px-3 py-2.5 text-left text-sm hover:bg-slate-50 dark:hover:bg-slate-700 '+(selected.includes(option.value)?'text-brand font-bold':'text-slate-700 dark:text-slate-200')+'"><span>'+escapeHtml(option.label)+'</span>'+(selected.includes(option.value)?getIcon('Check',15,'text-brand'):'')+'</button>').join('')+'</div>':'')+'</div>';
+      }).join('');
+      const selectedArea=document.getElementById('catalog-selected-filters');
+      if(selectedArea){const chips=defs.flatMap(def=>CATALOG_FILTERS[def.key].map(value=>{const option=def.values.find(item=>item.value===value);return '<span class="inline-flex items-center gap-1.5 rounded-full bg-brand/10 px-3 py-1.5 text-xs font-bold text-brand">'+escapeHtml(option?.label||value)+'<button type="button" data-filter-remove="'+def.key+'" data-filter-value="'+escapeHtml(value)+'" aria-label="'+escapeHtml(option?.label||value)+' 필터 제거" class="grid h-4 w-4 place-items-center rounded-full hover:bg-brand/15">'+getIcon('X',12)+'</button></span>'}));selectedArea.innerHTML=chips.length?'<div class="flex flex-wrap gap-2">'+chips.join('')+'</div>':'';selectedArea.classList.toggle('hidden',chips.length===0);}
+    }
+
+    function renderCatalogProductDetail(item) {
+      window.__preserveProductRoute=true;
+      switchView('catalog');
+      window.__preserveProductRoute=false;
+      history.replaceState({}, '', location.pathname + '?iotdevice=' + encodeURIComponent(item.productId) + location.hash);
+      const menuToggle=document.getElementById('btn-sidebar-toggle');
+      if(menuToggle)menuToggle.classList.add('!hidden');
+      const catalogView=document.getElementById('view-catalog'), detailView=document.getElementById('view-product-detail');
+      if(!catalogView||!detailView)return;
+      catalogView.classList.add('hidden'); detailView.classList.remove('hidden');
+      const product=CATALOG_DEVICES.find(row=>row.device_id===item.productId);
+      if(!product){catalogView.classList.remove('hidden');detailView.classList.add('hidden');return;}
+      document.title=product.model_name+' | ShoppingThings';
+      const images=Array.isArray(product.images)&&product.images.length?product.images:['images/icons/deviceprofiles/'+item.icon+'.png'];
+      const colors=Array.isArray(product.colors)?product.colors:[];
+      const badges=[];
+      if(product.smartthings_support?.status==='official_wwst')badges.push('<span class="inline-flex items-center rounded-xl px-3 py-1"><img class="h-16 md:h-20 w-auto object-contain" src="images/badges/Works%20with%20Samsung%20SmartThings_badge(white).png" alt="Works with SmartThings 인증"></span>');
+      const clean=product.clean_things?.grade||'';
+      const badge=({CleanThings:'Clean_Things_badge',SpeciousThings:'Specious_Things_badge',InfectedThings:'Infected_Things_badge'})[clean];
+      if(badge)badges.push('<span class="inline-flex items-center rounded-xl px-3 py-1"><img class="h-16 md:h-20 w-auto object-contain" src="images/badges/'+badge+'(white).svg" alt="'+escapeHtml(clean)+' 인증"></span>');
+      const excluded=new Set(['device_id','model_name','category','brand','images','local_protocols','cloud_protocols','colors','model_code','community_reviews']);
+      const label=k=>k.split('_').map(part=>part.charAt(0).toUpperCase()+part.slice(1)).join(' ');
+      const value=v=>{if(v===null||v===undefined||v==='')return '<span class="text-slate-400">정보 없음</span>';if(Array.isArray(v))return v.length?'<div class="flex flex-wrap gap-2">'+v.map(x=>'<span class="rounded-xl bg-slate-100 px-3 py-2 text-sm dark:bg-slate-800">'+value(x)+'</span>').join('')+'</div>':'없음';if(typeof v==='object')return '<dl class="grid gap-3 sm:grid-cols-2">'+Object.entries(v).map(([k,x])=>'<div class="rounded-xl bg-slate-50 p-3 dark:bg-slate-950"><dt class="mb-1 text-xs font-bold text-slate-400">'+escapeHtml(label(k))+'</dt><dd class="break-words text-sm text-slate-700 dark:text-slate-200">'+value(x)+'</dd></div>').join('')+'</dl>';if(typeof v==='boolean')return v?'예':'아니요';if(typeof v==='string'&&(v.startsWith('https://')||v.startsWith('http://')))return '<a class="break-all text-sky-600 underline" href="'+escapeHtml(v)+'" target="_blank" rel="noopener noreferrer">'+escapeHtml(v)+'</a>';return escapeHtml(v);};
+      const fields=Object.entries(product).filter(([key])=>!excluded.has(key)).map(([key,val])=>'<section class="rounded-2xl border border-slate-200 bg-white p-4 md:p-5 dark:border-slate-700 dark:bg-slate-900"><h2 class="mb-3 text-sm font-black text-slate-800 dark:text-white">'+escapeHtml(label(key))+'</h2><div class="text-sm leading-relaxed text-slate-600 dark:text-slate-300">'+value(val)+'</div></section>').join('');
+      const reviews=Array.isArray(product.community_reviews)?product.community_reviews:[];
+      const reviewCards=reviews.map(review=>{let stamp=String(review.published_at||review.published_date||'').replace('T',' ');if(stamp.endsWith('+09:00'))stamp=stamp.slice(0,-6);if(stamp.length>=19)stamp=stamp.slice(0,4)+'.'+stamp.slice(5,7)+'.'+stamp.slice(8,19);const image=review.image?'<img class="mb-4 w-full rounded-2xl object-cover" src="'+escapeHtml(review.image)+'" alt="">':'';return '<a class="mb-4 block break-inside-avoid overflow-hidden rounded-3xl border border-slate-200/80 bg-white/75 p-5 backdrop-blur-xl transition-all hover:-translate-y-1 hover:border-brand/30 hover:shadow-xl dark:border-slate-700 dark:bg-slate-900/70" href="'+escapeHtml(review.url)+'" target="_blank" rel="noopener noreferrer">'+image+'<h3 class="text-lg font-black leading-snug text-slate-900 dark:text-white">'+escapeHtml(review.title)+'</h3><div class="mt-4 flex flex-wrap items-end justify-between gap-3 text-xs text-slate-500 dark:text-slate-400"><span class="font-bold">'+escapeHtml(review.author||review.author_type||'')+'</span><time>'+escapeHtml(stamp)+'</time></div></a>';}).join('');
+      const reviewSection=reviews.length?'<section class="mt-10"><h2 class="mb-5 text-xl font-black text-slate-900 dark:text-white">스마트싱스 갤러리 리뷰</h2><div class="columns-1 gap-4 md:columns-3">'+reviewCards+'</div></section>':'';
+      detailView.innerHTML='<button type="button" data-back-catalog class="mb-5 inline-flex items-center gap-2 rounded-full px-3 py-2 text-sm font-bold text-slate-500 hover:bg-white hover:shadow dark:text-slate-300 dark:hover:bg-slate-800">'+getIcon('ArrowLeft',17)+' 기기 목록</button><div class="grid gap-8 lg:grid-cols-2"><section class="flex min-w-0 gap-3" aria-label="제품 이미지"><div id="detail-thumbnails" class="hidden shrink-0 flex-col gap-2 md:flex"></div><div class="catalog-image-frame relative min-w-0 flex-1 self-start overflow-hidden rounded-3xl border border-slate-200 bg-white p-4 dark:border-slate-700 dark:bg-slate-900"><img id="detail-main-image" class="aspect-square w-full object-contain" alt="'+escapeHtml(product.model_name)+'"><button type="button" data-detail-prev class="carousel-arrow-button catalog-image-page-button !opacity-100 !pointer-events-auto left-3" aria-label="이전 이미지">'+getIcon('ArrowLeft',19)+'</button><button type="button" data-detail-next class="carousel-arrow-button catalog-image-page-button !opacity-100 !pointer-events-auto right-3" aria-label="다음 이미지">'+getIcon('ArrowLeft',19,'rotate-180')+'</button><div id="detail-dots" class="catalog-image-dots"></div></div></section><section class="flex flex-col justify-center"><p class="text-sm font-bold text-brand">'+escapeHtml(product.brand||'')+'</p><h1 class="mt-2 text-3xl font-black tracking-tight text-slate-900 dark:text-white md:text-4xl">'+escapeHtml(product.model_name)+'</h1><p id="detail-model-code" class="mt-4 text-lg font-bold text-slate-500 dark:text-slate-300"></p><div id="detail-colors" class="mt-5 flex min-h-7 items-center justify-start gap-2"></div><button id="detail-add-home" type="button" class="mt-4 w-full max-w-sm rounded-xl bg-brand px-4 py-3 text-sm font-extrabold text-white shadow-sm hover:bg-brand-dark">내 스마트홈에 추가</button><div class="mt-4 flex flex-wrap items-center gap-4">'+badges.join('')+'</div></section></div><section class="mt-8"><h2 class="mb-4 text-xl font-black text-slate-900 dark:text-white">제품 데이터</h2><div class="grid gap-3 md:grid-cols-2">'+fields+'</div></section>'+reviewSection;
+      let current=0;const main=document.getElementById('detail-main-image'),dots=document.getElementById('detail-dots'),thumbs=document.getElementById('detail-thumbnails');
+      function showImage(index){current=(index+images.length)%images.length;main.src=images[current];dots.innerHTML=images.map((_,i)=>'<button type="button" class="catalog-image-dot" data-detail-index="'+i+'" aria-label="'+(i+1)+'번째 이미지" aria-current="'+(i===current)+'"></button>').join('');thumbs.innerHTML=images.map((src,i)=>'<button type="button" data-detail-index="'+i+'" class="rounded-lg border p-1 '+(i===current?'border-brand ring-2 ring-brand/20':'border-slate-200 dark:border-slate-700')+'"><img class="h-12 w-12 object-contain" src="'+escapeHtml(src)+'" alt=""></button>').join('');}
+      showImage(0);detailView.querySelector('[data-detail-prev]').onclick=()=>showImage(current-1);detailView.querySelector('[data-detail-next]').onclick=()=>showImage(current+1);dots.onclick=e=>{const b=e.target.closest('[data-detail-index]');if(b)showImage(Number(b.dataset.detailIndex));};thumbs.onclick=e=>{const b=e.target.closest('[data-detail-index]');if(b)showImage(Number(b.dataset.detailIndex));};
+      const colorArea=document.getElementById('detail-colors'),codeFor=color=>color?.model_code||product.model_code||'정보 없음';
+      if(colors.length)colorArea.innerHTML=colors.map((color,i)=>'<button type="button" data-detail-color="'+i+'" aria-label="'+escapeHtml(color.name||'컬러')+'" aria-pressed="'+(i===0)+'" class="h-6 w-6 rounded-full border border-slate-300 shadow-sm dark:border-slate-600 '+(i===0?'ring-2 ring-brand ring-offset-2 dark:ring-offset-slate-900':'')+'" style="background-color:'+(/^#[0-9a-f]{6}$/i.test(color.hex||'')?color.hex:'#d1d5db')+'"></button>').join('');
+      document.getElementById('detail-model-code').textContent=codeFor(colors[0]);colorArea.onclick=e=>{const b=e.target.closest('[data-detail-color]');if(!b)return;const selected=Number(b.dataset.detailColor);document.getElementById('detail-model-code').textContent=codeFor(colors[selected]);colorArea.querySelectorAll('[data-detail-color]').forEach((dot,i)=>{dot.setAttribute('aria-pressed',String(i===selected));dot.classList.toggle('ring-2',i===selected);dot.classList.toggle('ring-brand',i===selected);dot.classList.toggle('ring-offset-2',i===selected);dot.classList.toggle('dark:ring-offset-slate-900',i===selected);});};
+      document.getElementById('detail-add-home').onclick=()=>openCatalogRoomPicker(item);
+      detailView.querySelector('[data-back-catalog]').onclick=()=>{history.replaceState({},'',location.pathname+'?view=catalog'+location.hash);switchView('catalog');};
+    }
+
+    function renderDeviceCatalog() {
+      const grid = document.getElementById('catalog-grid');
+      if (!grid) return;
+      const items = getCatalogItems();
+      renderCatalogFilterControls(items);
+      const filters = CATALOG_FILTERS;
+      const statusOf = item => !item.smartthingsStatus ? 'unknown' : /unsupported|not_supported|none/i.test(item.smartthingsStatus) ? 'unsupported' : 'supported';
+      const hubOf = item => item.requiresHub === null ? '정보 없음' : item.requiresHub ? '필요' : '불필요';
+      let visible = items.filter(item =>
+        (!filters.category.length || filters.category.some(category => item.categories.includes(category))) &&
+        (!filters.type.length || filters.type.some(type => item.deviceTypeIds.includes(type))) &&
+        (!filters.brand.length || filters.brand.includes(item.brand || '정보 없음')) &&
+        (!filters.protocol.length || filters.protocol.some(protocol => item.protocols.length ? item.protocols.includes(protocol) : protocol === '정보 없음')) &&
+        (!filters.connection.length || filters.connection.some(connection => connection === 'local' ? item.localProtocols.length > 0 : item.cloudProtocols.length > 0)) &&
+        (!filters.hub.length || filters.hub.includes(hubOf(item))) &&
+        (!filters.ws.length || filters.ws.includes(statusOf(item))) &&
+        (!filters.clean.length || filters.clean.includes(item.cleanGrade || 'unknown')) &&
+        (!filters.country.length || filters.country.includes(item.country || '정보 없음')) &&
+        (!filters.color.length || filters.color.some(color => item.colors.some(itemColor => itemColor.name === color)))
+      );
+      const sort = document.getElementById('catalog-sort')?.value || 'name';
+      visible.sort((a, b) => sort === 'brand' ? (a.brand || '정보 없음').localeCompare(b.brand || '정보 없음', 'ko') : sort === 'country' ? (a.country || '정보 없음').localeCompare(b.country || '정보 없음', 'ko') : sort === 'category' ? a.category.localeCompare(b.category, 'ko') : a.name.localeCompare(b.name, 'ko'));
+      const count = document.getElementById('catalog-result-count');
+      if (count) count.textContent = `${visible.length}개 기기`;
+      document.getElementById('catalog-empty')?.classList.toggle('hidden', visible.length !== 0);
+      grid.classList.toggle('hidden', visible.length === 0);
+
+      const supportLabel = item => ({official_wwst: '공식 지원', community_edge_driver: '커뮤니티 드라이버', unsupported: '미지원'})[item.smartthingsStatus] || (item.smartthingsStatus ? item.smartthingsStatus : '정보 없음');
+      grid.innerHTML = visible.map(item => {
+        const image = `images/icons/deviceprofiles/${item.icon}.png`;
+        const imageUrls = item.images.length ? item.images : [image];
+        const currentImagePage = Math.max(0, Math.min(CATALOG_IMAGE_PAGES.get(item.id) || 0, imageUrls.length - 1));
+        CATALOG_IMAGE_PAGES.set(item.id, currentImagePage);
+        const protocols = item.protocols.length ? item.protocols : ['정보 없음'];
+        return `<article data-product-url="?iotdevice=${encodeURIComponent(item.productId)}" tabindex="0" class="group flex h-full cursor-pointer flex-col overflow-hidden rounded-3xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all focus:outline-none focus:ring-2 focus:ring-brand/40">
+          <div class="catalog-image-frame group/image relative aspect-square bg-transparent p-6 flex items-center justify-center">
+            <img data-catalog-image src="${escapeHtml(imageUrls[currentImagePage])}" alt="${escapeHtml(item.name)}" loading="lazy" class="w-full h-full object-contain drop-shadow-md group-hover:scale-105 transition-transform duration-300" onerror="if(this.dataset.fallback){this.onerror=null;this.src='images/icons/deviceprofiles/other.png'}else{this.dataset.fallback='1';this.src='images/icons/deviceprofiles/${item.icon}.png'}">
+            <span class="absolute left-3 top-3 rounded-full bg-white/90 dark:bg-slate-900/90 px-2.5 py-1 text-[10px] font-extrabold text-slate-500 dark:text-slate-300">${escapeHtml(item.category)}</span>
+            ${item.requiresHub === true ? '<span class="absolute right-3 top-3 rounded-full bg-amber-100/95 dark:bg-amber-400/20 px-2.5 py-1 text-[10px] font-extrabold text-amber-700 dark:text-amber-300">허브 필요</span>' : ''}
+            ${imageUrls.length > 1 ? `<div class="catalog-image-pager" role="group" aria-label="${escapeHtml(item.name)} 이미지 선택">
+              <button type="button" class="carousel-arrow-button catalog-image-page-button catalog-image-page-prev" data-catalog-image-step="-1" data-device-key="${escapeHtml(item.id)}" aria-label="이전 이미지">${getIcon('ArrowLeft', 17)}</button>
+              <div class="catalog-image-dots">${imageUrls.map((_, page) => `<button type="button" class="catalog-image-dot" data-catalog-image-index="${page}" data-device-key="${escapeHtml(item.id)}" aria-label="${page + 1}번째 이미지" aria-current="${page === currentImagePage}"></button>`).join('')}</div>
+              <button type="button" class="carousel-arrow-button catalog-image-page-button catalog-image-page-next" data-catalog-image-step="1" data-device-key="${escapeHtml(item.id)}" aria-label="다음 이미지">${getIcon('ArrowLeft', 17, 'rotate-180')}</button>
+            </div>` : ''}
+          </div>
+          <div class="flex flex-1 flex-col p-4">
+            <button type="button" data-catalog-brand="${escapeHtml(item.brand || '정보 없음')}" class="w-fit max-w-full truncate text-left text-xs font-bold text-brand hover:underline">${escapeHtml(item.brand || '브랜드 정보 없음')}</button>
+            <h3 class="mt-1 min-h-11 font-black leading-snug text-slate-900 dark:text-white"><a class="hover:text-brand" href="?iotdevice=${encodeURIComponent(item.productId)}">${escapeHtml(item.name)}</a></h3>
+            <p class="mt-1 text-[11px] font-semibold text-slate-400">${escapeHtml(item.modelCode || '정보 없음')}</p>
+            ${item.colors.length ? `<div class="mt-3 flex min-h-7 items-center justify-start gap-2" aria-label="컬러">${item.colors.map(color => `<span class="inline-flex h-5 w-5 rounded-full border border-slate-300 dark:border-slate-600 shadow-sm" style="background-color:${/^#[0-9a-f]{6}$/i.test(color.hex) ? color.hex : '#d1d5db'}" title="${escapeHtml(color.name)}" aria-label="${escapeHtml(color.name)}"></span>`).join('')}</div>` : ''}
+            <dl class="mt-4 space-y-2 border-t border-slate-100 dark:border-slate-800 pt-3 text-[11px]">
+              <div class="flex justify-between gap-2"><dt class="text-slate-400">SmartThings</dt><dd class="text-right font-bold text-slate-600 dark:text-slate-300">${escapeHtml(supportLabel(item))}</dd></div>
+              <div class="flex justify-between gap-2"><dt class="text-slate-400">CleanThings</dt><dd class="font-bold text-slate-600 dark:text-slate-300">${escapeHtml(item.cleanGrade || '정보 없음')}</dd></div>
+              <div class="flex justify-between gap-2"><dt class="text-slate-400">나라</dt><dd class="font-bold text-slate-600 dark:text-slate-300">${escapeHtml(item.country || '정보 없음')}</dd></div>
+            </dl>
+            <div class="mt-auto pt-6"><button type="button" data-add-catalog-device="${escapeHtml(item.id)}" class="w-full rounded-xl bg-brand px-3 py-2.5 text-sm font-extrabold text-white shadow-sm hover:bg-brand-dark transition-colors">내 스마트홈에 추가</button></div>
+          </div>
+        </article>`;
+      }).join('');
+
+      if (grid.dataset.filtersBound !== 'true') {
+        grid.dataset.filtersBound = 'true';
+        grid.addEventListener('click', event => {
+          const addButton = event.target.closest('[data-add-catalog-device]');
+          if (addButton) { const item = getCatalogItems().find(candidate => candidate.id === addButton.dataset.addCatalogDevice); if (item) openCatalogRoomPicker(item); return; }
+          const brandButton = event.target.closest('[data-catalog-brand]');
+          if (brandButton) { const brand = brandButton.dataset.catalogBrand; if (brand && !CATALOG_FILTERS.brand.includes(brand)) CATALOG_FILTERS.brand.push(brand); CATALOG_OPEN_FILTER = ''; renderDeviceCatalog(); return; }
+          const control = event.target.closest('[data-catalog-image-step], [data-catalog-image-index]');
+          if (control) {
+            const article = control.closest('article'), image = article?.querySelector('[data-catalog-image]'), item = getCatalogItems().find(candidate => candidate.id === control.dataset.deviceKey);
+            if (!item || !image) return;
+            const images = item.images.length ? item.images : ['images/icons/deviceprofiles/' + item.icon + '.png'];
+            const current = CATALOG_IMAGE_PAGES.get(item.id) || 0;
+            const page = control.dataset.catalogImageIndex !== undefined ? Number(control.dataset.catalogImageIndex) : (current + Number(control.dataset.catalogImageStep) + images.length) % images.length;
+            CATALOG_IMAGE_PAGES.set(item.id, page); image.src = images[page]; image.dataset.fallback = '';
+            article.querySelectorAll('[data-catalog-image-index]').forEach(dot => dot.setAttribute('aria-current', String(Number(dot.dataset.catalogImageIndex) === page)));
+            return;
+          }
+          if (event.target.closest('button, a')) return;
+          const card = event.target.closest('[data-product-url]'); if (card) window.location.href = card.dataset.productUrl;
+        });
+        grid.addEventListener('keydown', event => { const card = event.target.closest('[data-product-url]'); if (card && event.target === card && (event.key === 'Enter' || event.key === ' ')) { event.preventDefault(); window.location.href = card.dataset.productUrl; } });
+      }
+      const controls=document.getElementById('catalog-filter-controls');
+      if(controls&&controls.dataset.bound!=='true'){
+        controls.dataset.bound='true';
+        controls.addEventListener('click',event=>{
+          const toggle=event.target.closest('[data-filter-toggle]');
+          if(toggle){CATALOG_OPEN_FILTER=CATALOG_OPEN_FILTER===toggle.dataset.filterToggle?'':toggle.dataset.filterToggle;renderDeviceCatalog();return;}
+          const option=event.target.closest('[data-filter-option]');
+          if(option){const key=option.dataset.filterOption,value=option.dataset.filterValue,list=CATALOG_FILTERS[key];if(list.includes(value))CATALOG_FILTERS[key]=list.filter(item=>item!==value);else CATALOG_FILTERS[key]=[...list,value];
+            if(key==='category'){const categories=CATALOG_FILTERS.category; if(categories.length)CATALOG_FILTERS.type=CATALOG_FILTERS.type.filter(type=>categories.includes(DEVICE_PROFILE[type]?.category));}
+            if(key==='type'&&CATALOG_FILTERS.type.includes(value)){const parent=DEVICE_PROFILE[value]?.category;if(parent&&!CATALOG_FILTERS.category.includes(parent)){CATALOG_FILTERS.category=[parent];CATALOG_FILTERS.type=CATALOG_FILTERS.type.filter(type=>DEVICE_PROFILE[type]?.category===parent);}}
+            renderDeviceCatalog();return;
+          }
+        });
+        document.addEventListener('mousedown',event=>{if(CATALOG_OPEN_FILTER&&!controls.contains(event.target)){CATALOG_OPEN_FILTER='';renderDeviceCatalog();}});
+      }
+      const selectedArea=document.getElementById('catalog-selected-filters');
+      if(selectedArea&&selectedArea.dataset.bound!=='true'){
+        selectedArea.dataset.bound='true';
+        selectedArea.addEventListener('click',event=>{const remove=event.target.closest('[data-filter-remove]');if(!remove)return;const key=remove.dataset.filterRemove;CATALOG_FILTERS[key]=CATALOG_FILTERS[key].filter(value=>value!==remove.dataset.filterValue);if(key==='category'&&CATALOG_FILTERS.category.length)CATALOG_FILTERS.type=CATALOG_FILTERS.type.filter(type=>CATALOG_FILTERS.category.includes(DEVICE_PROFILE[type]?.category));renderDeviceCatalog();});
+      }
+      const sortEl=document.getElementById('catalog-sort');if(sortEl&&sortEl.dataset.bound!=='true'){sortEl.dataset.bound='true';sortEl.addEventListener('change',renderDeviceCatalog);}
+      const reset=document.getElementById('catalog-filter-reset');
+      if(reset&&reset.dataset.bound!=='true'){reset.dataset.bound='true';reset.addEventListener('click',()=>{if(!confirm('선택한 필터를 모두 초기화할까요?'))return;Object.keys(CATALOG_FILTERS).forEach(key=>CATALOG_FILTERS[key]=[]);CATALOG_OPEN_FILTER='';renderDeviceCatalog();});}
+    }
+
+    function addCatalogDeviceToRoom(item, roomIndex, restoreMapArea = null) {
+      const room = state.rooms[roomIndex];
+      if (!room) return false;
+      room.rows.push({ __rid: Math.random().toString(36).slice(2), device: item.name, deviceId: item.deviceTypeIds[0] || null, protocol: item.protocols[0] || '', qty: 1, isSlim: false });
+      if (!saveRooms()) return false;
+      state.activeRoomIdx = roomIndex;
+      if (restoreMapArea) restoreMapArea();
+      renderAll();
+      document.getElementById('modal-root').innerHTML = '';
+      showToast('success', item.name + '을(를) 내 스마트홈에 추가했습니다.', 5500, getIcon('Check', 17), '내 스마트홈으로 가기', () => switchView('checklist'));
+      return true;
+    }
+
+    function openCatalogRoomPicker(item) {
+      if (state.rooms.length === 1) { addCatalogDeviceToRoom(item, 0); return; }
+      const root = document.getElementById('modal-root');
+      const mapArea = document.getElementById('map-view-area');
+      const originalParent = mapArea?.parentNode;
+      const originalNextSibling = mapArea?.nextSibling;
+      let mapClickHandler = null;
+      const restoreMapArea = () => {
+        if (mapArea && originalParent && mapArea.parentNode !== originalParent) originalParent.insertBefore(mapArea, originalNextSibling && originalNextSibling.parentNode === originalParent ? originalNextSibling : null);
+        if (mapArea) mapArea.classList.add('mb-8');
+        if (mapArea && mapClickHandler) { mapArea.removeEventListener('click', mapClickHandler, true); mapClickHandler = null; }
+      };
+      const roomSummaries = state.rooms.map(room => {
+        const widgets = room.rows.filter(row => row.device).map(row => renderSmartHomeDeviceWidget(row.device, Number(row.qty || 1), true)).join('');
+        return '<section class="rounded-3xl border border-slate-100 dark:border-slate-700 bg-white dark:bg-slate-800 p-5 sm:p-6"><h4 class="mb-4 text-lg font-black text-slate-800 dark:text-white">'+escapeHtml(room.name)+'</h4>'+(widgets ? '<div class="grid gap-3">'+widgets+'</div>' : '<p class="text-sm text-slate-400">이 방에는 아직 기기가 없습니다.</p>')+'</section>';
+      }).join('');
+      const roomList = state.rooms.length ? '<section class="mt-6 grid gap-4 md:grid-cols-2">'+roomSummaries+'</section>' : '<section class="mt-6 rounded-2xl border border-dashed border-slate-300 dark:border-slate-700 p-4"><p class="mb-3 text-sm text-slate-500 dark:text-slate-400">아직 방이 없습니다. 방을 만든 다음 맵에서 방을 선택해 기기를 추가하세요.</p><div class="flex gap-2"><input id="catalog-new-room-name" class="min-w-0 flex-1 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 px-3 py-2.5 text-sm" maxlength="40" placeholder="방 이름"><button type="button" data-create-catalog-room class="shrink-0 rounded-xl bg-brand px-4 py-2.5 text-sm font-bold text-white">방 추가</button></div></section>';
+      const body = '<div class="max-h-[75vh] overflow-y-auto p-4 sm:p-6"><div id="catalog-map-view-host"></div><p class="mt-4 text-sm text-slate-500 dark:text-slate-400">맵에서 '+escapeHtml(item.name)+'을(를) 추가할 방을 선택하세요.</p>'+roomList+'</div>';
+      openModal(body, '내 스마트홈에 추가');
+      const closePicker = () => { restoreMapArea(); root.innerHTML = ''; };
+      const closeButton = root.querySelector('#modal-close'); if (closeButton) closeButton.onclick = closePicker;
+      const backdrop = root.querySelector('#modal-backdrop'); if (backdrop) backdrop.onclick = event => { if (event.target === event.currentTarget) closePicker(); };
+      const mapHost = root.querySelector('#catalog-map-view-host');
+      if (mapArea && mapHost) {
+        mapHost.appendChild(mapArea);
+        mapArea.classList.remove('mb-8');
+        renderMapView();
+        mapClickHandler = event => {
+          const bubble = event.target.closest('[onclick]');
+          const match = bubble?.getAttribute('onclick')?.match(/scrollToRoom\((\d+)\)/);
+          if (!match) return;
+          event.preventDefault(); event.stopPropagation(); event.stopImmediatePropagation();
+          addCatalogDeviceToRoom(item, Number(match[1]), restoreMapArea);
+        };
+        mapArea.addEventListener('click', mapClickHandler, true);
+      }
+      root.addEventListener('click', event => {
+        if (!event.target.closest('[data-create-catalog-room]')) return;
+        const name = root.querySelector('#catalog-new-room-name')?.value.trim();
+        if (!name) { root.querySelector('#catalog-new-room-name')?.focus(); return; }
+        state.rooms.push({name, rows:[]});
+        addCatalogDeviceToRoom(item, state.rooms.length - 1, restoreMapArea);
+      });
+    }
+
     function bindStaticEvents() {
       const getEl = (id) => document.getElementById(id);
       if(getEl('btn-sidebar-toggle')) getEl('btn-sidebar-toggle').addEventListener('click', toggleSidebar);
@@ -2143,6 +2531,8 @@
 
       if(getEl('nav-device')) getEl('nav-device').addEventListener('click', () => switchView('checklist'));
       if(getEl('mobile-nav-device')) getEl('mobile-nav-device').addEventListener('click', () => switchView('checklist'));
+      if(getEl('nav-catalog')) getEl('nav-catalog').addEventListener('click', () => switchView('catalog'));
+      if(getEl('mobile-nav-catalog')) getEl('mobile-nav-catalog').addEventListener('click', () => switchView('catalog'));
       
       if(getEl('nav-help')) getEl('nav-help').addEventListener('click', () => switchView('help'));
       if(getEl('mobile-nav-help')) getEl('mobile-nav-help').addEventListener('click', () => switchView('help'));
@@ -2272,9 +2662,11 @@
     function renderSidebar() {
       const sidebar = document.getElementById('sidebar');
       const deviceBtn = document.getElementById('nav-device');
+      const catalogBtn = document.getElementById('nav-catalog');
       const helpBtn = document.getElementById('nav-help');
       
-      if (deviceBtn && !deviceBtn.querySelector('svg')) deviceBtn.insertAdjacentHTML('afterbegin', getIcon('Smartphone', 20, 'shrink-0'));
+      if (deviceBtn && !deviceBtn.querySelector('svg')) deviceBtn.insertAdjacentHTML('afterbegin', getIcon('Home', 20, 'shrink-0'));
+      if (catalogBtn && !catalogBtn.querySelector('svg')) catalogBtn.insertAdjacentHTML('afterbegin', getIcon('Grid', 20, 'shrink-0'));
       if (helpBtn && !helpBtn.querySelector('svg')) helpBtn.insertAdjacentHTML('afterbegin', getIcon('HelpCircle', 20, 'shrink-0'));
 
       const textSpans = sidebar.querySelectorAll('button > span');
@@ -2285,8 +2677,10 @@
       if (state.sidebarMode === 'expanded') {
         sidebar.classList.replace('w-16', 'w-48'); sidebar.classList.remove('items-center');
         
-        deviceBtn.className = `flex items-center gap-3 rounded-xl border transition-all text-left px-4 py-3 ${state.currentView === 'checklist' ? activeStyle : inactiveStyle}`;
-        helpBtn.className = `flex items-center gap-3 rounded-xl border transition-all text-left px-4 py-3 ${state.currentView === 'help' ? activeStyle : inactiveStyle}`;
+        [deviceBtn, catalogBtn, helpBtn].forEach((button, index) => {
+          const active = [state.currentView === 'checklist', state.currentView === 'catalog', state.currentView === 'help'][index];
+          button.className = `flex items-center gap-3 rounded-xl border transition-all text-left px-4 py-3 ${active ? activeStyle : inactiveStyle}`;
+        });
         
         textSpans.forEach(s => s.style.display = 'inline');
       } else {
@@ -2295,8 +2689,10 @@
         const activeCollapsed = `bg-white dark:bg-slate-800 text-brand border-slate-100 dark:border-slate-700`;
         const inactiveCollapsed = `hover:bg-white/50 dark:hover:bg-slate-800/50 text-slate-500 dark:text-slate-400 border-transparent`;
         
-        deviceBtn.className = `p-3 justify-center rounded-xl border flex ${state.currentView === 'checklist' ? activeCollapsed : inactiveCollapsed}`;
-        helpBtn.className = `p-3 justify-center rounded-xl border flex ${state.currentView === 'help' ? activeCollapsed : inactiveCollapsed}`;
+        [deviceBtn, catalogBtn, helpBtn].forEach((button, index) => {
+          const active = [state.currentView === 'checklist', state.currentView === 'catalog', state.currentView === 'help'][index];
+          button.className = `p-3 justify-center rounded-xl border flex ${active ? activeCollapsed : inactiveCollapsed}`;
+        });
         
         textSpans.forEach(s => s.style.display = 'none');
       }
@@ -2473,7 +2869,7 @@
       
       const navDev = document.getElementById('mobile-nav-device');
       const navHelp = document.getElementById('mobile-nav-help');
-      if (navDev && !navDev.querySelector('svg')) navDev.insertAdjacentHTML('afterbegin', getIcon('Smartphone', 24));
+      if (navDev && !navDev.querySelector('svg')) navDev.insertAdjacentHTML('afterbegin', getIcon('Home', 24));
       if (navHelp && !navHelp.querySelector('svg')) navHelp.insertAdjacentHTML('afterbegin', getIcon('HelpCircle', 24));
 
       const tutoFab = document.getElementById('btn-tuto-mobile');

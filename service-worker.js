@@ -1,8 +1,9 @@
-const CACHE_NAME = 'shoppingthings-cache-v3';
+const CACHE_NAME = 'shoppingthings-cache-v8';
 // 캐시할 파일 목록: HTML에서 fetch하는 데이터 파일을 포함합니다.
 const urlsToCache = [
   '/',
   'index.html',
+  'device/index.html',
   'manifest.json',
   'datas/devices.json',
   'datas/app-store.json',
