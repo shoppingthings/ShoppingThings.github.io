@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 2,
-  "devices": [
+  "schemaVersion": 3,
+  "device_types": [
     {
       "id": "dryer",
       "name": "건조기",
@@ -619,7 +619,6 @@
         "아카라 fp2",
         "아카라 재실센서 fp1",
         "아카라 fp1",
-        "아카라 FP2",
         "아카라 FP1e"
       ]
     },
@@ -957,120 +956,264 @@
     "Wi-Fi",
     "Bluetooth",
     "Thread",
-    "Galaxy Find Network"
+    "Galaxy Find Network",
+    "Matter",
+    "LAN"
   ],
   "presets": [
     {
       "name": "필립스 휴 입문 세트",
-      "device": "필립스 휴 화이트 앰비언스",
       "deviceId": "lighting",
+      "device": "필립스 휴 화이트 앰비언스",
       "protocol": "Zigbee",
       "qty": 3
     },
     {
       "name": "국민 조합: 아카라 센서",
-      "device": "아카라 도어 센서 T1",
       "deviceId": "multi_sensor",
+      "device": "아카라 도어 센서 T1",
       "protocol": "Zigbee",
       "qty": 2
     },
     {
       "name": "전기 절약: 다원 플러그",
-      "device": "다원 파워매니저 스마트 플러그",
       "deviceId": "smart_plug",
+      "device": "다원 파워매니저 스마트 플러그",
       "protocol": "Zigbee",
       "qty": 4
     },
     {
       "name": "재실 감지 끝판왕",
-      "device": "아카라 FP2",
       "deviceId": "presence_sensor",
+      "device": "아카라 FP2",
       "protocol": "Wi-Fi",
       "qty": 1
     },
     {
       "name": "자동 커튼 (아카라)",
-      "device": "아카라 커튼 컨트롤러 E1",
       "deviceId": "curtain_blind",
+      "device": "아카라 커튼 컨트롤러 E1",
       "protocol": "Zigbee",
       "qty": 1
     },
     {
       "name": "스싱 스테이션 허브",
-      "device": "스마트싱스 스테이션",
       "deviceId": "hub",
+      "device": "스마트싱스 스테이션",
       "protocol": "Matter over Thread",
       "qty": 1
     },
     {
       "name": "삼성 가전: 무풍 에어컨",
-      "device": "비스포크 무풍에어컨",
       "deviceId": "aircon",
+      "device": "비스포크 무풍에어컨",
       "protocol": "Wi-Fi",
       "qty": 1
     },
     {
       "name": "보안: 홈 카메라",
-      "device": "Tapo 홈 카메라",
       "deviceId": "camera",
+      "device": "Tapo 홈 카메라",
       "protocol": "Wi-Fi",
       "qty": 1
     },
     {
       "name": "스마트홈의 시작",
-      "device": "스마트싱스 스테이션",
       "deviceId": "hub",
+      "device": "스마트싱스 스테이션",
       "protocol": "Zigbee",
       "qty": 1
     },
     {
       "name": "고성능 스마트홈 짓기",
-      "device": "스마트싱스 허브 V4",
       "deviceId": "hub",
+      "device": "스마트싱스 허브 V4",
       "protocol": "Zigbee",
       "qty": 2
     },
     {
       "name": "라인조명 고트",
-      "device": "필립스 휴 그라디언트",
       "deviceId": "lighting",
+      "device": "필립스 휴 그라디언트",
       "protocol": "Zigbee",
       "qty": 5
     },
     {
       "name": "들어가면 자동으로 불 켜기",
-      "device": "시하스 재실 카운터 센서",
       "deviceId": "presence_sensor",
+      "device": "시하스 재실 카운터 센서",
       "protocol": "Zigbee",
       "qty": 9
     },
     {
       "name": "자동 커튼 (마마바)",
-      "device": "마마바 매터 전동모터",
       "deviceId": "curtain_blind",
+      "device": "마마바 매터 전동모터",
       "protocol": "Zigbee",
       "qty": 12
     },
     {
       "name": "빨간약",
-      "device": "삼성 에어모니터 플러스",
       "deviceId": "air_quality_sensor",
+      "device": "삼성 에어모니터 플러스",
       "protocol": "Wi-Fi",
       "qty": 14
     },
     {
       "name": "집 안의 보안 관리",
-      "device": "스마트싱스용 홈카메라360",
       "deviceId": "camera",
+      "device": "스마트싱스용 홈카메라360",
       "protocol": "Wi-Fi",
       "qty": 15
     },
     {
       "name": "짚 앞의 택배와 보안 관리",
-      "device": "삼성 AI 도어캠",
       "deviceId": "doorbell",
+      "device": "삼성 AI 도어캠",
       "protocol": "Wi-Fi",
       "qty": 16
+    }
+  ],
+  "devices": [
+    {
+      "device_id": "smartthings_hub_v3",
+      "device_type_ids": [
+        "hub"
+      ],
+      "brand": "SmartThings",
+      "model_name": "SmartThings Hub V3",
+      "category": "허브/연결",
+      "country": "South Korea",
+      "images": [
+        "images/devices/smartthings hub v3/SmartThings V3 Korea.png"
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Stock Edge Driver",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "clean_things": {
+        "grade": "CleanThings"
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "smartthings_station",
+      "device_type_ids": [
+        "hub",
+        "wireless_charger",
+        "remote_button"
+      ],
+      "brand": "SmartThings",
+      "model_name": "SmartThings Station",
+      "category": "허브/연결",
+      "country": "South Korea",
+      "images": [
+        "images/devices/smartthings station/SmartThings Station_001.avif",
+        "images/devices/smartthings station/SmartThings Station_002.webp"
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Stock Edge Driver",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "clean_things": {
+        "grade": "CleanThings"
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "samsung_air_monitor_plus",
+      "device_type_ids": [
+        "air_quality_sensor"
+      ],
+      "brand": "Samsung",
+      "model_name": "삼성 에어모니터 플러스",
+      "category": "센서/보안",
+      "country": "South Korea",
+      "images": [
+        "images/devices/air monitor plus/air monitor plus 001.webp",
+        "images/devices/air monitor plus/air monitor plus 002.avif",
+        "images/devices/air monitor plus/air monitor plus 003.avif",
+        "images/devices/air monitor plus/air monitor plus 004.avif",
+        "images/devices/air monitor plus/air monitor plus 005.avif",
+        "images/devices/air monitor plus/air monitor plus 006.avif",
+        "images/devices/air monitor plus/air monitor plus 007.avif",
+        "images/devices/air monitor plus/air monitor plus 008.avif",
+        "images/devices/air monitor plus/air monitor plus 009.avif"
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Direct-connected",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "clean_things": {
+        "grade": "CleanThings"
+      },
+      "community_reviews": [
+        {
+          "source": "smartthings_gallery",
+          "title": "에어모니터 플러스와 에어모니터",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=415",
+          "author": "싱스",
+          "author_type": "general",
+          "published_at": "2022-10-26T07:10:21+09:00"
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "에어모니터 플러스 이쁘다",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=2373",
+          "author": "ㅇㅇ(121.155)",
+          "author_type": "general",
+          "published_at": "2023-08-12T00:57:05+09:00"
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "삼성 에어모니터 플러스 (온습도,이산화탄소,미세먼지,가스)",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=2453",
+          "author": "두더스마트싱스",
+          "author_type": "general",
+          "published_at": "2023-08-23T19:44:01+09:00"
+        }
+      ],
+      "capabilities": [],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "samsung_galaxy_home_mini",
+      "device_type_ids": [
+        "speaker"
+      ],
+      "brand": "Samsung",
+      "model_name": "갤럭시 홈 미니",
+      "category": "TV/엔터테인먼트",
+      "country": "South Korea",
+      "images": [
+        "images/devices/galaxy home mini/galaxy home mini.webp"
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Direct-connected",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "clean_things": {
+        "grade": "CleanThings"
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [],
+      "category_specs": {}
     }
   ]
 }
