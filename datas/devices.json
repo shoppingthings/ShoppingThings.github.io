@@ -1525,6 +1525,9 @@
         "requires_hub": false,
         "hub_requirements": []
       },
+      "clean_things": {
+        "grade": "CleanThings"
+      },
       "community_reviews": [],
       "capabilities": [],
       "purchase_links": [
@@ -1713,6 +1716,9 @@
           "Zigbee"
         ]
       },
+      "clean_things": {
+        "grade": "SpeciousThings"
+      },
       "community_reviews": [],
       "capabilities": [],
       "purchase_links": [
@@ -1879,6 +1885,9 @@
         "requires_hub": false,
         "hub_requirements": []
       },
+      "clean_things": {
+        "grade": "CleanThings"
+      },
       "community_reviews": [],
       "capabilities": [],
       "purchase_links": [
@@ -1983,6 +1992,9 @@
           "Zigbee"
         ]
       },
+      "clean_things": {
+        "grade": "CleanThings"
+      },
       "community_reviews": [],
       "capabilities": [],
       "purchase_links": [
@@ -2028,6 +2040,9 @@
         "hub_requirements": [
           "Zigbee"
         ]
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -2117,6 +2132,9 @@
         "requires_hub": false,
         "hub_requirements": []
       },
+      "clean_things": {
+        "grade": "CleanThings"
+      },
       "community_reviews": [],
       "capabilities": [],
       "purchase_links": [
@@ -2159,6 +2177,9 @@
         "driver_type": "Cloud-to-Cloud",
         "requires_hub": false,
         "hub_requirements": []
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -2206,6 +2227,9 @@
           "Zigbee"
         ]
       },
+      "clean_things": {
+        "grade": "CleanThings"
+      },
       "community_reviews": [],
       "capabilities": [],
       "purchase_links": [
@@ -2251,6 +2275,9 @@
         "hub_requirements": [
           "Zigbee"
         ]
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -2298,6 +2325,9 @@
           "Zigbee"
         ]
       },
+      "clean_things": {
+        "grade": "CleanThings"
+      },
       "community_reviews": [],
       "capabilities": [],
       "purchase_links": [
@@ -2344,6 +2374,9 @@
           "Zigbee"
         ]
       },
+      "clean_things": {
+        "grade": "CleanThings"
+      },
       "community_reviews": [],
       "capabilities": [],
       "purchase_links": [
@@ -2387,6 +2420,9 @@
         "requires_hub": false,
         "hub_requirements": []
       },
+      "clean_things": {
+        "grade": "CleanThings"
+      },
       "community_reviews": [],
       "capabilities": [],
       "purchase_links": [
@@ -2429,6 +2465,9 @@
         "driver_type": "Cloud-to-Cloud",
         "requires_hub": false,
         "hub_requirements": []
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -2527,6 +2566,9 @@
           "Zigbee"
         ]
       },
+      "clean_things": {
+        "grade": "CleanThings"
+      },
       "community_reviews": [],
       "capabilities": [],
       "purchase_links": [
@@ -2573,6 +2615,9 @@
           "Zigbee"
         ]
       },
+      "clean_things": {
+        "grade": "CleanThings"
+      },
       "community_reviews": [],
       "capabilities": [],
       "purchase_links": [
@@ -2618,6 +2663,9 @@
           "Zigbee"
         ]
       },
+      "clean_things": {
+        "grade": "CleanThings"
+      },
       "community_reviews": [],
       "capabilities": [],
       "purchase_links": [
@@ -2662,6 +2710,9 @@
         "hub_requirements": [
           "Zigbee"
         ]
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -2709,6 +2760,9 @@
           "Zigbee"
         ]
       },
+      "clean_things": {
+        "grade": "CleanThings"
+      },
       "community_reviews": [],
       "capabilities": [],
       "purchase_links": [
@@ -2754,6 +2808,9 @@
         "hub_requirements": [
           "Zigbee"
         ]
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -2801,6 +2858,9 @@
           "Zigbee"
         ]
       },
+      "clean_things": {
+        "grade": "CleanThings"
+      },
       "community_reviews": [],
       "capabilities": [],
       "purchase_links": [
@@ -2846,6 +2906,9 @@
         "hub_requirements": [
           "Zigbee"
         ]
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -2893,6 +2956,9 @@
           "Zigbee"
         ]
       },
+      "clean_things": {
+        "grade": "CleanThings"
+      },
       "community_reviews": [],
       "capabilities": [],
       "purchase_links": [
@@ -2937,6 +3003,9 @@
         "hub_requirements": [
           "Zigbee"
         ]
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -3024,6 +3093,9 @@
         "requires_hub": false,
         "hub_requirements": []
       },
+      "clean_things": {
+        "grade": "SpeciousThings"
+      },
       "community_reviews": [],
       "capabilities": [],
       "purchase_links": [
@@ -3066,6 +3138,9 @@
         "driver_type": "Cloud-to-Cloud",
         "requires_hub": false,
         "hub_requirements": []
+      },
+      "clean_things": {
+        "grade": "SpeciousThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -3112,6 +3187,9 @@
           "Zigbee"
         ]
       },
+      "clean_things": {
+        "grade": "SpeciousThings"
+      },
       "community_reviews": [],
       "capabilities": [],
       "purchase_links": [
@@ -3156,6 +3234,9 @@
         "hub_requirements": [
           "Wi-Fi"
         ]
+      },
+      "clean_things": {
+        "grade": "SpeciousThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -3238,6 +3319,9 @@
         "hub_requirements": [
           "Zigbee"
         ]
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -3404,6 +3488,9 @@
           "Matter over Thread"
         ]
       },
+      "clean_things": {
+        "grade": "CleanThings"
+      },
       "community_reviews": [],
       "capabilities": [],
       "purchase_links": [
@@ -3442,6 +3529,9 @@
         "hub_requirements": [
           "Zigbee"
         ]
+      },
+      "clean_things": {
+        "grade": "SpeciousThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -3482,6 +3572,9 @@
           "Zigbee"
         ]
       },
+      "clean_things": {
+        "grade": "SpeciousThings"
+      },
       "community_reviews": [],
       "capabilities": [],
       "purchase_links": [
@@ -3520,6 +3613,9 @@
         "hub_requirements": [
           "Zigbee"
         ]
+      },
+      "clean_things": {
+        "grade": "SpeciousThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -3566,6 +3662,9 @@
           "Zigbee"
         ]
       },
+      "clean_things": {
+        "grade": "SpeciousThings"
+      },
       "community_reviews": [],
       "capabilities": [],
       "purchase_links": [
@@ -3607,6 +3706,9 @@
         "hub_requirements": [
           "Matter over Thread"
         ]
+      },
+      "clean_things": {
+        "grade": "SpeciousThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -3653,6 +3755,9 @@
           "Zigbee"
         ]
       },
+      "clean_things": {
+        "grade": "SpeciousThings"
+      },
       "community_reviews": [],
       "capabilities": [],
       "purchase_links": [
@@ -3698,6 +3803,9 @@
           "Zigbee"
         ]
       },
+      "clean_things": {
+        "grade": "SpeciousThings"
+      },
       "community_reviews": [],
       "capabilities": [],
       "purchase_links": [
@@ -3736,6 +3844,9 @@
         "hub_requirements": [
           "Zigbee"
         ]
+      },
+      "clean_things": {
+        "grade": "SpeciousThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -3785,6 +3896,9 @@
         "requires_hub": false,
         "hub_requirements": []
       },
+      "clean_things": {
+        "grade": "CleanThings"
+      },
       "community_reviews": [],
       "capabilities": [],
       "purchase_links": [
@@ -3829,6 +3943,9 @@
         "requires_hub": false,
         "hub_requirements": []
       },
+      "clean_things": {
+        "grade": "CleanThings"
+      },
       "community_reviews": [],
       "capabilities": [],
       "purchase_links": [
@@ -3868,6 +3985,9 @@
         "hub_requirements": [
           "Zigbee"
         ]
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -3909,6 +4029,9 @@
           "Zigbee"
         ]
       },
+      "clean_things": {
+        "grade": "CleanThings"
+      },
       "community_reviews": [],
       "capabilities": [],
       "purchase_links": [
@@ -3946,6 +4069,9 @@
         "driver_type": "Cloud-to-Cloud",
         "requires_hub": false,
         "hub_requirements": []
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -3987,6 +4113,9 @@
           "Zigbee"
         ]
       },
+      "clean_things": {
+        "grade": "CleanThings"
+      },
       "community_reviews": [],
       "capabilities": [],
       "purchase_links": [
@@ -4027,6 +4156,9 @@
           "Zigbee"
         ]
       },
+      "clean_things": {
+        "grade": "CleanThings"
+      },
       "community_reviews": [],
       "capabilities": [],
       "purchase_links": [
@@ -4065,6 +4197,9 @@
         "hub_requirements": [
           "Zigbee"
         ]
+      },
+      "clean_things": {
+        "grade": "SpeciousThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -4106,6 +4241,9 @@
           "Zigbee"
         ]
       },
+      "clean_things": {
+        "grade": "CleanThings"
+      },
       "community_reviews": [],
       "capabilities": [],
       "purchase_links": [
@@ -4146,6 +4284,9 @@
           "Zigbee"
         ]
       },
+      "clean_things": {
+        "grade": "CleanThings"
+      },
       "community_reviews": [],
       "capabilities": [],
       "purchase_links": [
@@ -4184,6 +4325,9 @@
         "hub_requirements": [
           "Zigbee"
         ]
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -4230,6 +4374,9 @@
           "Zigbee"
         ]
       },
+      "clean_things": {
+        "grade": "CleanThings"
+      },
       "community_reviews": [],
       "capabilities": [],
       "purchase_links": [
@@ -4268,6 +4415,9 @@
         "hub_requirements": [
           "Zigbee"
         ]
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -4308,6 +4458,9 @@
         "hub_requirements": [
           "Zigbee"
         ]
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -4351,6 +4504,9 @@
         "driver_type": "Cloud-to-Cloud",
         "requires_hub": false,
         "hub_requirements": []
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -4398,6 +4554,9 @@
         "requires_hub": false,
         "hub_requirements": []
       },
+      "clean_things": {
+        "grade": "CleanThings"
+      },
       "community_reviews": [],
       "capabilities": [],
       "purchase_links": [
@@ -4440,6 +4599,9 @@
         "driver_type": "Cloud-to-Cloud",
         "requires_hub": false,
         "hub_requirements": []
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -4484,6 +4646,9 @@
         "requires_hub": false,
         "hub_requirements": []
       },
+      "clean_things": {
+        "grade": "CleanThings"
+      },
       "community_reviews": [],
       "capabilities": [],
       "purchase_links": [
@@ -4526,6 +4691,9 @@
         "driver_type": "Cloud-to-Cloud",
         "requires_hub": false,
         "hub_requirements": []
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -4572,6 +4740,9 @@
           "Zigbee"
         ]
       },
+      "clean_things": {
+        "grade": "SpeciousThings"
+      },
       "community_reviews": [],
       "capabilities": [],
       "purchase_links": [
@@ -4608,6 +4779,9 @@
         "driver_type": "Direct-connected",
         "requires_hub": false,
         "hub_requirements": []
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -4657,6 +4831,9 @@
           "Matter over Thread"
         ]
       },
+      "clean_things": {
+        "grade": "CleanThings"
+      },
       "community_reviews": [],
       "capabilities": [],
       "purchase_links": [
@@ -4696,6 +4873,9 @@
           "Zigbee"
         ]
       },
+      "clean_things": {
+        "grade": "SpeciousThings"
+      },
       "community_reviews": [],
       "capabilities": [],
       "purchase_links": [
@@ -4734,6 +4914,9 @@
         "hub_requirements": [
           "Zigbee"
         ]
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -4824,6 +5007,9 @@
         "requires_hub": false,
         "hub_requirements": []
       },
+      "clean_things": {
+        "grade": "CleanThings"
+      },
       "community_reviews": [],
       "capabilities": [],
       "purchase_links": [
@@ -4870,6 +5056,9 @@
         "requires_hub": false,
         "hub_requirements": []
       },
+      "clean_things": {
+        "grade": "CleanThings"
+      },
       "community_reviews": [],
       "capabilities": [],
       "purchase_links": [
@@ -4890,6 +5079,9 @@
       "model_name": "스마트 공기질 측정기 AQM-300-W 시즌3",
       "category": "센서/보안",
       "country": "South Korea",
+      "images": [
+        "images/devices/sihas_aqm_300_w/sihas_aqm_300_w.jpg"
+      ],
       "protocols": [
         "Wi-Fi"
       ],
@@ -4905,6 +5097,9 @@
         "driver_type": "SiHAS Edge Driver",
         "requires_hub": false,
         "hub_requirements": []
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -4927,6 +5122,9 @@
       "model_name": "시하스 네스트 호환조절기 HQM-300-WLV",
       "category": "에너지",
       "country": "South Korea",
+      "images": [
+        "images/devices/sihas_hqm_300_wlv/sihas_hqm_300_wlv.jpg"
+      ],
       "protocols": [
         "Wi-Fi"
       ],
@@ -4942,6 +5140,9 @@
         "driver_type": "SiHAS Edge Driver",
         "requires_hub": false,
         "hub_requirements": []
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -4964,6 +5165,9 @@
       "model_name": "시하스 스마트 플러그 시즌2 CCM-300-WZ10",
       "category": "에너지",
       "country": "South Korea",
+      "images": [
+        "images/devices/sihas_ccm_300_wz10/sihas_ccm_300_wz10.jpg"
+      ],
       "protocols": [
         "Wi-Fi",
         "Zigbee"
@@ -4981,6 +5185,9 @@
         "driver_type": "Stock Edge Driver",
         "requires_hub": false,
         "hub_requirements": []
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -5003,6 +5210,9 @@
       "model_name": "시하스 노출형 4구 스마트 콘센트 WCM-300",
       "category": "에너지",
       "country": "South Korea",
+      "images": [
+        "images/devices/sihas_wcm_300/sihas_wcm_300.jpg"
+      ],
       "protocols": [
         "Wi-Fi",
         "Zigbee"
@@ -5020,6 +5230,9 @@
         "driver_type": "SiHAS Edge Driver",
         "requires_hub": false,
         "hub_requirements": []
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -5042,6 +5255,9 @@
       "model_name": "스마트플러그 CCM-300-W",
       "category": "에너지",
       "country": "South Korea",
+      "images": [
+        "images/devices/sihas_ccm_300_w/sihas_ccm_300_w.jpg"
+      ],
       "protocols": [
         "Wi-Fi"
       ],
@@ -5057,6 +5273,9 @@
         "driver_type": "SiHAS Edge Driver",
         "requires_hub": false,
         "hub_requirements": []
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -5079,6 +5298,9 @@
       "model_name": "스마트 에어컨 제어기 시즌 3 ACM-300-W",
       "category": "에어케어 가전",
       "country": "South Korea",
+      "images": [
+        "images/devices/sihas_acm_300_w/sihas_acm_300_w.jpg"
+      ],
       "protocols": [
         "Wi-Fi"
       ],
@@ -5094,6 +5316,9 @@
         "driver_type": "SiHAS Edge Driver",
         "requires_hub": false,
         "hub_requirements": []
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -5116,6 +5341,9 @@
       "model_name": "스마트 전력미터 PMM-300-W/Z 단상형",
       "category": "에너지",
       "country": "South Korea",
+      "images": [
+        "images/devices/sihas_pmm_300_1p/sihas_pmm_300_1p.jpg"
+      ],
       "protocols": [
         "Wi-Fi",
         "Zigbee"
@@ -5133,6 +5361,9 @@
         "driver_type": "Stock Edge Driver",
         "requires_hub": false,
         "hub_requirements": []
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -5155,6 +5386,9 @@
       "model_name": "스마트 전력미터 PMM-300-W/Z 3상형",
       "category": "에너지",
       "country": "South Korea",
+      "images": [
+        "images/devices/sihas_pmm_300_3p/sihas_pmm_300_3p.jpg"
+      ],
       "protocols": [
         "Wi-Fi",
         "Zigbee"
@@ -5172,6 +5406,9 @@
         "driver_type": "Stock Edge Driver",
         "requires_hub": false,
         "hub_requirements": []
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -5194,6 +5431,9 @@
       "model_name": "시하스 스마트 일괄소등 스위치",
       "category": "조명/스위치",
       "country": "South Korea",
+      "images": [
+        "images/devices/sihas_sbm_300_rc/sihas_sbm_300_rc.jpg"
+      ],
       "protocols": [
         "Wi-Fi",
         "Zigbee"
@@ -5211,6 +5451,9 @@
         "driver_type": "Stock Edge Driver",
         "requires_hub": false,
         "hub_requirements": []
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -5233,6 +5476,9 @@
       "model_name": "프리미엄 풀버튼 조명 스위치 SQM-300-W/Z",
       "category": "조명/스위치",
       "country": "South Korea",
+      "images": [
+        "images/devices/sihas_sqm_300_wz/sihas_sqm_300_wz.jpg"
+      ],
       "protocols": [
         "Wi-Fi",
         "Zigbee"
@@ -5250,6 +5496,9 @@
         "driver_type": "Stock Edge Driver",
         "requires_hub": false,
         "hub_requirements": []
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -5272,6 +5521,9 @@
       "model_name": "스마트 버튼형 조명 스위치 SBM-300-WR/ZR (대용량)",
       "category": "조명/스위치",
       "country": "South Korea",
+      "images": [
+        "images/devices/sihas_sbm_300_wrzr/sihas_sbm_300_wrzr.jpg"
+      ],
       "protocols": [
         "Wi-Fi",
         "Zigbee"
@@ -5289,6 +5541,9 @@
         "driver_type": "Stock Edge Driver",
         "requires_hub": false,
         "hub_requirements": []
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -5311,6 +5566,9 @@
       "model_name": "스마트 버튼형 조명 스위치 SBM-300-W/Z",
       "category": "조명/스위치",
       "country": "South Korea",
+      "images": [
+        "images/devices/sihas_sbm_300_wz/sihas_sbm_300_wz.jpg"
+      ],
       "protocols": [
         "Wi-Fi",
         "Zigbee"
@@ -5328,6 +5586,9 @@
         "driver_type": "Stock Edge Driver",
         "requires_hub": false,
         "hub_requirements": []
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -5350,6 +5611,9 @@
       "model_name": "스마트 터치형 조명 스위치 STM-300-W",
       "category": "조명/스위치",
       "country": "South Korea",
+      "images": [
+        "images/devices/sihas_stm_300_w/sihas_stm_300_w.jpg"
+      ],
       "protocols": [
         "Wi-Fi"
       ],
@@ -5365,6 +5629,9 @@
         "driver_type": "SiHAS Edge Driver",
         "requires_hub": false,
         "hub_requirements": []
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -5387,6 +5654,9 @@
       "model_name": "스마트 조명 제어기 LCM-300-W 시즌2",
       "category": "조명/스위치",
       "country": "South Korea",
+      "images": [
+        "images/devices/sihas_lcm_300_w/sihas_lcm_300_w.jpg"
+      ],
       "protocols": [
         "Wi-Fi"
       ],
@@ -5402,6 +5672,9 @@
         "driver_type": "SiHAS Edge Driver",
         "requires_hub": false,
         "hub_requirements": []
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -5424,6 +5697,9 @@
       "model_name": "스마트 이너스위치 ISM-300-Z",
       "category": "조명/스위치",
       "country": "South Korea",
+      "images": [
+        "images/devices/sihas_ism_300_z/sihas_ism_300_z.jpg"
+      ],
       "protocols": [
         "Zigbee"
       ],
@@ -5438,6 +5714,9 @@
         "hub_requirements": [
           "Zigbee"
         ]
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -5460,6 +5739,9 @@
       "model_name": "스마트 보일러 조절기 BCM-300-W 시즌2",
       "category": "에너지",
       "country": "South Korea",
+      "images": [
+        "images/devices/sihas_bcm_300_w/sihas_bcm_300_w.jpg"
+      ],
       "protocols": [
         "Wi-Fi"
       ],
@@ -5475,6 +5757,9 @@
         "driver_type": "SiHAS Edge Driver",
         "requires_hub": false,
         "hub_requirements": []
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -5497,6 +5782,9 @@
       "model_name": "시하스 지그비 화재감지센서 FAM-300",
       "category": "센서/보안",
       "country": "South Korea",
+      "images": [
+        "images/devices/sihas_fam_300/sihas_fam_300.jpg"
+      ],
       "protocols": [
         "Zigbee"
       ],
@@ -5511,6 +5799,9 @@
         "hub_requirements": [
           "Zigbee"
         ]
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -5533,6 +5824,9 @@
       "model_name": "스마트 가스차단기 GCM-300W 시즌2 (WIFI 상시전원형)",
       "category": "라이프스타일/기타",
       "country": "South Korea",
+      "images": [
+        "images/devices/sihas_gcm_300w/sihas_gcm_300w.jpg"
+      ],
       "protocols": [
         "Wi-Fi"
       ],
@@ -5545,6 +5839,9 @@
         "driver_type": "Cloud-to-Cloud",
         "requires_hub": false,
         "hub_requirements": []
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -5567,6 +5864,9 @@
       "model_name": "시하스 스마트 전기 난방 조절기 TCM-300-W 시즌2",
       "category": "에너지",
       "country": "South Korea",
+      "images": [
+        "images/devices/sihas_tcm_300_w/sihas_tcm_300_w.jpg"
+      ],
       "protocols": [
         "Wi-Fi"
       ],
@@ -5582,6 +5882,9 @@
         "driver_type": "SiHAS Edge Driver",
         "requires_hub": false,
         "hub_requirements": []
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -5604,6 +5907,9 @@
       "model_name": "스마트 전기 난방 조절기 TCM-300",
       "category": "에너지",
       "country": "South Korea",
+      "images": [
+        "images/devices/sihas_tcm_300/sihas_tcm_300.jpg"
+      ],
       "protocols": [
         "Wi-Fi",
         "Zigbee"
@@ -5621,6 +5927,9 @@
         "driver_type": "SiHAS Edge Driver",
         "requires_hub": false,
         "hub_requirements": []
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -5643,6 +5952,9 @@
       "model_name": "시하스 IoT 도어락 모듈 DLM-300-Z",
       "category": "센서/보안",
       "country": "South Korea",
+      "images": [
+        "images/devices/sihas_dlm_300_z/sihas_dlm_300_z.jpg"
+      ],
       "protocols": [
         "Zigbee"
       ],
@@ -5657,6 +5969,9 @@
         "hub_requirements": [
           "Zigbee"
         ]
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -5679,6 +5994,9 @@
       "model_name": "시하스 지그비 디지털 입출력 모듈 DIO-300-Z",
       "category": "라이프스타일/기타",
       "country": "South Korea",
+      "images": [
+        "images/devices/sihas_dio_300_z/sihas_dio_300_z.jpg"
+      ],
       "protocols": [
         "Zigbee"
       ],
@@ -5693,6 +6011,9 @@
         "hub_requirements": [
           "Zigbee"
         ]
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -5715,6 +6036,9 @@
       "model_name": "시하스 스마트 오토락 도어락 HP-920F 다크그레이 DLM-300 모듈 포함",
       "category": "센서/보안",
       "country": "South Korea",
+      "images": [
+        "images/devices/sihas_hp_920f_dlm/sihas_hp_920f_dlm.png"
+      ],
       "protocols": [
         "Zigbee"
       ],
@@ -5729,6 +6053,9 @@
         "hub_requirements": [
           "Zigbee"
         ]
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -5751,6 +6078,9 @@
       "model_name": "시하스 스마트 주키 도어락 HK5300MSK 실버 DLM-300 모듈 포함",
       "category": "센서/보안",
       "country": "South Korea",
+      "images": [
+        "images/devices/sihas_hk5300msk_dlm/sihas_hk5300msk_dlm.jpg"
+      ],
       "protocols": [
         "Zigbee"
       ],
@@ -5765,6 +6095,9 @@
         "hub_requirements": [
           "Zigbee"
         ]
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -5787,6 +6120,9 @@
       "model_name": "스마트 디밍 스위치 SDM-300 CG라이팅 전용",
       "category": "조명/스위치",
       "country": "South Korea",
+      "images": [
+        "images/devices/sihas_sdm_300_cg/sihas_sdm_300_cg.jpg"
+      ],
       "protocols": [
         "Wi-Fi"
       ],
@@ -5802,6 +6138,9 @@
         "driver_type": "SiHAS Edge Driver",
         "requires_hub": false,
         "hub_requirements": []
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -5824,6 +6163,9 @@
       "model_name": "스마트 디밍 스위치 SDM-300-W",
       "category": "조명/스위치",
       "country": "South Korea",
+      "images": [
+        "images/devices/sihas_sdm_300_w/sihas_sdm_300_w.jpg"
+      ],
       "protocols": [
         "Wi-Fi"
       ],
@@ -5839,6 +6181,9 @@
         "driver_type": "SiHAS Edge Driver",
         "requires_hub": false,
         "hub_requirements": []
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -5861,6 +6206,9 @@
       "model_name": "스마트 초소형 I/O 모듈 PIM-300-W",
       "category": "라이프스타일/기타",
       "country": "South Korea",
+      "images": [
+        "images/devices/sihas_pim_300_w/sihas_pim_300_w.jpg"
+      ],
       "protocols": [
         "Wi-Fi"
       ],
@@ -5876,6 +6224,9 @@
         "driver_type": "SiHAS Edge Driver",
         "requires_hub": false,
         "hub_requirements": []
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -5898,6 +6249,9 @@
       "model_name": "스마트 범용 입출력 제어기 RXM-300-W",
       "category": "라이프스타일/기타",
       "country": "South Korea",
+      "images": [
+        "images/devices/sihas_rxm_300_w/sihas_rxm_300_w.jpg"
+      ],
       "protocols": [
         "Wi-Fi"
       ],
@@ -5910,6 +6264,9 @@
         "driver_type": "Cloud-to-Cloud",
         "requires_hub": false,
         "hub_requirements": []
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -5932,6 +6289,9 @@
       "model_name": "시하스 재실 센서 HPM-300-WZ",
       "category": "센서/보안",
       "country": "South Korea",
+      "images": [
+        "images/devices/sihas_hpm_300_wz/sihas_hpm_300_wz.jpg"
+      ],
       "protocols": [
         "Wi-Fi",
         "Zigbee"
@@ -5949,6 +6309,9 @@
         "driver_type": "SiHAS Edge Driver",
         "requires_hub": false,
         "hub_requirements": []
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -5971,6 +6334,9 @@
       "model_name": "시하스 온도 습도 센서 TQM-300-ZB",
       "category": "센서/보안",
       "country": "South Korea",
+      "images": [
+        "images/devices/sihas_tqm_300_zb/sihas_tqm_300_zb.jpg"
+      ],
       "protocols": [
         "Zigbee"
       ],
@@ -5985,6 +6351,9 @@
         "hub_requirements": [
           "Zigbee"
         ]
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -6007,6 +6376,9 @@
       "model_name": "스위치형 버튼 SBM-300-ZB",
       "category": "라이프스타일/기타",
       "country": "South Korea",
+      "images": [
+        "images/devices/sihas_sbm_300_zb/sihas_sbm_300_zb.jpg"
+      ],
       "protocols": [
         "Zigbee"
       ],
@@ -6021,6 +6393,9 @@
         "hub_requirements": [
           "Zigbee"
         ]
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -6043,6 +6418,9 @@
       "model_name": "시하스 지그비 풀버튼 스위치형 버튼 SQM-300-ZB4",
       "category": "라이프스타일/기타",
       "country": "South Korea",
+      "images": [
+        "images/devices/sihas_sqm_300_zb4/sihas_sqm_300_zb4.jpg"
+      ],
       "protocols": [
         "Zigbee"
       ],
@@ -6057,6 +6435,9 @@
         "hub_requirements": [
           "Zigbee"
         ]
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -6079,6 +6460,9 @@
       "model_name": "무선 재실 카운터 센서 CSM-300-ZB 시즌2",
       "category": "센서/보안",
       "country": "South Korea",
+      "images": [
+        "images/devices/sihas_csm_300_zb/sihas_csm_300_zb.jpg"
+      ],
       "protocols": [
         "Zigbee"
       ],
@@ -6093,6 +6477,9 @@
         "hub_requirements": [
           "Zigbee"
         ]
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -6115,6 +6502,9 @@
       "model_name": "온도 습도 센서 TSM-300-ZB",
       "category": "센서/보안",
       "country": "South Korea",
+      "images": [
+        "images/devices/sihas_tsm_300_zb/sihas_tsm_300_zb.jpg"
+      ],
       "protocols": [
         "Zigbee"
       ],
@@ -6129,6 +6519,9 @@
         "hub_requirements": [
           "Zigbee"
         ]
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -6151,6 +6544,9 @@
       "model_name": "다기능 센서(움직임,습도,온도,조도) USM-300-ZB",
       "category": "센서/보안",
       "country": "South Korea",
+      "images": [
+        "images/devices/sihas_usm_300_zb/sihas_usm_300_zb.jpg"
+      ],
       "protocols": [
         "Zigbee"
       ],
@@ -6165,6 +6561,9 @@
         "hub_requirements": [
           "Zigbee"
         ]
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -6187,6 +6586,9 @@
       "model_name": "움직임센서 OSM-300-ZB",
       "category": "센서/보안",
       "country": "South Korea",
+      "images": [
+        "images/devices/sihas_osm_300_zb/sihas_osm_300_zb.jpg"
+      ],
       "protocols": [
         "Zigbee"
       ],
@@ -6201,6 +6603,9 @@
         "hub_requirements": [
           "Zigbee"
         ]
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -6223,6 +6628,9 @@
       "model_name": "도어센서 DSM-300-ZB",
       "category": "센서/보안",
       "country": "South Korea",
+      "images": [
+        "images/devices/sihas_dsm_300_zb/sihas_dsm_300_zb.jpg"
+      ],
       "protocols": [
         "Zigbee"
       ],
@@ -6237,6 +6645,9 @@
         "hub_requirements": [
           "Zigbee"
         ]
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -6259,6 +6670,9 @@
       "model_name": "스마트 버튼 BSM-300-ZB",
       "category": "라이프스타일/기타",
       "country": "South Korea",
+      "images": [
+        "images/devices/sihas_bsm_300_zb/sihas_bsm_300_zb.jpg"
+      ],
       "protocols": [
         "Zigbee"
       ],
@@ -6273,6 +6687,9 @@
         "hub_requirements": [
           "Zigbee"
         ]
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -6295,6 +6712,9 @@
       "model_name": "홈 센서 게이트웨이 SGW-300",
       "category": "허브/연결",
       "country": "South Korea",
+      "images": [
+        "images/devices/sihas_sgw_300/sihas_sgw_300.jpg"
+      ],
       "protocols": [
         "Zigbee",
         "Wi-Fi"
@@ -6311,6 +6731,9 @@
         "driver_type": "Cloud-to-Cloud",
         "requires_hub": false,
         "hub_requirements": []
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -6333,6 +6756,9 @@
       "model_name": "듀얼 모션 센서 DMS-300-ZB",
       "category": "센서/보안",
       "country": "South Korea",
+      "images": [
+        "images/devices/sihas_dms_300_zb/sihas_dms_300_zb.jpg"
+      ],
       "protocols": [
         "Zigbee"
       ],
@@ -6347,6 +6773,9 @@
         "hub_requirements": [
           "Zigbee"
         ]
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -6369,6 +6798,9 @@
       "model_name": "솜피 롤 블라인드/커튼 수신기 RBM-300-W",
       "category": "라이프스타일/기타",
       "country": "South Korea",
+      "images": [
+        "images/devices/sihas_rbm_300_w/sihas_rbm_300_w.jpg"
+      ],
       "protocols": [
         "Wi-Fi"
       ],
@@ -6384,6 +6816,9 @@
         "driver_type": "SiHAS Edge Driver",
         "requires_hub": false,
         "hub_requirements": []
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -6406,6 +6841,9 @@
       "model_name": "시하스 지그비 무선 온도조절기 HQM-300-ZBRF(신형)",
       "category": "에너지",
       "country": "South Korea",
+      "images": [
+        "images/devices/sihas_hqm_300_zbrf/sihas_hqm_300_zbrf.jpg"
+      ],
       "protocols": [
         "Zigbee"
       ],
@@ -6420,6 +6858,9 @@
         "hub_requirements": [
           "Zigbee"
         ]
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -6442,6 +6883,9 @@
       "model_name": "스마트 메인밸브 컨트롤러 HVM-300-WRF",
       "category": "에너지",
       "country": "South Korea",
+      "images": [
+        "images/devices/sihas_hvm_300_wrf/sihas_hvm_300_wrf.jpg"
+      ],
       "protocols": [
         "Wi-Fi"
       ],
@@ -6457,6 +6901,9 @@
         "driver_type": "SiHAS Edge Driver",
         "requires_hub": false,
         "hub_requirements": []
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -6479,6 +6926,9 @@
       "model_name": "시하스 지그비 무선 온도조절기 HQM-300-ZB",
       "category": "에너지",
       "country": "South Korea",
+      "images": [
+        "images/devices/sihas_hqm_300_zb/sihas_hqm_300_zb.jpg"
+      ],
       "protocols": [
         "Zigbee"
       ],
@@ -6493,6 +6943,9 @@
         "hub_requirements": [
           "Zigbee"
         ]
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -6515,6 +6968,9 @@
       "model_name": "시하스 고급형 구동기 1:1형 스마트 온도 조절기와 제어기 HQM-300WV + VC10",
       "category": "에너지",
       "country": "South Korea",
+      "images": [
+        "images/devices/sihas_hqm_300wv_vc10/sihas_hqm_300wv_vc10.jpg"
+      ],
       "protocols": [
         "Wi-Fi"
       ],
@@ -6530,6 +6986,9 @@
         "driver_type": "SiHAS Edge Driver",
         "requires_hub": false,
         "hub_requirements": []
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -6552,6 +7011,9 @@
       "model_name": "고급형 스마트 세대 난방 온도 조절기 HQM-300WC",
       "category": "에너지",
       "country": "South Korea",
+      "images": [
+        "images/devices/sihas_hqm_300wc/sihas_hqm_300wc.jpg"
+      ],
       "protocols": [
         "Wi-Fi"
       ],
@@ -6567,6 +7029,9 @@
         "driver_type": "SiHAS Edge Driver",
         "requires_hub": false,
         "hub_requirements": []
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -6589,6 +7054,9 @@
       "model_name": "스마트 난방 조절기 HCM-300WC",
       "category": "에너지",
       "country": "South Korea",
+      "images": [
+        "images/devices/sihas_hcm_300wc/sihas_hcm_300wc.jpg"
+      ],
       "protocols": [
         "Wi-Fi"
       ],
@@ -6604,6 +7072,9 @@
         "driver_type": "SiHAS Edge Driver",
         "requires_hub": false,
         "hub_requirements": []
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -6626,6 +7097,9 @@
       "model_name": "스마트 벨브제어 난방 온도조절기 HCM-300-WV 3선식",
       "category": "에너지",
       "country": "South Korea",
+      "images": [
+        "images/devices/sihas_hcm_300_wv/sihas_hcm_300_wv.jpg"
+      ],
       "protocols": [
         "Wi-Fi"
       ],
@@ -6641,6 +7115,9 @@
         "driver_type": "SiHAS Edge Driver",
         "requires_hub": false,
         "hub_requirements": []
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -6663,6 +7140,9 @@
       "model_name": "스마트 벨브제어 난방 온도조절기 HCM-300-WV+VC10",
       "category": "에너지",
       "country": "South Korea",
+      "images": [
+        "images/devices/sihas_hcm_300_wv_vc10/sihas_hcm_300_wv_vc10.jpg"
+      ],
       "protocols": [
         "Wi-Fi"
       ],
@@ -6678,6 +7158,9 @@
         "driver_type": "SiHAS Edge Driver",
         "requires_hub": false,
         "hub_requirements": []
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
@@ -6700,6 +7183,9 @@
       "model_name": "스마트 메인밸브 컨트롤러 HVM-300-W",
       "category": "에너지",
       "country": "South Korea",
+      "images": [
+        "images/devices/sihas_hvm_300_w/sihas_hvm_300_w.jpg"
+      ],
       "protocols": [
         "Wi-Fi"
       ],
@@ -6715,6 +7201,9 @@
         "driver_type": "SiHAS Edge Driver",
         "requires_hub": false,
         "hub_requirements": []
+      },
+      "clean_things": {
+        "grade": "CleanThings"
       },
       "community_reviews": [],
       "capabilities": [],
