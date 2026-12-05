@@ -5,18 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>ShoppingThings</title>
   <!-- Profiles -->
-  <meta name="description" content="스마트홈 IoT 기기 쇼핑리스트와 스마트싱스 호환성, 자동화 점수를 분석해주는 체크리스트를 쇼핑싱스로 만들어보세요." />
+  <meta name="description" content="스마트홈 IoT 기기 쇼핑리스트와 스마트싱스 호환성, 자동화 점수를 분석해주는 체크리스트입니다." />
   <meta name="keywords" content=" SmartHome, IoT, SmartThings, Matter, Zigbee, 스마트홈, 스마트싱스, 스싱, 매터, 지그비" />
   <meta name="author" content="PlusThings" />
   <!--Opengraphs-->
   <meta property="og:title" content="ShoppingThings — 스마트홈 기기 쇼핑 체크리스트" />
-  <meta property="og:description" content="스마트홈 IoT 기기 쇼핑리스트와 스마트싱스 호환성, 자동화 점수를 분석해주는 체크리스트를 쇼핑싱스로 만들어보세요." />
+  <meta property="og:description" content="스마트홈 IoT 기기 쇼핑리스트와 스마트싱스 호환성, 자동화 점수를 분석해주는 체크리스트입니다." />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="images/icons/general/logo_shoppingthings_512h.png" />
   <!--Opengraphs X twitter-->
   <meta name="twitter:title" content="ShoppingThings" />
   <meta name="twitter:card" content="images/icons/general/card_shoppingthings_1100x740.png" />
-  <meta name="twitter:description" content="스마트홈 IoT 쇼핑리스트와 스마트싱스 호환성, 자동화 점수를 분석해주는 체크리스트를 쇼핑싱스로 만들어보세요." />
+  <meta name="twitter:description" content="스마트홈 IoT 쇼핑리스트와 스마트싱스 호환성, 자동화 점수를 분석해주는 체크리스트입니다." />
   <!--PWA-->
   <link rel="manifest" href="manifest.json">
   <meta name="theme-color" content="#008DF7" />
@@ -283,13 +283,17 @@
     }
 
     #app-store-grid > * {
-      scroll-snap-align: center;
+      scroll-snap-align: start;
       -webkit-user-drag: none;
     }
 
     #app-store-grid .group,
     #app-store-grid .shrink-0 { 
       overflow: visible;
+    }
+    .app-store-arrow[hidden] { display: none; }
+    @media (prefers-reduced-motion: reduce) {
+      #app-store-grid { scroll-behavior: auto; }
     }
     /* Toast Notification styles */
     #toast-container {
@@ -467,8 +471,16 @@
           </div>
           
           <!-- Horizontal Scroll Grid -->
-          <div id="app-store-grid" class="flex gap-4 overflow-x-auto no-scrollbar pb-6 snap-x snap-mandatory">
-            <!-- JS Injected -->
+          <div id="app-store-carousel" class="relative">
+            <button id="app-store-prev" type="button" aria-label="이전 스토어 카드" class="app-store-arrow absolute z-20 left-2 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full flex items-center justify-center bg-white/95 dark:bg-slate-800/95 text-slate-700 dark:text-white shadow-xl border border-slate-200/70 dark:border-slate-600/70 hover:scale-105 active:scale-95 transition-transform" hidden>
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+            <button id="app-store-next" type="button" aria-label="다음 스토어 카드" class="app-store-arrow absolute z-20 right-2 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full flex items-center justify-center bg-white/95 dark:bg-slate-800/95 text-slate-700 dark:text-white shadow-xl border border-slate-200/70 dark:border-slate-600/70 hover:scale-105 active:scale-95 transition-transform" hidden>
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+            <div id="app-store-grid" class="flex gap-4 overflow-x-auto no-scrollbar pb-6 snap-x snap-mandatory">
+              <!-- JS Injected -->
+            </div>
           </div>
         </section>
 
@@ -605,226 +617,113 @@
   <!-- Main Script -->
   <script>
     // --- DATA CONSTANTS ---
-    const STORAGE_KEY = 'shoppingthings:rooms:v9';
+    const STORAGE_KEY = 'shoppingthings:rooms:v10';
+    const LEGACY_STORAGE_KEY = 'shoppingthings:rooms:v9';
+    const APP_STORAGE_KEYS = [STORAGE_KEY, LEGACY_STORAGE_KEY, 'shoppingthings:theme'];
 
-    // 키: devicetype (영어_언더스코어 스타일, 아이콘 파일명과 동일)
-    // 값: { devicetype, name (한국어 표시명), category (카테고리), icon (파일명), capabilities (배열), synonyms (동의어 배열) }
-    // 추가/수정 시 여기만 건드리면 나머지 맵들이 자동 파생됩니다.
-    const DEVICE_PROFILE = {
-      dryer: { devicetype: 'dryer', name: '건조기', category: '생활 가전', icon: 'dryer', capabilities: [], synonyms: [] },
-      robot_vacuum: { devicetype: 'robot_vacuum', name: '로봇청소기', category: '생활 가전', icon: 'robot_vacuum', capabilities: ['robot_cleaner', 'vacuum', 'clean'], synonyms: ['로봇 청소기'] },
-      microplastic_filter: { devicetype: 'microplastic_filter', name: '미세플라스틱 필터', category: '생활 가전', icon: 'microplastic_filter', capabilities: [], synonyms: [] },
-      washing_machine: { devicetype: 'washing_machine', name: '세탁기', category: '생활 가전', icon: 'washing_machine', capabilities: [], synonyms: [] },
-      shoedresser: { devicetype: 'shoedresser', name: '슈드레서', category: '생활 가전', icon: 'shoedresser', capabilities: [], synonyms: [] },
-      stick_vacuum_cleaner: { devicetype: 'stick_vacuum_cleaner', name: '스틱 청소기', category: '생활 가전', icon: 'stick_vacuum_cleaner', capabilities: [], synonyms: [] },
-      airdresser: { devicetype: 'airdresser', name: '에어드레서', category: '생활 가전', icon: 'airdresser', capabilities: [], synonyms: [] },
-      humidifier: { devicetype: 'humidifier', name: '가습기', category: '에어케어 가전', icon: 'humidifier', capabilities: ['hvac'], synonyms: [] },
-      air_purifier: { devicetype: 'air_purifier', name: '공기청정기', category: '에어케어 가전', icon: 'air_purifier', capabilities: [], synonyms: ['공청기', '삼성 비스포크 큐브 에어 인피니트라인', '삼성 비스포크 큐브 에어', '삼성 큐브', '삼성 블루스카이', '강제환기 키트', '환기타임'] },
-      vent: { devicetype: 'vent', name: '송풍/환기', category: '에어케어 가전', icon: 'vent', capabilities: ['ventilation'], synonyms: ['휴젠뜨', '삼성 시스템 청정환기', '나비엔 스마트'] },
-      aircon: { devicetype: 'aircon', name: '에어컨', category: '에어케어 가전', icon: 'aircon', capabilities: ['hvac'], synonyms: ['시스템 에어컨', '벽걸이 에어컨', '비스포크 시스템에어컨 인피니티라인', '삼성 비스포크 무풍에어컨', '삼성 윈도우핏3'] },
-      dehumidifier: { devicetype: 'dehumidifier', name: '제습기', category: '에어케어 가전', icon: 'dehumidifier', capabilities: ['hvac'], synonyms: ['삼성 인버터 제습기', '삼성 인버터제습기', '삼성 제습기', '삼성제습기'] },
-      refrigerator: { devicetype: 'refrigerator', name: '냉장고', category: '주방 가전', icon: 'refrigerator', capabilities: [], synonyms: [] },
-      range: { devicetype: 'range', name: '레인지', category: '주방 가전', icon: 'range', capabilities: ['cooktop'], synonyms: ['삼성 비스포크 인덕션', '비스포크 인덕션', '데이코 인덕션', '인덕션'] },
-      dishwasher: { devicetype: 'dishwasher', name: '식기세척기', category: '주방 가전', icon: 'dishwasher', capabilities: [], synonyms: ['삼성 비스포크 식기세척기', '비스포크 식기세척기'] },
-      oven: { devicetype: 'oven', name: '오븐', category: '주방 가전', icon: 'oven', capabilities: [], synonyms: ['광파오븐', '큐커', '큐커 오븐', '큐커 멀티', '비스포크 큐커', '삼성 비스포크 오븐', '비스포크 오븐', '삼성 비스포크 큐커', '비스포크 광파오븐'] },
-      rice_cooker: { devicetype: 'rice_cooker', name: '전기밥솥', category: '주방 가전', icon: 'rice_cooker', capabilities: [], synonyms: ['쿠첸 IoT 밥솥', '쿠첸 트리플 IoT 밥솥', '쿠첸 트리플 밥솥', '쿠첸 트리플', '쿠첸 121ME IoT 밥솥', '쿠첸 121ME 밥솥', '쿠첸 121ME'] },
-      microwave: { devicetype: 'microwave', name: '전자레인지', category: '주방 가전', icon: 'microwave', capabilities: [], synonyms: [] },
-      water_purifier: { devicetype: 'water_purifier', name: '정수기', category: '주방 가전', icon: 'water_purifier', capabilities: [], synonyms: ['삼성 비스포크 정수기', '비스포크 정수기'] },
-      cooktop: { devicetype: 'cooktop', name: '쿡탑', category: '주방 가전', icon: 'cooktop', capabilities: ['cooktop'], synonyms: [] },
-      hood: { devicetype: 'hood', name: '후드', category: '주방 가전', icon: 'hood', capabilities: ['hood'], synonyms: ['삼성 비스포크 후드 Air', '비스포크 후드 Air', '데이코 후드'] },
-      av_receiver: { devicetype: 'av_receiver', name: 'AV 리시버', category: 'TV/엔터테인먼트', icon: 'av_receiver', capabilities: [], synonyms: [] },
-      tv: { devicetype: 'tv', name: 'TV', category: 'TV/엔터테인먼트', icon: 'tv', capabilities: [], synonyms: ['텔레비전', '티비', '텔레비젼'] },
-      display: { devicetype: 'display', name: '디스플레이', category: 'TV/엔터테인먼트', icon: 'display', capabilities: [], synonyms: [] },
-      monitor: { devicetype: 'monitor', name: '모니터', category: 'TV/엔터테인먼트', icon: 'monitor', capabilities: [], synonyms: ['스마트 모니터', '삼성 오디세이', '오디세이', '삼성 뷰피니티', '뷰피니티', '삼성 무빙스타일', '삼성 무빙 스타일', '무빙스타일', '무빙 스타일'] },
-      soundbar: { devicetype: 'soundbar', name: '사운드바', category: 'TV/엔터테인먼트', icon: 'soundbar', capabilities: ['audio_out'], synonyms: [] },
-      speaker: { devicetype: 'speaker', name: '스피커', category: 'TV/엔터테인먼트', icon: 'speaker', capabilities: ['audio_out', 'speaker', 'volume'], synonyms: ['스마트 스피커', '스마트스피커'] },
-      music_system: { devicetype: 'music_system', name: '음악 시스템', category: 'TV/엔터테인먼트', icon: 'music_system', capabilities: [], synonyms: [] },
-      projector: { devicetype: 'projector', name: '프로젝터', category: 'TV/엔터테인먼트', icon: 'projector', capabilities: [], synonyms: ['삼성 더 프리스타일', '삼성 더프리스타일', '더프리스타일', '삼성 더 프리미어', '삼성 더프리미어', '더 프리미어', '더프리미어'] },
-      switch_dimmer: { devicetype: 'switch_dimmer', name: '스위치/조광기', category: '조명/스위치', icon: 'switch_dimmer', capabilities: ['switch'], synonyms: ['디밍 스위치', '무선 스위치', '투야 스위치', '시하스 스위치', '한샘 스위치', '아카라 H1 노브'] },
-      lighting: { devicetype: 'lighting', name: '조명', category: '조명/스위치', icon: 'lighting', capabilities: ['light'], synonyms: ['무드등', '라이트 스트립', '스트립 라이트', '간접조명', '벽부등', '스탠드', '전구', '전등', '램프', '필립스 휴', '필립스 휴 화이트 앰비언스', '필립스 휴 그라디언트', '휴', '필립스 위즈', '위즈', '이케아 트로드프리 전구', '트로드프리 전구', '나노리프'] },
-      ceiling_light: { devicetype: 'ceiling_light', name: '천장 조명', category: '조명/스위치', icon: 'ceiling_light', capabilities: ['light'], synonyms: ['다운라이트', '천정등', '생체리듬 IoT 방등', '삼성 생체리듬 IoT 방등', '삼성 IoT 방등'] },
-      boiler: { devicetype: 'boiler', name: '보일러', category: '에너지', icon: 'boiler', capabilities: [], synonyms: ['echobee 온도조절기', '네스트 온도조절기', '귀뚜라미 온도조절기', '투야 액추에이터'] },
-      smart_plug: { devicetype: 'smart_plug', name: '스마트 플러그', category: '에너지', icon: 'smart_plug', capabilities: ['smart_plug'], synonyms: ['스마트 콘센트', '멀티탭', 'iot멀티탭', 'broadlink mp1', 'lellki', 'Useelink', '다원 파워매니저 16a SmartThings', '다원 지그비 플러그 16A SmartThings', '다원 지그비 플러그 16A', '이케아 트로드프리 플러그 16a', '아카라 10a 플러그', '싱스원 플러그 16a'] },
-      energy_monitoring: { devicetype: 'energy_monitoring', name: '에너지 모니터링', category: '에너지', icon: 'energy_monitoring', capabilities: ['energy_monitor'], synonyms: ['에너지미터', '전력량계', '시하스 전력량계', '한전 전력량계', '한국전력 전력량계', '다원 파워매니저 에너지미터', '에너지퍼'] },
-      alarm: { devicetype: 'alarm', name: '경보기', category: '센서/보안', icon: 'alarm', capabilities: [], synonyms: [] },
-      air_quality_sensor: { devicetype: 'air_quality_sensor', name: '공기질 센서', category: '센서/보안', icon: 'air_quality_sensor', capabilities: ['sensor_air'], synonyms: ['AEON 멀티센서', 'netatmo station', '삼성 에어모니터 플러스', '에어모니터 플러스', '시하스 다기능센서'] },
-      leak_sensor: { devicetype: 'leak_sensor', name: '누수감지센서', category: '센서/보안', icon: 'leak_sensor', capabilities: [], synonyms: [] },
-      multi_sensor: { devicetype: 'multi_sensor', name: '다목적 센서 (문열림 센서)', category: '센서/보안', icon: 'multi_sensor', capabilities: ['sensor_contact'], synonyms: ['도어 센서', '창문 센서', '문열림 센서', '스마트싱스 문열림 센서', '아카라 도어센서', '아카라 도어 센서 T1', '투야 도어센서'] },
-      doorlock: { devicetype: 'doorlock', name: '도어록', category: '센서/보안', icon: 'doorlock', capabilities: ['doorlock'], synonyms: [] },
-      motion_sensor: { devicetype: 'motion_sensor', name: '동작감지센서', category: '센서/보안', icon: 'motion_sensor', capabilities: ['sensor_motion'], synonyms: ['모션 센서', '모션센서', 'PIR 센서', 'PIR센서'] },
-      security_window: { devicetype: 'security_window', name: '방범창', category: '센서/보안', icon: 'security_window', capabilities: [], synonyms: [] },
-      vision_sensor: { devicetype: 'vision_sensor', name: '비전 센서', category: '센서/보안', icon: 'vision_sensor', capabilities: [], synonyms: [] },
-      smoke_detector: { devicetype: 'smoke_detector', name: '연기 감지기', category: '센서/보안', icon: 'smoke_detector', capabilities: [], synonyms: [] },
-      open_close_sensor: { devicetype: 'open_close_sensor', name: '열림/닫힘 센서', category: '센서/보안', icon: 'open_close_sensor', capabilities: ['sensor_contact'], synonyms: [] },
-      temp_hum_sensor: { devicetype: 'temp_hum_sensor', name: '온도/습도 센서', category: '센서/보안', icon: 'temp_hum_sensor', capabilities: ['sensor_temp'], synonyms: ['온습도계', '아카라 온습도센서'] },
-      presence_sensor: { devicetype: 'presence_sensor', name: '재실 감지 센서', category: '센서/보안', icon: 'presence_sensor', capabilities: ['sensor_presence'], synonyms: ['재실 센서', '재실센서', '카운터 센서', '카운터센서', '시하스 재실센서', '시하스 재실 카운터 센서', '시하스 재실 카운터센서', '시하스 카운터재실센서', '시하스 카운터센서', '아카라 재실센서', '아카라 재실센서 fp300', '아카라 fp300', '아카라 재실센서 fp2', '아카라 fp2', '아카라 재실센서 fp1', '아카라 fp1'] },
-      illuminance_sensor: { devicetype: 'illuminance_sensor', name: '조도 센서', category: '센서/보안', icon: 'illuminance_sensor', capabilities: [], synonyms: [] },
-      doorbell: { devicetype: 'doorbell', name: '초인종', category: '센서/보안', icon: 'doorbell', capabilities: ['camera'], synonyms: ['삼성 AI 도어캠'] },
-      camera: { devicetype: 'camera', name: '카메라', category: '센서/보안', icon: 'camera', capabilities: ['camera'], synonyms: ['현관 카메라', 'CCTV', '홈 카메라', '홈캠', '스마트싱스용 홈카메라360', '스마트싱스용 홈카메라', '스마트싱스용 홈 카메라', '홈카메라360'] },
-      tag_tracker: { devicetype: 'tag_tracker', name: '태그/트래커', category: '센서/보안', icon: 'tag_tracker', capabilities: [], synonyms: ['스마트태그', '갤럭시 스마트태그1', '갤럭시 스마트태그', '갤럭시 스마트태그 플러스', '갤럭시 스마트태그2', '솔루엠 스마트태그', '솔루엠 스마트태그 플러스', '국민카드 IoT 카드'] },
-      repeater: { devicetype: 'repeater', name: '리피터/확장기', category: '허브/연결', icon: 'repeater', capabilities: [], synonyms: [] },
-      bridge: { devicetype: 'bridge', name: '브릿지', category: '허브/연결', icon: 'bridge', capabilities: ['hub'], synonyms: [] },
-      adapter: { devicetype: 'adapter', name: '스마트 홈 어댑터(동글)', category: '허브/연결', icon: 'adapter', capabilities: ['hub', 'hub_zigbee'], synonyms: [] },
-      hub: { devicetype: 'hub', name: '스마트 홈 허브', category: '허브/연결', icon: 'hub', capabilities: ['hub', 'hub_zigbee', 'hub_thread', 'hub_zwave'], synonyms: ['스마트싱스 스테이션', '스싱스', '스테이션', '스마트싱스 허브 V4', '스마트싱스 V4 허브', 'V4허브', 'V4 허브', '싱스원 스마트홈 허브', '스마트싱스 허브 V3', '스마트싱스 V3 허브', 'V3허브', 'V3 허브'] },
-      buds: { devicetype: 'buds', name: 'Buds', category: '웨어러블', icon: 'buds', capabilities: [], synonyms: [] },
-      ring: { devicetype: 'ring', name: '링', category: '웨어러블', icon: 'ring', capabilities: [], synonyms: [] },
-      watch: { devicetype: 'watch', name: '워치', category: '웨어러블', icon: 'watch', capabilities: [], synonyms: [] },
-      pillow: { devicetype: 'pillow', name: '베개', category: '피트니스/헬스', icon: 'pillow', capabilities: [], synonyms: [] },
-      thermometer: { devicetype: 'thermometer', name: '체온계', category: '피트니스/헬스', icon: 'thermometer', capabilities: [], synonyms: [] },
-      scale: { devicetype: 'scale', name: '체중계', category: '피트니스/헬스', icon: 'scale', capabilities: [], synonyms: [] },
-      fitness_mat: { devicetype: 'fitness_mat', name: '피트니스 매트', category: '피트니스/헬스', icon: 'fitness_mat', capabilities: [], synonyms: [] },
-      glucometer: { devicetype: 'glucometer', name: '혈당측정기', category: '피트니스/헬스', icon: 'glucometer', capabilities: [], synonyms: [] },
-      blood_pressure: { devicetype: 'blood_pressure', name: '혈압계', category: '피트니스/헬스', icon: 'blood_pressure', capabilities: [], synonyms: [] },
-      safe: { devicetype: 'safe', name: '금고', category: '라이프스타일/기타', icon: 'safe', capabilities: [], synonyms: [] },
-      remote_button: { devicetype: 'remote_button', name: '리모컨/버튼', category: '라이프스타일/기타', icon: 'remote_button', capabilities: [], synonyms: ['스마트 버튼', '버튼', '모멘터리 버튼', '스마트싱스 버튼', '투야 노브', '이케아 스튀르바르', '이케아 무선디머', '이케아 로트레트', '투야 씬스위치'] },
-      wireless_charger: { devicetype: 'wireless_charger', name: '무선 충전기', category: '라이프스타일/기타', icon: 'wireless_charger', capabilities: [], synonyms: [] },
-      pet_feeder: { devicetype: 'pet_feeder', name: '반려동물 급식기', category: '라이프스타일/기타', icon: 'pet_feeder', capabilities: [], synonyms: [] },
-      valve: { devicetype: 'valve', name: '밸브', category: '라이프스타일/기타', icon: 'valve', capabilities: [], synonyms: [] },
-      bidet: { devicetype: 'bidet', name: '비데', category: '라이프스타일/기타', icon: 'bidet', capabilities: [], synonyms: [] },
-      sprinkler: { devicetype: 'sprinkler', name: '스프링클러', category: '라이프스타일/기타', icon: 'sprinkler', capabilities: [], synonyms: [] },
-      heating_mat: { devicetype: 'heating_mat', name: '온열매트', category: '라이프스타일/기타', icon: 'heating_mat', capabilities: [], synonyms: [] },
-      car: { devicetype: 'car', name: '자동차', category: '라이프스타일/기타', icon: 'car', capabilities: [], synonyms: [] },
-      ev_charger: { devicetype: 'ev_charger', name: '전기차 충전기', category: '라이프스타일/기타', icon: 'ev_charger', capabilities: [], synonyms: [] },
-      garage_door: { devicetype: 'garage_door', name: '차고 문', category: '라이프스타일/기타', icon: 'garage_door', capabilities: [], synonyms: [] },
-      window_opener: { devicetype: 'window_opener', name: '창문 개폐기', category: '라이프스타일/기타', icon: 'window_opener', capabilities: [], synonyms: [] },
-      curtain_blind: { devicetype: 'curtain_blind', name: '커튼/블라인드', category: '라이프스타일/기타', icon: 'curtain_blind', capabilities: [], synonyms: ['아카라 커튼 컨트롤러 E1', '마마바 매터 전동모터', '마마바 matter 전동모터'] },
-      home_robot: { devicetype: 'home_robot', name: '홈 로봇', category: '라이프스타일/기타', icon: 'home_robot', capabilities: [], synonyms: [] },
-      other: { devicetype: 'other', name: '기타', category: '라이프스타일/기타', icon: 'other', capabilities: [], synonyms: [] }
-    };
+    // datas/devices.json is the catalog source of truth.
+    let DEVICE_PROFILE = {};
+    let DEVICE_CATEGORIES = [];
+    let CAPABILITY_MAP = {};
+    let DEVICE_ICON_MAP = {};
+    let DEVICE_SYNONYM_DICTIONARY = {};
+    let CATEGORY_DEVICE_MAP = {};
+    let PROTOCOLS = [];
+    let DEFAULT_PRESETS = [];
+    let APP_LINKS = [];
 
-
-    // 자동 파생 맵들
-    const DEVICE_CATEGORIES = [...new Set(Object.values(DEVICE_PROFILE).map(p => p.category))];
-
-    const CAPABILITY_MAP = Object.fromEntries(
-      Object.values(DEVICE_PROFILE).map(p => [p.name, p.capabilities])
-    );
-
-    const DEVICE_ICON_MAP = Object.fromEntries(
-      Object.values(DEVICE_PROFILE).map(p => [p.name, p.icon])
-    );
-
-    const DEVICE_SYNONYM_DICTIONARY = Object.fromEntries(
-      Object.values(DEVICE_PROFILE).flatMap(p => p.synonyms.map(s => [s.toLowerCase().trim(), p.name]))
-    );
-
-    const CATEGORY_DEVICE_MAP = DEVICE_CATEGORIES.reduce((acc, cat) => {
-      acc[cat] = Object.values(DEVICE_PROFILE)
-        .filter(p => p.category === cat)
-        .map(p => p.name);
-      return acc;
-    }, {});
-
-    // 프로필 매칭 헬퍼
-    function getProfileName(userInputName) {
-      if (!userInputName) return '';
-      const normalized = userInputName.toLowerCase().trim();
-      const exact = Object.values(DEVICE_PROFILE).find(p => p.name.toLowerCase() === normalized);
-      if (exact) return exact.name;
-      const matchedName = DEVICE_SYNONYM_DICTIONARY[normalized];
-      if (matchedName) return matchedName;
-      return userInputName; // 매칭 실패 시 원본 반환
+    function initializeCatalog(catalog) {
+      if (!catalog || typeof catalog !== 'object' || catalog.schemaVersion !== 2 ||
+          !Array.isArray(catalog.devices) || !Array.isArray(catalog.protocols) || !Array.isArray(catalog.presets)) {
+        throw new Error('기기 카탈로그 형식이 올바르지 않습니다.');
+      }
+      const profiles = {};
+      const byName = {};
+      const categories = [];
+      const synonyms = {};
+      for (const device of catalog.devices) {
+        if (!device || typeof device.id !== 'string' || !/^[a-z0-9_]+$/.test(device.id) ||
+            typeof device.name !== 'string' || !device.name.trim() || typeof device.category !== 'string' ||
+            typeof device.icon !== 'string' || !/^[a-z0-9_]+$/.test(device.icon) ||
+            !Array.isArray(device.capabilities) || !device.capabilities.every(value => typeof value === 'string') ||
+            !Array.isArray(device.aliases) || !device.aliases.every(value => typeof value === 'string')) {
+          throw new Error('기기 행 형식이 올바르지 않습니다.');
+        }
+        if (profiles[device.id] || byName[device.name]) throw new Error('중복 기기 키 또는 이름: ' + device.name);
+        const profile = {
+          devicetype: device.id,
+          name: device.name,
+          category: device.category,
+          icon: device.icon,
+          capabilities: device.capabilities,
+          synonyms: device.aliases
+        };
+        profiles[device.id] = profile;
+        byName[device.name] = profile;
+        if (!categories.includes(device.category)) categories.push(device.category);
+        for (const alias of device.aliases) {
+          const normalized = alias.toLowerCase().trim();
+          if (!normalized) continue;
+          if (synonyms[normalized] && synonyms[normalized] !== profile.name) {
+            console.warn('중복 동의어를 첫 번째 프로필에 연결했습니다:', alias);
+            continue;
+          }
+          synonyms[normalized] = profile.name;
+        }
+      }
+      if (!catalog.protocols.every(value => typeof value === 'string' && value.trim()) ||
+          new Set(catalog.protocols).size !== catalog.protocols.length) {
+        throw new Error('프로토콜 목록이 올바르지 않습니다.');
+      }
+      if (!catalog.presets.every(p => p && typeof p.name === 'string' && typeof p.device === 'string' &&
+          typeof p.deviceId === 'string' && profiles[p.deviceId] && catalog.protocols.includes(p.protocol) &&
+          Number.isInteger(p.qty) && p.qty >= 1 && p.qty <= 99)) {
+        throw new Error('프리셋 데이터가 올바르지 않습니다.');
+      }
+      DEVICE_PROFILE = profiles;
+      DEVICE_CATEGORIES = categories;
+      CAPABILITY_MAP = Object.fromEntries(Object.values(profiles).map(profile => [profile.name, profile.capabilities]));
+      DEVICE_ICON_MAP = Object.fromEntries(Object.values(profiles).map(profile => [profile.name, profile.icon]));
+      DEVICE_SYNONYM_DICTIONARY = synonyms;
+      CATEGORY_DEVICE_MAP = Object.fromEntries(categories.map(category =>
+        [category, Object.values(profiles).filter(profile => profile.category === category).map(profile => profile.name)]));
+      PROTOCOLS = [...catalog.protocols];
+      DEFAULT_PRESETS = catalog.presets.map(preset => ({...preset}));
+    }
+    async function loadCatalog() {
+      const catalogResponse = await fetch('datas/devices.json', { cache: 'no-cache' });
+      if (!catalogResponse.ok) throw new Error('기기 카탈로그를 불러오지 못했습니다. (' + catalogResponse.status + ')');
+      initializeCatalog(await catalogResponse.json());
+      try {
+        const appsResponse = await fetch('datas/app-store.json', { cache: 'no-cache' });
+        if (!appsResponse.ok) throw new Error('앱 목록 요청 실패 (' + appsResponse.status + ')');
+        const apps = await appsResponse.json();
+        if (!Array.isArray(apps) || !apps.every(app => app && typeof app.name === 'string' &&
+            Array.isArray(app.tags) && typeof app.url === 'string' && typeof app.logo === 'string')) {
+          throw new Error('앱 목록 형식이 올바르지 않습니다.');
+        }
+        APP_LINKS = apps;
+      } catch (error) {
+        console.error('App Store Data Load Error:', error);
+        APP_LINKS = [];
+      }
     }
 
-    const DEFAULT_PRESETS = [
-      { 
-        name: '스마트홈의 시작', 
-        device: '스마트싱스 스테이션', 
-        protocol: 'Zigbee', 
-        qty: 1 
-      },
-      { 
-        name: '고성능 스마트홈 짓기', 
-        device: '스마트싱스 허브 V4', 
-        protocol: 'Zigbee', 
-        qty: 1
-      },
-      { 
-        name: '스마트홈에 Z-Wave 한 스푼', 
-        device: '스마트싱스 허브 V3', 
-        protocol: 'Z-Wave', 
-        qty: 1
-      },
-      { 
-        name: '색 온도를 바꾸는 전구', 
-        device: '필립스 휴 화이트 앰비언스', 
-        protocol: 'Zigbee', 
-        qty: 1 
-      },
-      { 
-        name: '라이트스트립', 
-        device: '필립스 휴 그라디언트', 
-        protocol: 'Zigbee', 
-        qty: 1
-      },
-      { 
-        name: '만능 문열림 센서', 
-        device: '스마트싱스 문열림 센서', 
-        protocol: 'Zigbee', 
-        qty: 1
-      },
-      { 
-        name: '작은 문열림 센서', 
-        device: '아카라 도어 센서 T1', 
-        protocol: 'Zigbee', 
-        qty: 1
-      },
-      { 
-        name: '일반 제품을 IoT화 하기', 
-        device: '다원 지그비 플러그 16A', 
-        protocol: 'Zigbee', 
-        qty: 1
-      },
-      { 
-        name: '들어가면 자동으로 불 켜기', 
-        device: '시하스 재실 카운터 센서', 
-        protocol: 'Zigbee', 
-        qty: 1
-      },
-      { 
-        name: '재실 감지하기', 
-        device: '아카라 FP2', 
-        protocol: 'Wi-Fi', 
-        qty: 1
-      },
-      { 
-        name: '자동 커튼 (아카라)', 
-        device: '아카라 커튼 컨트롤러 E1', 
-        protocol: 'Zigbee', 
-        qty: 1
-      },
-      { 
-        name: '자동 커튼 (마마바)', 
-        device: '마마바 매터 전동모터', 
-        protocol: 'Zigbee', 
-        qty: 1
-      },
-      { 
-        name: '여름철 공기조화 에어컨', 
-        device: '비스포크 무풍에어컨', 
-        protocol: 'Wi-Fi', 
-        qty: 1
-      },
-      { 
-        name: '빨간약', 
-        device: '삼성 에어모니터 플러스', 
-        protocol: 'Wi-Fi', 
-        qty: 1
-      },
-      { 
-        name: '집 안의 보안 관리', 
-        device: '스마트싱스용 홈카메라360', 
-        protocol: 'Wi-Fi', 
-        qty: 1
-      },
-      { 
-        name: '짚 앞의 택배와 보안 관리', 
-        device: '삼성 AI 도어캠', 
-        protocol: 'Wi-Fi', 
-        qty: 1
-      }
-    ];
-    const PROTOCOLS = ['Zigbee', 'Z-Wave', 'Matter over Wi-Fi', 'Matter over Thread', 'Wi-Fi', 'Bluetooth', 'Thread', 'Galaxy Find Network'];
+    function getDeviceId(input) {
+      if (!input) return '';
+      const normalized = String(input).toLowerCase().trim();
+      const exact = Object.values(DEVICE_PROFILE).find(profile => profile.name.toLowerCase() === normalized);
+      if (exact) return exact.devicetype;
+      const matchedName = DEVICE_SYNONYM_DICTIONARY[normalized];
+      if (matchedName) return Object.values(DEVICE_PROFILE).find(profile => profile.name === matchedName)?.devicetype || '';
+      return '';
+    }
+
+    function getProfileName(userInputName) {
+      if (!userInputName) return '';
+      const deviceId = DEVICE_PROFILE[userInputName] ? userInputName : getDeviceId(userInputName);
+      return DEVICE_PROFILE[deviceId]?.name || userInputName;
+    }
 
     // EXTERNAL LINKS & APPS
     // (Rendered dynamically in renderAppGrid)
@@ -1168,13 +1067,13 @@
     // --- PROGRESSIVE AUTOMATION SCORE ENGINE ---
     const AutomationAnalyzer = (() => {
       // Helper to check capability based on Profile Name
-      const hasCap = (dev, cap) => (CAPABILITY_MAP[getProfileName(dev)] || []).includes(cap);
+      const hasCap = (dev, cap) => (CAPABILITY_MAP[getProfileName(dev.deviceId || dev.device || dev)] || []).includes(cap);
       
       // r.rows 안전 접근 (?.) 및 caps 배열 보장
       const getDeviceList = (rooms) => rooms.flatMap((r, ri) => (r.rows || []).map(row => ({ 
           ...row, 
           rIdx: ri, 
-          caps: CAPABILITY_MAP[getProfileName(row.device)] || [] 
+          caps: CAPABILITY_MAP[getProfileName(row.deviceId || row.device)] || [] 
       })));
 
       function analyze(rooms) {
@@ -1239,7 +1138,7 @@
            // rows가 없는 경우 방어
            const rows = r.rows || [];
            const hasHubInRoom = rows.some(d => {
-               const caps = CAPABILITY_MAP[getProfileName(d.device)] || [];
+                const caps = CAPABILITY_MAP[getProfileName(d.deviceId || d.device)] || [];
                return caps.some(c => c.startsWith('hub'));
            });
            if(hasHubInRoom) hubRooms.add(i);
@@ -1256,15 +1155,15 @@
             return { 
                 idx: i, 
                 name: r.name,
-                light: rows.filter(d => hasCap(d.device, 'light')),
-                sensor_motion: rows.filter(d => hasCap(d.device, 'sensor_motion') || hasCap(d.device, 'sensor_presence') || hasCap(d.device, 'switch')),
-                airq: rows.filter(d => hasCap(d.device, 'sensor_air')),
-                hvac: rows.filter(d => hasCap(d.device, 'hvac') || hasCap(d.device, 'ventilation')),
-                cook: rows.filter(d => hasCap(d.device, 'cooktop')),
-                hood: rows.filter(d => hasCap(d.device, 'hood')),
-                sec_dev: rows.filter(d => hasCap(d.device, 'doorlock') || hasCap(d.device, 'camera')),
-                sec_sens: rows.filter(d => hasCap(d.device, 'sensor_contact') || hasCap(d.device, 'sensor_motion')),
-                energy: rows.filter(d => hasCap(d.device, 'energy_monitor') || hasCap(d.device, 'smart_plug'))
+                light: rows.filter(d => hasCap(d, 'light')),
+                sensor_motion: rows.filter(d => hasCap(d, 'sensor_motion') || hasCap(d, 'sensor_presence') || hasCap(d, 'switch')),
+                airq: rows.filter(d => hasCap(d, 'sensor_air')),
+                hvac: rows.filter(d => hasCap(d, 'hvac') || hasCap(d, 'ventilation')),
+                cook: rows.filter(d => hasCap(d, 'cooktop')),
+                hood: rows.filter(d => hasCap(d, 'hood')),
+                sec_dev: rows.filter(d => hasCap(d, 'doorlock') || hasCap(d, 'camera')),
+                sec_sens: rows.filter(d => hasCap(d, 'sensor_contact') || hasCap(d, 'sensor_motion')),
+                energy: rows.filter(d => hasCap(d, 'energy_monitor') || hasCap(d, 'smart_plug'))
             };
         });
 
@@ -1438,7 +1337,7 @@
             return r.rows.map(row => {
               if (!row.device) return null; // device 이름 없으면 무시
               
-              const profileName = getProfileName(row.device);
+              const profileName = getProfileName(row.deviceId || row.device);
               return { 
                   ...row, 
                   rIdx: ri, 
@@ -1551,7 +1450,7 @@
                return r.rows.map(row => ({ 
                    ...row, 
                    rIdx: ri, 
-                   caps: CAPABILITY_MAP[getProfileName(row.device)] || [] 
+                   caps: CAPABILITY_MAP[getProfileName(row.deviceId || row.device)] || [] 
                }));
            });
            
@@ -1878,41 +1777,137 @@
       currentView: 'checklist' // 'checklist' | 'help'
     };
 
-    // Storage
+    // Storage: normalize legacy labels to stable catalog IDs and retain the display label.
+    function normalizeRooms(data) {
+      if (!Array.isArray(data)) throw new Error('방 목록은 배열이어야 합니다.');
+      return data.map((room, roomIndex) => {
+        if (!room || typeof room !== 'object' || Array.isArray(room)) throw new Error('방 데이터가 올바르지 않습니다.');
+        const rows = Array.isArray(room.rows) ? room.rows : [];
+        return {
+          ...room,
+          name: typeof room.name === 'string' ? room.name : '방 ' + (roomIndex + 1),
+          rows: rows.map(row => {
+            if (!row || typeof row !== 'object' || Array.isArray(row)) throw new Error('기기 행 데이터가 올바르지 않습니다.');
+            const displayName = typeof row.device === 'string' ? row.device : '';
+            const id = DEVICE_PROFILE[row.deviceId] ? row.deviceId : getDeviceId(displayName);
+            const qty = Number.parseInt(row.qty, 10);
+            return {
+              ...row,
+              __rid: typeof row.__rid === 'string' && row.__rid ? row.__rid : Math.random().toString(36).slice(2),
+              device: displayName || (DEVICE_PROFILE[id] ? DEVICE_PROFILE[id].name : ''),
+              deviceId: id || null,
+              protocol: typeof row.protocol === 'string' ? row.protocol : '',
+              qty: Number.isFinite(qty) ? Math.max(1, Math.min(99, qty)) : 1,
+              isSlim: row.isSlim === true
+            };
+          })
+        };
+      });
+    }
     const loadRooms = () => {
       try {
-        const r = localStorage.getItem(STORAGE_KEY);
-        let data = r ? JSON.parse(r) : createDefaultRooms();
-        
-        // 데이터 무결성 검사 강화
-        if (!Array.isArray(data)) data = createDefaultRooms();
-        
-        data.forEach(room => {
-           // rows가 없으면 빈 배열 할당 (Crash 방지)
-           if (!Array.isArray(room.rows)) room.rows = [];
-           
-           room.rows.forEach(row => {
-             if (row.isSlim === undefined) row.isSlim = false;
-           });
-        });
-        return data;
-      } catch (e) { 
-        console.error("Data Load Error:", e);
-        return createDefaultRooms(); 
+        const current = localStorage.getItem(STORAGE_KEY);
+        const legacy = localStorage.getItem(LEGACY_STORAGE_KEY);
+        const raw = current || legacy;
+        if (!raw) return createDefaultRooms();
+        const rooms = normalizeRooms(JSON.parse(raw));
+        if (!current) {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(rooms));
+          console.info('Migrated ShoppingThings room data from v9 to v10.');
+        }
+        return rooms;
+      } catch (error) {
+        console.error('Data Load Error:', error);
+        alert('저장된 목록을 읽거나 변환하지 못했습니다. 기존 데이터는 보존했습니다. 백업 파일이 있다면 가져오기를 시도해주세요.');
+        return createDefaultRooms();
       }
     };
-    const createDefaultRooms = () => [{ name: '거실', rows: [{ __rid: Math.random().toString(36).slice(2), device: '스마트 스피커', protocol: 'Wi-Fi', qty: 1, isSlim: false }] }];
+    const createDefaultRooms = () => [{ name: '거실', rows: [{ __rid: Math.random().toString(36).slice(2), device: '스마트 스피커', deviceId: 'speaker', protocol: 'Wi-Fi', qty: 1, isSlim: false }] }];
     const saveRooms = () => {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(state.rooms));
+      try {
+        state.rooms = normalizeRooms(state.rooms);
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state.rooms));
+      } catch (error) {
+        console.error('Data Save Error:', error);
+        showToast('error', '목록 저장에 실패했습니다. 브라우저 저장 공간을 확인해주세요.', 4000, getIcon('AlertCircle', 18));
+        return false;
+      }
       ScoreUI.render(state.rooms);
       renderMapView();
       renderAutomationWidgets();
+      return true;
     };
     const loadTheme = () => localStorage.getItem('shoppingthings:theme') || 'light';
-    const saveTheme = (t) => localStorage.setItem('shoppingthings:theme', t);
+    const saveTheme = (theme) => {
+      try { localStorage.setItem('shoppingthings:theme', theme); }
+      catch (error) { console.error('Theme Save Error:', error); }
+    };
+
+    function exportUserData() {
+      const backup = {
+        app: 'ShoppingThings',
+        schemaVersion: 10,
+        exportedAt: new Date().toISOString(),
+        theme: state.theme,
+        rooms: normalizeRooms(state.rooms)
+      };
+      const blob = new Blob([JSON.stringify(backup, null, 2)], {type: 'application/json'});
+      const link = document.createElement('a');
+      const url = URL.createObjectURL(blob);
+      link.href = url;
+      link.download = 'ShoppingThings_backup_' + new Date().toISOString().slice(0, 10) + '.json';
+      document.body.appendChild(link);
+      link.click();
+      link.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+      document.getElementById('popover-root').innerHTML = '';
+    }
+
+    function importUserData() {
+      document.getElementById('popover-root').innerHTML = '';
+      const input = document.createElement('input');
+      input.type = 'file';
+      input.accept = 'application/json,.json';
+      input.onchange = async () => {
+        const file = input.files?.[0];
+        if (!file) return;
+        try {
+          const backup = JSON.parse(await file.text());
+          if (!backup || backup.app !== 'ShoppingThings' || !Array.isArray(backup.rooms)) throw new Error('ShoppingThings 백업 파일이 아닙니다.');
+          const rooms = normalizeRooms(backup.rooms);
+          for (const room of rooms) {
+            for (const row of room.rows) {
+              if (row.protocol && !PROTOCOLS.includes(row.protocol)) throw new Error('지원하지 않는 프로토콜입니다: ' + row.protocol);
+            }
+          }
+          if (!confirm('현재 목록을 백업 파일의 내용으로 바꿀까요?')) return;
+          const theme = backup.theme === 'dark' ? 'dark' : 'light';
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(rooms));
+          state.rooms = rooms;
+          state.activeRoomIdx = 0;
+          state.theme = theme;
+          saveTheme(theme);
+          applyTheme();
+          renderAll();
+          alert('백업을 복원했습니다.');
+        } catch (error) {
+          console.error('Data Import Error:', error);
+          alert('백업을 복원하지 못했습니다: ' + error.message);
+        }
+      };
+      input.click();
+    }
     // Main Init (실행 순서 변경 및 안전장치 추가)
-    function init() {
+    async function init() {
       console.log("Initializing ShoppingThings...");
+      try {
+        await loadCatalog();
+      } catch (error) {
+        console.error('Catalog Load Error:', error);
+        document.getElementById('main-content').innerHTML =
+          '<div class="p-8 text-center text-red-600">기기 데이터 파일을 불러오지 못했습니다. 페이지를 새로고침하거나 네트워크 연결을 확인해주세요.</div>';
+        return;
+      }
       
       // 1. 데이터 로드
       state.rooms = loadRooms();
@@ -2039,6 +2034,7 @@
       
       renderSidebar();
       renderMobileNav();
+      if (viewName === 'help') requestAnimationFrame(setupAppStoreArrows);
     }
     
     function renderMobileNav() {
@@ -2056,6 +2052,39 @@
            mDev.className = inactiveClass;
            mHelp.className = activeClass;
        }
+    }
+
+    function setupAppStoreArrows() {
+      const grid = document.getElementById('app-store-grid');
+      const previous = document.getElementById('app-store-prev');
+      const next = document.getElementById('app-store-next');
+      if (!grid || !previous || !next) return;
+
+      const update = () => {
+        const maxScroll = Math.max(0, grid.scrollWidth - grid.clientWidth);
+        const canScroll = maxScroll > 2;
+        previous.hidden = !canScroll || grid.scrollLeft <= 2;
+        next.hidden = !canScroll || grid.scrollLeft >= maxScroll - 2;
+      };
+      if (grid.dataset.arrowsBound !== 'true') {
+        grid.dataset.arrowsBound = 'true';
+        grid.addEventListener('scroll', update, { passive: true });
+        previous.addEventListener('click', () => {
+          const card = grid.firstElementChild;
+          if (!card) return;
+          const gap = parseFloat(getComputedStyle(grid).columnGap) || 0;
+          grid.scrollBy({ left: -(card.getBoundingClientRect().width + gap), behavior: 'smooth' });
+        });
+        next.addEventListener('click', () => {
+          const card = grid.firstElementChild;
+          if (!card) return;
+          const gap = parseFloat(getComputedStyle(grid).columnGap) || 0;
+          grid.scrollBy({ left: card.getBoundingClientRect().width + gap, behavior: 'smooth' });
+        });
+        window.addEventListener('resize', update, { passive: true });
+        if ('ResizeObserver' in window) new ResizeObserver(update).observe(grid);
+      }
+      requestAnimationFrame(update);
     }
 
     function renderAppGrid(filter = 'all') {
@@ -2076,23 +2105,12 @@
         </button>
       `).join('');
       
-      const APP_LINKS = [
-        { name: 'Galaxy Store', tags: ['phone', 'watch'], url: 'https://galaxystore.samsung.com/prepost/000004262296', color: 'bg-pink-500', icon: 'Grid', logo: 'galaxystore.png' },
-        { name: 'Play Store', tags: ['phone', 'tab', 'watch'], url: 'https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect&hl=ko', color: 'bg-green-500', icon: 'Play', logo: 'playstore.png' },
-        { name: 'App Store', tags: ['phone', 'tab', 'watch'], url: 'https://apps.apple.com/kr/app/samsung-smartthings/id1222822904', color: 'bg-blue-500', icon: 'Box', logo: 'appstore.png' },
-        { name: 'Microsoft Store', tags: ['pc'], url: 'https://apps.microsoft.com/detail/9n3zbh5v7hx6?hl=ko-KR&gl=KR', color: 'bg-blue-600', icon: 'Grid', logo: 'microsoft.png' },
-        { name: 'Samsung TV', tags: ['tv'], url: 'https://www.samsungsvc.co.kr/solution/2395698?assess=N', color: 'bg-indigo-900', icon: 'Grid', logo: 'samsung.png' },
-        { name: 'My SmartThings', tags: ['web'], url: 'https://my.smartthings.com/advanced', color: 'bg-indigo-600', icon: 'Monitor', logo: 'SmartThings.png' },
-        { name: 'SmartThings Pro', tags: ['web'], url: 'https://www.smartthingspro.ai/', color: 'bg-indigo-600', icon: 'Monitor', logo: 'SmartThings_Pro.png' },
-        { name: 'Pleos', tags: ['car'], url: 'https://news.samsung.com/kr/%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-%ED%98%84%EB%8C%80%EC%9E%90%EB%8F%99%EC%B0%A8%EA%B7%B8%EB%A3%B9%EA%B3%BC-%EC%86%90%EC%9E%A1%EA%B3%A0-%EC%8A%A4%EB%A7%88%ED%8A%B8%ED%99%88-%EC%BB%A4%EB%84%A5', color: 'bg-slate-700', icon: 'Play', logo: 'pleos.png' },
-        { name: 'CCNC (현대, 기아)', tags: ['car'], url: 'https://news.samsung.com/kr/%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-%ED%98%84%EB%8C%80%EC%9E%90%EB%8F%99%EC%B0%A8%EA%B7%B8%EB%A3%B9%EA%B3%BC-%EC%86%90%EC%9E%A1%EA%B3%A0-%EC%8A%A4%EB%A7%88%ED%8A%B8%ED%99%88-%EC%BB%A4%EB%84%A5', color: 'bg-blue-800', icon: 'Car', logo: 'ccnc.png' },
-        { name: 'CCIC (제네시스)', tags: ['car'], url: 'https://news.samsung.com/kr/%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-%ED%98%84%EB%8C%80%EC%9E%90%EB%8F%99%EC%B0%A8%EA%B7%B8%EB%A3%B9%EA%B3%BC-%EC%86%90%EC%9E%A1%EA%B3%A0-%EC%8A%A4%EB%A7%88%ED%8A%B8%ED%99%88-%EC%BB%A4%EB%84%A5', color: 'bg-black', icon: 'Car', logo: 'ccic.png' }
-      ];
       
       const filteredLinks = filter === 'all' ? APP_LINKS : APP_LINKS.filter(l => l.tags.includes(filter));
       
+      gridContainer.scrollLeft = 0;
       gridContainer.innerHTML = filteredLinks.map((link, i) => `
-        <a href="${link.url}" target="_blank" class="shrink-0 w-56 h-96 bg-white dark:bg-slate-800 rounded-3xl border border-slate-100 dark:border-slate-700 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all group flex flex-col overflow-hidden snap-center">
+        <a href="${link.url}" target="_blank" class="shrink-0 w-56 h-96 bg-white dark:bg-slate-800 rounded-3xl border border-slate-100 dark:border-slate-700 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all group flex flex-col overflow-hidden">
           <div class="h-48 ${link.color} relative flex items-center justify-center rounded-t-3xl">
              <div class="w-24 h-24 bg-white/20 backdrop-blur-md rounded-2xl flex items-center justify-center text-white shadow-lg group-hover:scale-110 transition-transform duration-500">
                <img src="images/icons/store/${link.logo}" alt="${link.name}" class="w-14 h-14 object-contain drop-shadow-sm" onerror="this.style.display='none'; this.nextElementSibling.style.display='block'">
@@ -2111,6 +2129,7 @@
           </div>
         </a>
       `).join('');
+      setupAppStoreArrows();
     }
 
     function bindStaticEvents() {
@@ -2331,7 +2350,7 @@
             const isSlim = row.isSlim === true;
             
             // 사용자가 입력한 동의어(예: 무드등)를 표준 프로필 이름(예: 조명)으로 변환하여 아이콘을 찾습니다.
-            const profileName = getProfileName(row.device);
+            const profileName = getProfileName(row.deviceId || row.device);
             const filename = DEVICE_ICON_MAP[profileName] || 'other';
             
             const imgSrc = `images/icons/deviceprofiles/${filename}.png`;
@@ -2509,6 +2528,7 @@
                 alert("입력이 완료되지 않았습니다.\n디바이스, 프로토콜, 수량을 모두 입력해주세요.");
                 return;
              }
+             if (!PROTOCOLS.includes(row.protocol)) { alert('목록에서 유효한 프로토콜을 선택해주세요.'); return; }
              row.isSlim = true;
              saveRooms(); 
              renderAll();
@@ -2879,6 +2899,7 @@
         const card = e.target.closest('[data-device]');
         if(card) {
           state.rooms[rIdx].rows[rowIdx].device = card.dataset.device;
+          state.rooms[rIdx].rows[rowIdx].deviceId = getDeviceId(card.dataset.device) || null;
           saveRooms(); renderAll(); 
           document.getElementById('modal-root').innerHTML = '';
         }
@@ -2935,11 +2956,15 @@
 
     function openGnbPopover(anchor) {
       const html = `
+        <button id="act-export-data" class="flex items-center gap-2 px-3 py-2 hover:bg-slate-50 dark:hover:bg-slate-700 rounded-lg text-sm text-slate-700 dark:text-slate-200 font-medium text-left">${getIcon('Download', 16)} 데이터 백업 내보내기</button>
+        <button id="act-import-data" class="flex items-center gap-2 px-3 py-2 hover:bg-slate-50 dark:hover:bg-slate-700 rounded-lg text-sm text-slate-700 dark:text-slate-200 font-medium text-left">${getIcon('Upload', 16)} 데이터 백업 가져오기</button>
         <button id="act-reset" class="flex items-center gap-2 px-3 py-2 hover:bg-slate-50 dark:hover:bg-slate-700 rounded-lg text-sm text-slate-700 dark:text-slate-200 font-medium text-left">${getIcon('RotateCcw', 16)} 초기화</button>
         <button id="act-special-thanks" class="flex items-center gap-2 px-3 py-2 hover:bg-slate-50 dark:hover:bg-slate-700 rounded-lg text-sm text-slate-700 dark:text-slate-200 font-medium text-left">${getIcon('Heart', 16)} 고마운 분</button>
         <button id="act-theme" class="flex items-center gap-2 px-3 py-2 hover:bg-slate-50 dark:hover:bg-slate-700 rounded-lg text-sm text-slate-700 dark:text-slate-200 font-medium text-left">${getIcon('Moon', 16)} ${state.theme === 'dark' ? '라이트 모드' : '다크 모드'}</button>`;
       openPopover(anchor, html);
-      document.getElementById('act-reset').onclick = () => { if(confirm('리셋을 하면 다시 되돌릴 수 없으니 이미지로 저장 버튼을 눌러서 사진으로 저장하세요.\n\n싹 비우고 새로 시작할까요? 확인을 누르면 방 표의 모든 기기들이 날라갑니다.')) { localStorage.clear(); location.reload(); } };
+      document.getElementById('act-export-data').onclick = exportUserData;
+      document.getElementById('act-import-data').onclick = importUserData;
+      document.getElementById('act-reset').onclick = () => { if(confirm('리셋을 하면 다시 되돌릴 수 없으니 이미지로 저장 버튼을 눌러서 사진으로 저장하세요.\n\n싹 비우고 새로 시작할까요? 확인을 누르면 방 표의 모든 기기들이 날라갑니다.')) { APP_STORAGE_KEYS.forEach(key => localStorage.removeItem(key)); location.reload(); } };
       document.getElementById('act-theme').onclick = () => {
         state.theme = state.theme === 'light' ? 'dark' : 'light';
         saveTheme(state.theme); applyTheme();
@@ -3071,8 +3096,7 @@
       };
       window.addEventListener('scroll', handleScroll, { passive: true });
     }
- 
-    // PNG 내보내기 함수 (Layout Shift 문제 해결 버전)
+// PNG 내보내기 함수 (Layout Shift 문제 해결 버전)
     const exportToPNG = async () => {
       if (!window.htmlToImage) return alert('html-to-image 라이브러리가 로드되지 않았습니다.');
       
