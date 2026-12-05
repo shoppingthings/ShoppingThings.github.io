@@ -1087,6 +1087,28 @@
       "images": [
         "images/devices/smartthings hub v3/SmartThings V3 Korea.png"
       ],
+      "protocols": [
+        "Matter",
+        "Thread",
+        "Zigbee",
+        "Z-Wave",
+        "LAN",
+        "Wi-Fi"
+      ],
+      "local_protocols": [
+        "Zigbee",
+        "Z-Wave"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "IM6001-V3P01",
+      "colors": [
+        {
+          "name": "화이트",
+          "hex": "#F4F4F2"
+        }
+      ],
       "smartthings_support": {
         "status": "official_wwst",
         "driver_type": "Stock Edge Driver",
@@ -1116,6 +1138,32 @@
         "images/devices/smartthings station/SmartThings Station_001.avif",
         "images/devices/smartthings station/SmartThings Station_002.webp"
       ],
+      "protocols": [
+        "Matter",
+        "Thread",
+        "Zigbee",
+        "Wi-Fi",
+        "Galaxy Find Network"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "EP-P9500",
+      "colors": [
+        {
+          "name": "블랙",
+          "hex": "#292B2E",
+          "model_code": "EP-P9500TBEGKR"
+        },
+        {
+          "name": "화이트",
+          "hex": "#F4F4F2",
+          "model_code": "EP-P9500TWEGKR"
+        }
+      ],
       "smartthings_support": {
         "status": "official_wwst",
         "driver_type": "Stock Edge Driver",
@@ -1127,7 +1175,14 @@
       },
       "community_reviews": [],
       "capabilities": [],
-      "purchase_links": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/mobile-accessories/smartthings-station/EP-P9500TBEGKR/",
+          "price_krw": 129000,
+          "in_stock": true
+        }
+      ],
       "category_specs": {}
     },
     {
@@ -1149,6 +1204,19 @@
         "images/devices/air monitor plus/air monitor plus 007.avif",
         "images/devices/air monitor plus/air monitor plus 008.avif",
         "images/devices/air monitor plus/air monitor plus 009.avif"
+      ],
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "ACM-B1M1SC",
+      "colors": [
+        {
+          "name": "화이트",
+          "hex": "#F4F4F2"
+        }
       ],
       "smartthings_support": {
         "status": "official_wwst",
@@ -1186,7 +1254,14 @@
         }
       ],
       "capabilities": [],
-      "purchase_links": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/living-accessories/airmonitor-acm-b1m1sc-d2c/ACM-B1M1SC/",
+          "price_krw": 240000,
+          "in_stock": true
+        }
+      ],
       "category_specs": {}
     },
     {
@@ -1201,6 +1276,19 @@
       "images": [
         "images/devices/galaxy home mini/galaxy home mini.webp"
       ],
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "SM-V310NZBAKOO",
+      "colors": [
+        {
+          "name": "블랙",
+          "hex": "#292B2E"
+        }
+      ],
       "smartthings_support": {
         "status": "official_wwst",
         "driver_type": "Direct-connected",
@@ -1213,6 +1301,3584 @@
       "community_reviews": [],
       "capabilities": [],
       "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "cas_bfa_s18",
+      "device_type_ids": [
+        "scale"
+      ],
+      "brand": "CAS",
+      "model_name": "카스 BFA-S18 스마트 체지방계",
+      "category": "피트니스/헬스",
+      "country": "South Korea",
+      "images": [
+        "images/devices/cas_bfa_s18/cas_bfa_s18.png"
+      ],
+      "protocols": [
+        "Bluetooth"
+      ],
+      "local_protocols": [
+        "Bluetooth"
+      ],
+      "model_code": "OE0BF2184G000055",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Direct-connected",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/BFA-S18/OE0BF2184G000055/",
+          "price_krw": 35200,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "cas_bfa_s17",
+      "device_type_ids": [
+        "scale"
+      ],
+      "brand": "CAS",
+      "model_name": "카스 BFA-S17 스마트 체지방계(충전식)",
+      "category": "피트니스/헬스",
+      "country": "South Korea",
+      "images": [
+        "images/devices/cas_bfa_s17/cas_bfa_s17.png"
+      ],
+      "protocols": [
+        "Bluetooth"
+      ],
+      "local_protocols": [
+        "Bluetooth"
+      ],
+      "model_code": "OE0BF2184G000056",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Direct-connected",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/BFA-S17/OE0BF2184G000056/",
+          "price_krw": 38500,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "korot_v1",
+      "device_type_ids": [
+        "blood_pressure"
+      ],
+      "brand": "KOROT",
+      "model_name": "KOROT 가정용 혈압계 V1",
+      "category": "피트니스/헬스",
+      "country": "South Korea",
+      "images": [
+        "images/devices/korot_v1/korot_v1.png"
+      ],
+      "protocols": [
+        "Bluetooth"
+      ],
+      "local_protocols": [
+        "Bluetooth"
+      ],
+      "model_code": "V1",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Direct-connected",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/V1/V1/",
+          "price_krw": 129000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "thingsone_t1_home_camera",
+      "device_type_ids": [
+        "camera"
+      ],
+      "brand": "ThingsOne",
+      "model_name": "ThingsOne T1 홈카메라",
+      "category": "센서/보안",
+      "country": "South Korea",
+      "images": [
+        "images/devices/thingsone_t1_home_camera/thingsone_t1_home_camera.png"
+      ],
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "IA70001-T1C01",
+      "colors": [
+        {
+          "name": "화이트",
+          "hex": "#F4F4F2"
+        }
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Cloud-to-Cloud",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/IA70001-T1C01/IA70001-T1C01/",
+          "price_krw": 88000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "caresens_air_cgm",
+      "device_type_ids": [
+        "glucometer"
+      ],
+      "brand": "i-sens",
+      "model_name": "케어센스 에어 연속 혈당측정기",
+      "category": "피트니스/헬스",
+      "country": "South Korea",
+      "images": [
+        "images/devices/caresens_air_cgm/caresens_air_cgm.png"
+      ],
+      "protocols": [
+        "Bluetooth"
+      ],
+      "local_protocols": [
+        "Bluetooth"
+      ],
+      "model_code": "CGM-ST-002",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Direct-connected",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/CGM-ST-002/CGM-ST-002/",
+          "price_krw": 85000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "miro_smart_fan_mf03i",
+      "device_type_ids": [
+        "vent"
+      ],
+      "brand": "Miro",
+      "model_name": "미로 스마트 IoT 무선 선풍기",
+      "category": "에어케어 가전",
+      "country": "South Korea",
+      "images": [
+        "images/devices/miro_smart_fan_mf03i/miro_smart_fan_mf03i.png"
+      ],
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "MF03i-RE",
+      "colors": [
+        {
+          "name": "화이트",
+          "hex": "#F4F4F2"
+        }
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Cloud-to-Cloud",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/MF03i-RE/MF03i-RE/",
+          "price_krw": 129000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "thingsone_smart_card_tag",
+      "device_type_ids": [
+        "tag_tracker"
+      ],
+      "brand": "ThingsOne",
+      "model_name": "ThingsOne 스마트 카드태그",
+      "category": "센서/보안",
+      "country": "South Korea",
+      "images": [
+        "images/devices/thingsone_smart_card_tag/thingsone_smart_card_tag.png"
+      ],
+      "protocols": [
+        "Bluetooth",
+        "Galaxy Find Network"
+      ],
+      "local_protocols": [
+        "Bluetooth"
+      ],
+      "model_code": "IA70001-SCT01",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Direct-connected",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/IA70001-SCT01/IA70001-SCT01/",
+          "price_krw": 36800,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "lamax_smart_power_strip_rpg760",
+      "device_type_ids": [
+        "smart_plug"
+      ],
+      "brand": "Lamax",
+      "model_name": "라맥스 스마트멀티탭 RPG-760",
+      "category": "에너지",
+      "country": "South Korea",
+      "images": [
+        "images/devices/lamax_smart_power_strip_rpg760/lamax_smart_power_strip_rpg760.png"
+      ],
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "RPG-760",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Cloud-to-Cloud",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/RPG-760/RPG-760/",
+          "price_krw": 99000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "caresens_n_premier",
+      "device_type_ids": [
+        "glucometer"
+      ],
+      "brand": "i-sens",
+      "model_name": "아이센스 케어센스N 프리미어 혈당측정기",
+      "category": "피트니스/헬스",
+      "country": "South Korea",
+      "images": [
+        "images/devices/caresens_n_premier/caresens_n_premier.png"
+      ],
+      "protocols": [
+        "Bluetooth"
+      ],
+      "local_protocols": [
+        "Bluetooth"
+      ],
+      "model_code": "GM01AABA1112",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Direct-connected",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/GM01AABA1112/GM01AABA1112/",
+          "price_krw": 45000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "caresens_dual",
+      "device_type_ids": [
+        "glucometer"
+      ],
+      "brand": "i-sens",
+      "model_name": "아이센스 케어센스 듀얼 혈당측정기",
+      "category": "피트니스/헬스",
+      "country": "South Korea",
+      "images": [
+        "images/devices/caresens_dual/caresens_dual.png"
+      ],
+      "protocols": [
+        "Bluetooth"
+      ],
+      "local_protocols": [
+        "Bluetooth"
+      ],
+      "model_code": "GM01HAC",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Direct-connected",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/GM01HAC/GM01HAC/",
+          "price_krw": 35000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "aqara_doorlock_l100",
+      "device_type_ids": [
+        "doorlock"
+      ],
+      "brand": "Aqara",
+      "model_name": "Aqara 스마트 도어록 L100",
+      "category": "센서/보안",
+      "country": "South Korea",
+      "images": [
+        "images/devices/aqara_doorlock_l100/aqara_doorlock_l100.png"
+      ],
+      "protocols": [
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "KL-D02D-Self",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Stock Edge Driver",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/KL-D02D-Self/KL-D02D-Self/",
+          "price_krw": 396000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "hatinlu_s_pillow_relax",
+      "device_type_ids": [
+        "pillow"
+      ],
+      "brand": "Hatinlu",
+      "model_name": "AI하틴루 에스필로우",
+      "category": "피트니스/헬스",
+      "country": "South Korea",
+      "images": [
+        "images/devices/hatinlu_s_pillow_relax/hatinlu_s_pillow_relax.png"
+      ],
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "PSDSP200",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Cloud-to-Cloud",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/PSDSP200/PSDSP200/",
+          "price_krw": 305000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "tplink_tapo_l510e",
+      "device_type_ids": [
+        "lighting"
+      ],
+      "brand": "TP-Link",
+      "model_name": "티피링크 스마트 Wi-Fi 조광 전구 tapo L510E",
+      "category": "조명/스위치",
+      "country": "South Korea",
+      "images": [
+        "images/devices/tplink_tapo_l510e/tplink_tapo_l510e.png"
+      ],
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "tapoL510E",
+      "colors": [
+        {
+          "name": "화이트",
+          "hex": "#F4F4F2"
+        }
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Cloud-to-Cloud",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings/tapo-L510E/tapoL510E/",
+          "price_krw": 11400,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "tplink_tapo_l530e",
+      "device_type_ids": [
+        "lighting"
+      ],
+      "brand": "TP-Link",
+      "model_name": "티피링크 스마트 Wi-Fi 멀티 컬러 전구 tapo L530E",
+      "category": "조명/스위치",
+      "country": "South Korea",
+      "images": [
+        "images/devices/tplink_tapo_l530e/tplink_tapo_l530e.png"
+      ],
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "tapoL530E",
+      "colors": [
+        {
+          "name": "화이트",
+          "hex": "#F4F4F2"
+        }
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Cloud-to-Cloud",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings/tapo-L530E/tapoL530E/",
+          "price_krw": 13900,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "powermanager_smart_plug_signature",
+      "device_type_ids": [
+        "smart_plug"
+      ],
+      "brand": "PowerManager",
+      "model_name": "파워매니저 IoT 스마트플러그 시그니처",
+      "category": "에너지",
+      "country": "South Korea",
+      "images": [
+        "images/devices/powermanager_smart_plug_signature/powermanager_smart_plug_signature.png"
+      ],
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "PM-B540-W-S",
+      "colors": [
+        {
+          "name": "화이트",
+          "hex": "#F4F4F2"
+        }
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Cloud-to-Cloud",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/PM-B540-W-S/PM-B540-W-S/",
+          "price_krw": 33800,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "atflee_tx_smart_scale",
+      "device_type_ids": [
+        "scale"
+      ],
+      "brand": "Atflee",
+      "model_name": "앳플리 TX 스마트 체성분 체중계",
+      "category": "피트니스/헬스",
+      "country": "South Korea",
+      "images": [
+        "images/devices/atflee_tx_smart_scale/atflee_tx_smart_scale.png"
+      ],
+      "protocols": [
+        "Bluetooth"
+      ],
+      "local_protocols": [
+        "Bluetooth"
+      ],
+      "model_code": "M90024",
+      "colors": [
+        {
+          "name": "화이트",
+          "hex": "#F4F4F2"
+        },
+        {
+          "name": "그린",
+          "hex": "#4CAF50"
+        },
+        {
+          "name": "옐로우",
+          "hex": "#FBC02D"
+        },
+        {
+          "name": "블루",
+          "hex": "#1976D2"
+        },
+        {
+          "name": "라일락",
+          "hex": "#B39DDB"
+        }
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Direct-connected",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/M90024/M90024/",
+          "price_krw": 46900,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "powermanager_smart_plug_zb",
+      "device_type_ids": [
+        "smart_plug"
+      ],
+      "brand": "PowerManager",
+      "model_name": "파워매니저 IoT 스마트 플러그",
+      "category": "에너지",
+      "country": "South Korea",
+      "images": [
+        "images/devices/powermanager_smart_plug_zb/powermanager_smart_plug_zb.png"
+      ],
+      "protocols": [
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "B540-ZB-S",
+      "colors": [
+        {
+          "name": "화이트",
+          "hex": "#F4F4F2"
+        }
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Stock Edge Driver",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/B540-ZB-S/B540-ZB-S/",
+          "price_krw": 44800,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "hue_go_v2",
+      "device_type_ids": [
+        "lighting"
+      ],
+      "brand": "Philips Hue",
+      "model_name": "휴 고 GO V2",
+      "category": "조명/스위치",
+      "country": "South Korea",
+      "images": [
+        "images/devices/hue_go_v2/hue_go_v2.png"
+      ],
+      "protocols": [
+        "Zigbee",
+        "Bluetooth"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "915005822601",
+      "colors": [
+        {
+          "name": "화이트",
+          "hex": "#F4F4F2"
+        }
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Cloud-to-Cloud",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/915005822601/915005822601/",
+          "price_krw": 152100,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "resideo_thermostat_dt300",
+      "device_type_ids": [
+        "boiler"
+      ],
+      "brand": "Resideo",
+      "model_name": "레지디오 IoT 온도조절기",
+      "category": "에너지",
+      "country": "South Korea",
+      "images": [
+        "images/devices/resideo_thermostat_dt300/resideo_thermostat_dt300.png"
+      ],
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "DT300STM000",
+      "colors": [
+        {
+          "name": "화이트",
+          "hex": "#F4F4F2"
+        }
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Cloud-to-Cloud",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Wi-Fi"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/DT300STM000/DT300STM000/",
+          "price_krw": 119000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "miro_humidifier_mh5000",
+      "device_type_ids": [
+        "humidifier"
+      ],
+      "brand": "Miro",
+      "model_name": "미로 둥둥이 세척이지 스마트 UV살균 IoT 가습기 3세대",
+      "category": "에어케어 가전",
+      "country": "South Korea",
+      "images": [
+        "images/devices/miro_humidifier_mh5000/miro_humidifier_mh5000.png"
+      ],
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "MH5000",
+      "colors": [
+        {
+          "name": "화이트/그레이",
+          "hex": "#D6D8DC"
+        }
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Cloud-to-Cloud",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/MH5000/MH5000/",
+          "price_krw": 139000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "miro_humidifier_mh7000",
+      "device_type_ids": [
+        "humidifier"
+      ],
+      "brand": "Miro",
+      "model_name": "미로 둥둥이 세척이지 스테인리스 UV살균 IoT 가습기 3세대",
+      "category": "에어케어 가전",
+      "country": "South Korea",
+      "images": [
+        "images/devices/miro_humidifier_mh7000/miro_humidifier_mh7000.png"
+      ],
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "MH7000",
+      "colors": [
+        {
+          "name": "화이트/그레이",
+          "hex": "#D6D8DC"
+        }
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Cloud-to-Cloud",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/MH7000/MH7000/",
+          "price_krw": 178000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "hue_gradient_twilight_lamp",
+      "device_type_ids": [
+        "lighting"
+      ],
+      "brand": "Philips Hue",
+      "model_name": "휴 그라디언트 트와일라잇 램프",
+      "category": "조명/스위치",
+      "country": "South Korea",
+      "images": [
+        "images/devices/hue_gradient_twilight_lamp/hue_gradient_twilight_lamp.png"
+      ],
+      "protocols": [
+        "Zigbee",
+        "Bluetooth"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "929003726001",
+      "colors": [
+        {
+          "name": "화이트",
+          "hex": "#F4F4F2"
+        }
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Cloud-to-Cloud",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/929003726101/929003726001/",
+          "price_krw": 395100,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "hue_lightguide_globe_large",
+      "device_type_ids": [
+        "lighting"
+      ],
+      "brand": "Philips Hue",
+      "model_name": "휴 컬러 라이트 가이드 글로브 라지",
+      "category": "조명/스위치",
+      "country": "South Korea",
+      "images": [
+        "images/devices/hue_lightguide_globe_large/hue_lightguide_globe_large.png"
+      ],
+      "protocols": [
+        "Zigbee",
+        "Bluetooth"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "929003821501",
+      "colors": [
+        {
+          "name": "블랙",
+          "hex": "#292B2E"
+        }
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Cloud-to-Cloud",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/9290038215/929003821501/",
+          "price_krw": 143100,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "hue_lightguide_edison",
+      "device_type_ids": [
+        "lighting"
+      ],
+      "brand": "Philips Hue",
+      "model_name": "휴 컬러 라이트 가이드 글로브 에디슨",
+      "category": "조명/스위치",
+      "country": "South Korea",
+      "images": [
+        "images/devices/hue_lightguide_edison/hue_lightguide_edison.png"
+      ],
+      "protocols": [
+        "Zigbee",
+        "Bluetooth"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "929003821601",
+      "colors": [
+        {
+          "name": "블랙",
+          "hex": "#292B2E"
+        }
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Cloud-to-Cloud",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/9290038216/929003821601/",
+          "price_krw": 112500,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "hue_lightguide_globe_small",
+      "device_type_ids": [
+        "lighting"
+      ],
+      "brand": "Philips Hue",
+      "model_name": "휴 컬러 라이트 가이드 글로브 스몰",
+      "category": "조명/스위치",
+      "country": "South Korea",
+      "images": [
+        "images/devices/hue_lightguide_globe_small/hue_lightguide_globe_small.png"
+      ],
+      "protocols": [
+        "Zigbee",
+        "Bluetooth"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "929003821401",
+      "colors": [
+        {
+          "name": "블랙",
+          "hex": "#292B2E"
+        }
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Cloud-to-Cloud",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/9290038214/929003821401/",
+          "price_krw": 112500,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "nanoleaf_4d_165",
+      "device_type_ids": [
+        "lighting"
+      ],
+      "brand": "Nanoleaf",
+      "model_name": "나노리프 4D LED 라이트 스트립 조명 165cm (TV 및 모니터용)",
+      "category": "조명/스위치",
+      "country": "South Korea",
+      "images": [
+        "images/devices/nanoleaf_4d_165/nanoleaf_4d_165.png"
+      ],
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "NF082K07-40LS",
+      "colors": [
+        {
+          "name": "프리즘 닷 블랙",
+          "hex": "#292B2E"
+        }
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Cloud-to-Cloud",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/NF082K07-40LS/NF082K07-40LS/",
+          "price_krw": 169000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "nanoleaf_4d_216",
+      "device_type_ids": [
+        "lighting"
+      ],
+      "brand": "Nanoleaf",
+      "model_name": "나노리프 4D LED 라이트 스트립 조명 216cm (TV 및 모니터용)",
+      "category": "조명/스위치",
+      "country": "South Korea",
+      "images": [
+        "images/devices/nanoleaf_4d_216/nanoleaf_4d_216.png"
+      ],
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "NF082K07-52LS",
+      "colors": [
+        {
+          "name": "프리즘 닷 블랙",
+          "hex": "#292B2E"
+        }
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Cloud-to-Cloud",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/NF082K07-52LS/NF082K07-52LS/",
+          "price_krw": 199000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "thingsone_smart_home_hub_v4",
+      "device_type_ids": [
+        "hub"
+      ],
+      "brand": "ThingsOne",
+      "model_name": "ThingsOne 스마트 홈 허브 V4",
+      "category": "허브/연결",
+      "country": "South Korea",
+      "images": [
+        "images/devices/smartthings hub v4/b9903fbe-a817-4a6f-8d6e-b28da1580ce7.webp"
+      ],
+      "protocols": [
+        "Matter",
+        "Thread",
+        "Zigbee",
+        "LAN",
+        "Wi-Fi"
+      ],
+      "local_protocols": [
+        "Zigbee",
+        "Thread"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "IM6001-V4P03",
+      "colors": [
+        {
+          "name": "화이트",
+          "hex": "#F4F4F2"
+        }
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Stock Edge Driver",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/IM6001-V4P03/IM6001-V4P03/",
+          "price_krw": 81800,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "hue_datura_round",
+      "device_type_ids": [
+        "ceiling_light"
+      ],
+      "brand": "Philips Hue",
+      "model_name": "휴 컬러 다츄라 원형 방등",
+      "category": "조명/스위치",
+      "country": "South Korea",
+      "images": [
+        "images/devices/hue_datura_round/hue_datura_round.png"
+      ],
+      "protocols": [
+        "Zigbee",
+        "Bluetooth"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "929003736102",
+      "colors": [
+        {
+          "name": "화이트",
+          "hex": "#F4F4F2"
+        }
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Cloud-to-Cloud",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/9811311018147/929003736102/",
+          "price_krw": 521265,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "hue_datura_square",
+      "device_type_ids": [
+        "ceiling_light"
+      ],
+      "brand": "Philips Hue",
+      "model_name": "휴 컬러 다츄라 사각 방등",
+      "category": "조명/스위치",
+      "country": "South Korea",
+      "images": [
+        "images/devices/hue_datura_square/hue_datura_square.png"
+      ],
+      "protocols": [
+        "Zigbee",
+        "Bluetooth"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "929003736302",
+      "colors": [
+        {
+          "name": "화이트",
+          "hex": "#F4F4F2"
+        }
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Cloud-to-Cloud",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/929003736302/929003736302/",
+          "price_krw": 521265,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "hue_motion_sensor",
+      "device_type_ids": [
+        "motion_sensor"
+      ],
+      "brand": "Philips Hue",
+      "model_name": "휴 모션 센서",
+      "category": "센서/보안",
+      "country": "South Korea",
+      "images": [
+        "images/devices/hue_motion_sensor/hue_motion_sensor.png"
+      ],
+      "protocols": [
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "929003067503",
+      "colors": [
+        {
+          "name": "화이트",
+          "hex": "#F4F4F2"
+        }
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Cloud-to-Cloud",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/929003067503/929003067503/",
+          "price_krw": 53100,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "hue_dimmer_switch_v2",
+      "device_type_ids": [
+        "switch_dimmer"
+      ],
+      "brand": "Philips Hue",
+      "model_name": "휴 스마트 컨트롤 리모컨 디머 스위치 V2",
+      "category": "조명/스위치",
+      "country": "South Korea",
+      "images": [
+        "images/devices/hue_dimmer_switch_v2/hue_dimmer_switch_v2.png"
+      ],
+      "protocols": [
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "929002398604",
+      "colors": [
+        {
+          "name": "화이트",
+          "hex": "#F4F4F2"
+        }
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Cloud-to-Cloud",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/929002398604/929002398604/",
+          "price_krw": 29610,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "hue_color_gu10",
+      "device_type_ids": [
+        "lighting"
+      ],
+      "brand": "Philips Hue",
+      "model_name": "휴 컬러 앰비언스 GU10 5.7W 스마트 전구",
+      "category": "조명/스위치",
+      "country": "South Korea",
+      "images": [
+        "images/devices/hue_color_gu10/hue_color_gu10.png"
+      ],
+      "protocols": [
+        "Zigbee",
+        "Bluetooth"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "929001953123",
+      "colors": [
+        {
+          "name": "화이트",
+          "hex": "#F4F4F2"
+        }
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Cloud-to-Cloud",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/929001953123/929001953123/",
+          "price_krw": 71100,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "hue_flourish_table_lamp",
+      "device_type_ids": [
+        "lighting"
+      ],
+      "brand": "Philips Hue",
+      "model_name": "휴 플러리쉬 테이블 램프 스마트 무드등",
+      "category": "조명/스위치",
+      "country": "South Korea",
+      "images": [
+        "images/devices/hue_flourish_table_lamp/hue_flourish_table_lamp.png"
+      ],
+      "protocols": [
+        "Zigbee",
+        "Bluetooth"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "929003674301",
+      "colors": [
+        {
+          "name": "화이트",
+          "hex": "#F4F4F2"
+        }
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Cloud-to-Cloud",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/929003674301/929003674301/",
+          "price_krw": 224100,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "hue_white_ambiance_e14",
+      "device_type_ids": [
+        "lighting"
+      ],
+      "brand": "Philips Hue",
+      "model_name": "휴 화이트 앰비언스 러스터 E14 스마트 소형 전구",
+      "category": "조명/스위치",
+      "country": "South Korea",
+      "images": [
+        "images/devices/hue_white_ambiance_e14/hue_white_ambiance_e14.png"
+      ],
+      "protocols": [
+        "Zigbee",
+        "Bluetooth"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "929003573703",
+      "colors": [
+        {
+          "name": "화이트",
+          "hex": "#F4F4F2"
+        }
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Cloud-to-Cloud",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/929003573703/929003573703/",
+          "price_krw": 40500,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "hue_color_ambiance_e14",
+      "device_type_ids": [
+        "lighting"
+      ],
+      "brand": "Philips Hue",
+      "model_name": "휴 컬러 앰비언스 러스터 E14 스마트 소형 전구",
+      "category": "조명/스위치",
+      "country": "South Korea",
+      "images": [
+        "images/devices/hue_color_ambiance_e14/hue_color_ambiance_e14.png"
+      ],
+      "protocols": [
+        "Zigbee",
+        "Bluetooth"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "929003573603",
+      "colors": [
+        {
+          "name": "블랙",
+          "hex": "#292B2E"
+        }
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Cloud-to-Cloud",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/929003573603/929003573603/",
+          "price_krw": 71100,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "hue_festavia_20m",
+      "device_type_ids": [
+        "lighting"
+      ],
+      "brand": "Philips Hue",
+      "model_name": "휴 컬러 페스타비아 스트링 트리조명 20m",
+      "category": "조명/스위치",
+      "country": "South Korea",
+      "images": [
+        "images/devices/hue_festavia_20m/hue_festavia_20m.png"
+      ],
+      "protocols": [
+        "Zigbee",
+        "Bluetooth"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "929003674402",
+      "colors": [
+        {
+          "name": "블랙",
+          "hex": "#292B2E"
+        }
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Cloud-to-Cloud",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/929003674402/929003674402/",
+          "price_krw": 283500,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "powermanager_outlet_zb",
+      "device_type_ids": [
+        "smart_plug"
+      ],
+      "brand": "PowerManager",
+      "model_name": "파워매니저 IoT 스마트 매립 콘센트",
+      "category": "에너지",
+      "country": "South Korea",
+      "images": [
+        "images/devices/powermanager_outlet_zb/powermanager_outlet_zb.png"
+      ],
+      "protocols": [
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "PM-C150-ZB",
+      "colors": [
+        {
+          "name": "화이트",
+          "hex": "#F4F4F2"
+        }
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Stock Edge Driver",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/PM-C150-ZB/PM-C150-ZB/",
+          "price_krw": 58300,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "izen_iot_bidet",
+      "device_type_ids": [
+        "bidet"
+      ],
+      "brand": "IZEN",
+      "model_name": "아이젠 IoT 스마트 비데",
+      "category": "라이프스타일/기타",
+      "country": "South Korea",
+      "images": [
+        "images/devices/izen_iot_bidet/izen_iot_bidet.png"
+      ],
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "IZ-B33RWD2E",
+      "colors": [
+        {
+          "name": "화이트",
+          "hex": "#F4F4F2"
+        }
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Cloud-to-Cloud",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/small-appliances/iz-b33rwd2e-d2c/IZ-B33RWD2E/",
+          "price_krw": 270000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "aqara_doorbell_g4",
+      "device_type_ids": [
+        "doorbell"
+      ],
+      "brand": "Aqara",
+      "model_name": "Aqara 스마트 비디오 도어벨 G4",
+      "category": "센서/보안",
+      "country": "South Korea",
+      "images": [
+        "images/devices/aqara_doorbell_g4/aqara_doorbell_g4.png"
+      ],
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "SVD-C03-Self",
+      "colors": [
+        {
+          "name": "블랙",
+          "hex": "#292B2E"
+        }
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Cloud-to-Cloud",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/SVD-C03-Self/SVD-C03-Self/",
+          "price_krw": 183000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "aqara_camera_e1",
+      "device_type_ids": [
+        "camera"
+      ],
+      "brand": "Aqara",
+      "model_name": "Aqara 스마트 카메라 E1",
+      "category": "센서/보안",
+      "country": "South Korea",
+      "images": [
+        "images/devices/aqara_camera_e1/aqara_camera_e1.png"
+      ],
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "CH-C01E",
+      "colors": [
+        {
+          "name": "화이트",
+          "hex": "#F4F4F2"
+        }
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Cloud-to-Cloud",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/Camera-CH-C01E/CH-C01E/",
+          "price_krw": 85800,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "aqara_cube_t1_pro",
+      "device_type_ids": [
+        "remote_button"
+      ],
+      "brand": "Aqara",
+      "model_name": "Aqara 스마트 큐브 T1 Pro",
+      "category": "라이프스타일/기타",
+      "country": "South Korea",
+      "images": [
+        "images/devices/aqara_cube_t1_pro/aqara_cube_t1_pro.png"
+      ],
+      "protocols": [
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "CTP-R01",
+      "colors": [
+        {
+          "name": "화이트",
+          "hex": "#F4F4F2"
+        }
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Stock Edge Driver",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/Switch-CTP-R01/CTP-R01/",
+          "price_krw": 40700,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "aqara_fp2",
+      "device_type_ids": [
+        "presence_sensor"
+      ],
+      "brand": "Aqara",
+      "model_name": "Aqara 활동 모니터링 센서 FP2",
+      "category": "센서/보안",
+      "country": "South Korea",
+      "images": [
+        "images/devices/aqara_fp2/aqara_fp2.png"
+      ],
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "PS-S02E",
+      "colors": [
+        {
+          "name": "화이트",
+          "hex": "#F4F4F2"
+        }
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Cloud-to-Cloud",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Wi-Fi"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/Sensor-PS-S02E/PS-S02E/",
+          "price_krw": 156200,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "thingsone_wifi_smart_plug",
+      "device_type_ids": [
+        "smart_plug"
+      ],
+      "brand": "ThingsOne",
+      "model_name": "ThingsOne Wi-Fi 스마트 플러그",
+      "category": "에너지",
+      "country": "South Korea",
+      "images": [
+        "images/devices/thingsone_wifi_smart_plug/thingsone_wifi_smart_plug.png"
+      ],
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "IA70001-OTP03",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Cloud-to-Cloud",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/IA70001-OTP03/IA70001-OTP03/",
+          "price_krw": 25500,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "powermanager_ai_switch_1gang",
+      "device_type_ids": [
+        "switch_dimmer"
+      ],
+      "brand": "PowerManager",
+      "model_name": "파워매니저 AI 조명스위치 1구",
+      "category": "조명/스위치",
+      "country": "South Korea",
+      "images": [
+        "images/devices/powermanager_ai_switch_1gang/powermanager_ai_switch_1gang.png"
+      ],
+      "protocols": [
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "PM-S150-ZB-S",
+      "colors": [
+        {
+          "name": "화이트",
+          "hex": "#F4F4F2"
+        }
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Stock Edge Driver",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/PM-S150-ZB-S/PM-S150-ZB-S/",
+          "price_krw": 52000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "thingsone_smart_button",
+      "device_type_ids": [
+        "remote_button"
+      ],
+      "brand": "ThingsOne",
+      "model_name": "ThingsOne 스마트 버튼",
+      "category": "라이프스타일/기타",
+      "country": "South Korea",
+      "images": [
+        "images/devices/thingsone_smart_button/thingsone_smart_button.png"
+      ],
+      "protocols": [
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "BTP03",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Stock Edge Driver",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/BTP03/BTP03/",
+          "price_krw": 19600,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "thingsone_door_sensor",
+      "device_type_ids": [
+        "open_close_sensor"
+      ],
+      "brand": "ThingsOne",
+      "model_name": "ThingsOne 문열림 센서",
+      "category": "센서/보안",
+      "country": "South Korea",
+      "images": [
+        "images/devices/thingsone_door_sensor/thingsone_door_sensor.png"
+      ],
+      "protocols": [
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "MPP03",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Stock Edge Driver",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/MPP03/MPP03/",
+          "price_krw": 22800,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "thingsone_motion_sensor",
+      "device_type_ids": [
+        "motion_sensor"
+      ],
+      "brand": "ThingsOne",
+      "model_name": "ThingsOne 동작감지 센서",
+      "category": "센서/보안",
+      "country": "South Korea",
+      "images": [
+        "images/devices/thingsone_motion_sensor/thingsone_motion_sensor.png"
+      ],
+      "protocols": [
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "MTP03",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Stock Edge Driver",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/MTP03/MTP03/",
+          "price_krw": 25300,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "nanoleaf_essentials_bulb_3pack",
+      "device_type_ids": [
+        "lighting"
+      ],
+      "brand": "Nanoleaf",
+      "model_name": "나노리프 에센셜 매터 스마트 전구 패키지",
+      "category": "조명/스위치",
+      "country": "South Korea",
+      "images": [
+        "images/devices/nanoleaf_essentials_bulb_3pack/nanoleaf_essentials_bulb_3pack.png"
+      ],
+      "protocols": [
+        "Matter over Thread",
+        "Matter",
+        "Thread"
+      ],
+      "local_protocols": [
+        "Matter over Thread",
+        "Thread"
+      ],
+      "model_code": "NF080B07-3A19E",
+      "colors": [
+        {
+          "name": "프리즘 닷 화이트",
+          "hex": "#F4F4F2"
+        }
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Matter",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Matter over Thread"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/NF080B07-3A19E/NF080B07-3A19E/",
+          "price_krw": 57900,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "aqara_light_sensor_t1",
+      "device_type_ids": [
+        "illuminance_sensor"
+      ],
+      "brand": "Aqara",
+      "model_name": "Aqara 조도 센서 T1",
+      "category": "센서/보안",
+      "country": "South Korea",
+      "images": [
+        "images/devices/aqara_light_sensor_t1/aqara_light_sensor_t1.png"
+      ],
+      "protocols": [
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "GZCGQ11LM",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Stock Edge Driver",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/Sensor-GZCGQ11LM/GZCGQ11LM/",
+          "price_krw": 29700,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "aqara_motion_sensor_p1",
+      "device_type_ids": [
+        "motion_sensor"
+      ],
+      "brand": "Aqara",
+      "model_name": "Aqara 고감도 모션 센서",
+      "category": "센서/보안",
+      "country": "South Korea",
+      "images": [
+        "images/devices/aqara_motion_sensor_p1/aqara_motion_sensor_p1.png"
+      ],
+      "protocols": [
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "RTCGQ13LM",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Stock Edge Driver",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/Sensor-RTCGQ13LM/RTCGQ13LM/",
+          "price_krw": 69300,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "aqara_smart_plug",
+      "device_type_ids": [
+        "smart_plug"
+      ],
+      "brand": "Aqara",
+      "model_name": "Aqara 스마트 플러그",
+      "category": "에너지",
+      "country": "South Korea",
+      "images": [
+        "images/devices/aqara_smart_plug/aqara_smart_plug.png"
+      ],
+      "protocols": [
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "SP-EUC01",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Stock Edge Driver",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings/Plug-SP-EUC01/SP-EUC01/",
+          "price_krw": 42900,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "aqara_doorlock_k100",
+      "device_type_ids": [
+        "doorlock"
+      ],
+      "brand": "Aqara",
+      "model_name": "Aqara 스마트 도어록 K100",
+      "category": "센서/보안",
+      "country": "South Korea",
+      "images": [
+        "images/devices/aqara_doorlock_k100/aqara_doorlock_k100.png"
+      ],
+      "protocols": [
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "KL-D01D-Self",
+      "colors": [
+        {
+          "name": "블랙",
+          "hex": "#292B2E"
+        }
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Stock Edge Driver",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/KL-D01D-Self/KL-D01D-Self/",
+          "price_krw": 505362,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "aqara_door_sensor_p2",
+      "device_type_ids": [
+        "open_close_sensor"
+      ],
+      "brand": "Aqara",
+      "model_name": "Aqara 열림 감지 센서 P2",
+      "category": "센서/보안",
+      "country": "South Korea",
+      "images": [
+        "images/devices/aqara_door_sensor_p2/aqara_door_sensor_p2.png"
+      ],
+      "protocols": [
+        "Matter over Thread",
+        "Matter",
+        "Thread"
+      ],
+      "local_protocols": [
+        "Matter over Thread",
+        "Thread"
+      ],
+      "model_code": "DW-S02D",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Matter",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Matter over Thread"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/Sensor-DW-S02D/DW-S02D/",
+          "price_krw": 49500,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "aqara_curtain_short",
+      "device_type_ids": [
+        "curtain_blind"
+      ],
+      "brand": "Aqara",
+      "model_name": "Aqara 길이조절 스마트 IoT 전동 커튼 패키지 (1.8 - 3M, 자가설치)",
+      "category": "라이프스타일/기타",
+      "country": "South Korea",
+      "images": [
+        "images/devices/aqara_curtain_short/aqara_curtain_short.png"
+      ],
+      "protocols": [
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "ZNCLDJ11LM-AD-SHORT",
+      "colors": [
+        {
+          "name": "화이트",
+          "hex": "#F4F4F2"
+        }
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Stock Edge Driver",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/Controller-ZNCLDJ11LM-AD/ZNCLDJ11LM-AD-SHORT/",
+          "price_krw": 333300,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "aqara_curtain_long",
+      "device_type_ids": [
+        "curtain_blind"
+      ],
+      "brand": "Aqara",
+      "model_name": "Aqara 길이조절 스마트 IoT 전동 커튼 패키지 (2.5 - 4.5M, 자가설치)",
+      "category": "라이프스타일/기타",
+      "country": "South Korea",
+      "images": [
+        "images/devices/aqara_curtain_long/aqara_curtain_long.png"
+      ],
+      "protocols": [
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "ZNCLDJ11LM-AD-LONG",
+      "colors": [
+        {
+          "name": "화이트",
+          "hex": "#F4F4F2"
+        }
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Stock Edge Driver",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/Controller-ZNCLDJ11LM-AD/ZNCLDJ11LM-AD-LONG/",
+          "price_krw": 307000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "aqara_fp1",
+      "device_type_ids": [
+        "presence_sensor"
+      ],
+      "brand": "Aqara",
+      "model_name": "Aqara 재실 센서 FP1",
+      "category": "센서/보안",
+      "country": "South Korea",
+      "images": [
+        "images/devices/aqara_fp1/aqara_fp1.png"
+      ],
+      "protocols": [
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "PS-S01",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Stock Edge Driver",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/Sensor-PS-S01/PS-S01/",
+          "price_krw": 96800,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "galaxy_smarttag2",
+      "device_type_ids": [
+        "tag_tracker"
+      ],
+      "brand": "Samsung",
+      "model_name": "갤럭시 스마트태그2",
+      "category": "센서/보안",
+      "country": "South Korea",
+      "images": [
+        "images/devices/galaxy_smarttag2/galaxy_smarttag2.png"
+      ],
+      "protocols": [
+        "Bluetooth",
+        "Galaxy Find Network"
+      ],
+      "local_protocols": [
+        "Bluetooth"
+      ],
+      "model_code": "EI-T5600BWEGKR",
+      "colors": [
+        {
+          "name": "화이트",
+          "hex": "#F4F4F2"
+        },
+        {
+          "name": "블랙",
+          "hex": "#292B2E"
+        }
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Direct-connected",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/mobile-accessories/galaxy-smart-tag-2/EI-T5600BWEGKR/",
+          "price_krw": 36300,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "galaxy_smarttag2_4pack",
+      "device_type_ids": [
+        "tag_tracker"
+      ],
+      "brand": "Samsung",
+      "model_name": "갤럭시 스마트태그2 4팩",
+      "category": "센서/보안",
+      "country": "South Korea",
+      "images": [
+        "images/devices/galaxy_smarttag2_4pack/galaxy_smarttag2_4pack.png"
+      ],
+      "protocols": [
+        "Bluetooth",
+        "Galaxy Find Network"
+      ],
+      "local_protocols": [
+        "Bluetooth"
+      ],
+      "model_code": "EI-T5600KWEGKR",
+      "colors": [
+        {
+          "name": "블랙/화이트",
+          "hex": "#292B2E"
+        }
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Direct-connected",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/mobile-accessories/galaxy-smart-tag-2-4pack/EI-T5600KWEGKR/",
+          "price_krw": 129800,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "hue_gradient_signe_floor",
+      "device_type_ids": [
+        "lighting"
+      ],
+      "brand": "Philips Hue",
+      "model_name": "휴 그라디언트 사인 플로어",
+      "category": "조명/스위치",
+      "country": "South Korea",
+      "images": [
+        "images/devices/hue_gradient_signe_floor/hue_gradient_signe_floor.png"
+      ],
+      "protocols": [
+        "Zigbee",
+        "Bluetooth"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "929003555201",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Cloud-to-Cloud",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings/929003555201/929003555201/",
+          "price_krw": 449100,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "hue_gradient_signe_table",
+      "device_type_ids": [
+        "lighting"
+      ],
+      "brand": "Philips Hue",
+      "model_name": "휴 그라디언트 사인 테이블",
+      "category": "조명/스위치",
+      "country": "South Korea",
+      "images": [
+        "images/devices/hue_gradient_signe_table/hue_gradient_signe_table.png"
+      ],
+      "protocols": [
+        "Zigbee",
+        "Bluetooth"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "929003555301",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Cloud-to-Cloud",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings/929003555301/929003555301/",
+          "price_krw": 314100,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "hue_bridge",
+      "device_type_ids": [
+        "bridge"
+      ],
+      "brand": "Philips Hue",
+      "model_name": "휴 브릿지",
+      "category": "허브/연결",
+      "country": "South Korea",
+      "images": [
+        "images/devices/hue_bridge/hue_bridge.png"
+      ],
+      "protocols": [
+        "Zigbee",
+        "LAN"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "929001180634",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Cloud-to-Cloud",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings/929001180634/929001180634/",
+          "price_krw": 89100,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "hue_gradient_lightstrip_1m",
+      "device_type_ids": [
+        "lighting"
+      ],
+      "brand": "Philips Hue",
+      "model_name": "휴 그라디언트 라이트 스트립 1M",
+      "category": "조명/스위치",
+      "country": "South Korea",
+      "images": [
+        "images/devices/hue_gradient_lightstrip_1m/hue_gradient_lightstrip_1m.png"
+      ],
+      "protocols": [
+        "Zigbee",
+        "Bluetooth"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "929002995004",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Cloud-to-Cloud",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings/929002995004/929002995004/",
+          "price_krw": 90000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "hue_gradient_lightstrip_2m",
+      "device_type_ids": [
+        "lighting"
+      ],
+      "brand": "Philips Hue",
+      "model_name": "휴 그라디언트 라이트 스트립 2M",
+      "category": "조명/스위치",
+      "country": "South Korea",
+      "images": [
+        "images/devices/hue_gradient_lightstrip_2m/hue_gradient_lightstrip_2m.png"
+      ],
+      "protocols": [
+        "Zigbee",
+        "Bluetooth"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "929002994903",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Cloud-to-Cloud",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings/929002994903/929002994903/",
+          "price_krw": 224100,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "aqara_water_leak_sensor_t1",
+      "device_type_ids": [
+        "leak_sensor"
+      ],
+      "brand": "Aqara",
+      "model_name": "Aqara 누수 감지 센서 T1",
+      "category": "센서/보안",
+      "country": "South Korea",
+      "images": [
+        "images/devices/aqara_water_leak_sensor_t1/aqara_water_leak_sensor_t1.png"
+      ],
+      "protocols": [
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "WL-S02D",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Stock Edge Driver",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/Sensor-WL-S02D/WL-S02D/",
+          "price_krw": 44000,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "hue_white_ambiance_1100",
+      "device_type_ids": [
+        "lighting"
+      ],
+      "brand": "Philips Hue",
+      "model_name": "휴 화이트 앰비언스 1100루멘 9W 전구",
+      "category": "조명/스위치",
+      "country": "South Korea",
+      "images": [
+        "images/devices/hue_white_ambiance_1100/hue_white_ambiance_1100.png"
+      ],
+      "protocols": [
+        "Zigbee",
+        "Bluetooth"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "929003538501",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Cloud-to-Cloud",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings/929003538501/929003538501/",
+          "price_krw": 44100,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "hue_color_ambiance_1100",
+      "device_type_ids": [
+        "lighting"
+      ],
+      "brand": "Philips Hue",
+      "model_name": "휴 컬러 앰비언스 1100루멘 9W 전구",
+      "category": "조명/스위치",
+      "country": "South Korea",
+      "images": [
+        "images/devices/hue_color_ambiance_1100/hue_color_ambiance_1100.png"
+      ],
+      "protocols": [
+        "Zigbee",
+        "Bluetooth"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "929003538402",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Cloud-to-Cloud",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings/929003538402/929003538402/",
+          "price_krw": 67200,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "hue_play_light_bar_double",
+      "device_type_ids": [
+        "lighting"
+      ],
+      "brand": "Philips Hue",
+      "model_name": "휴 플레이 라이트바 더블팩",
+      "category": "조명/스위치",
+      "country": "South Korea",
+      "images": [
+        "images/devices/hue_play_light_bar_double/hue_play_light_bar_double.png"
+      ],
+      "protocols": [
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "915005939101",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Cloud-to-Cloud",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings/915005939101/915005939101/",
+          "price_krw": 197100,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "hue_play_gradient_tv_75",
+      "device_type_ids": [
+        "lighting"
+      ],
+      "brand": "Philips Hue",
+      "model_name": "휴 플레이 TV 그라디언트 라이트 스트립 75",
+      "category": "조명/스위치",
+      "country": "South Korea",
+      "images": [
+        "images/devices/hue_play_gradient_tv_75/hue_play_gradient_tv_75.png"
+      ],
+      "protocols": [
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "929002422903",
+      "colors": [
+        {
+          "name": "블랙",
+          "hex": "#292B2E"
+        }
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Cloud-to-Cloud",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/929002422903/929002422903/",
+          "price_krw": 341100,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "hue_play_gradient_tv_65",
+      "device_type_ids": [
+        "lighting"
+      ],
+      "brand": "Philips Hue",
+      "model_name": "휴 플레이 TV 그라디언트 라이트 스트립 65",
+      "category": "조명/스위치",
+      "country": "South Korea",
+      "images": [
+        "images/devices/hue_play_gradient_tv_65/hue_play_gradient_tv_65.png"
+      ],
+      "protocols": [
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "929002422803",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Cloud-to-Cloud",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings/929002422803/929002422803/",
+          "price_krw": 332100,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "hue_play_gradient_tube",
+      "device_type_ids": [
+        "lighting"
+      ],
+      "brand": "Philips Hue",
+      "model_name": "휴 플레이 그라디언트 라이트 튜브",
+      "category": "조명/스위치",
+      "country": "South Korea",
+      "images": [
+        "images/devices/hue_play_gradient_tube/hue_play_gradient_tube.png"
+      ],
+      "protocols": [
+        "Zigbee",
+        "Bluetooth"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "929003555401",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Cloud-to-Cloud",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings/929003555401/929003555401/",
+          "price_krw": 314100,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "powermanager_energy_meter",
+      "device_type_ids": [
+        "energy_monitoring"
+      ],
+      "brand": "PowerManager",
+      "model_name": "파워매니저 IoT 스마트 에너지미터",
+      "category": "에너지",
+      "country": "South Korea",
+      "images": [
+        "images/devices/powermanager_energy_meter/powermanager_energy_meter.png"
+      ],
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "PM-P110-WE",
+      "colors": [
+        {
+          "name": "화이트",
+          "hex": "#F4F4F2"
+        }
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Cloud-to-Cloud",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/PM-P110-WE/PM-P110-WE/",
+          "price_krw": 73000,
+          "in_stock": false
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "smartthings_dongle",
+      "device_type_ids": [
+        "adapter"
+      ],
+      "brand": "Samsung",
+      "model_name": "스마트싱스 동글",
+      "category": "허브/연결",
+      "country": "South Korea",
+      "images": [
+        "images/devices/smartthings_dongle/smartthings_dongle.png"
+      ],
+      "protocols": [
+        "Zigbee",
+        "Thread",
+        "Matter"
+      ],
+      "local_protocols": [
+        "Zigbee",
+        "Thread"
+      ],
+      "model_code": "VG-STDB10A/KR",
+      "colors": [
+        {
+          "name": "블랙",
+          "hex": "#292B2E"
+        }
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Stock Edge Driver",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/tv-accessories/smartthings-dongle-vg-stdb10a-d2c/VG-STDB10A/KR/",
+          "price_krw": 40000,
+          "in_stock": false
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "miro_ceiling_fan_42",
+      "device_type_ids": [
+        "vent"
+      ],
+      "brand": "Miro",
+      "model_name": "미로 IoT 실링팬 106cm (42)",
+      "category": "에어케어 가전",
+      "country": "South Korea",
+      "images": [
+        "images/devices/miro_ceiling_fan_42/miro_ceiling_fan_42.png"
+      ],
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "MCF42IOT",
+      "colors": [
+        {
+          "name": "화이트",
+          "hex": "#F4F4F2"
+        }
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Cloud-to-Cloud",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/MCF42IOT/MCF42IOT/",
+          "price_krw": 319000,
+          "in_stock": false
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "miro_ceiling_fan_52",
+      "device_type_ids": [
+        "vent"
+      ],
+      "brand": "Miro",
+      "model_name": "미로 IoT 실링팬 132cm (52)",
+      "category": "에어케어 가전",
+      "country": "South Korea",
+      "images": [
+        "images/devices/miro_ceiling_fan_52/miro_ceiling_fan_52.png"
+      ],
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "MCF52IOT",
+      "colors": [
+        {
+          "name": "화이트",
+          "hex": "#F4F4F2"
+        }
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Cloud-to-Cloud",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/MCF52IOT/MCF52IOT/",
+          "price_krw": 339000,
+          "in_stock": false
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "miro_tower_humidifier",
+      "device_type_ids": [
+        "humidifier"
+      ],
+      "brand": "Miro",
+      "model_name": "미로 복합식 대용량 가습기 miro-tower+IoT",
+      "category": "에어케어 가전",
+      "country": "South Korea",
+      "images": [
+        "images/devices/miro_tower_humidifier/miro_tower_humidifier.png"
+      ],
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "miro-tower",
+      "colors": [
+        {
+          "name": "화이트/그레이",
+          "hex": "#D6D8DC"
+        }
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Cloud-to-Cloud",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/miro-tower/miro-tower/",
+          "price_krw": 169000,
+          "in_stock": false
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "aqara_wireless_mini_switch_t1",
+      "device_type_ids": [
+        "remote_button"
+      ],
+      "brand": "Aqara",
+      "model_name": "Aqara 무선 미니 스위치 T1",
+      "category": "라이프스타일/기타",
+      "country": "South Korea",
+      "images": [
+        "images/devices/aqara_wireless_mini_switch_t1/aqara_wireless_mini_switch_t1.png"
+      ],
+      "protocols": [
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "WXKG13LM",
+      "colors": [
+        {
+          "name": "화이트",
+          "hex": "#F4F4F2"
+        }
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Stock Edge Driver",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/WXKG13LM/WXKG13LM/",
+          "price_krw": 23100,
+          "in_stock": false
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "smartthings_home_camera_360",
+      "device_type_ids": [
+        "camera"
+      ],
+      "brand": "Samsung",
+      "model_name": "스마트싱스 전용 홈카메라360",
+      "category": "센서/보안",
+      "country": "South Korea",
+      "images": [
+        "images/devices/smartthings_home_camera_360/smartthings_home_camera_360.png"
+      ],
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "IPC019D",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Direct-connected",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/IPC019D/IPC019D/",
+          "price_krw": 80000,
+          "in_stock": false
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "nanoleaf_essentials_bulb",
+      "device_type_ids": [
+        "lighting"
+      ],
+      "brand": "Nanoleaf",
+      "model_name": "나노리프 에센셜 매터 스마트 전구",
+      "category": "조명/스위치",
+      "country": "South Korea",
+      "images": [
+        "images/devices/nanoleaf_essentials_bulb/nanoleaf_essentials_bulb.png"
+      ],
+      "protocols": [
+        "Matter over Thread",
+        "Matter",
+        "Thread"
+      ],
+      "local_protocols": [
+        "Matter over Thread",
+        "Thread"
+      ],
+      "model_code": "NF080B07-1A19E",
+      "colors": [
+        {
+          "name": "프리즘 닷 화이트",
+          "hex": "#F4F4F2"
+        }
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Matter",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Matter over Thread"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/NF080B07-1A19E/NF080B07-1A19E/",
+          "price_krw": 18900,
+          "in_stock": false
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "aqara_door_sensor_t1",
+      "device_type_ids": [
+        "open_close_sensor"
+      ],
+      "brand": "Aqara",
+      "model_name": "Aqara 열림 감지 센서 T1",
+      "category": "센서/보안",
+      "country": "South Korea",
+      "images": [
+        "images/devices/aqara_door_sensor_t1/aqara_door_sensor_t1.png"
+      ],
+      "protocols": [
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "MCCGQ12LM",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Stock Edge Driver",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/Sensor-MCCGQ12LM/MCCGQ12LM/",
+          "price_krw": 24200,
+          "in_stock": false
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "hue_play_gradient_pc_32_34",
+      "device_type_ids": [
+        "lighting"
+      ],
+      "brand": "Philips Hue",
+      "model_name": "휴 플레이 PC 그라디언트 라이트 스트립 32-34",
+      "category": "조명/스위치",
+      "country": "South Korea",
+      "images": [
+        "images/devices/hue_play_gradient_pc_32_34/hue_play_gradient_pc_32_34.png"
+      ],
+      "protocols": [
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "929003498611",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Cloud-to-Cloud",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings/929003498611/929003498611/",
+          "price_krw": 227100,
+          "in_stock": false
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "hugen2_iot_vent",
+      "device_type_ids": [
+        "vent"
+      ],
+      "brand": "Himpel",
+      "model_name": "휴젠뜨2 IoT 복합 환풍기",
+      "category": "에어케어 가전",
+      "country": "South Korea",
+      "images": [
+        "images/devices/hugen2_iot_vent/hugen2_iot_vent.png"
+      ],
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "FHD2-C150P",
+      "colors": [
+        {
+          "name": "블랙/화이트",
+          "hex": "#292B2E"
+        }
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Cloud-to-Cloud",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/small-appliances/fhd2-c150p-d2c/FHD2-C150P/",
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "samsung_music_frame_ls60d",
+      "device_type_ids": [
+        "speaker"
+      ],
+      "brand": "Samsung",
+      "model_name": "뮤직 프레임 LS60D",
+      "category": "TV/엔터테인먼트",
+      "country": "South Korea",
+      "images": [
+        "images/devices/samsung_music_frame_ls60d/samsung_music_frame_ls60d.png"
+      ],
+      "protocols": [
+        "Wi-Fi",
+        "Bluetooth"
+      ],
+      "local_protocols": [
+        "Bluetooth"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "HW-LS60D/KR",
+      "colors": [
+        {
+          "name": "블랙",
+          "hex": "#292B2E"
+        }
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Direct-connected",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/samsung-audio/music-frame-hw-ls60d-d2c/HW-LS60D/KR/",
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "samsung_music_frame_wicked",
+      "device_type_ids": [
+        "speaker"
+      ],
+      "brand": "Samsung",
+      "model_name": "뮤직 프레임 위키드 에디션 LS60UD",
+      "category": "TV/엔터테인먼트",
+      "country": "South Korea",
+      "images": [
+        "images/devices/samsung_music_frame_wicked/samsung_music_frame_wicked.png"
+      ],
+      "protocols": [
+        "Wi-Fi",
+        "Bluetooth"
+      ],
+      "local_protocols": [
+        "Bluetooth"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "HW-LS60UD/KR",
+      "colors": [
+        {
+          "name": "화이트",
+          "hex": "#F4F4F2"
+        }
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "driver_type": "Direct-connected",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/samsung-audio/music-frame-hw-ls60ud-d2c/HW-LS60UD/KR/",
+          "in_stock": true
+        }
+      ],
       "category_specs": {}
     }
   ]
