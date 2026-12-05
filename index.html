@@ -433,9 +433,6 @@
           </div>
 
           <div class="flex flex-col items-center md:items-start text-center md:text-left z-10 max-w-xl">
-            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/20 text-blue-50 text-xs font-bold uppercase tracking-wider mb-6 backdrop-blur-sm">
-              <span class="w-2 h-2 rounded-full bg-blue-300 animate-pulse"></span> Start Guide
-            </div>
             <h2 class="text-3xl md:text-5xl font-black text-white mb-6 leading-tight tracking-tight drop-shadow-sm">
               <span class="font-logo font-bold tracking-wide text-slate-900 text-white pt-0.5">ShoppingThings</span><br/>
               <span class="opacity-90 font-light">가이드북</span>
@@ -2442,6 +2439,10 @@
         }
         container.appendChild(section);
       });
+      container.insertAdjacentHTML('beforeend', `
+        <button data-action="add-room" class="w-full py-4 rounded-xl border-2 border-dashed border-brand/30 text-brand dark:text-brand-light font-bold bg-blue-50/50 dark:bg-brand/10 hover:bg-blue-50 dark:hover:bg-brand/20 flex items-center justify-center gap-2 transition-colors">
+          ${getIcon('Plus', 20)} 방 추가
+        </button>`);
     }
 
     function renderIndicators() {
@@ -2517,7 +2518,12 @@
            else if (action === 'add-row') {
              const rIdx = Number(target.dataset.room);
              state.rooms[rIdx].rows.push({ __rid: Math.random().toString(36).slice(2), device: '', protocol: '', qty: 1, isSlim: false });
-             saveRooms(); renderAll(); 
+              const rowIdx = state.rooms[rIdx].rows.length - 1;
+              saveRooms();
+              renderAll();
+              requestAnimationFrame(() => {
+                if (state.rooms[rIdx]?.rows[rowIdx]) openDeviceModal(rIdx, rowIdx);
+              });
            }
            else if (action === 'confirm-row') {
              const rIdx = Number(target.dataset.room);
@@ -2597,10 +2603,25 @@
       const type = input.dataset.acType;
       const val = input.value.toLowerCase().trim();
       let candidates = [];
-      if (type === 'device') candidates = Object.values(DEVICE_PROFILE).map(p => p.name);
+      if (type === 'device') {
+        const profiles = Object.values(DEVICE_PROFILE);
+        const canonicalNames = profiles.map(profile => profile.name);
+        const aliases = profiles.flatMap(profile =>
+          Array.isArray(profile.synonyms) ? profile.synonyms : Array.isArray(profile.aliases) ? profile.aliases : []
+        );
+        candidates = val
+          ? [...canonicalNames, ...aliases]
+          : canonicalNames;
+      }
       else if (type === 'protocol') candidates = PROTOCOLS;
 
-      const filtered = val ? candidates.filter(c => c.toLowerCase().includes(val)) : candidates.slice(0, 50);
+      candidates = [...new Map(candidates.map(item => [item.toLowerCase().trim(), item])).values()];
+      const filtered = val
+        ? candidates.filter(item => item.toLowerCase().includes(val)).sort((a, b) => {
+            const score = item => item.toLowerCase() === val ? 0 : item.toLowerCase().startsWith(val) ? 1 : 2;
+            return score(a) - score(b);
+          })
+        : candidates.slice(0, 50);
       const root = document.getElementById('autocomplete-root');
       if (filtered.length === 0) { root.innerHTML = ''; return; }
 
@@ -2609,9 +2630,11 @@
         <div class="absolute bg-white dark:bg-slate-800 border border-slate-100 dark:border-slate-700 shadow-xl rounded-xl z-[9999] max-h-60 overflow-auto flex flex-col"
              style="top: ${rect.bottom + window.scrollY + 4}px; left: ${rect.left + window.scrollX}px; width: ${Math.max(rect.width, 220)}px;">
            ${filtered.map(item => {
-              const regex = new RegExp(`(${val})`, 'gi');
-              const label = val ? item.replace(regex, '<mark class="bg-brand-light/30 text-brand-dark dark:text-brand-light rounded px-0.5">$1</mark>') : item;
-              return `<div class="ac-item px-4 py-2 hover:bg-slate-50 dark:hover:bg-slate-700 cursor-pointer text-sm text-slate-700 dark:text-slate-200" data-val="${item}">${label}</div>`;
+              const lowerItem = item.toLowerCase();
+              const matchIndex = val ? lowerItem.indexOf(val) : -1;
+              const label = matchIndex < 0 ? escapeHtml(item) :
+                `${escapeHtml(item.slice(0, matchIndex))}<mark class="bg-brand-light/30 text-brand-dark dark:text-brand-light rounded px-0.5">${escapeHtml(item.slice(matchIndex, matchIndex + val.length))}</mark>${escapeHtml(item.slice(matchIndex + val.length))}`;
+              return `<div class="ac-item px-4 py-2 hover:bg-slate-50 dark:hover:bg-slate-700 cursor-pointer text-sm text-slate-700 dark:text-slate-200" data-val="${escapeHtml(item)}">${label}</div>`;
            }).join('')}
         </div>`;
 

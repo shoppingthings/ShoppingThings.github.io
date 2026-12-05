@@ -1,4 +1,4 @@
-const CACHE_NAME = 'shoppingthings-cache-v2';
+const CACHE_NAME = 'shoppingthings-cache-v3';
 // 캐시할 파일 목록: HTML에서 fetch하는 데이터 파일을 포함합니다.
 const urlsToCache = [
   '/',
