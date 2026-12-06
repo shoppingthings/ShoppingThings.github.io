@@ -676,7 +676,7 @@
       <span class="text-[10px] font-bold">스마트홈</span>
     </button>
     <button id="mobile-nav-catalog" class="flex flex-col items-center gap-1 p-2 text-slate-400 dark:text-slate-500 active:text-brand">
-      <span class="text-[10px] font-bold">탐색</span>
+      <span class="text-[10px] font-bold">기기</span>
     </button>
     <button id="mobile-nav-help" class="flex flex-col items-center gap-1 p-2 text-slate-400 dark:text-slate-500 active:text-brand">
       <span class="text-[10px] font-bold">도움말</span>
@@ -2158,6 +2158,10 @@
        const mCatalog = document.getElementById('mobile-nav-catalog');
        const mHelp = document.getElementById('mobile-nav-help');
        if(!mDev || !mCatalog || !mHelp) return;
+
+       [[mDev, 'Home'], [mCatalog, 'Grid'], [mHelp, 'HelpCircle']].forEach(([button, icon]) => {
+         if (!button.querySelector('svg')) button.insertAdjacentHTML('afterbegin', getIcon(icon, 18, 'shrink-0'));
+       });
        
        const activeClass = "flex flex-col items-center gap-1 p-2 text-brand transition-colors";
        const inactiveClass = "flex flex-col items-center gap-1 p-2 text-slate-400 dark:text-slate-500 transition-colors";
@@ -2272,6 +2276,7 @@
           cloudProtocols: Array.isArray(product.cloud_protocols) ? product.cloud_protocols : [],
           requiresHub: typeof support.requires_hub === 'boolean' ? support.requires_hub : null,
           smartthingsStatus: typeof support.status === 'string' ? support.status : '',
+          driverType: typeof support.driver_type === 'string' ? support.driver_type : '',
           cleanGrade: typeof product.clean_things?.grade === 'string' ? product.clean_things.grade : '',
           images: Array.isArray(product.images) ? product.images.filter(image => typeof image === 'string' && image.trim()) : [],
           icon: type?.icon || 'other',
@@ -2378,7 +2383,13 @@
       document.getElementById('catalog-empty')?.classList.toggle('hidden', visible.length !== 0);
       grid.classList.toggle('hidden', visible.length === 0);
 
-      const supportLabel = item => ({official_wwst: '공식 지원', community_edge_driver: '커뮤니티 드라이버', unsupported: '미지원'})[item.smartthingsStatus] || (item.smartthingsStatus ? item.smartthingsStatus : '정보 없음');
+      const supportLabel = item => {
+        if (item.smartthingsStatus === 'official_wwst') return /edge driver/i.test(item.driverType) ? '스마트싱스 지원 / 엣지 드라이버 있음' : '스마트싱스 지원';
+        if (item.smartthingsStatus === 'community_edge_driver') return '커뮤니티 엣지 드라이버 있음';
+        if (item.smartthingsStatus === 'unsupported') return '미지원';
+        return item.smartthingsStatus || '정보 없음';
+      };
+      const cleanGradeLabel = grade => ({CleanThings: 'CleanThings', SpeciousThings: 'SpeciousThings', InfectedThings: 'Infected Things'})[grade] || grade;
       grid.innerHTML = visible.map(item => {
         const image = `images/icons/deviceprofiles/${item.icon}.png`;
         const imageUrls = item.images.length ? item.images : [image];
@@ -2402,9 +2413,9 @@
             <p class="mt-1 text-[11px] font-semibold text-slate-400">${escapeHtml(item.modelCode || '정보 없음')}</p>
             ${item.colors.length ? `<div class="mt-3 flex min-h-7 items-center justify-start gap-2" aria-label="컬러">${item.colors.map(color => `<span class="inline-flex h-5 w-5 rounded-full border border-slate-300 dark:border-slate-600 shadow-sm" style="background-color:${/^#[0-9a-f]{6}$/i.test(color.hex) ? color.hex : '#d1d5db'}" title="${escapeHtml(color.name)}" aria-label="${escapeHtml(color.name)}"></span>`).join('')}</div>` : ''}
             <dl class="mt-4 space-y-2 border-t border-slate-100 dark:border-slate-800 pt-3 text-[11px]">
-              <div class="flex justify-between gap-2"><dt class="text-slate-400">SmartThings</dt><dd class="text-right font-bold text-slate-600 dark:text-slate-300">${escapeHtml(supportLabel(item))}</dd></div>
-              <div class="flex justify-between gap-2"><dt class="text-slate-400">CleanThings</dt><dd class="font-bold text-slate-600 dark:text-slate-300">${escapeHtml(item.cleanGrade || '정보 없음')}</dd></div>
-              <div class="flex justify-between gap-2"><dt class="text-slate-400">나라</dt><dd class="font-bold text-slate-600 dark:text-slate-300">${escapeHtml(item.country || '정보 없음')}</dd></div>
+              <div class="flex justify-between gap-2"><dt class="text-slate-400">스마트싱스 지원</dt><dd class="text-right font-bold text-slate-600 dark:text-slate-300">${escapeHtml(supportLabel(item))}</dd></div>
+              ${item.cleanGrade ? `<div class="flex justify-between gap-2"><dt class="text-slate-400">CleanThings</dt><dd class="font-bold text-slate-600 dark:text-slate-300">${escapeHtml(cleanGradeLabel(item.cleanGrade))}</dd></div>` : ''}
+              <div class="flex justify-between gap-2"><dt class="text-slate-400">나라</dt><dd class="font-bold text-slate-600 dark:text-slate-300">${escapeHtml(item.country || '정보 없음')}&#x20;</dd></div>
             </dl>
             <div class="mt-auto pt-6"><button type="button" data-add-catalog-device="${escapeHtml(item.id)}" class="w-full rounded-xl bg-brand px-3 py-2.5 text-sm font-extrabold text-white shadow-sm hover:bg-brand-dark transition-colors">내 스마트홈에 추가</button></div>
           </div>
