@@ -1697,7 +1697,7 @@
       "brand": "Aqara",
       "model_name": "Aqara 스마트 도어록 L100",
       "category": "센서/보안",
-      "country": "South Korea",
+      "country": "China",
       "images": [
         "images/devices/aqara_doorlock_l100/aqara_doorlock_l100.png"
       ],
@@ -2015,7 +2015,7 @@
       "brand": "Philips Hue",
       "model_name": "휴 고 GO V2",
       "category": "조명/스위치",
-      "country": "South Korea",
+      "country": "Netherlands",
       "images": [
         "images/devices/hue_go_v2/hue_go_v2.png"
       ],
@@ -2201,7 +2201,7 @@
       "brand": "Philips Hue",
       "model_name": "휴 그라디언트 트와일라잇 램프",
       "category": "조명/스위치",
-      "country": "South Korea",
+      "country": "Netherlands",
       "images": [
         "images/devices/hue_gradient_twilight_lamp/hue_gradient_twilight_lamp.png"
       ],
@@ -2540,7 +2540,7 @@
       "brand": "Philips Hue",
       "model_name": "휴 컬러 다츄라 원형 방등",
       "category": "조명/스위치",
-      "country": "South Korea",
+      "country": "Netherlands",
       "images": [
         "images/devices/hue_datura_round/hue_datura_round.png"
       ],
@@ -2589,7 +2589,7 @@
       "brand": "Philips Hue",
       "model_name": "휴 컬러 다츄라 사각 방등",
       "category": "조명/스위치",
-      "country": "South Korea",
+      "country": "Netherlands",
       "images": [
         "images/devices/hue_datura_square/hue_datura_square.png"
       ],
@@ -2638,7 +2638,7 @@
       "brand": "Philips Hue",
       "model_name": "휴 모션 센서",
       "category": "센서/보안",
-      "country": "South Korea",
+      "country": "Netherlands",
       "images": [
         "images/devices/hue_motion_sensor/hue_motion_sensor.png"
       ],
@@ -2686,7 +2686,7 @@
       "brand": "Philips Hue",
       "model_name": "휴 스마트 컨트롤 리모컨 디머 스위치 V2",
       "category": "조명/스위치",
-      "country": "South Korea",
+      "country": "Netherlands",
       "images": [
         "images/devices/hue_dimmer_switch_v2/hue_dimmer_switch_v2.png"
       ],
@@ -2734,7 +2734,7 @@
       "brand": "Philips Hue",
       "model_name": "휴 컬러 앰비언스 GU10 5.7W 스마트 전구",
       "category": "조명/스위치",
-      "country": "South Korea",
+      "country": "Netherlands",
       "images": [
         "images/devices/hue_color_gu10/hue_color_gu10.png"
       ],
@@ -2783,7 +2783,7 @@
       "brand": "Philips Hue",
       "model_name": "휴 플러리쉬 테이블 램프 스마트 무드등",
       "category": "조명/스위치",
-      "country": "South Korea",
+      "country": "Netherlands",
       "images": [
         "images/devices/hue_flourish_table_lamp/hue_flourish_table_lamp.png"
       ],
@@ -2832,7 +2832,7 @@
       "brand": "Philips Hue",
       "model_name": "휴 화이트 앰비언스 러스터 E14 스마트 소형 전구",
       "category": "조명/스위치",
-      "country": "South Korea",
+      "country": "Netherlands",
       "images": [
         "images/devices/hue_white_ambiance_e14/hue_white_ambiance_e14.png"
       ],
@@ -2881,7 +2881,7 @@
       "brand": "Philips Hue",
       "model_name": "휴 컬러 앰비언스 러스터 E14 스마트 소형 전구",
       "category": "조명/스위치",
-      "country": "South Korea",
+      "country": "Netherlands",
       "images": [
         "images/devices/hue_color_ambiance_e14/hue_color_ambiance_e14.png"
       ],
@@ -2930,7 +2930,7 @@
       "brand": "Philips Hue",
       "model_name": "휴 컬러 페스타비아 스트링 트리조명 20m",
       "category": "조명/스위치",
-      "country": "South Korea",
+      "country": "Netherlands",
       "images": [
         "images/devices/hue_festavia_20m/hue_festavia_20m.png"
       ],
