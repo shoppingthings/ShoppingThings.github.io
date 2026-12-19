@@ -1,0 +1,23 @@
+# 저장소 루트의 .github/workflows/validate.yml 로 복사해서 사용하세요.
+# 의존성이 없으므로 npm install 단계는 없습니다.
+name: ShoppingThings validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+defaults:
+  run:
+    working-directory: dev-harness
+
+jobs:
+  doctor:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '18'
+      - name: 카탈로그 · 이미지 · 정적 구조 검사
+        run: npm run doctor

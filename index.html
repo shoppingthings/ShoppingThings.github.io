@@ -42,9 +42,16 @@
             brand: { DEFAULT: '#008DF7', dark: '#006BEA', light: '#68AEFF' },
             surface: { DEFAULT: 'rgba(255,255,255,0.64)', strong: 'rgba(255,255,255,0.98)' }
           },
+          borderRadius: { lg: '0.875rem', xl: '1.125rem', '2xl': '1.5rem', '3xl': '1.875rem' },
+          fontWeight: { extrabold: '700', black: '700' },
+          fontSize: {
+            xs: ['0.8125rem', '1.2rem'], sm: ['0.9375rem', '1.45rem'], base: ['1.0625rem', '1.65rem'],
+            lg: ['1.1875rem', '1.8rem'], xl: ['1.375rem', '1.9rem'], '2xl': ['1.625rem', '2.1rem'],
+            '3xl': ['2rem', '2.4rem'], '4xl': ['2.5rem', '2.8rem'], '5xl': ['3.25rem', '1']
+          },
           fontFamily: {
-            sans: ['"Noto Sans KR"', 'sans-serif'],
-            display: ['"Noto Sans KR"', 'sans-serif'],
+            sans: ['"Noto Sans KR"', 'system-ui', '-apple-system', 'sans-serif'],
+            display: ['"Noto Sans KR"', 'system-ui', 'sans-serif'],
             logo: ['SamsungSharpSans', 'sans-serif'],
           },
           keyframes: {
@@ -109,7 +116,7 @@
       border-radius: 0.75rem;
       background: white;
       color: rgb(51 65 85);
-      font-size: 0.8rem;
+      font-size: 0.92rem;
       font-weight: 700;
       outline: none;
     }
@@ -150,10 +157,6 @@
       .no-print { display: none !important; }
     }
 
-    /* Dark Mode Ambient Light Gradient */
-    body.dark {
-      background-image: radial-gradient(ellipse at top, #002f53 0%, #0f172a 50%, #020617 100%);
-    }
 
     /* Mask for tabs */
     .mask-linear-sides {
@@ -353,9 +356,154 @@
       opacity: 1;
       transform: translateY(0);
     }
+
+    /* =====================================================
+       One UI Design Layer  (one-ui-components.md 기준)
+       ===================================================== */
+    :root {
+      --oui-bg: #f8fafc;
+      --oui-container: #ffffff;
+      --oui-tonal: #f1f5f9;
+      --oui-primary: #008DF7;
+      --oui-text-primary: #000000;
+      --oui-text-secondary: #64748b;
+      --oui-divider: #F3F3F5;
+      --oui-radius-card: 30px;
+      --oui-radius-panel: 28px;
+      --oui-radius-chip: 18px;
+      --oui-radius-pill: 9999px;
+      --oui-shadow-float: 0 6px 24px rgba(0,0,0,0.10);
+      --oui-ease-standard: cubic-bezier(0.2, 0, 0, 1);
+      --oui-state-hover: rgba(0,0,0,0.04);
+      --oui-state-active: rgba(0,0,0,0.08);
+      --oui-ok: #22c55e; --oui-warn: #F97316; --oui-danger: #EF4444;
+    }
+    .dark {
+      --oui-bg: #0f172a;
+      --oui-container: #1e293b;
+      --oui-tonal: #334155;
+      --oui-text-primary: #FFFFFF;
+      --oui-divider: rgba(255,255,255,0.08);
+      --oui-shadow-float: 0 6px 24px rgba(0,0,0,0.5);
+      --oui-state-hover: rgba(255,255,255,0.06);
+      --oui-state-active: rgba(255,255,255,0.12);
+    }
+    
+    body { font-family: 'Noto Sans KR', system-ui, -apple-system, sans-serif; }
+    :focus-visible { outline: 2px solid var(--oui-primary); outline-offset: 2px; }
+
+    /* Glass (Top App Bar) : 테두리 없는 초투명 블러 */
+    .glass { backdrop-filter: blur(14px) saturate(120%); }
+
+
+    /* Samsung Sharp Sans (영문) + Noto Sans KR (한글) : 기기 이름 */
+    .font-name { font-family: 'SamsungSharpSans', 'Noto Sans KR', system-ui, sans-serif; font-weight: 700; letter-spacing: -0.01em; }
+
+    /* 디바이스 타입 라디오 스트립 */
+    .catalog-type-strip { display: flex; gap: 14px; overflow-x: auto; padding: 6px 4px 18px; margin: 0 -4px 6px; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+    .catalog-type-strip::-webkit-scrollbar { display: none; }
+    .type-item { flex: 0 0 auto; width: 92px; display: flex; flex-direction: column; align-items: center; gap: 10px; background: none; border: 0; padding: 0; cursor: pointer; user-select: none; -webkit-tap-highlight-color: transparent; }
+    .type-tile { width: 92px; height: 92px; border-radius: 30px; display: flex; align-items: center; justify-content: center; padding: 16px; background: #fff; box-shadow: 0 1px 3px rgba(15,23,42,.08); transition: transform 160ms cubic-bezier(.2,0,0,1), box-shadow 160ms, background-color 160ms; color: #64748b; }
+    .dark .type-tile { background: #1e293b; color: #94a3b8; }
+    .type-tile img { width: 100%; height: 100%; object-fit: contain; pointer-events: none; -webkit-user-drag: none; }
+    .type-label { font-size: 15px; font-weight: 500; line-height: 1.3; text-align: center; color: #334155; word-break: keep-all; }
+    .dark .type-label { color: #cbd5e1; }
+    .type-item:hover .type-tile { transform: translateY(-2px); box-shadow: 0 10px 22px rgba(15,23,42,.13); }
+    .type-item:active .type-tile { transform: scale(.96); }
+    .type-item:focus-visible .type-tile { outline: 2px solid #008DF7; outline-offset: 2px; }
+    .type-item[aria-checked="true"] .type-tile { background: rgba(0,141,247,.10); box-shadow: inset 0 0 0 2.5px #008DF7, 0 6px 16px rgba(0,141,247,.18); color: #008DF7; }
+    .dark .type-item[aria-checked="true"] .type-tile { background: rgba(0,141,247,.18); }
+    .type-item[aria-checked="true"] .type-label { color: #008DF7; font-weight: 700; }
+    @media (min-width: 768px) {
+      .catalog-type-strip { gap: 18px; }
+      .type-item { width: 120px; gap: 12px; }
+      .type-tile { width: 120px; height: 120px; border-radius: 38px; padding: 20px; }
+      .type-label { font-size: 16px; }
+    }
+
+
+    /* ---- 공통 캐러셀 화살표: 호버 시에만 표시 / 끝에서는 hidden ---- */
+    .carousel-arrow-button[hidden] { display: none; }
+    .hover-arrows .carousel-arrow-button { opacity: 0; pointer-events: none; transition: opacity 150ms ease, transform 150ms ease, background-color 150ms ease; }
+    .hover-arrows:hover .carousel-arrow-button:not([hidden]),
+    .hover-arrows:focus-within .carousel-arrow-button:not([hidden]) { opacity: 1; pointer-events: auto; }
+    .catalog-type-wrap { position: relative; }
+    .catalog-type-wrap .type-arrow { position: absolute; top: 52px; transform: translateY(-50%); z-index: 5; width: 2.75rem; height: 2.75rem; }
+    .type-arrow-prev { left: -0.25rem; } .type-arrow-next { right: -0.25rem; }
+    @media (min-width: 768px) { .catalog-type-wrap .type-arrow { top: 66px; } }
+
+    /* 프로토콜 아이콘 */
+    .protocol-icons { position: absolute; right: 1rem; top: 1rem; z-index: 4; display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 6px; max-width: 65%; pointer-events: none; }
+    .protocol-icons.is-inline { position: static; right: auto; top: auto; z-index: auto; max-width: 100%; pointer-events: auto; }
+    .protocol-icons.is-inline img { height: 22px; max-width: 44px; }
+    .protocol-icons img { height: 26px; width: auto; max-width: 52px; object-fit: contain; }
+    .protocol-icons .protocol-chip { border-radius: 9999px; background: rgba(255,255,255,.9); padding: 2px 9px; font-size: 12px; font-weight: 700; color: #475569; }
+    .dark .protocol-icons .protocol-chip { background: rgba(30,41,59,.9); color: #cbd5e1; }
+
+    /* 토스트: 모바일에서는 하단 내비 위로 올리고 세로 배치 */
+    @media (max-width: 767px) {
+      #toast-container { bottom: calc(96px + env(safe-area-inset-bottom)); width: calc(100vw - 32px); }
+      #toast-container .st-toast { width: 100%; max-width: none; flex-direction: column; align-items: stretch; gap: 12px; border-radius: 24px; padding: 14px 18px; }
+      #toast-container .st-toast > button { width: 100%; min-height: 44px; border-radius: 9999px; font-size: 14px; }
+      #toast-container .st-toast span { line-height: 1.45; }
+    }
+
+    /* Card hover */
+    #catalog-grid article { transition: transform 180ms var(--oui-ease-standard), box-shadow 180ms; }
+    #catalog-grid article:hover { box-shadow: 0 12px 28px rgba(15,23,42,.12); }
+    #catalog-grid article:active { transform: scale(0.985); }
+
+    /* Pill buttons (Primary) */
+    button.bg-brand, a.bg-brand { border-radius: var(--oui-radius-pill) !important; font-weight: 600; }
+    button.bg-brand:active, a.bg-brand:active { transform: scale(0.97); }
+
+    /* Carousel arrow / floating buttons */
+    .catalog-image-dot { background: rgba(148,163,184,.75); }
+    .catalog-image-dot[aria-current="true"] { background: var(--oui-primary); }
+
+    /* Enlarged Header */
+    .oui-enlarged { text-align: center; padding: 28px 16px 24px; }
+    .oui-enlarged h2 { font-size: clamp(30px, 7vw, 40px); line-height: 1.2; font-weight: 700; letter-spacing: -0.02em; color: var(--oui-text-primary); }
+    .oui-enlarged p { margin-top: 8px; font-size: 16px; color: var(--oui-text-secondary); }
+    .oui-app-icon { width: 70px; height: 70px; border-radius: 24px; display: inline-flex; align-items: center; justify-content: center; background: var(--oui-primary); color: #fff; margin-bottom: 16px; }
+
+    /* In-App Navigation (mobile floating capsule) */
+    .oui-inapp-nav {
+      position: fixed; left: 50%; transform: translateX(-50%);
+      bottom: calc(16px + env(safe-area-inset-bottom));
+      width: min(380px, calc(100vw - 32px)); z-index: 40;
+      display: flex; gap: 4px; padding: 6px;
+      border-radius: var(--oui-radius-pill);
+      background: rgba(255,255,255,0.82);
+      backdrop-filter: blur(24px) saturate(140%); -webkit-backdrop-filter: blur(24px) saturate(140%);
+      box-shadow: 0 10px 30px rgba(15,23,42,.18), 0 2px 6px rgba(15,23,42,.08);
+      border: 1px solid rgba(255,255,255,.5);
+    }
+    .dark .oui-inapp-nav { background: rgba(15,23,42,0.82); }
+    .oui-inapp-nav { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .oui-inapp-nav > button { width: 100%; min-width: 0; height: 56px; padding: 0 !important; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; border-radius: var(--oui-radius-pill); }
+    .oui-inapp-nav > button svg { width: 22px !important; height: 22px !important; flex-shrink: 0; }
+    .oui-inapp-nav > button span { font-size: 13px; line-height: 1.2; }
+
+    /* Top tab chips */
+    .oui-chip { padding: 9px 18px; border-radius: var(--oui-radius-pill); font-size: 15px; font-weight: 600; white-space: nowrap; transition: background-color 140ms, color 140ms, transform 140ms; }
+    .oui-chip:active { transform: scale(0.97); }
+
+    /* Notification stack / toast */
+    .stack-card { border-radius: var(--oui-radius-panel); }
+    #notif-backdrop { background: rgba(0,0,0,0.42); backdrop-filter: none; }
+    .st-toast { border-radius: var(--oui-radius-pill); padding: 12px 22px; font-size: 14px; }
+
+    /* Dialog / Modal scrim */
+    #modal-backdrop, #tutorial-modal { background-color: rgba(0,0,0,0.42) !important; backdrop-filter: none !important; }
+    .dark #modal-backdrop, .dark #tutorial-modal { background-color: rgba(0,0,0,0.55) !important; }
+    #tutorial-modal > div, #modal-backdrop > div { border-radius: var(--oui-radius-panel) !important; }
+
+    /* Tooltip */
+    .tooltip-box { background: #0f172a; border-radius: 14px; }
   </style>
 </head>
-<body class="text-slate-900 dark:text-slate-100 antialiased overflow-x-hidden transition-colors duration-500 bg-gradient-to-br from-slate-50 via-white to-blue-50 dark:from-slate-950 dark:via-slate-900 dark:to-[#0B1121]">
+<body class="text-slate-900 dark:text-slate-100 antialiased overflow-x-hidden transition-colors duration-300 bg-gradient-to-br from-slate-50 via-white to-blue-50 dark:from-slate-950 dark:via-slate-900 dark:to-[#0B1121]">
   
   <!-- GNB -->
   
@@ -363,11 +511,11 @@
     <!-- Row 1 -->
     <div class="flex items-center justify-between px-4 h-16 w-full max-w-7xl mx-auto">
       <div class="flex items-center gap-3">
-        <button id="btn-sidebar-toggle" aria-label="사이드바 메뉴" class="p-2 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg hidden md:flex text-slate-500 dark:text-slate-400 transition-colors"></button>
-        <div class="w-10 h-10 flex items-center justify-center overflow-hidden">
+        <button id="btn-sidebar-toggle" aria-label="사이드바 메뉴" class="w-10 h-10 items-center justify-center hover:bg-slate-200/70 dark:hover:bg-slate-700 hover:text-brand rounded-full hidden md:flex text-slate-900 dark:text-white transition-colors"></button>
+        <div class="w-10 h-10 flex items-center justify-center overflow-hidden rounded-[14px]">
           <img src="images/icons/general/logo_shoppingthings_512h.png" alt="ShoppingThings" class="w-full h-full object-cover" onerror="this.style.display='none';this.parentElement.innerText='ST'">
         </div>
-        <h1 class="font-logo font-bold text-lg tracking-wide text-slate-900 dark:text-white pt-0.5">ShoppingThings</h1>
+        <h1 class="font-logo font-bold text-xl tracking-wide text-slate-900 dark:text-white pt-0.5">ShoppingThings</h1>
       </div>
 
       <!-- PC Tabs -->
@@ -378,18 +526,18 @@
       <!-- Actions -->
       <div class="flex items-center gap-2 shrink-0">
         <div class="flex items-center">
-          <button id="btn-gnb-notif" class="p-2 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full text-slate-500 dark:text-slate-400 transition-colors relative" aria-label="알림" aria-pressed="false">
+          <button id="btn-gnb-notif" class="w-10 h-10 flex items-center justify-center hover:bg-slate-200/70 dark:hover:bg-slate-700 hover:text-brand rounded-full text-slate-900 dark:text-white transition-colors relative" aria-label="알림" aria-pressed="false">
              <span class="nudge-dot"></span>
           </button>
           <div class="relative">
-            <button id="btn-gnb-more" aria-label="더보기" class="p-2 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full text-slate-500 dark:text-slate-400 transition-colors"></button>
+            <button id="btn-gnb-more" aria-label="더보기" class="w-10 h-10 flex items-center justify-center hover:bg-slate-200/70 dark:hover:bg-slate-700 hover:text-brand rounded-full text-slate-900 dark:text-white transition-colors"></button>
           </div>
         </div>
       </div>
     </div>
 
     <!-- Row 2: Mobile Tabs -->
-    <div class="md:hidden border-t border-slate-100 dark:border-slate-800 px-2 py-2 bg-white/50 dark:bg-slate-900/50 backdrop-blur-sm" id="mobile-tabs-wrapper">
+    <div class="md:hidden px-3 pb-2" id="mobile-tabs-wrapper">
       <div id="mobile-tabs-container" class="flex items-center gap-2 overflow-x-auto no-scrollbar w-full cursor-grab active:cursor-grabbing select-none"></div>
     </div>
   </header>
@@ -399,13 +547,13 @@
     <!-- Sidebar -->
     <aside id="sidebar" class="fixed top-24 bottom-4 bg-transparent transition-all duration-300 z-30 hidden md:flex flex-col gap-2 no-print-target w-48">
       <nav class="flex flex-col gap-1 w-full">
-        <button id="nav-device" class="flex items-center gap-3 rounded-xl border shadow-sm transition-all text-left px-4 py-3 bg-white/50 dark:bg-slate-800/50 hover:bg-white dark:hover:bg-slate-800 text-brand border-slate-100 dark:border-slate-700 font-bold">
+        <button id="nav-device" class="flex items-center gap-3 rounded-full transition-all text-left px-5 py-3 bg-white dark:bg-slate-800 text-brand font-semibold shadow-sm ring-1 ring-brand/20">
           <span>스마트홈</span>
         </button>
-        <button id="nav-catalog" class="flex items-center gap-3 rounded-xl border border-transparent transition-all text-left px-4 py-3 hover:bg-white/50 dark:hover:bg-slate-800/50 text-slate-500 dark:text-slate-400 hover:border-slate-100 dark:hover:border-slate-700 font-bold">
+        <button id="nav-catalog" class="flex items-center gap-3 rounded-full transition-all text-left px-5 py-3 hover:bg-white dark:hover:bg-slate-800 hover:text-brand hover:shadow-sm text-slate-500 dark:text-slate-400 font-medium">
           <span>기기</span>
         </button>
-        <button id="nav-help" class="flex items-center gap-3 rounded-xl border border-transparent transition-all text-left px-4 py-3 hover:bg-white/50 dark:hover:bg-slate-800/50 text-slate-500 dark:text-slate-400 hover:border-slate-100 dark:hover:border-slate-700 font-bold">
+        <button id="nav-help" class="flex items-center gap-3 rounded-full transition-all text-left px-5 py-3 hover:bg-white dark:hover:bg-slate-800 hover:text-brand hover:shadow-sm text-slate-500 dark:text-slate-400 font-medium">
           <span>도움말</span>
         </button>
       </nav>
@@ -421,31 +569,25 @@
 
         
         <!-- Progressive Automation Score Widget -->
-        <div id="pas-wrapper" class="w-full mb-8 cursor-pointer select-none group" title="클릭하여 상세 분석 보기">
-          
-          <div class="relative w-full h-10 bg-slate-200 dark:bg-slate-700 rounded-xl overflow-hidden shadow-inner border border-slate-200 dark:border-slate-600">
-             <div class="absolute left-[33%] top-0 bottom-0 w-[2px] bg-white dark:bg-slate-800 z-10 opacity-30"></div>
-             <div class="absolute left-[66%] top-0 bottom-0 w-[2px] bg-white dark:bg-slate-800 z-10 opacity-30"></div>
-             <div id="pas-fill" class="h-full bg-brand transition-all duration-1000 ease-out relative w-0 flex items-center justify-end px-3">
-                <div class="absolute inset-0 bg-gradient-to-b from-white/20 to-transparent"></div>
-             </div>
-          </div>
-          <div class="flex items-end justify-between mb-2 px-1">
+        <div id="pas-wrapper" class="w-full mb-6 cursor-pointer select-none group bg-white/80 dark:bg-slate-900/70 border border-slate-100 dark:border-slate-800 shadow-lg shadow-slate-200/50 dark:shadow-none rounded-3xl p-5 md:p-6" title="클릭하여 상세 분석 보기">
+          <div class="flex items-end justify-between mb-4 gap-4">
             <div class="flex flex-col">
+              <span class="text-sm font-medium text-slate-500 dark:text-slate-400">Automation Score</span>
               <div class="flex items-baseline gap-1 mt-1">
-                <span id="pas-val" class="text-4xl font-black text-slate-800 dark:text-white leading-none tracking-tight">0</span>
-                <span class="text-lg font-bold text-slate-400">/ 100</span>
-              </div>
-              <div class="flex items-baseline gap-2">
-                <span class="text-sm font-extrabold text-slate-500 dark:text-slate-400 uppercase tracking-widest">Automation Score</span>
+                <span id="pas-val" class="text-4xl font-bold text-slate-900 dark:text-white leading-none tracking-tight">0</span>
+                <span class="text-lg font-medium text-slate-400">/ 100</span>
               </div>
             </div>
-            <div class="flex flex-col items-end">
-               <div id="pas-status-text" class="text-3xl font-black text-slate-300 dark:text-slate-600 mb-1">분석 중</div>
-               <div id="pas-desc" class="text-xs font-bold text-slate-400 text-right">잠시만 기다려주세요</div>
+            <div class="flex flex-col items-end min-w-0">
+              <div id="pas-status-text" class="text-2xl font-bold text-slate-300 dark:text-slate-600 mb-1">분석 중</div>
+              <div id="pas-desc" class="text-xs font-medium text-slate-400 text-right">잠시만 기다려주세요</div>
             </div>
           </div>
-          
+          <div class="relative w-full h-[18px] bg-slate-200 dark:bg-slate-700 rounded-full overflow-hidden shadow-inner">
+             <div class="absolute left-[33%] top-0 bottom-0 w-[2px] bg-white dark:bg-slate-900 z-10 opacity-60"></div>
+             <div class="absolute left-[66%] top-0 bottom-0 w-[2px] bg-white dark:bg-slate-900 z-10 opacity-60"></div>
+             <div id="pas-fill" class="h-full bg-brand rounded-full transition-all duration-1000 ease-out relative w-0"></div>
+          </div>
         </div>
         <!-- Automation Widgets (New) -->
         <div id="automation-widgets-area" class="w-full mb-8"></div>
@@ -455,16 +597,27 @@
 
       <!-- View: Device Catalog -->
       <div id="view-catalog" class="hidden w-full pb-12 animate-fadeIn">
-        
+        <header class="oui-enlarged">
+          <h2>기기</h2>
+          <p>스마트싱스 호환 기기를 찾아 쇼핑 리스트에 담아보세요.</p>
+          <p id="catalog-last-updated" class="mt-1 text-xs font-semibold text-slate-400 dark:text-slate-500">마지막 업데이트: 2026.12.13</p>
+        </header>
+        <div class="catalog-type-wrap hover-arrows">
+          <button id="type-prev" type="button" aria-label="이전 디바이스 타입" class="carousel-arrow-button type-arrow type-arrow-prev" hidden><svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+          <nav id="catalog-type-strip" class="catalog-type-strip" role="radiogroup" aria-label="디바이스 타입"></nav>
+          <button id="type-next" type="button" aria-label="다음 디바이스 타입" class="carousel-arrow-button type-arrow type-arrow-next" hidden><svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+        </div>
         <section class="rounded-3xl border border-slate-200 dark:border-slate-700 bg-white/80 dark:bg-slate-900/70 p-4 md:p-5 shadow-sm mb-4">
           <div id="catalog-filter-controls" class="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-4 gap-3"></div>
-          <div id="catalog-selected-filters" class="hidden mt-4 border-t border-slate-100 dark:border-slate-800 pt-4"></div>
-          <div class="mt-4 border-t border-slate-100 dark:border-slate-800 pt-3"><button id="catalog-filter-reset" type="button" class="text-sm font-bold text-brand hover:underline">필터 초기화</button></div>
+          <div id="catalog-selected-filters" class="hidden mt-4 pt-4"></div>
+          <div class="mt-3"><button id="catalog-filter-reset" type="button" class="px-4 py-2 rounded-full text-sm font-semibold text-brand hover:bg-brand/10 transition-colors">필터 초기화</button></div>
         </section>
         <div class="mb-6 flex justify-end">
-          <label class="flex items-center gap-2 text-xs font-bold text-slate-500 dark:text-slate-400">정렬
-            <select id="catalog-sort" class="catalog-sort"><option value="name">기기 이름순</option><option value="brand">브랜드순</option><option value="category">카테고리순</option><option value="country">나라순</option></select>
-          </label>
+          <div class="flex items-center gap-3 text-sm font-bold text-slate-500 dark:text-slate-400">
+            <span>정렬</span>
+            <div id="catalog-sort-ui" class="relative"></div>
+            <select id="catalog-sort" tabindex="-1" aria-hidden="true" style="position:absolute;opacity:0;pointer-events:none;width:1px;height:1px"><option value="name">기기 이름순</option><option value="brand">브랜드순</option><option value="category">카테고리순</option><option value="country">나라순</option></select>
+          </div>
         </div>
         <section class="mb-8">
           
@@ -482,34 +635,26 @@
       <!-- View: Help (One-Page Structure) -->
       <div id="view-help" class="hidden w-full pb-12 space-y-12 animate-fadeIn">
         
-        <!-- 1. Tutorial Hero -->
-        <section class="relative overflow-hidden bg-gradient-to-r from-brand-dark to-brand rounded-[2.5rem] p-8 md:p-14 flex flex-col md:flex-row items-center justify-between shadow-2xl shadow-brand/30 isolate">
-          <div class="absolute -top-32 -right-32 w-80 h-80 bg-white/10 rounded-full blur-3xl -z-10 pointer-events-none"></div>
-          <div class="absolute -bottom-32 -left-32 w-80 h-80 bg-blue-400/20 rounded-full blur-3xl -z-10 pointer-events-none"></div>
-          <div class="absolute right-10 top-10 text-white/5 pointer-events-none">
-            <svg width="200" height="200" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+        <!-- 1. Tutorial Hero (One UI Enlarged Header) -->
+        <section class="bg-gradient-to-r from-brand-dark to-brand rounded-3xl px-6 py-10 md:py-14 text-center flex flex-col items-center shadow-2xl shadow-brand/30">
+          <div class="oui-app-icon" style="background:rgba(255,255,255,.2)">
+            <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
           </div>
-
-          <div class="flex flex-col items-center md:items-start text-center md:text-left z-10 max-w-xl">
-            <h2 class="text-3xl md:text-5xl font-black text-white mb-6 leading-tight tracking-tight drop-shadow-sm">
-              <span class="font-logo font-bold tracking-wide text-slate-900 text-white pt-0.5">ShoppingThings</span><br/>
-              <span class="opacity-90 font-light">가이드북</span>
-            </h2>
-            <p class="text-blue-50 text-lg mb-10 font-medium leading-relaxed max-w-md">
-              스마트홈이 처음신가요?<br class="md:hidden"/> 30초 튜토리얼로<br class="hidden md:inline"/> 스마트홈 쇼핑리스트 제작을 마스터하세요.
-            </p>
-            <button onclick="TutorialController.open()" class="group px-8 py-3.5 bg-white text-brand-dark rounded-full font-bold text-lg shadow-xl shadow-black/10 hover:shadow-white/20 hover:scale-105 transition-all flex items-center gap-3 active:scale-95">
-               <span>튜토리얼 시작하기</span>
-               <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+          <h2 class="text-[32px] md:text-[36px] font-bold leading-tight tracking-tight text-white">
+            <span class="font-logo tracking-wide">ShoppingThings</span> 가이드북
+          </h2>
+          <p class="mt-3 text-sm text-blue-50 leading-relaxed">
+            스마트홈이 처음신가요?<br class="md:hidden"/> 30초 튜토리얼로 스마트홈 쇼핑리스트 제작을 마스터하세요.
+          </p>
+          <div class="mt-6 flex flex-col items-center gap-3 sm:flex-row">
+            <button onclick="TutorialController.open()" class="h-12 px-7 rounded-full !bg-white !text-brand-dark font-semibold shadow-xl shadow-black/10 hover:scale-105 text-base flex items-center gap-2 transition-transform">
+              <span>튜토리얼 시작하기</span>
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
             </button>
-          </div>
-          
-          <div class="mt-12 md:mt-0 relative z-10 hidden md:block">
-            <div class="w-56 h-56 bg-gradient-to-tr from-white/20 to-white/5 backdrop-blur-lg rounded-[2rem] border border-white/20 flex items-center justify-center shadow-2xl transform rotate-6 hover:rotate-3 transition-transform duration-500">
-               <div class="text-white drop-shadow-2xl">
-                   <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
-               </div>
-            </div>
+            <button onclick="TutorialController.open('edge')" class="h-12 px-7 rounded-full !bg-white !text-brand-dark font-semibold shadow-xl shadow-black/10 hover:scale-105 text-base flex items-center gap-2 transition-transform">
+              <span>엣지드라이버 설치 방법</span>
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 12h16m0 0-6-6m6 6-6 6"></path></svg>
+            </button>
           </div>
         </section>
 
@@ -526,7 +671,7 @@
           </div>
           
           <!-- Horizontal Scroll Grid -->
-          <div id="app-store-carousel" class="relative">
+          <div id="app-store-carousel" class="relative hover-arrows">
             <button id="app-store-prev" type="button" aria-label="이전 스토어 카드" class="app-store-arrow carousel-arrow-button absolute z-20 left-2 top-1/2 -translate-y-1/2" hidden>
               <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
             </button>
@@ -541,32 +686,33 @@
 
         <!-- 3. RuleBuilder -->
         <section class="max-w-6xl mx-auto w-full">
-          <a href="https://rulebuilder.github.io/" target="_blank" rel="noopener noreferrer" class="group relative overflow-hidden rounded-[2rem] p-8 md:p-10 flex flex-col md:flex-row md:items-center md:justify-between gap-8 bg-gradient-to-r from-slate-900 via-blue-950 to-brand-dark text-white shadow-xl shadow-brand/15 hover:shadow-2xl hover:scale-[1.01] transition-all duration-300">
-            <div class="absolute -right-12 -top-16 w-64 h-64 rounded-full bg-blue-400/10 blur-3xl pointer-events-none"></div>
-            <div class="relative z-10 max-w-3xl">
-              <h3 class="text-2xl md:text-3xl font-black mb-3">룰빌더로 스마트싱스 자동화를 만들어보세요</h3>
-              <p class="text-blue-100/90 leading-relaxed">클릭과 복사·붙여넣기만으로 Rules API 자동화 코드를 만들 수 있습니다. IoT 버튼과 노브로 기기를 단계별로 세밀하게 제어하는 루틴을 손쉽게 구성해보세요.</p>
+          <a href="https://rulebuilder.github.io/" target="_blank" rel="noopener noreferrer" class="group rounded-3xl p-7 md:p-9 flex flex-col md:flex-row md:items-center md:justify-between gap-6 bg-gradient-to-r from-slate-900 via-blue-950 to-brand-dark text-white shadow-xl shadow-brand/15 hover:shadow-2xl hover:scale-[1.01] transition-all duration-300">
+            <div class="flex max-w-3xl items-center gap-4 md:gap-5">
+              <img src="images/icons/rulebuilder/logo_rulebuilde_symbol_512h.png" alt="RuleBuilder 로고" class="h-12 w-12 shrink-0 object-contain drop-shadow-lg md:h-16 md:w-16" loading="lazy">
+              <div class="min-w-0">
+                <h3 class="text-xl md:text-2xl font-bold mb-2 text-white">룰빌더로 스마트싱스 자동화를 만들어보세요</h3>
+                <p class="text-sm md:text-base text-blue-100/90 leading-relaxed">클릭과 복사·붙여넣기만으로 Rules API 자동화 코드를 만들 수 있습니다. IoT 버튼과 노브로 기기를 단계별로 세밀하게 제어하는 루틴을 손쉽게 구성해보세요.</p>
+              </div>
             </div>
-            <span class="relative z-10 inline-flex shrink-0 items-center justify-center gap-3 self-start md:self-auto px-6 py-3 rounded-full bg-white text-brand-dark font-extrabold shadow-lg group-hover:bg-blue-50 transition-colors">
+            <span class="inline-flex shrink-0 items-center justify-center gap-2 self-start md:self-auto h-12 px-6 rounded-full !bg-white !text-brand-dark font-semibold shadow-lg">
               룰빌더 바로가기
               <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
             </span>
           </a>
         </section>
 
-        <!-- 3. Community (Redesigned) -->
+        <!-- 5. Community (Redesigned) -->
         <section class="max-w-6xl mx-auto w-full grid grid-cols-1 md:grid-cols-3 gap-6">
             
             <!-- Gallery -->
-            <a href="https://gall.dcinside.com/mgallery/board/lists/?id=smartthings" target="_blank" class="group relative overflow-hidden bg-slate-900 rounded-[2rem] p-8 min-h-[320px] flex flex-col justify-between shadow-lg hover:shadow-2xl hover:scale-[1.02] transition-all duration-300 col-span-1 md:col-span-2">
-                <div class="absolute inset-0 bg-gradient-to-br from-purple-600/30 to-blue-600/30 group-hover:opacity-100 transition-opacity"></div>
-                <div class="absolute -right-10 -top-10 text-white/5 group-hover:text-white/10 transition-colors transform group-hover:rotate-12 duration-500">
+            <a href="https://gall.dcinside.com/mgallery/board/lists/?id=smartthings" target="_blank" class="group relative overflow-hidden bg-gradient-to-br from-brand-dark to-brand rounded-3xl p-8 min-h-[320px] flex flex-col justify-between shadow-lg hover:shadow-2xl hover:scale-[1.02] transition-all duration-300 col-span-1 md:col-span-2">
+                                <div class="absolute -right-10 -top-10 text-white/5 group-hover:text-white/10 transition-colors transform group-hover:rotate-12 duration-500">
                      <svg width="240" height="240" viewBox="0 0 24 24" fill="currentColor"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
                 </div>
                 <div class="relative z-10">
                     <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-white text-xs font-bold mb-4 backdrop-blur-md">COMMUNITY</div>
-                    <h3 class="text-3xl md:text-4xl font-black text-white mb-3 leading-tight">스마트싱스<br>갤러리</h3>
-                    <p class="text-slate-300 font-medium max-w-sm">대한민국 스마트홈 유저들의<br>생생한 아이디어와 팁을 만나보세요.</p>
+                    <h3 class="text-3xl md:text-4xl font-bold text-white mb-3 leading-tight">스마트싱스<br>갤러리</h3>
+                    <p class="text-white/80 font-normal max-w-sm">대한민국 스마트홈 유저들의<br>생생한 아이디어와 팁을 만나보세요.</p>
                 </div>
                 <div class="relative z-10 flex justify-end">
                     <span class="w-12 h-12 rounded-full bg-white/20 backdrop-blur-md flex items-center justify-center text-white group-hover:bg-white group-hover:text-slate-900 transition-colors">
@@ -577,42 +723,42 @@
 
             <div class="flex flex-col gap-6 col-span-1">
                  <!-- Notion -->
-                <a href="https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=407&search_head=10&page=1" target="_blank" class="group relative overflow-hidden bg-[#FFF8F0] dark:bg-orange-950/30 rounded-[2rem] p-8 flex-1 shadow-sm hover:shadow-xl hover:scale-[1.02] transition-all border border-orange-100 dark:border-orange-900/50">
+                <a href="https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=407&search_head=10&page=1" target="_blank" class="group relative overflow-hidden bg-white dark:bg-slate-900 rounded-3xl p-8 flex-1 shadow-sm hover:shadow-xl hover:scale-[1.02] transition-all border border-slate-100 dark:border-slate-800">
                      <div class="absolute -right-6 -bottom-6 text-orange-500/10 dark:text-orange-500/20 group-hover:scale-110 transition-transform duration-500">
                          <svg width="140" height="140" viewBox="0 0 24 24" fill="currentColor"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
                      </div>
                      <div class="relative z-10">
-                         <h3 class="text-xl font-black text-slate-900 dark:text-white mb-1 group-hover:text-orange-600 dark:group-hover:text-orange-400 transition-colors">기초 가이드</h3>
+                         <h3 class="text-xl font-black text-slate-900 dark:text-white mb-1 group-hover:text-brand transition-colors">기초 가이드</h3>
                          <p class="text-sm text-slate-500 dark:text-slate-400 font-medium">스마트홈 개념잡기</p>
                      </div>
                 </a>
 
                 <!-- CleanThings -->
-                <a href="https://cleanthings.github.io/" target="_blank" class="group relative overflow-hidden bg-blue-50 dark:bg-blue-950/30 rounded-[2rem] p-8 flex-1 shadow-sm hover:shadow-xl hover:scale-[1.02] transition-all border border-blue-100 dark:border-blue-900/50">
-                     <div class="absolute -right-6 -bottom-6 text-blue-500/10 dark:text-blue-500/20 group-hover:scale-110 transition-transform duration-500">
-                         <svg width="140" height="140" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
-                     </div>
-                     <div class="relative z-10">
-                         <h3 class="text-xl font-black text-slate-900 dark:text-white mb-1 group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">CleanThings 인증된 제품</h3>
-                         <p class="text-sm text-slate-500 dark:text-slate-400 font-medium">중국산이 아니어서 보안에 우려가 없는 제품들.</p>
+                <a href="https://cleanthings.github.io/" target="_blank" class="group relative bg-white dark:bg-slate-900 rounded-3xl p-6 flex-1 shadow-sm hover:shadow-xl hover:scale-[1.02] transition-all border border-slate-100 dark:border-slate-800">
+                     <div class="relative z-10 flex items-center gap-4">
+                         <img src="images/icons/cleanthings/Clean_Things_logo.svg" alt="CleanThings 로고" class="h-11 w-11 shrink-0 object-contain" loading="lazy">
+                         <div class="min-w-0">
+                             <h3 class="text-lg font-black text-slate-900 dark:text-white group-hover:text-brand transition-colors">CleanThings 인증된 제품</h3>
+                             <p class="mt-0.5 text-sm text-slate-500 dark:text-slate-400 font-medium">중국산이 아니어서 보안에 우려가 없는 제품들.</p>
+                         </div>
                      </div>
                 </a>
             </div>
         </section>
       </div>
-      
+
       <!-- Common Encouragement & Footer -->
       <section id="common-footer-section" class="mt-20 pb-32 md:pb-12 no-print">
          <div class="text-center ">
-            <div class="p-8 rounded-[2rem] bg-blue-50/50 dark:bg-slate-800/50 border border-blue-100 dark:border-slate-270 backdrop-blur-sm">
+            <div class="p-8 rounded-3xl bg-blue-50/50 dark:bg-slate-800/50 border border-blue-100 dark:border-slate-700 backdrop-blur-sm">
                <h4 class="text-xl font-black text-slate-800 dark:text-white mb-3">쇼핑 리스트를 다 만드셨나요?</h4>
                <p class="text-slate-500 dark:text-slate-400 text-sm mb-6 leading-relaxed">
                   멋진 쇼핑 리스트를 저장하고<br>
                   스마트싱스 갤러리에 공유하여 IoT 제품을 추천받아 보세요.
                </p>
                <div class="flex justify-center gap-3">
-                  <button id="btn-footer-png" class="px-5 py-2.5 bg-white dark:bg-slate-700 shadow-sm border border-slate-200 dark:border-slate-600 rounded-full text-sm font-bold text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-600 transition-colors">이미지로 저장</button>
-                  <a href="https://gall.dcinside.com/mgallery/board/lists/?id=smartthings" target="_blank" class="px-5 py-2.5 bg-brand/10 text-brand rounded-full text-sm font-bold hover:bg-brand/20 transition-colors">스싱갤</a>
+                  <button id="btn-footer-png" class="h-11 px-6 bg-white dark:bg-slate-700 shadow-sm border border-slate-200 dark:border-slate-600 rounded-full text-sm font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-600 active:scale-[0.97] transition-all">이미지로 저장</button>
+                  <a href="https://gall.dcinside.com/mgallery/board/lists/?id=smartthings" target="_blank" class="h-11 px-6 inline-flex items-center bg-brand/10 text-brand hover:bg-brand/20 rounded-full text-sm font-semibold active:scale-[0.97] transition-all">스싱갤</a>
                </div>
             </div>
             
@@ -655,31 +801,31 @@
         <div class="p-8 flex items-center justify-between shrink-0">
            <div id="tuto-dots" class="flex gap-2"></div>
            <div class="flex gap-3">
-              <button id="tuto-prev" onclick="TutorialController.prev()" class="hidden px-4 py-2 text-slate-500 font-bold hover:bg-slate-100 dark:hover:bg-slate-800 rounded-xl">이전</button>
-              <button id="tuto-next" onclick="TutorialController.next()" class="px-6 py-2 bg-brand text-white font-bold rounded-xl shadow-lg shadow-brand/20">다음</button>
+              <button id="tuto-prev" onclick="TutorialController.prev()" class="hidden h-11 px-5 text-slate-500 font-semibold hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full">이전</button>
+              <button id="tuto-next" onclick="TutorialController.next()" class="h-11 px-6 bg-brand text-white font-semibold rounded-full">다음</button>
            </div>
         </div>
      </div>
   </div>
 
   <!-- Mobile FAB -->
-  <button id="btn-export-mobile" class="fixed right-4 bottom-28 z-50 bg-gradient-to-r from-brand-light to-brand text-white pl-4 pr-4 py-3.5 rounded-full shadow-2xl shadow-brand/40 flex items-center gap-2 active:scale-95 transition-transform no-print-target">
+  <button id="btn-export-mobile" class="fixed right-4 bottom-28 z-50 bg-brand text-white pl-5 pr-5 py-3.5 rounded-full shadow-2xl shadow-brand/40 flex items-center gap-2 active:scale-95 transition-transform no-print-target">
     <span class="font-bold text-sm">이미지로 저장</span>
   </button>
-  <button id="btn-tuto-mobile" onclick="TutorialController.open()" class="hidden fixed right-4 bottom-28 z-50 bg-gradient-to-r from-brand-light to-brand text-white pl-4 pr-4 py-3.5 rounded-full shadow-2xl shadow-brand/40 flex items-center gap-2 active:scale-95 transition-transform no-print-target">
+  <button id="btn-tuto-mobile" onclick="TutorialController.open()" class="hidden fixed right-4 bottom-28 z-50 bg-brand text-white pl-5 pr-5 py-3.5 rounded-full shadow-2xl shadow-brand/40 flex items-center gap-2 active:scale-95 transition-transform no-print-target">
     <span class="font-bold text-sm">튜토리얼</span>
   </button>
 
   <!-- Mobile Bottom Nav -->
-  <nav class="md:hidden fixed bottom-4 left-4 right-4 bg-white/80 dark:bg-slate-900/80 glass border border-white/50 dark:border-slate-700 shadow-2xl rounded-2xl p-2 flex justify-around z-40 no-print-target">
-    <button id="mobile-nav-device" class="flex flex-col items-center gap-1 p-2 text-brand">
-      <span class="text-[10px] font-bold">스마트홈</span>
+  <nav class="oui-inapp-nav md:hidden no-print-target backdrop-blur-md">
+    <button id="mobile-nav-device" class="flex flex-col items-center justify-center gap-0.5 px-3 py-2 rounded-full bg-brand/15 text-brand font-semibold transition-colors">
+      <span class="text-[13px]">스마트홈</span>
     </button>
-    <button id="mobile-nav-catalog" class="flex flex-col items-center gap-1 p-2 text-slate-400 dark:text-slate-500 active:text-brand">
-      <span class="text-[10px] font-bold">기기</span>
+    <button id="mobile-nav-catalog" class="flex flex-col items-center justify-center gap-0.5 px-3 py-2 rounded-full text-slate-500 dark:text-slate-400 hover:bg-brand/10 hover:text-brand transition-colors">
+      <span class="text-[13px]">기기</span>
     </button>
-    <button id="mobile-nav-help" class="flex flex-col items-center gap-1 p-2 text-slate-400 dark:text-slate-500 active:text-brand">
-      <span class="text-[10px] font-bold">도움말</span>
+    <button id="mobile-nav-help" class="flex flex-col items-center justify-center gap-0.5 px-3 py-2 rounded-full text-slate-500 dark:text-slate-400 hover:bg-brand/10 hover:text-brand transition-colors">
+      <span class="text-[13px]">도움말</span>
     </button>
   </nav>
 
@@ -716,6 +862,10 @@
           !Array.isArray(typeRows) || (catalog.schemaVersion === 3 && !Array.isArray(catalog.devices)) ||
           !Array.isArray(catalog.protocols) || !Array.isArray(catalog.presets)) {
         throw new Error('기기 카탈로그 형식이 올바르지 않습니다.');
+      }
+      const lastUpdatedEl = document.getElementById('catalog-last-updated');
+      if (lastUpdatedEl && catalog.last_updated) {
+        lastUpdatedEl.textContent = '마지막 업데이트: ' + String(catalog.last_updated).replace(/-/g, '.');
       }
       const profiles = {};
       const byName = {};
@@ -827,6 +977,7 @@
         Trash2: '<path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/><line x1="10" x2="10" y1="11" y2="17"/><line x1="14" x2="14" y1="11" y2="17"/>',
         Copy: '<rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/>',
         ChevronDown: '<path d="m6 9 6 6 6-6"/>',
+        ChevronRight: '<path d="m9 18 6-6-6-6"/>',
         ChevronUp: '<path d="m18 15-6-6-6 6"/>',
         ArrowUp: '<path d="m5 12 7-7 7 7"/><path d="M12 19V5"/>',
         ArrowDown: '<path d="M12 5v14"/><path d="m19 12-7 7-7-7"/>',
@@ -1406,7 +1557,7 @@
       }).join('');
 
       container.innerHTML = `
-        <div class="flex flex-wrap items-center justify-center gap-0.5 p-6 bg-slate-50/50 dark:bg-slate-900/30 rounded-[2.5rem] border border-slate-100 dark:border-slate-800/50 mb-8 select-none">
+        <div class="flex flex-wrap items-center justify-center gap-0.5 p-6 bg-slate-50/50 dark:bg-slate-900/30 rounded-3xl border border-slate-100 dark:border-slate-800/50 mb-8 select-none">
            ${bubbles}
         </div>
       `;
@@ -1458,10 +1609,10 @@
                  
                  return `
                    <div class="w-1/4 md:w-[12.5%] lg:w-[10%] flex flex-col items-center gap-2 group cursor-pointer relative" onclick="showAutoDetail('${auto.id}')" data-tooltip-target="true">
-                      <div class="w-14 h-14 rounded-full bg-gradient-to-br from-blue-50 to-white dark:from-slate-800 dark:to-slate-700 shadow-md border border-slate-100 dark:border-slate-600 flex items-center justify-center text-brand group-hover:scale-110 group-hover:shadow-brand/20 group-hover:border-brand/50 transition-all">
+                      <div class="w-14 h-14 rounded-full bg-gradient-to-br from-blue-50 to-white dark:from-slate-800 dark:to-slate-700 shadow-md flex items-center justify-center text-brand group-hover:scale-110 group-hover:shadow-brand/20 group-hover:border-brand/50 border border-slate-100 dark:border-slate-600 transition-all">
                          ${getIcon(auto.icon, 24)}
                       </div>
-                      <span class="text-[10px] md:text-xs font-bold text-slate-600 dark:text-slate-300 text-center leading-tight max-w-[80px] break-keep">${auto.name}</span>
+                      <span class="text-[12px] md:text-xs font-bold text-slate-600 dark:text-slate-300 text-center leading-tight max-w-[80px] break-keep">${auto.name}</span>
                       
                       <div class="tooltip-box absolute bottom-full left-1/2 -translate-x-1/2 mb-2 w-48 bg-slate-900 text-white text-xs rounded-xl p-3 opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none z-20 shadow-xl">
                          <div class="font-bold mb-1 text-brand-light">${auto.name}</div>
@@ -1583,22 +1734,29 @@
         { title: "커뮤니티에 공유하기 🗣️", desc: "스마트싱스 갤러리에 내 계획을 공유하고<br>전문가들의 조언을 받아보세요!", icon: "💬" },
         { title: "이제 시작해볼까요? 🚀", desc: "ShoppingThings가 당신의 스마트홈 여정을<br>항상 응원할게요!", icon: "🎉", isLast: true }
       ];
+      const edgeGuideSteps = [
+        { title: "초대 링크 열기 🔗", desc: `제품 상세의 초대 링크나 채널 링크를 엽니다.<br>삼성 계정으로 로그인한 뒤 <strong>Accept</strong>를 누르세요.<div class="mt-4 flex flex-wrap justify-center gap-x-4 gap-y-2 text-sm"><a class="font-bold text-brand underline" href="https://bestow-regional.api.smartthings.com/invite/eGM6w1AGNm2A" target="_blank" rel="noopener noreferrer">스마트싱스 공식 채널</a><a class="font-bold text-slate-500 underline dark:text-slate-400" href="https://sihas.notion.site/SmartThings-Edge-Driver-800dd7b419f44387af77fbd35c7d487a" target="_blank" rel="noopener noreferrer">SiHAS 공식 안내</a></div>`, icon: "🔗" },
+        { title: "허브 등록하기 📡", desc: "드라이버 페이지에서 사용할 허브를 찾아 <strong>Enroll</strong>을 누릅니다.<br>허브가 보이지 않으면 초대 링크에 로그인한 것과 같은 삼성 계정인지 확인하세요.", icon: "📡" },
+        { title: "드라이버 설치하기 📥", desc: `등록한 허브의 <strong>Available Drivers</strong>에서 필요한 드라이버를 찾아 <strong>Install</strong>을 누릅니다.<br><a class="mt-2 inline-block font-bold text-brand underline" href="https://developer.smartthings.com/docs/devices/hub-connected/enroll-in-a-shared-channel" target="_blank" rel="noopener noreferrer">공식 문서에서 자세히 보기</a>`, icon: "📥" },
+        { title: "기기 다시 연결하기 🔄", desc: "이미 등록된 기기는 <strong>⋮ → Driver</strong>에서 드라이버를 바꿀 수 있어요.<br>적용되지 않으면 기기를 삭제하고 <strong>기기 추가(+) → 주변 기기 검색</strong>으로 다시 페어링하세요.", icon: "🔄", isLast: true, actionLabel: "확인", action: "TutorialController.close()" }
+      ];
+      let deck = steps;
 
       function render() {
         const track = document.getElementById('tuto-track');
         const dots = document.getElementById('tuto-dots');
         if(!track) return;
 
-        track.innerHTML = steps.map((s, i) => `
+        track.innerHTML = deck.map((s, i) => `
           <div class="w-full shrink-0 flex flex-col items-center justify-center p-8 text-center slider-slide">
             <div class="text-6xl mb-6 animate-bounce">${s.icon}</div>
             <h3 class="text-2xl font-black text-slate-900 dark:text-white mb-4">${s.title}</h3>
             <p class="text-slate-500 dark:text-slate-400 leading-relaxed mb-8">${s.desc}</p>
-            ${s.isLast ? `<button onclick="TutorialController.close(); switchView('checklist')" class="px-8 py-3 bg-brand text-white rounded-full font-bold shadow-xl hover:scale-105 transition-transform">시작하기</button>` : ''}
+            ${s.isLast ? `<button onclick="${s.action || "TutorialController.close(); switchView('checklist')"}" class="px-8 py-3 bg-brand text-white rounded-full font-bold shadow-xl hover:scale-105 transition-transform">${s.actionLabel || '시작하기'}</button>` : ''}
           </div>
         `).join('');
         
-        dots.innerHTML = steps.map((_, i) => `
+        dots.innerHTML = deck.map((_, i) => `
           <div class="w-2 h-2 rounded-full transition-all ${i === currentStep ? 'bg-brand w-6' : 'bg-slate-300 dark:bg-slate-700'}"></div>
         `).join('');
         
@@ -1617,12 +1775,12 @@
         const prevBtn = document.getElementById('tuto-prev');
         const nextBtn = document.getElementById('tuto-next');
         if(prevBtn) prevBtn.classList.toggle('hidden', currentStep === 0);
-        if(nextBtn) nextBtn.innerText = currentStep === steps.length - 1 ? '완료' : '다음';
-        if(nextBtn) nextBtn.style.display = currentStep === steps.length - 1 ? 'none' : 'block';
+        if(nextBtn) nextBtn.innerText = currentStep === deck.length - 1 ? '완료' : '다음';
+        if(nextBtn) nextBtn.style.display = currentStep === deck.length - 1 ? 'none' : 'block';
       }
 
       function next() {
-        if (currentStep < steps.length - 1) {
+        if (currentStep < deck.length - 1) {
           currentStep++;
           updatePos();
         } else {
@@ -1638,7 +1796,8 @@
         }
       }
 
-      function open() {
+      function open(kind) {
+        deck = kind === 'edge' ? edgeGuideSteps : steps;
         currentStep = 0;
         const modal = document.getElementById('tutorial-modal');
         modal.classList.remove('hidden');
@@ -1772,7 +1931,7 @@
                 <div class="severity-dot ${top.severity} shrink-0"></div>
                 <div class="flex flex-col overflow-hidden">
                   <span class="text-xs font-bold text-slate-800 dark:text-slate-100 truncate">${top.message}</span>
-                  <span class="text-[10px] text-slate-500 truncate">${count > 1 ? `외 ${count-1}건의 항목이 있습니다.` : '탭하여 자세히 보기'}</span>
+                  <span class="text-[12px] text-slate-500 truncate">${count > 1 ? `외 ${count-1}건의 항목이 있습니다.` : '탭하여 자세히 보기'}</span>
                 </div>
               </div>
             </div>`;
@@ -1798,15 +1957,15 @@
               <div class="flex-1 min-w-0">
                 <div class="flex justify-between items-start gap-2">
                   <div class="text-xs font-bold text-slate-800 dark:text-slate-100 leading-tight">${r.message}</div>
-                  <div class="text-[10px] font-black ${r.impact > 0 ? 'text-brand' : 'text-red-500'} shrink-0">
+                  <div class="text-[12px] font-black ${r.impact > 0 ? 'text-brand' : 'text-red-500'} shrink-0">
                     ${r.impact > 0 ? '+' : ''}${r.impact}
                   </div>
                 </div>
-                ${r.related && r.related.length ? `<div class="text-[10px] text-slate-400 mt-1 truncate">관련: ${r.related.map(d=> (d.caps || []).includes('hub') ? '허브' : d.device).join(', ')}</div>` : ''}
+                ${r.related && r.related.length ? `<div class="text-[12px] text-slate-400 mt-1 truncate">관련: ${r.related.map(d=> (d.caps || []).includes('hub') ? '허브' : d.device).join(', ')}</div>` : ''}
               </div>
             </div>
            `).join('');
-           html += `<button id="btn-show-logic" class="text-[10px] text-center w-full py-2 underline text-slate-400 hover:text-brand">점수 산출 원리 보기</button></div></div>`;
+           html += `<button id="btn-show-logic" class="text-[12px] text-center w-full py-2 underline text-slate-400 hover:text-brand">점수 산출 원리 보기</button></div></div>`;
            stack.innerHTML = html;
            
            const foldBtn = getEl('stack-fold');
@@ -1840,10 +1999,10 @@
             <div class="space-y-2">
               <h4 class="font-bold text-slate-900 dark:text-white">상태 기준</h4>
               <div class="grid grid-cols-2 gap-2 text-xs font-bold text-white text-center">
-                <div class="p-2 bg-red-500 rounded">0-32 위험<br><span class="text-[10px] font-normal text-white/80">필수 허브 누락</span></div>
-                <div class="p-2 bg-orange-500 rounded">33-65 경고<br><span class="text-[10px] font-normal text-white/80">센서 부족/허브 없음</span></div>
-                <div class="p-2 bg-green-500 rounded">66-99 양호<br><span class="text-[10px] font-normal text-white/80">자동화 구성 완료</span></div>
-                <div class="p-2 bg-[#008DF7] rounded">100+ 최적<br><span class="text-[10px] font-normal text-white/80">확장성/신뢰성 확보</span></div>
+                <div class="p-2 bg-red-500 rounded">0-32 위험<br><span class="text-[12px] font-normal text-white/80">필수 허브 누락</span></div>
+                <div class="p-2 bg-orange-500 rounded">33-65 경고<br><span class="text-[12px] font-normal text-white/80">센서 부족/허브 없음</span></div>
+                <div class="p-2 bg-green-500 rounded">66-99 양호<br><span class="text-[12px] font-normal text-white/80">자동화 구성 완료</span></div>
+                <div class="p-2 bg-[#008DF7] rounded">100+ 최적<br><span class="text-[12px] font-normal text-white/80">확장성/신뢰성 확보</span></div>
               </div>
             </div>
           </div>`;
@@ -2059,13 +2218,14 @@
       const routeParams = new URLSearchParams(window.location.search);
       const requestedView = routeParams.get('view');
       if (requestedView === 'catalog' || requestedView === 'help' || requestedView === 'checklist') switchView(requestedView);
+      if ((requestedView === 'help' || !requestedView) && window.location.hash) scrollToHelpAnchor();
       const productRouteId = (routeParams.get('iotdevice') || routeParams.get('device'));
       if (productRouteId) {
         const product = getCatalogItems().find(item => item.productId === productRouteId);
         if (product) renderCatalogProductDetail(product);
         else { switchView('catalog'); document.getElementById('catalog-empty').textContent = '요청한 기기를 찾을 수 없습니다.'; document.getElementById('catalog-empty').classList.remove('hidden'); }
       }
-      window.addEventListener('popstate', () => { const params=new URLSearchParams(location.search); const id=params.get('iotdevice')||params.get('device'); const product=id&&getCatalogItems().find(item=>item.productId===id); if(product)renderCatalogProductDetail(product); else switchView(params.get('view')||'checklist'); });
+      window.addEventListener('popstate', () => { const params=new URLSearchParams(location.search); const id=params.get('iotdevice')||params.get('device'); const product=id&&getCatalogItems().find(item=>item.productId===id); if(product)renderCatalogProductDetail(product); else switchView(params.get('view')||'checklist'); if(window.location.hash) scrollToHelpAnchor(); });
       const pendingDeviceId = routeParams.get('addDevice');
       if (pendingDeviceId) {
         switchView('catalog');
@@ -2152,6 +2312,22 @@
       if (viewName === 'catalog') renderDeviceCatalog();
       if (viewName === 'help') requestAnimationFrame(setupAppStoreArrows);
     }
+
+    function scrollToHelpAnchor() {
+      let raw = window.location.hash.replace(/^#/, '');
+      try { raw = decodeURIComponent(raw); } catch (error) { /* 잘못된 인코딩은 그대로 사용 */ }
+      if (!raw) return;
+      // 페이지 로드 후 브라우저 스크롤 복원이 앵커 이동을 덮어쓸 수 있어 load 이후 한 번 더 맞춘다.
+      if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+      const jump = () => {
+        const target = document.getElementById(raw);
+        if (!target || target.offsetParent === null) return;
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      };
+      requestAnimationFrame(jump);
+      if (document.readyState === 'complete') setTimeout(jump, 350);
+      else window.addEventListener('load', () => { requestAnimationFrame(jump); setTimeout(jump, 350); }, { once: true });
+    }
     
     function renderMobileNav() {
        const mDev = document.getElementById('mobile-nav-device');
@@ -2163,8 +2339,8 @@
          if (!button.querySelector('svg')) button.insertAdjacentHTML('afterbegin', getIcon(icon, 18, 'shrink-0'));
        });
        
-       const activeClass = "flex flex-col items-center gap-1 p-2 text-brand transition-colors";
-       const inactiveClass = "flex flex-col items-center gap-1 p-2 text-slate-400 dark:text-slate-500 transition-colors";
+       const activeClass = "flex flex-col items-center justify-center gap-0.5 px-3 py-2 rounded-full bg-brand/15 text-brand font-semibold transition-colors";
+       const inactiveClass = "flex flex-col items-center justify-center gap-0.5 px-3 py-2 rounded-full text-slate-500 dark:text-slate-400 hover:bg-brand/10 hover:text-brand transition-colors";
        
        mDev.className = state.currentView === 'checklist' ? activeClass : inactiveClass;
        mCatalog.className = state.currentView === 'catalog' ? activeClass : inactiveClass;
@@ -2238,7 +2414,7 @@
           <div class="p-6 flex flex-col flex-1">
             <h4 class="text-xl font-black text-slate-900 dark:text-white mb-2 group-hover:text-brand transition-colors">${link.name}</h4>
             <div class="flex flex-wrap gap-1 mb-auto">
-               ${link.tags.map(t => `<span class="text-[10px] uppercase font-bold text-slate-400 bg-slate-100 dark:bg-slate-700 px-1.5 py-0.5 rounded">${t}</span>`).join('')}
+               ${link.tags.map(t => `<span class="text-[12px] uppercase font-bold text-slate-400 bg-slate-100 dark:bg-slate-700 px-1.5 py-0.5 rounded">${t}</span>`).join('')}
             </div>
             <div class="flex items-center text-sm font-bold text-slate-500 group-hover:text-brand transition-colors mt-4">
                바로가기 ${getIcon('ExternalLink', 14, 'ml-2')}
@@ -2276,7 +2452,7 @@
           cloudProtocols: Array.isArray(product.cloud_protocols) ? product.cloud_protocols : [],
           requiresHub: typeof support.requires_hub === 'boolean' ? support.requires_hub : null,
           smartthingsStatus: typeof support.status === 'string' ? support.status : '',
-          driverType: typeof support.driver_type === 'string' ? support.driver_type : '',
+          connectionType: typeof support.connection_type === 'string' ? support.connection_type : '',
           cleanGrade: typeof product.clean_things?.grade === 'string' ? product.clean_things.grade : '',
           images: Array.isArray(product.images) ? product.images.filter(image => typeof image === 'string' && image.trim()) : [],
           icon: type?.icon || 'other',
@@ -2295,10 +2471,97 @@
       if (options.includes(current)) select.value = current;
     }
 
+
+    // ---- 공통: 가로 스크롤 화살표 (끝에 닿으면 해당 방향 화살표 숨김) ----
+    function setupScrollArrows(scroller, prev, next) {
+      if (!scroller || !prev || !next) return;
+      const update = () => {
+        const max = Math.max(0, scroller.scrollWidth - scroller.clientWidth);
+        prev.hidden = max <= 2 || scroller.scrollLeft <= 2;
+        next.hidden = max <= 2 || scroller.scrollLeft >= max - 2;
+      };
+      scroller.__updateArrows = update;
+      if (scroller.dataset.arrowsBound !== 'true') {
+        scroller.dataset.arrowsBound = 'true';
+        scroller.addEventListener('scroll', update, { passive: true });
+        window.addEventListener('resize', update, { passive: true });
+        if ('ResizeObserver' in window) new ResizeObserver(update).observe(scroller);
+        prev.addEventListener('click', () => scroller.scrollBy({ left: -scroller.clientWidth * 0.8, behavior: 'smooth' }));
+        next.addEventListener('click', () => scroller.scrollBy({ left: scroller.clientWidth * 0.8, behavior: 'smooth' }));
+      }
+      requestAnimationFrame(update);
+    }
+
+    // ---- 공통: 이미지 슬라이드 전환 애니메이션 ----
+    function slideSwapImage(img, src, dir) {
+      img.getAnimations?.().forEach(a => a.cancel());
+      img.dataset.fallback = '';
+      if (!img.animate || window.matchMedia('(prefers-reduced-motion: reduce)').matches) { img.src = src; return; }
+      const out = img.animate([{ transform: 'translateX(0)', opacity: 1 }, { transform: 'translateX(' + (-dir * 28) + 'px)', opacity: 0 }], { duration: 140, easing: 'ease-in', fill: 'forwards' });
+      out.onfinish = () => {
+        let done = false;
+        const enter = () => {
+          if (done) return; done = true; out.cancel();
+          img.animate([{ transform: 'translateX(' + (dir * 28) + 'px)', opacity: 0 }, { transform: 'translateX(0)', opacity: 1 }], { duration: 280, easing: 'cubic-bezier(0.2, 0, 0, 1)' });
+        };
+        img.addEventListener('load', enter, { once: true });
+        img.addEventListener('error', enter, { once: true });
+        img.src = src;
+        setTimeout(enter, 600);
+      };
+    }
+
+    // ---- 프로토콜 아이콘 (images/icons/protocols/) ----
+    const PROTOCOL_ICON_CACHE = new Map();
+    function protocolIconCandidates(name) {
+      const raw = String(name).trim(), lower = raw.toLowerCase();
+      const mapped = lower.startsWith('matter over ') ? 'matter' : lower;
+      const bases = [...new Set([
+        'icon_' + mapped.replace(/[^a-z0-9가-힣]+/g, ''),
+        'icon_' + mapped.replace(/[^a-z0-9가-힣]+/g, '-').replace(/^-+|-+$/g, ''),
+        mapped.replace(/[^a-z0-9가-힣]+/g, '-').replace(/^-+|-+$/g, ''),
+        mapped.replace(/[^a-z0-9가-힣]+/g, ''),
+        raw,
+        lower,
+        lower.replace(/\s+/g, '_')
+      ])].filter(Boolean);
+      const list = [];
+      bases.forEach(base => ['svg', 'png', 'webp'].forEach(ext => list.push('images/icons/protocols/' + encodeURIComponent(base) + '.' + ext)));
+      return list;
+    }
+    function protocolIconFallback(img) {
+      const name = img.dataset.protocol, list = protocolIconCandidates(name);
+      const next = Number(img.dataset.i || 0) + 1;
+      if (next < list.length) { img.dataset.i = String(next); img.src = list[next]; return; }
+      PROTOCOL_ICON_CACHE.set(name, false);
+      const chip = document.createElement('span'); chip.className = 'protocol-chip'; chip.textContent = name; img.replaceWith(chip);
+    }
+    function protocolIconOk(img) { PROTOCOL_ICON_CACHE.set(img.dataset.protocol, img.getAttribute('src')); }
+    function protocolIconsBlock(protocols, inline) {
+      const expanded = [];
+      for (const name of (protocols || [])) {
+        if (!name || name === '정보 없음') continue;
+        const lower = String(name).trim().toLowerCase();
+        if (lower === 'matter over wi-fi' || lower === 'matter over wifi') {
+          expanded.push('Matter', 'Wi-Fi');
+        } else if (lower === 'matter over thread') {
+          expanded.push('Matter', 'Thread');
+        } else {
+          expanded.push(name);
+        }
+      }
+      const names = [...new Set(expanded)];
+      if (!names.length) return '';
+      return '<div class="protocol-icons' + (inline ? ' is-inline' : '') + '" aria-label="지원 프로토콜">' + names.map(name => {
+        const cached = PROTOCOL_ICON_CACHE.get(name);
+        if (cached === false) return '<span class="protocol-chip">' + escapeHtml(name) + '</span>';
+        const src = cached || protocolIconCandidates(name)[0];
+        return '<img src="' + src + '" alt="' + escapeHtml(name) + '" title="' + escapeHtml(name) + '" data-protocol="' + escapeHtml(name) + '" data-i="0" onload="protocolIconOk(this)" onerror="protocolIconFallback(this)">';
+      }).join('') + '</div>';
+    }
+
     function renderCatalogFilterControls(items) {
       const defs = [
-        {key:'category', title:'카테고리', values: [...new Set([...DEVICE_CATEGORIES, ...items.flatMap(item=>item.categories)])].map(value=>({value,label:value}))},
-        {key:'type', title:'디바이스 타입', values:Object.entries(DEVICE_PROFILE).map(([id,p])=>({value:id,label:p.name}))},
         {key:'brand', title:'브랜드', values:[...new Set(items.map(item=>item.brand||'정보 없음'))].map(value=>({value,label:value}))},
         {key:'protocol', title:'프로토콜', values:[...new Set(items.flatMap(item=>item.protocols.length?item.protocols:['정보 없음']))].map(value=>({value,label:value}))},
         {key:'connection', title:'연결 방식', values:[{value:'local',label:'Local'},{value:'cloud',label:'Cloud'}]},
@@ -2308,6 +2571,18 @@
         {key:'country', title:'나라', values:[...new Set(items.map(item=>item.country||'정보 없음'))].map(value=>({value,label:value}))},
         {key:'color', title:'컬러', values:[...new Set(items.flatMap(item=>item.colors.map(color=>color.name)))].map(value=>({value,label:value}))}
       ];
+      const strip=document.getElementById('catalog-type-strip');
+      if(strip){
+        const cats=CATALOG_FILTERS.category;
+        const types=Object.entries(DEVICE_PROFILE).filter(([id,p])=>!cats.length||cats.includes(p.category));
+        if(CATALOG_FILTERS.type.length&&!types.some(([id])=>id===CATALOG_FILTERS.type[0]))CATALOG_FILTERS.type=[];
+        const cur=CATALOG_FILTERS.type[0]||'';
+        const keep=strip.scrollLeft;
+        const radio=(value,label,inner)=>'<button type="button" role="radio" aria-checked="'+(cur===value)+'" tabindex="'+(cur===value?0:-1)+'" data-type-radio="'+escapeHtml(value)+'" class="type-item"><span class="type-tile">'+inner+'</span><span class="type-label">'+escapeHtml(label)+'</span></button>';
+        strip.innerHTML=radio('','전체',getIcon('Grid',34))+types.map(([id,p])=>radio(id,p.name,'<img src="images/icons/deviceprofiles/'+escapeHtml(p.icon)+'.png" alt="" draggable="false" onerror="this.onerror=null;this.src=\'images/icons/deviceprofiles/'+escapeHtml(p.icon)+'.webp\'">')).join('');
+        strip.scrollLeft=keep;
+        requestAnimationFrame(()=>strip.__updateArrows&&strip.__updateArrows());
+      }
       const controls=document.getElementById('catalog-filter-controls');
       if(controls) controls.innerHTML=defs.map(def=>{
         const selected=CATALOG_FILTERS[def.key]; const open=CATALOG_OPEN_FILTER===def.key;
@@ -2340,14 +2615,31 @@
       if(badge)badges.push('<span class="inline-flex items-center rounded-xl px-3 py-1"><img class="h-16 md:h-20 w-auto object-contain" src="images/badges/'+badge+'(white).svg" alt="'+escapeHtml(clean)+' 인증"></span>');
       const excluded=new Set(['device_id','model_name','category','brand','images','local_protocols','cloud_protocols','colors','model_code','community_reviews']);
       const label=k=>k.split('_').map(part=>part.charAt(0).toUpperCase()+part.slice(1)).join(' ');
-      const value=v=>{if(v===null||v===undefined||v==='')return '<span class="text-slate-400">정보 없음</span>';if(Array.isArray(v))return v.length?'<div class="flex flex-wrap gap-2">'+v.map(x=>'<span class="rounded-xl bg-slate-100 px-3 py-2 text-sm dark:bg-slate-800">'+value(x)+'</span>').join('')+'</div>':'없음';if(typeof v==='object')return '<dl class="grid gap-3 sm:grid-cols-2">'+Object.entries(v).map(([k,x])=>'<div class="rounded-xl bg-slate-50 p-3 dark:bg-slate-950"><dt class="mb-1 text-xs font-bold text-slate-400">'+escapeHtml(label(k))+'</dt><dd class="break-words text-sm text-slate-700 dark:text-slate-200">'+value(x)+'</dd></div>').join('')+'</dl>';if(typeof v==='boolean')return v?'예':'아니요';if(typeof v==='string'&&(v.startsWith('https://')||v.startsWith('http://')))return '<a class="break-all text-sky-600 underline" href="'+escapeHtml(v)+'" target="_blank" rel="noopener noreferrer">'+escapeHtml(v)+'</a>';return escapeHtml(v);};
-      const fields=Object.entries(product).filter(([key])=>!excluded.has(key)).map(([key,val])=>'<section class="rounded-2xl border border-slate-200 bg-white p-4 md:p-5 dark:border-slate-700 dark:bg-slate-900"><h2 class="mb-3 text-sm font-black text-slate-800 dark:text-white">'+escapeHtml(label(key))+'</h2><div class="text-sm leading-relaxed text-slate-600 dark:text-slate-300">'+value(val)+'</div></section>').join('');
+      const value=v=>{if(v===null||v===undefined||v==='')return '<span class="text-slate-400">정보 없음</span>';if(Array.isArray(v))return v.length?'<div class="flex flex-wrap gap-2">'+v.map(x=>'<span class="rounded-xl bg-slate-100 px-3 py-2 text-sm dark:bg-slate-800">'+value(x)+'</span>').join('')+'</div>':'없음';if(typeof v==='object')return '<dl class="grid gap-3 sm:grid-cols-2">'+Object.entries(v).filter(([k])=>k!=='driver_type').map(([k,x])=>'<div class="rounded-xl bg-slate-50 p-3 dark:bg-slate-950"><dt class="mb-1 text-xs font-bold text-slate-400">'+escapeHtml(label(k))+'</dt><dd class="break-words text-sm text-slate-700 dark:text-slate-200">'+value(k==='status'?({official_wwst:'Works with SmartThings',community_edge_driver:'커뮤니티 엣지드라이버',community:'커뮤니티',third_party:'서드파티'}[x]||x):x)+'</dd></div>').join('')+'</dl>';if(typeof v==='boolean')return v?'예':'아니요';if(typeof v==='string'&&(v.startsWith('https://')||v.startsWith('http://')))return '<a class="break-all text-sky-600 underline" href="'+escapeHtml(v)+'" target="_blank" rel="noopener noreferrer">'+escapeHtml(v)+'</a>';return escapeHtml(v);};
+      const fields=Object.entries(product).filter(([key])=>!excluded.has(key)).sort(([a],[b])=>(a==='purchase_links'?1:0)-(b==='purchase_links'?1:0)).map(([key,val])=>'<section class="rounded-2xl border border-slate-200 bg-white p-4 md:p-5 dark:border-slate-700 dark:bg-slate-900"><h2 class="mb-3 text-sm font-black text-slate-800 dark:text-white">'+escapeHtml(label(key))+'</h2><div class="text-sm leading-relaxed text-slate-600 dark:text-slate-300">'+value(val)+'</div></section>').join('');
       const reviews=Array.isArray(product.community_reviews)?product.community_reviews:[];
       const reviewCards=reviews.map(review=>{let stamp=String(review.published_at||review.published_date||'').replace('T',' ');if(stamp.endsWith('+09:00'))stamp=stamp.slice(0,-6);if(stamp.length>=19)stamp=stamp.slice(0,4)+'.'+stamp.slice(5,7)+'.'+stamp.slice(8,19);const image=review.image?'<img class="mb-4 w-full rounded-2xl object-cover" src="'+escapeHtml(review.image)+'" alt="">':'';return '<a class="mb-4 block break-inside-avoid overflow-hidden rounded-3xl border border-slate-200/80 bg-white/75 p-5 backdrop-blur-xl transition-all hover:-translate-y-1 hover:border-brand/30 hover:shadow-xl dark:border-slate-700 dark:bg-slate-900/70" href="'+escapeHtml(review.url)+'" target="_blank" rel="noopener noreferrer">'+image+'<h3 class="text-lg font-black leading-snug text-slate-900 dark:text-white">'+escapeHtml(review.title)+'</h3><div class="mt-4 flex flex-wrap items-end justify-between gap-3 text-xs text-slate-500 dark:text-slate-400"><span class="font-bold">'+escapeHtml(review.author||review.author_type||'')+'</span><time>'+escapeHtml(stamp)+'</time></div></a>';}).join('');
-      const reviewSection=reviews.length?'<section class="mt-10"><h2 class="mb-5 text-xl font-black text-slate-900 dark:text-white">스마트싱스 갤러리 리뷰</h2><div class="columns-1 gap-4 md:columns-3">'+reviewCards+'</div></section>':'';
-      detailView.innerHTML='<button type="button" data-back-catalog class="mb-5 inline-flex items-center gap-2 rounded-full px-3 py-2 text-sm font-bold text-slate-500 hover:bg-white hover:shadow dark:text-slate-300 dark:hover:bg-slate-800">'+getIcon('ArrowLeft',17)+' 기기 목록</button><div class="grid gap-8 lg:grid-cols-2"><section class="flex min-w-0 gap-3" aria-label="제품 이미지"><div id="detail-thumbnails" class="hidden shrink-0 flex-col gap-2 md:flex"></div><div class="catalog-image-frame relative min-w-0 flex-1 self-start overflow-hidden rounded-3xl border border-slate-200 bg-white p-4 dark:border-slate-700 dark:bg-slate-900"><img id="detail-main-image" class="aspect-square w-full object-contain" alt="'+escapeHtml(product.model_name)+'"><button type="button" data-detail-prev class="carousel-arrow-button catalog-image-page-button !opacity-100 !pointer-events-auto left-3" aria-label="이전 이미지">'+getIcon('ArrowLeft',19)+'</button><button type="button" data-detail-next class="carousel-arrow-button catalog-image-page-button !opacity-100 !pointer-events-auto right-3" aria-label="다음 이미지">'+getIcon('ArrowLeft',19,'rotate-180')+'</button><div id="detail-dots" class="catalog-image-dots"></div></div></section><section class="flex flex-col justify-center"><p class="text-sm font-bold text-brand">'+escapeHtml(product.brand||'')+'</p><h1 class="mt-2 text-3xl font-black tracking-tight text-slate-900 dark:text-white md:text-4xl">'+escapeHtml(product.model_name)+'</h1><p id="detail-model-code" class="mt-4 text-lg font-bold text-slate-500 dark:text-slate-300"></p><div id="detail-colors" class="mt-5 flex min-h-7 items-center justify-start gap-2"></div><button id="detail-add-home" type="button" class="mt-4 w-full max-w-sm rounded-xl bg-brand px-4 py-3 text-sm font-extrabold text-white shadow-sm hover:bg-brand-dark">추가</button><div class="mt-4 flex flex-wrap items-center gap-4">'+badges.join('')+'</div></section></div><section class="mt-8"><h2 class="mb-4 text-xl font-black text-slate-900 dark:text-white">제품 데이터</h2><div class="grid gap-3 md:grid-cols-2">'+fields+'</div></section>'+reviewSection;
+      const reviewSection=reviews.length?'<section class="mt-10"><h2 class="mb-5 text-xl font-black text-slate-900 dark:text-white">스마트싱스 갤러리의 리뷰</h2><div class="columns-1 gap-4 md:columns-3">'+reviewCards+'</div></section>':'';
+      const connectGuide='<a href="https://support.smartthings.com/hc/en-us/articles/360052390111-Devices-in-SmartThings" target="_blank" rel="noopener noreferrer" class="mt-3 inline-flex w-full max-w-sm items-center justify-center gap-2 rounded-full border border-brand/25 bg-brand/5 px-4 py-3 text-sm font-bold text-brand hover:bg-brand/10 dark:border-brand/40 dark:bg-brand/10 dark:text-brand-light">'+getIcon('ExternalLink',15)+' 삼성 스마트싱스에 '+escapeHtml(product.model_name)+'을 연결하는 법</a>';
+      const supportInfo=product.smartthings_support&&typeof product.smartthings_support==='object'?product.smartthings_support:{};
+      const legacyDriverType=typeof supportInfo.driver_type==='string'?supportInfo.driver_type:'';
+      const driverStatus=typeof supportInfo.status==='string'?supportInfo.status:'';
+      const connectionLabels=['Direct Connected Device','Hub Connected Device','Cloud Connected Device','Mobile Connected Device'];
+      const normalizeConnection=value=>connectionLabels.find(label=>label.toLowerCase()===String(value||'').trim().toLowerCase())||String(value||'').trim();
+      const connectionTypeRaw=(typeof supportInfo.connection_type==='string'?supportInfo.connection_type:'').split(/[;,|]/).map(normalizeConnection).filter(Boolean);
+      const connectionTypeFromLegacy=connectionLabels.find(label=>label.toLowerCase()===legacyDriverType.toLowerCase())||(/cloud/i.test(legacyDriverType)?'Cloud Connected Device':/direct/i.test(legacyDriverType)?'Direct Connected Device':/mobile/i.test(legacyDriverType)?'Mobile Connected Device':/matter/i.test(legacyDriverType)?(supportInfo.requires_hub?'Hub Connected Device':'Direct Connected Device'):/edge|hub/i.test(legacyDriverType)?'Hub Connected Device':'');
+      const connectionTypes=[...new Set(connectionTypeRaw.length?connectionTypeRaw:connectionTypeFromLegacy?[connectionTypeFromLegacy]:driverStatus==='community_edge_driver'||supportInfo.requires_hub===true?['Hub Connected Device']:[])];
+      const connectionType=connectionTypes.join(' · ');
+      const hasEdgeDriver=connectionTypes.includes('Hub Connected Device');
+      const sihasDriver=/sihas|시하스/i.test(product.brand||'')||/sihas|시하스/i.test(product.model_name||'');
+      const edgeInviteUrl=/^https?:\/\//i.test(supportInfo.edge_driver_invite_url||'')?supportInfo.edge_driver_invite_url:(sihasDriver?'https://bestow-regional.api.smartthings.com/invite/Y723xrDvZlrN':'https://bestow-regional.api.smartthings.com/invite/eGM6w1AGNm2A');
+      const edgeDocsUrl=/^https?:\/\//i.test(supportInfo.edge_driver_docs_url||'')?supportInfo.edge_driver_docs_url:(sihasDriver?'https://sihas.notion.site/SmartThings-Edge-Driver-800dd7b419f44387af77fbd35c7d487a':'https://developer.smartthings.com/docs/devices/hub-connected/enroll-in-a-shared-channel');
+      const driverStatusLabel=({official_wwst:'Works with SmartThings',community_edge_driver:'커뮤니티 엣지드라이버',community:'커뮤니티',third_party:'서드파티'})[driverStatus]||(driverStatus||'정보 없음');
+      const connectionPill=connectionType?'<p class="mt-3 flex flex-wrap items-center gap-2 text-sm"><span class="font-bold text-slate-400">SmartThings 기기 분류</span><span class="inline-flex items-center rounded-full bg-brand/10 px-3 py-1 text-xs font-bold text-brand">'+escapeHtml(connectionType)+'</span></p>':'';
+      const edgeSection=hasEdgeDriver?'<section class="mt-10"><h2 class="mb-5 text-xl font-black text-slate-900 dark:text-white">엣지드라이버 정보</h2><div class="rounded-3xl border border-slate-200 bg-white/80 p-5 shadow-sm dark:border-slate-700 dark:bg-slate-900/70 md:p-6"><dl class="grid gap-3 sm:grid-cols-2"><div class="rounded-2xl bg-slate-50 p-4 dark:bg-slate-950"><dt class="mb-1 text-xs font-bold text-slate-400">기기 분류</dt><dd class="break-words text-sm font-bold text-slate-700 dark:text-slate-200">'+escapeHtml(connectionType)+'</dd></div><div class="rounded-2xl bg-slate-50 p-4 dark:bg-slate-950"><dt class="mb-1 text-xs font-bold text-slate-400">연동 상태</dt><dd class="break-words text-sm font-bold text-slate-700 dark:text-slate-200">'+escapeHtml(driverStatusLabel)+'</dd></div></dl><p class="mt-4 text-sm leading-relaxed text-slate-500 dark:text-slate-400">초대 링크로 허브를 채널에 등록한 뒤 드라이버를 설치하세요. 이미 등록된 기기는 기기 상세에서 드라이버를 바꾸거나, 필요하면 다시 페어링할 수 있습니다.</p><div class="mt-5 flex flex-wrap gap-3"><a href="'+escapeHtml(edgeInviteUrl)+'" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-full bg-brand px-5 py-3 text-sm font-semibold text-white shadow-sm hover:bg-brand-dark active:scale-[0.97]">'+getIcon('ExternalLink',15)+' 엣지드라이버 초대 링크</a><a href="'+escapeHtml(edgeDocsUrl)+'" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-5 py-3 text-sm font-bold text-slate-700 shadow-sm hover:border-brand hover:text-brand dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:border-brand">'+getIcon('Info',15)+' 엣지드라이버 정보</a><button type="button" onclick="TutorialController.open(\'edge\')" class="inline-flex items-center gap-2 rounded-full border border-brand/25 bg-brand/5 px-5 py-3 text-sm font-bold text-brand hover:bg-brand/10 dark:border-brand/40 dark:bg-brand/10 dark:text-brand-light">'+getIcon('Book',15)+' 엣지드라이버 설치 방법 보기</button></div><p class="mt-3 text-xs text-slate-400 dark:text-slate-500">초대 링크는 개발자가 변경할 수 있습니다. 최신 링크는 정보 페이지에서 확인하세요.</p></div></section>':'';
+      detailView.innerHTML='<button type="button" data-back-catalog class="mb-5 inline-flex items-center gap-2 rounded-full px-3 py-2 text-sm font-bold text-slate-500 hover:bg-white hover:shadow dark:text-slate-300 dark:hover:bg-slate-800">'+getIcon('ArrowLeft',17)+' 기기 목록</button><div class="grid gap-8 lg:grid-cols-2"><section class="flex min-w-0 gap-3" aria-label="제품 이미지"><div id="detail-thumbnails" class="hidden shrink-0 flex-col gap-2 md:flex"></div><div class="catalog-image-frame relative min-w-0 flex-1 self-start overflow-hidden rounded-3xl border border-slate-200 bg-white p-4 dark:border-slate-700 dark:bg-slate-900"><img id="detail-main-image" class="aspect-square w-full object-contain" alt="'+escapeHtml(product.model_name)+'">'+protocolIconsBlock([...new Set((Array.isArray(product.protocols)?product.protocols:[]).filter(x=>typeof x==='string').map(x=>x.replace(/ \((?:Local|Cloud)\)/g,'')))])+'<button type="button" data-detail-prev class="carousel-arrow-button catalog-image-page-button left-3" aria-label="이전 이미지">'+getIcon('ArrowLeft',19)+'</button><button type="button" data-detail-next class="carousel-arrow-button catalog-image-page-button right-3" aria-label="다음 이미지">'+getIcon('ArrowLeft',19,'rotate-180')+'</button><div id="detail-dots" class="catalog-image-dots"></div></div></section><section class="flex flex-col justify-center"><p class="text-sm font-bold text-brand">'+escapeHtml(product.brand||'')+'</p><h1 class="font-name mt-2 text-3xl tracking-tight text-slate-900 dark:text-white md:text-4xl">'+escapeHtml(product.model_name)+'</h1><p id="detail-model-code" class="mt-4 text-lg font-bold text-slate-500 dark:text-slate-300"></p>'+connectionPill+'<div id="detail-colors" class="mt-5 flex min-h-7 items-center justify-start gap-2"></div><button id="detail-add-home" type="button" class="mt-4 w-full max-w-sm rounded-xl bg-brand px-4 py-3 text-sm font-extrabold text-white shadow-sm hover:bg-brand-dark">추가</button>'+connectGuide+'<div class="mt-4 flex flex-wrap items-center gap-4">'+badges.join('')+'</div></section></div><section class="mt-8"><h2 class="mb-4 text-xl font-black text-slate-900 dark:text-white">제품 데이터</h2><div class="grid gap-3 md:grid-cols-2">'+fields+'</div></section>'+edgeSection+reviewSection;
       let current=0;const main=document.getElementById('detail-main-image'),dots=document.getElementById('detail-dots'),thumbs=document.getElementById('detail-thumbnails');
-      function showImage(index){current=(index+images.length)%images.length;main.src=images[current];dots.innerHTML=images.map((_,i)=>'<button type="button" class="catalog-image-dot" data-detail-index="'+i+'" aria-label="'+(i+1)+'번째 이미지" aria-current="'+(i===current)+'"></button>').join('');thumbs.innerHTML=images.map((src,i)=>'<button type="button" data-detail-index="'+i+'" class="rounded-lg border p-1 '+(i===current?'border-brand ring-2 ring-brand/20':'border-slate-200 dark:border-slate-700')+'"><img class="h-12 w-12 object-contain" src="'+escapeHtml(src)+'" alt=""></button>').join('');}
+      function showImage(index){const target=Math.max(0,Math.min(images.length-1,index));const dir=target>=current?1:-1;const moved=target!==current;current=target;if(!main.getAttribute('src'))main.src=images[current];else if(moved)slideSwapImage(main,images[current],dir);const pv=detailView.querySelector('[data-detail-prev]'),nx=detailView.querySelector('[data-detail-next]');if(pv)pv.hidden=current<=0;if(nx)nx.hidden=current>=images.length-1;dots.innerHTML=images.map((_,i)=>'<button type="button" class="catalog-image-dot" data-detail-index="'+i+'" aria-label="'+(i+1)+'번째 이미지" aria-current="'+(i===current)+'"></button>').join('');thumbs.innerHTML=images.map((src,i)=>'<button type="button" data-detail-index="'+i+'" class="rounded-lg border p-1 '+(i===current?'border-brand ring-2 ring-brand/20':'border-slate-200 dark:border-slate-700')+'"><img class="h-12 w-12 object-contain" src="'+escapeHtml(src)+'" alt=""></button>').join('');}
       showImage(0);detailView.querySelector('[data-detail-prev]').onclick=()=>showImage(current-1);detailView.querySelector('[data-detail-next]').onclick=()=>showImage(current+1);dots.onclick=e=>{const b=e.target.closest('[data-detail-index]');if(b)showImage(Number(b.dataset.detailIndex));};thumbs.onclick=e=>{const b=e.target.closest('[data-detail-index]');if(b)showImage(Number(b.dataset.detailIndex));};
       const colorArea=document.getElementById('detail-colors'),codeFor=color=>color?.model_code||product.model_code||'정보 없음';
       if(colors.length)colorArea.innerHTML=colors.map((color,i)=>'<button type="button" data-detail-color="'+i+'" aria-label="'+escapeHtml(color.name||'컬러')+'" aria-pressed="'+(i===0)+'" class="h-6 w-6 rounded-full border border-slate-300 shadow-sm dark:border-slate-600 '+(i===0?'ring-2 ring-brand ring-offset-2 dark:ring-offset-slate-900':'')+'" style="background-color:'+(/^#[0-9a-f]{6}$/i.test(color.hex||'')?color.hex:'#d1d5db')+'"></button>').join('');
@@ -2384,7 +2676,7 @@
       grid.classList.toggle('hidden', visible.length === 0);
 
       const supportLabel = item => {
-        if (item.smartthingsStatus === 'official_wwst') return /edge driver/i.test(item.driverType) ? '스마트싱스 지원 / 엣지 드라이버 있음' : '스마트싱스 지원';
+        if (item.smartthingsStatus === 'official_wwst') return 'Works with SmartThings';
         if (item.smartthingsStatus === 'community_edge_driver') return '커뮤니티 엣지 드라이버 있음';
         if (item.smartthingsStatus === 'unsupported') return '미지원';
         return item.smartthingsStatus || '정보 없음';
@@ -2397,27 +2689,25 @@
         CATALOG_IMAGE_PAGES.set(item.id, currentImagePage);
         const protocols = item.protocols.length ? item.protocols : ['정보 없음'];
         return `<article data-product-url="?iotdevice=${encodeURIComponent(item.productId)}" tabindex="0" class="group flex h-full cursor-pointer flex-col overflow-hidden rounded-3xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all focus:outline-none focus:ring-2 focus:ring-brand/40">
+          ${(item.requiresHub === true || item.protocols.length) ? `<div class="flex items-center gap-2 px-4 pt-4">${item.requiresHub === true ? '<span class="shrink-0 text-sm font-extrabold text-slate-500 dark:text-slate-300">허브 필요</span>' : ''}<div class="ml-auto min-w-0">${protocolIconsBlock(item.protocols, true)}</div></div>` : ''}
           <div class="catalog-image-frame group/image relative w-full aspect-square overflow-hidden bg-transparent p-6 flex items-center justify-center">
             <img data-catalog-image src="${escapeHtml(imageUrls[currentImagePage])}" alt="${escapeHtml(item.name)}" loading="lazy" class="max-w-full max-h-full w-full h-full object-contain drop-shadow-md group-hover:scale-105 transition-transform duration-300" onerror="if(this.dataset.fallback){this.onerror=null;this.src='images/icons/deviceprofiles/other.png'}else{this.dataset.fallback='1';this.src='images/icons/deviceprofiles/${item.icon}.png'}">
-            <span class="absolute left-3 top-3 rounded-full bg-white/90 dark:bg-slate-900/90 px-2.5 py-1 text-[10px] font-extrabold text-slate-500 dark:text-slate-300">${escapeHtml(item.category)}</span>
-            ${item.requiresHub === true ? '<span class="absolute right-3 top-3 rounded-full bg-amber-100/95 dark:bg-amber-400/20 px-2.5 py-1 text-[10px] font-extrabold text-amber-700 dark:text-amber-300">허브 필요</span>' : ''}
             ${imageUrls.length > 1 ? `<div class="catalog-image-pager" role="group" aria-label="${escapeHtml(item.name)} 이미지 선택">
-              <button type="button" class="carousel-arrow-button catalog-image-page-button catalog-image-page-prev" data-catalog-image-step="-1" data-device-key="${escapeHtml(item.id)}" aria-label="이전 이미지">${getIcon('ArrowLeft', 17)}</button>
+              <button type="button" class="carousel-arrow-button catalog-image-page-button catalog-image-page-prev" ${currentImagePage <= 0 ? 'hidden' : ''} data-catalog-image-step="-1" data-device-key="${escapeHtml(item.id)}" aria-label="이전 이미지">${getIcon('ArrowLeft', 17)}</button>
               <div class="catalog-image-dots">${imageUrls.map((_, page) => `<button type="button" class="catalog-image-dot" data-catalog-image-index="${page}" data-device-key="${escapeHtml(item.id)}" aria-label="${page + 1}번째 이미지" aria-current="${page === currentImagePage}"></button>`).join('')}</div>
-              <button type="button" class="carousel-arrow-button catalog-image-page-button catalog-image-page-next" data-catalog-image-step="1" data-device-key="${escapeHtml(item.id)}" aria-label="다음 이미지">${getIcon('ArrowLeft', 17, 'rotate-180')}</button>
+              <button type="button" class="carousel-arrow-button catalog-image-page-button catalog-image-page-next" ${currentImagePage >= imageUrls.length - 1 ? 'hidden' : ''} data-catalog-image-step="1" data-device-key="${escapeHtml(item.id)}" aria-label="다음 이미지">${getIcon('ArrowLeft', 17, 'rotate-180')}</button>
             </div>` : ''}
           </div>
           <div class="flex flex-1 flex-col p-4">
-            <button type="button" data-catalog-brand="${escapeHtml(item.brand || '정보 없음')}" class="w-fit max-w-full truncate text-left text-xs font-bold text-brand hover:underline">${escapeHtml(item.brand || '브랜드 정보 없음')}</button>
-            <h3 class="mt-1 min-h-11 font-black leading-snug text-slate-900 dark:text-white"><a class="hover:text-brand" href="?iotdevice=${encodeURIComponent(item.productId)}">${escapeHtml(item.name)}</a></h3>
-            <p class="mt-1 text-[11px] font-semibold text-slate-400">${escapeHtml(item.modelCode || '정보 없음')}</p>
+            <button type="button" data-catalog-brand="${escapeHtml(item.brand || '정보 없음')}" class="inline-flex w-fit max-w-full items-center gap-0.5 text-left text-sm md:text-[15px] font-bold text-brand hover:underline"><span class="truncate">${escapeHtml(item.brand || '브랜드 정보 없음')}</span>${getIcon('ChevronRight', 16, 'shrink-0')}</button>
+            <h3 class="font-name mt-1.5 min-h-[3.5rem] text-lg md:text-xl leading-snug text-slate-900 dark:text-white"><a class="hover:text-brand" href="?iotdevice=${encodeURIComponent(item.productId)}">${escapeHtml(item.name)}</a></h3>
+            <p class="mt-1 text-sm font-semibold text-slate-400">${escapeHtml(item.modelCode || '정보 없음')}</p>
             ${item.colors.length ? `<div class="mt-3 flex min-h-7 items-center justify-start gap-2" aria-label="컬러">${item.colors.map(color => `<span class="inline-flex h-5 w-5 rounded-full border border-slate-300 dark:border-slate-600 shadow-sm" style="background-color:${/^#[0-9a-f]{6}$/i.test(color.hex) ? color.hex : '#d1d5db'}" title="${escapeHtml(color.name)}" aria-label="${escapeHtml(color.name)}"></span>`).join('')}</div>` : ''}
-            <dl class="mt-4 space-y-2 border-t border-slate-100 dark:border-slate-800 pt-3 text-[11px]">
-              <div class="flex justify-between gap-2"><dt class="text-slate-400">스마트싱스 지원</dt><dd class="text-right font-bold text-slate-600 dark:text-slate-300">${escapeHtml(supportLabel(item))}</dd></div>
-              ${item.cleanGrade ? `<div class="flex justify-between gap-2"><dt class="text-slate-400">CleanThings</dt><dd class="font-bold text-slate-600 dark:text-slate-300">${escapeHtml(cleanGradeLabel(item.cleanGrade))}</dd></div>` : ''}
-              <div class="flex justify-between gap-2"><dt class="text-slate-400">나라</dt><dd class="font-bold text-slate-600 dark:text-slate-300">${escapeHtml(item.country || '정보 없음')}&#x20;</dd></div>
+            <dl class="mt-4 space-y-3 border-t border-slate-100 dark:border-slate-800 pt-4 text-left">
+              <div><dt class="text-xs font-semibold text-slate-400">스마트싱스 지원</dt><dd class="mt-0.5 text-sm md:text-[15px] font-bold leading-snug text-left text-slate-700 dark:text-slate-200">${escapeHtml(supportLabel(item))}</dd></div>
+              <div><dt class="text-xs font-semibold text-slate-400">나라</dt><dd class="mt-0.5 text-sm md:text-[15px] font-bold leading-snug text-left text-slate-700 dark:text-slate-200">${escapeHtml(item.country || '정보 없음')}</dd></div>
             </dl>
-            <div class="mt-auto pt-6"><button type="button" data-add-catalog-device="${escapeHtml(item.id)}" class="w-full rounded-xl bg-brand px-3 py-2.5 text-sm font-extrabold text-white shadow-sm hover:bg-brand-dark transition-colors">추가</button></div>
+            <div class="mt-auto pt-6"><button type="button" data-add-catalog-device="${escapeHtml(item.id)}" class="w-full rounded-xl bg-brand px-3 py-3 text-base font-extrabold text-white shadow-sm hover:bg-brand-dark transition-colors">추가</button></div>
           </div>
         </article>`;
       }).join('');
@@ -2435,9 +2725,13 @@
             if (!item || !image) return;
             const images = item.images.length ? item.images : ['images/icons/deviceprofiles/' + item.icon + '.png'];
             const current = CATALOG_IMAGE_PAGES.get(item.id) || 0;
-            const page = control.dataset.catalogImageIndex !== undefined ? Number(control.dataset.catalogImageIndex) : (current + Number(control.dataset.catalogImageStep) + images.length) % images.length;
-            CATALOG_IMAGE_PAGES.set(item.id, page); image.src = images[page]; image.dataset.fallback = '';
+            const raw = control.dataset.catalogImageIndex !== undefined ? Number(control.dataset.catalogImageIndex) : current + Number(control.dataset.catalogImageStep);
+            const page = Math.max(0, Math.min(images.length - 1, raw));
+            if (page === current) return;
+            CATALOG_IMAGE_PAGES.set(item.id, page); slideSwapImage(image, images[page], page > current ? 1 : -1);
             article.querySelectorAll('[data-catalog-image-index]').forEach(dot => dot.setAttribute('aria-current', String(Number(dot.dataset.catalogImageIndex) === page)));
+            const pv = article.querySelector('.catalog-image-page-prev'), nx = article.querySelector('.catalog-image-page-next');
+            if (pv) pv.hidden = page <= 0; if (nx) nx.hidden = page >= images.length - 1;
             return;
           }
           if (event.target.closest('button, a')) return;
@@ -2465,7 +2759,37 @@
         selectedArea.dataset.bound='true';
         selectedArea.addEventListener('click',event=>{const remove=event.target.closest('[data-filter-remove]');if(!remove)return;const key=remove.dataset.filterRemove;CATALOG_FILTERS[key]=CATALOG_FILTERS[key].filter(value=>value!==remove.dataset.filterValue);if(key==='category'&&CATALOG_FILTERS.category.length)CATALOG_FILTERS.type=CATALOG_FILTERS.type.filter(type=>CATALOG_FILTERS.category.includes(DEVICE_PROFILE[type]?.category));renderDeviceCatalog();});
       }
+      const typeStrip=document.getElementById('catalog-type-strip');
+      if(typeStrip&&typeStrip.dataset.bound!=='true'){
+        typeStrip.dataset.bound='true';
+        setupDragScroll(typeStrip);
+        setupScrollArrows(typeStrip,document.getElementById('type-prev'),document.getElementById('type-next'));
+        typeStrip.addEventListener('click',event=>{const b=event.target.closest('[data-type-radio]');if(!b)return;const v=b.dataset.typeRadio;CATALOG_FILTERS.type=v?[v]:[];CATALOG_OPEN_FILTER='';renderDeviceCatalog();const again=typeStrip.querySelector('[aria-checked="true"]');if(again)again.scrollIntoView({block:'nearest',inline:'nearest'});});
+        typeStrip.addEventListener('keydown',event=>{
+          if(!['ArrowRight','ArrowLeft','ArrowDown','ArrowUp','Home','End'].includes(event.key))return;
+          const items=[...typeStrip.querySelectorAll('[data-type-radio]')];const idx=items.findIndex(el=>el.getAttribute('aria-checked')==='true');
+          let next=event.key==='Home'?0:event.key==='End'?items.length-1:(idx+(event.key==='ArrowRight'||event.key==='ArrowDown'?1:-1)+items.length)%items.length;
+          event.preventDefault();items[next].click();const f=typeStrip.querySelector('[aria-checked="true"]');if(f)f.focus();
+        });
+      }
       const sortEl=document.getElementById('catalog-sort');if(sortEl&&sortEl.dataset.bound!=='true'){sortEl.dataset.bound='true';sortEl.addEventListener('change',renderDeviceCatalog);}
+      const sortUi=document.getElementById('catalog-sort-ui');
+      if(sortEl&&sortUi&&sortUi.dataset.bound!=='true'){
+        sortUi.dataset.bound='true';
+        const draw=open=>{
+          const cur=sortEl.options[sortEl.selectedIndex];
+          sortUi.innerHTML='<button type="button" data-sort-toggle aria-haspopup="listbox" aria-expanded="'+open+'" class="flex min-w-[10.5rem] items-center justify-between gap-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 pl-4 pr-3 py-3 text-left text-sm font-bold text-slate-700 dark:text-slate-200 shadow-sm hover:border-brand focus:outline-none focus:ring-2 focus:ring-brand/20"><span>'+escapeHtml(cur.text)+'</span>'+getIcon(open?'ChevronUp':'ChevronDown',16,'shrink-0 text-slate-400')+'</button>'+(open?'<div role="listbox" class="absolute right-0 top-full z-30 mt-2 min-w-full overflow-auto rounded-xl border border-slate-100 dark:border-slate-700 bg-white dark:bg-slate-800 p-1.5 shadow-xl">'+[...sortEl.options].map(o=>'<button type="button" role="option" aria-selected="'+(o.value===sortEl.value)+'" data-sort-value="'+o.value+'" class="flex w-full items-center justify-between gap-3 rounded-lg px-3 py-2.5 text-left text-sm whitespace-nowrap hover:bg-slate-50 dark:hover:bg-slate-700 '+(o.value===sortEl.value?'text-brand font-bold':'text-slate-700 dark:text-slate-200')+'"><span>'+escapeHtml(o.text)+'</span>'+(o.value===sortEl.value?getIcon('Check',15,'text-brand'):'')+'</button>').join('')+'</div>':'');
+        };
+        draw(false);
+        sortUi.addEventListener('click',event=>{
+          const t=event.target.closest('[data-sort-toggle]');
+          if(t){draw(t.getAttribute('aria-expanded')!=='true');return;}
+          const o=event.target.closest('[data-sort-value]');
+          if(o){sortEl.value=o.dataset.sortValue;sortEl.dispatchEvent(new Event('change'));draw(false);}
+        });
+        document.addEventListener('mousedown',event=>{if(!sortUi.contains(event.target)&&sortUi.querySelector('[aria-expanded="true"]'))draw(false);});
+        document.addEventListener('keydown',event=>{if(event.key==='Escape'&&sortUi.querySelector('[aria-expanded="true"]'))draw(false);});
+      }
       const reset=document.getElementById('catalog-filter-reset');
       if(reset&&reset.dataset.bound!=='true'){reset.dataset.bound='true';reset.addEventListener('click',()=>{if(!confirm('선택한 필터를 모두 초기화할까요?'))return;Object.keys(CATALOG_FILTERS).forEach(key=>CATALOG_FILTERS[key]=[]);CATALOG_OPEN_FILTER='';renderDeviceCatalog();});}
     }
@@ -2656,11 +2980,11 @@
       const generateTabs = () => {
         let html = state.rooms.map((r, i) => `
           <button data-action="select-room" data-idx="${i}" 
-            class="px-4 py-1.5 rounded-full text-sm font-bold whitespace-nowrap transition-all ${state.activeRoomIdx === i ? 'bg-slate-900 dark:bg-white text-white dark:text-slate-900' : 'text-slate-500 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800'}">
+            class="oui-chip ${state.activeRoomIdx === i ? 'bg-brand text-white' : 'bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 shadow-sm hover:bg-blue-50 dark:hover:bg-slate-800 hover:text-brand'}">
             ${r.name || '이름없음'}
           </button>
         `).join('');
-        html += `<button data-action="add-room" class="px-3 py-1.5 rounded-full text-sm font-bold text-brand hover:bg-brand/10 whitespace-nowrap flex items-center gap-1">${getIcon('Plus', 14)} ${window.innerWidth >= 768 ? '방 추가' : ''}</button>`;
+        html += `<button data-action="add-room" class="oui-chip text-brand hover:bg-brand/10 flex items-center gap-1">${getIcon('Plus', 14)} ${window.innerWidth >= 768 ? '방 추가' : ''}</button>`;
         return html;
       };
       
@@ -2682,27 +3006,27 @@
 
       const textSpans = sidebar.querySelectorAll('button > span');
       
-      const activeStyle = `bg-white/50 dark:bg-slate-800/50 hover:bg-white dark:hover:bg-slate-800 text-brand border-slate-100 dark:border-slate-700 shadow-sm font-bold`;
-      const inactiveStyle = `hover:bg-white/50 dark:hover:bg-slate-800/50 text-slate-500 dark:text-slate-400 hover:border-slate-100 dark:hover:border-slate-700 border-transparent font-bold`;
+      const activeStyle = `bg-white dark:bg-slate-800 text-brand font-semibold shadow-sm ring-1 ring-brand/20`;
+      const inactiveStyle = `hover:bg-white dark:hover:bg-slate-800 hover:text-brand hover:shadow-sm text-slate-500 dark:text-slate-400 font-medium`;
 
       if (state.sidebarMode === 'expanded') {
         sidebar.classList.replace('w-16', 'w-48'); sidebar.classList.remove('items-center');
         
         [deviceBtn, catalogBtn, helpBtn].forEach((button, index) => {
           const active = [state.currentView === 'checklist', state.currentView === 'catalog', state.currentView === 'help'][index];
-          button.className = `flex items-center gap-3 rounded-xl border transition-all text-left px-4 py-3 ${active ? activeStyle : inactiveStyle}`;
+          button.className = `flex items-center gap-3 rounded-full transition-all text-left px-5 py-3 ${active ? activeStyle : inactiveStyle}`;
         });
         
         textSpans.forEach(s => s.style.display = 'inline');
       } else {
         sidebar.classList.replace('w-48', 'w-16'); sidebar.classList.add('items-center');
         
-        const activeCollapsed = `bg-white dark:bg-slate-800 text-brand border-slate-100 dark:border-slate-700`;
-        const inactiveCollapsed = `hover:bg-white/50 dark:hover:bg-slate-800/50 text-slate-500 dark:text-slate-400 border-transparent`;
+        const activeCollapsed = `bg-white dark:bg-slate-800 text-brand shadow-sm ring-1 ring-brand/20`;
+        const inactiveCollapsed = `hover:bg-white dark:hover:bg-slate-800 hover:text-brand hover:shadow-sm text-slate-500 dark:text-slate-400`;
         
         [deviceBtn, catalogBtn, helpBtn].forEach((button, index) => {
           const active = [state.currentView === 'checklist', state.currentView === 'catalog', state.currentView === 'help'][index];
-          button.className = `p-3 justify-center rounded-xl border flex ${active ? activeCollapsed : inactiveCollapsed}`;
+          button.className = `w-12 h-12 justify-center items-center rounded-full flex ${active ? activeCollapsed : inactiveCollapsed}`;
         });
         
         textSpans.forEach(s => s.style.display = 'none');
@@ -2728,7 +3052,7 @@
       container.innerHTML = '';
       state.rooms.forEach((room, rIdx) => {
         const section = document.createElement('section');
-        section.className = "room-card bg-white/70 dark:bg-slate-900/50 backdrop-blur-md border border-white/40 dark:border-slate-800 shadow-xl shadow-slate-200/40 dark:shadow-none rounded-[2rem] p-1 md:p-6 overflow-hidden relative";
+        section.className = "room-card bg-white/70 dark:bg-slate-900/50 backdrop-blur-md border border-white/40 dark:border-slate-800 shadow-xl shadow-slate-200/40 dark:shadow-none rounded-3xl p-1 md:p-6 overflow-hidden relative";
         section.dataset.roomIdx = rIdx;
         
         const headerHTML = `
@@ -2774,8 +3098,8 @@
                       </div>
                    </div>
                    <div class="flex items-center gap-1 mt-0.5">
-                     <span class="text-[10px] bg-slate-100 dark:bg-slate-700 text-slate-500 dark:text-slate-400 px-1.5 rounded font-medium truncate max-w-[140px]">${row.protocol || '-'}</span>
-                     <span class="text-[10px] text-slate-400 font-bold text-brand-light pr-2 shrink-0">x${row.qty}</span>
+                     <span class="text-[12px] bg-slate-100 dark:bg-slate-700 text-slate-500 dark:text-slate-400 px-1.5 rounded font-medium truncate max-w-[140px]">${row.protocol || '-'}</span>
+                     <span class="text-[12px] text-slate-400 font-bold text-brand-light pr-2 shrink-0">x${row.qty}</span>
                    </div>
                 </div>
                 <button data-action="row-more" data-room="${rIdx}" data-row-id="${row.__rid}" class="p-2 text-slate-400 hover:text-brand">${getIcon('MoreHorizontal', 18)}</button>
@@ -3314,7 +3638,7 @@
                     const webpSrc = `images/icons/deviceprofiles/${filename}.webp`;
                     return `
                     <div class="bg-white dark:bg-slate-800 p-3 rounded-xl border border-slate-100 dark:border-slate-700 shadow-sm hover:shadow-md hover:border-brand/30 dark:hover:border-brand/50 cursor-pointer flex flex-col items-center gap-3 transition-all active:scale-95" data-device="${dev}">
-                      <div class="w-14 h-14 rounded-2xl bg-gradient-to-b from-blue-50 to-blue-100 dark:from-slate-700 dark:to-slate-600 flex items-center justify-center text-2xl shadow-inner border border-blue-100 dark:border-slate-600 overflow-hidden p-1">
+                      <div class="w-14 h-14 rounded-2xl bg-blue-50 dark:bg-slate-700 flex items-center justify-center text-2xl overflow-hidden p-1">
                         <img src="${imgSrc}" onerror="this.src='${webpSrc}';this.onerror=()=>{this.parentElement.innerText='🔘'}" class="w-full h-full object-contain">
                       </div>
                       <span class="text-xs font-medium text-slate-700 dark:text-slate-300 text-center line-clamp-2 leading-tight">${dev}</span>

@@ -1,0 +1,78 @@
+# ShoppingThings 개발 하네스
+
+이 폴더는 **사이트를 이해하고 안전하게 변경하기 위한 별도 작업 공간**입니다. 실제 웹사이트 파일은 수정하지 않으며, 문서·검증 스크립트·배포 전 절차만 여기 있습니다.
+
+> **마지막 업데이트:** 2026-12-20 · 엣지드라이버 안내 팝업(튜토리얼 모달 재사용), 가이드북 버튼/로고 정리, `Works with SmartThings` 표기, 이미지 규칙 정리(JPG 허용), 삼성 공식 이미지 26장(3개 제품) 추가 + 시트/JSON 반영 · `connection_type` 다중값 처리
+
+## 먼저 읽기
+
+1. [`SITE.md`](./SITE.md) — 이 사이트가 무엇이고, 데이터가 어떻게 흐르는가 (에이전트 필독)
+2. [`AGENTS.md`](./AGENTS.md) — 에이전트 행동 수칙과 완료 정의
+3. [`docs/design-guidelines.md`](./docs/design-guidelines.md) — One UI + ShoppingThings 실제 스타일 명세 (UI 수정 전 필독)
+4. [`docs/data-schema.md`](./docs/data-schema.md) — `devices.json` 필드 계약
+5. [`docs/image-sourcing.md`](./docs/image-sourcing.md) — 제품 이미지 수집/저장 규칙
+6. [`docs/workflows.md`](./docs/workflows.md) — 제품 추가 / 이미지 / UI / 스키마 / 배포 절차
+
+## 명령
+
+`dev-harness` 폴더에서 실행합니다. 의존성 설치는 필요 없습니다 (Node 18+).
+
+```powershell
+npm run doctor        # 전체 검사: 카탈로그 + 이미지 + 정적 구조
+npm run dev           # 로컬 미리보기 → http://localhost:4173/
+npm run validate      # datas/devices.json만 검증
+npm run audit:images  # images/devices 참조 감사
+npm run check         # index.html/매니페스트/앱스토어 등 정적 검사
+node scripts/doctor.mjs --json   # 자동화용 JSON 출력
+```
+
+포트 변경: `npm run dev -- --port=4174`
+
+## 구조
+
+```text
+dev-harness/
+├── README.md                 이 파일
+├── SITE.md                   사이트 개요 (에이전트가 가장 먼저 읽을 문서)
+├── AGENTS.md                 에이전트 수칙
+├── package.json              npm 스크립트 (의존성 없음)
+├── docs/
+│   ├── design-guidelines.md  One UI + 현재 사이트 색상/컴포넌트 명세
+│   ├── data-schema.md        devices.json 필드/검증 규칙
+│   └── workflows.md          작업 절차·트러블슈팅
+├── scripts/
+│   ├── lib.mjs               공통 유틸(프로젝트 루트, Report, 파일 순회)
+│   ├── validate-catalog.mjs  Apps Script 검증과 동일한 로컬 사전 검증
+│   ├── audit-images.mjs      이미지 참조 vs 디스크 대조
+│   ├── static-check.mjs      정적 사이트 구조/로컬 참조 검사
+│   ├── dev-server.mjs        의존성 없는 정적 미리보기 서버
+│   └── doctor.mjs            전체 검사 실행기
+└── templates/
+    └── github-workflow.yml   선택: GitHub Actions 검증 워크플로 원본
+```
+
+## 현재 기준 상태
+
+- 카탈로그: `schemaVersion 3`, `last_updated 2026-12-13`
+- `npm run doctor`: **오류 0**
+- 확인용 경고:
+  - SiHAS 제품 JPG 49개(투명 배경 원칙 예외 여부 확인용)
+  - 미참조 이미지 187개 / 미사용 하위 폴더 3개(의도적 보관분일 수 있음)
+  - `one-ui-design-system.md` 누락(토큰 문서 참조 끊김)
+
+경고는 실패가 아니지만, 작업 후에는 **무엇 때문에 남았는지** 설명해야 합니다.
+
+## 원본과 산출물
+
+```text
+Google Sheet (ShoppingThings_Device_Catalog)
+  └─ ExportDevicesJson.gs → devices.json 다운로드
+       └─ datas/devices.json  ← 웹이 fetch 하는 배포 산출물
+            └─ index.html → 체크리스트 / 카탈로그 / 자동화 점수
+```
+
+`datas/devices.json`을 직접 고쳐서는 안 됩니다. 자세한 이유는 [`SITE.md`](./SITE.md) 4장과 [`AGENTS.md`](./AGENTS.md)를 보세요.
+
+## GitHub Actions (선택)
+
+[`templates/github-workflow.yml`](./templates/github-workflow.yml)을 루트 `.github/workflows/validate.yml`로 복사하면 push/PR 시 `dev-harness` 검사가 실행됩니다. 이 환경에는 git CLI가 없으므로 실제 복사/커밋은 사용자 몫입니다.

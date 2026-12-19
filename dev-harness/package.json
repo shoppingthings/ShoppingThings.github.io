@@ -1,0 +1,17 @@
+{
+  "name": "shoppingthings-dev-harness",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ShoppingThings 정적 사이트용 무의존성 개발/검증 하네스",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev-server.mjs",
+    "validate": "node scripts/validate-catalog.mjs",
+    "audit:images": "node scripts/audit-images.mjs",
+    "check": "node scripts/static-check.mjs",
+    "doctor": "node scripts/doctor.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
