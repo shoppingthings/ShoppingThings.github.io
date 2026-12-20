@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-21",
   "device_types": [
     {
       "id": "dryer",
@@ -3302,6 +3302,17 @@
           "comment_count": 10,
           "like_count": 17,
           "view_count": 636
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "l100 도어락 삼 이거 있음 문열면 막 다 되는거지?",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=17607",
+          "author": "스싱붕이",
+          "author_type": "general",
+          "published_at": "2026-11-19T13:03:52+09:00",
+          "comment_count": 4,
+          "like_count": 6,
+          "view_count": 288
         }
       ],
       "capabilities": [],
@@ -15227,6 +15238,17 @@
       "community_reviews": [
         {
           "source": "smartthings_gallery",
+          "title": "다원 스위치 3구 설치함",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=1614",
+          "author": "나소흑",
+          "author_type": "general",
+          "published_at": "2023-05-03T17:06:07+09:00",
+          "comment_count": 4,
+          "like_count": 10,
+          "view_count": 1938
+        },
+        {
+          "source": "smartthings_gallery",
           "title": "질렀읍니다",
           "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=944",
           "author": "ㅇㅇ",
@@ -15542,6 +15564,28 @@
           "comment_count": 10,
           "like_count": 21,
           "view_count": 914
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "집에 P110만 5개네",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=3761",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2024-02-23T07:30:07+09:00",
+          "comment_count": 2,
+          "like_count": 3,
+          "view_count": 281
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "타포 P110 참 신기하네",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=8999",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2025-07-02T11:24:11+09:00",
+          "comment_count": 11,
+          "like_count": 1,
+          "view_count": 846
         }
       ],
       "capabilities": [],
@@ -16541,6 +16585,17 @@
       "community_reviews": [
         {
           "source": "smartthings_gallery",
+          "title": "스마트태그1 아이콘에 태그2 아이콘 생겼노",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=2837",
+          "author": "스싱붕이",
+          "author_type": "general",
+          "published_at": "2023-10-23T07:52:16+09:00",
+          "comment_count": 2,
+          "like_count": 1,
+          "view_count": 187
+        },
+        {
+          "source": "smartthings_gallery",
           "title": "Iot카드 &gt;&gt;&gt;&gt;&gt;&gt;&gt; 갤럭시 스마트태그1",
           "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=5322",
           "author": "스싱붕이",
@@ -16711,7 +16766,19 @@
           "Zigbee"
         ]
       },
-      "community_reviews": [],
+      "community_reviews": [
+        {
+          "source": "smartthings_gallery",
+          "title": "소노프 01p 좋다잉",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=16191",
+          "author": "체리창가",
+          "author_type": "general",
+          "published_at": "2026-08-21T16:41:54+09:00",
+          "comment_count": 2,
+          "like_count": 3,
+          "view_count": 274
+        }
+      ],
       "capabilities": [],
       "purchase_links": [],
       "category_specs": {}
@@ -16943,7 +17010,19 @@
           "Matter over Thread"
         ]
       },
-      "community_reviews": [],
+      "community_reviews": [
+        {
+          "source": "smartthings_gallery",
+          "title": "이케아 BILRESA 매터 버튼 사서 연결해봤다",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=11584",
+          "author": "스싱붕이",
+          "author_type": "general",
+          "published_at": "2026-01-08T16:22:50+09:00",
+          "comment_count": 8,
+          "like_count": 11,
+          "view_count": 659
+        }
+      ],
       "capabilities": [],
       "purchase_links": [],
       "category_specs": {}
@@ -16972,7 +17051,85 @@
           "Matter over Thread"
         ]
       },
-      "community_reviews": [],
+      "community_reviews": [
+        {
+          "source": "smartthings_gallery",
+          "title": "이케아 '스크롤 빌레사' 버튼 리뷰",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=12398",
+          "author": "네모네모뚝딱이",
+          "author_type": "general",
+          "published_at": "2026-02-23T23:29:44+09:00",
+          "comment_count": 6,
+          "like_count": 8,
+          "view_count": 1152
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "스싱앱 업데이트 내역 및 BILRESA 스크롤 후기",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=13261",
+          "author": "스싱붕이",
+          "author_type": "general",
+          "published_at": "2026-04-11T01:44:04+09:00",
+          "comment_count": 2,
+          "like_count": 9,
+          "view_count": 423
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "드디어 갤럭시 스싱 앱 업데이트로 빌레사 스크롤 된다",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=13341",
+          "author": "네모네모뚝딱이",
+          "author_type": "general",
+          "published_at": "2026-04-14T22:15:48+09:00",
+          "comment_count": 8,
+          "like_count": 10,
+          "view_count": 731
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "아카라 H1 vs 빌레사 스크롤 휠 - 조명디밍",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=14355",
+          "author": "초연결",
+          "author_type": "general",
+          "published_at": "2026-05-24T12:08:53+09:00",
+          "comment_count": 7,
+          "like_count": 16,
+          "view_count": 836
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "아카라 H1 vs 빌레사 스크롤 휠 - 볼륨디밍",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=14397",
+          "author": "초연결",
+          "author_type": "general",
+          "published_at": "2026-05-25T15:32:40+09:00",
+          "comment_count": 9,
+          "like_count": 17,
+          "view_count": 932
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "빌레사 스크롤휠 1.9.15 (17367055) 업데이트 뜸",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=16808",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2026-09-23T20:30:01+09:00",
+          "comment_count": 3,
+          "like_count": 2,
+          "view_count": 310
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "(영상o) 이케아 빌레사 스크롤휠 업데이트 후기 - 1.9.15",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=16809",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2026-09-23T21:44:14+09:00",
+          "comment_count": 4,
+          "like_count": 15,
+          "view_count": 581
+        }
+      ],
       "capabilities": [],
       "purchase_links": [],
       "category_specs": {}
@@ -17590,7 +17747,19 @@
           "Matter over Thread"
         ]
       },
-      "community_reviews": [],
+      "community_reviews": [
+        {
+          "source": "smartthings_gallery",
+          "title": "이케아 바름블릭스트 IoT조명은 안팔리게 생김",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=13568",
+          "author": "초연결",
+          "author_type": "general",
+          "published_at": "2026-04-25T14:45:31+09:00",
+          "comment_count": 4,
+          "like_count": 1,
+          "view_count": 691
+        }
+      ],
       "capabilities": [],
       "purchase_links": [],
       "category_specs": {}
@@ -18391,7 +18560,30 @@
           "Matter over Thread"
         ]
       },
-      "community_reviews": [],
+      "community_reviews": [
+        {
+          "source": "smartthings_gallery",
+          "title": "meross ms605입갤ㅋㅋ",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=14751",
+          "author": "뭐야내꺼돌려줘요",
+          "author_type": "general",
+          "published_at": "2026-06-08T22:13:27+09:00",
+          "comment_count": 5,
+          "like_count": 8,
+          "view_count": 444
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "욕실 재실 메로스 ms605 쓸만하네여",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=17111",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2026-10-12T16:20:54+09:00",
+          "comment_count": 3,
+          "like_count": 10,
+          "view_count": 546
+        }
+      ],
       "capabilities": [],
       "purchase_links": [],
       "category_specs": {}
@@ -18446,6 +18638,580 @@
         "hub_requirements": []
       },
       "community_reviews": [],
+      "capabilities": [],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "ikea_styrbar_remote",
+      "device_type_ids": [
+        "remote_button"
+      ],
+      "brand": "IKEA",
+      "model_name": "이케아 STYRBAR 리모컨 4버튼 (Zigbee)",
+      "category": "라이프스타일/기타",
+      "country": "Sweden",
+      "protocols": [
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "E2001/E2002",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "connection_type": "Hub Connected Device",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [
+        {
+          "source": "smartthings_gallery",
+          "title": "어제 사온 이케아 스튀르바르 애매하네",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=1171",
+          "author": "이거뭐고정닉하면되나",
+          "author_type": "general",
+          "published_at": "2023-03-12T03:39:43+09:00",
+          "comment_count": 4,
+          "like_count": 8,
+          "view_count": 1391
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "이케아 스튀르바르 리모컨 4버튼 zigbee",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=1604",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2023-05-02T19:22:31+09:00",
+          "comment_count": 8,
+          "like_count": 7,
+          "view_count": 2650
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "이케아 스튀르바르 사지 마라",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=3594",
+          "author": "Dvorak1911",
+          "author_type": "general",
+          "published_at": "2024-01-23T08:58:52+09:00",
+          "comment_count": 1,
+          "like_count": 0,
+          "view_count": 1498
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "버튼은 이케아 스튀르바르가 제일 나은 것 같다.",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=6538",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2024-12-27T23:38:52+09:00",
+          "comment_count": 3,
+          "like_count": 4,
+          "view_count": 704
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "이케아 스튀르바르 4버튼 연결, 페어링 모드 들어가는 법",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=13615",
+          "author": "초연결",
+          "author_type": "general",
+          "published_at": "2026-04-27T17:55:31+09:00",
+          "comment_count": 7,
+          "like_count": 12,
+          "view_count": 2951
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "스뎅 스튀르바르 샀우....",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=16028",
+          "author": "Warspirit",
+          "author_type": "general",
+          "published_at": "2026-08-11T20:55:11+09:00",
+          "comment_count": 6,
+          "like_count": 10,
+          "view_count": 578
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "스튀르바르 왔슨",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=16045",
+          "author": "최소연",
+          "author_type": "general",
+          "published_at": "2026-08-12T20:40:53+09:00",
+          "comment_count": 10,
+          "like_count": 12,
+          "view_count": 659
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "이케아 스튀르바르 리모컨 필수 세팅.araboja",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=16056",
+          "author": "스싱붕이",
+          "author_type": "general",
+          "published_at": "2026-08-13T17:42:49+09:00",
+          "comment_count": 7,
+          "like_count": 16,
+          "view_count": 1571
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "스튀르바르 좋구나",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=16088",
+          "author": "스싱붕이",
+          "author_type": "general",
+          "published_at": "2026-08-15T23:44:41+09:00",
+          "comment_count": 0,
+          "like_count": 1,
+          "view_count": 240
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "스튀르바르 좀 느리긴 한데 배터리는 존나 오래감",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=16739",
+          "author": "ㅁㅁ",
+          "author_type": "general",
+          "published_at": "2026-09-18T23:21:29+09:00",
+          "comment_count": 2,
+          "like_count": 0,
+          "view_count": 192
+        }
+      ],
+      "capabilities": [],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "tplink_tapo_p110m",
+      "device_type_ids": [
+        "smart_plug"
+      ],
+      "brand": "TP-Link",
+      "model_name": "티피링크 Tapo P110M 미니 스마트 Wi-Fi 플러그 (Matter)",
+      "category": "에너지",
+      "country": "China",
+      "protocols": [
+        "Matter over Wi-Fi",
+        "Wi-Fi"
+      ],
+      "local_protocols": [
+        "Matter over Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "P110M",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "connection_type": "Hub Connected Device",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Matter over Wi-Fi"
+        ]
+      },
+      "clean_things": {
+        "reference_url": "https://partners.smartthings.com/partners/tapo"
+      },
+      "community_reviews": [
+        {
+          "source": "smartthings_gallery",
+          "title": "스마트플러그 입문은 tapo p110m이 은근 괜찮은득",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=10796",
+          "author": "스싱붕이",
+          "author_type": "general",
+          "published_at": "2025-11-07T20:34:19+09:00",
+          "comment_count": 5,
+          "like_count": 5,
+          "view_count": 1160
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "tapo P110M 후기 [펌업 후기]",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=11154",
+          "author": "스싱붕이",
+          "author_type": "general",
+          "published_at": "2025-12-05T19:10:06+09:00",
+          "comment_count": 4,
+          "like_count": 8,
+          "view_count": 1179
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "P110M이 나 쓰라고 나온 거 같더라고",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=15181",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2026-06-29T14:58:15+09:00",
+          "comment_count": 1,
+          "like_count": 2,
+          "view_count": 232
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "타포 매터 플러그 P110M 아쉽네",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=16815",
+          "author": "ㅇㅇㅇ",
+          "author_type": "general",
+          "published_at": "2026-09-24T01:56:00+09:00",
+          "comment_count": 2,
+          "like_count": 0,
+          "view_count": 219
+        }
+      ],
+      "capabilities": [],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "aqara_fp300",
+      "device_type_ids": [
+        "presence_sensor"
+      ],
+      "brand": "Aqara",
+      "model_name": "아카라 재실 멀티센서 FP300 (Presence Multi-Sensor FP300)",
+      "category": "센서/보안",
+      "country": "China",
+      "protocols": [
+        "Matter over Thread",
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Matter over Thread",
+        "Zigbee"
+      ],
+      "model_code": "PS-S04E/PS-S04D",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "connection_type": "Hub Connected Device",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Matter over Thread",
+          "Zigbee"
+        ]
+      },
+      "clean_things": {
+        "reference_url": "https://partners.smartthings.com/partners/aqara"
+      },
+      "community_reviews": [
+        {
+          "source": "smartthings_gallery",
+          "title": "아카라 FP300 왔다",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=10867",
+          "author": "스싱붕이",
+          "author_type": "general",
+          "published_at": "2025-11-13T09:09:46+09:00",
+          "comment_count": 18,
+          "like_count": 14,
+          "view_count": 1906
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "새로 온 친구 아카라 fp300",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=11183",
+          "author": "스싱붕이",
+          "author_type": "general",
+          "published_at": "2025-12-07T19:02:31+09:00",
+          "comment_count": 6,
+          "like_count": 8,
+          "view_count": 928
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "fp300 스마트싱스 공식 지원이네",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=11814",
+          "author": "초연결",
+          "author_type": "general",
+          "published_at": "2026-01-21T19:20:57+09:00",
+          "comment_count": 7,
+          "like_count": 5,
+          "view_count": 656
+        }
+      ],
+      "capabilities": [],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "galaxy_smarttag3",
+      "device_type_ids": [
+        "tag_tracker"
+      ],
+      "brand": "Samsung",
+      "model_name": "갤럭시 스마트태그3",
+      "category": "센서/보안",
+      "country": "South Korea",
+      "protocols": [
+        "Bluetooth",
+        "Galaxy Find Network"
+      ],
+      "local_protocols": [
+        "Bluetooth"
+      ],
+      "model_code": "EI-T5900",
+      "colors": [
+        {
+          "name": "화이트",
+          "hex": "#F4F4F2"
+        },
+        {
+          "name": "블랙",
+          "hex": "#292B2E"
+        }
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "connection_type": "Mobile Connected Device",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "clean_things": {
+        "reference_url": "https://www.sammobile.com/news/galaxy-smarttag-3-release-date-price-mystery/"
+      },
+      "community_reviews": [
+        {
+          "source": "smartthings_gallery",
+          "title": "갤럭시 스마트태그3의 인증정보와 BLE UWB 안테나 스펙",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=16344",
+          "author": "스싱붕이",
+          "author_type": "general",
+          "published_at": "2026-08-29T17:28:27+09:00",
+          "comment_count": 9,
+          "like_count": 33,
+          "view_count": 1184
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "스마트태그3 유출본",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=16628",
+          "author": "스싱붕이",
+          "author_type": "general",
+          "published_at": "2026-09-11T19:13:58+09:00",
+          "comment_count": 13,
+          "like_count": 18,
+          "view_count": 851
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "갤럭시 스마트태그3 블랙 섹시하노",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=16635",
+          "author": "스싱붕이",
+          "author_type": "general",
+          "published_at": "2026-09-12T12:17:24+09:00",
+          "comment_count": 8,
+          "like_count": 13,
+          "view_count": 776
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "갤럭시 스마트태그3 사기 전에 알아야하는 정보 총정리",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=16909",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2026-10-01T08:47:56+09:00",
+          "comment_count": 2,
+          "like_count": 13,
+          "view_count": 1159
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "갤럭시 스마트태그3 실물 사진 (화이트/블랙)",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=16974",
+          "author": "스싱붕이",
+          "author_type": "general",
+          "published_at": "2026-10-04T09:40:46+09:00",
+          "comment_count": 3,
+          "like_count": 11,
+          "view_count": 640
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "스마트태그 3 왔다",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=17154",
+          "author": "컨트롤캐럿",
+          "author_type": "general",
+          "published_at": "2026-10-15T15:43:51+09:00",
+          "comment_count": 9,
+          "like_count": 15,
+          "view_count": 1040
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "삼성 스마트태그3 = 신. 사양볼 필요가 없다.",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=17336",
+          "author": "스싱붕이",
+          "author_type": "general",
+          "published_at": "2026-10-31T23:43:01+09:00",
+          "comment_count": 2,
+          "like_count": 10,
+          "view_count": 607
+        }
+      ],
+      "capabilities": [],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "hejhome_smart_plug_air_matter",
+      "device_type_ids": [
+        "smart_plug"
+      ],
+      "brand": "Hejhome",
+      "model_name": "헤이홈 스마트 플러그 Air (Matter)",
+      "category": "에너지",
+      "country": "South Korea",
+      "protocols": [
+        "Matter over Wi-Fi"
+      ],
+      "local_protocols": [
+        "Matter over Wi-Fi"
+      ],
+      "model_code": "GKMW-PG191",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "connection_type": "Hub Connected Device",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Matter over Wi-Fi"
+        ]
+      },
+      "clean_things": {
+        "reference_url": "https://hej.life/product/%EC%8A%A4%EB%A7%88%ED%8A%B8-%ED%94%8C%EB%9F%AC%EA%B7%B8-air/326/"
+      },
+      "community_reviews": [
+        {
+          "source": "smartthings_gallery",
+          "title": "헤이홈 스마트 플러그 Air 후기 (Matter)",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=6566",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2024-12-31T18:35:51+09:00",
+          "comment_count": 8,
+          "like_count": 9,
+          "view_count": 9754
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "헤이홈 매터 air는 잘 작동하더라",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=8584",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2025-06-07T15:45:29+09:00",
+          "comment_count": 0,
+          "like_count": 1,
+          "view_count": 380
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "헤이홈 매터플러그(Air) 사봤음",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=13141",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2026-04-04T23:29:36+09:00",
+          "comment_count": 8,
+          "like_count": 6,
+          "view_count": 848
+        }
+      ],
+      "capabilities": [],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "sonoff_snzb02p",
+      "device_type_ids": [
+        "temp_hum_sensor"
+      ],
+      "brand": "SONOFF",
+      "model_name": "소노프 SNZB-02P 지그비 온습도 센서",
+      "category": "센서/보안",
+      "country": "China",
+      "protocols": [
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "SNZB-02P",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "connection_type": "Hub Connected Device",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "clean_things": {
+        "reference_url": "https://partners.smartthings.com/partners/sonoff"
+      },
+      "community_reviews": [
+        {
+          "source": "smartthings_gallery",
+          "title": "SONOFF SNZB-02P 온습도계 며칠 후기",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=6499",
+          "author": "스싱붕이",
+          "author_type": "general",
+          "published_at": "2024-12-22T14:17:28+09:00",
+          "comment_count": 2,
+          "like_count": 6,
+          "view_count": 1081
+        }
+      ],
+      "capabilities": [],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "sonoff_sawf08p",
+      "device_type_ids": [
+        "air_quality_sensor"
+      ],
+      "brand": "SONOFF",
+      "model_name": "소노프 AirGuard CO2 공기질 모니터 SAWF-08P (Matter)",
+      "category": "센서/보안",
+      "country": "China",
+      "protocols": [
+        "Matter over Wi-Fi"
+      ],
+      "local_protocols": [
+        "Matter over Wi-Fi"
+      ],
+      "model_code": "SAWF-08P",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "connection_type": "Hub Connected Device",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Matter over Wi-Fi"
+        ]
+      },
+      "clean_things": {
+        "reference_url": "https://support.sonoff.tech/sawf-08p-usermanual/"
+      },
+      "community_reviews": [
+        {
+          "source": "smartthings_gallery",
+          "title": "sonoff sawf-08p 써봄",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=17103",
+          "author": "스싱붕이",
+          "author_type": "general",
+          "published_at": "2026-10-12T09:57:34+09:00",
+          "comment_count": 1,
+          "like_count": 11,
+          "view_count": 1119
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "빨간약 먹어버렸는데 어캄? (Sonoff SAWF-08P)",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=17499",
+          "author": "컨트롤캐럿",
+          "author_type": "general",
+          "published_at": "2026-11-12T00:40:00+09:00",
+          "comment_count": 10,
+          "like_count": 10,
+          "view_count": 814
+        }
+      ],
       "capabilities": [],
       "purchase_links": [],
       "category_specs": {}
