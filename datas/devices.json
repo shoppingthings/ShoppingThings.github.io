@@ -513,7 +513,8 @@
         "아카라 도어 센서 T1",
         "투야 도어센서",
         "아카라 열림 감지 센서",
-        "Aeotec 멀티퍼포즈 센서"
+        "Aeotec 멀티퍼포즈 센서",
+        "SmartThings Multipurpose Sensor"
       ]
     },
     {
@@ -542,7 +543,9 @@
         "아카라 모션 센서 P1",
         "아카라 고정밀 모션 센서",
         "Aeotec 모션 센서",
-        "필립스 휴 모션 센서"
+        "필립스 휴 모션 센서",
+        "SmartThings Motion Sensor",
+        "스마트싱스 모션 센서"
       ]
     },
     {
@@ -735,7 +738,8 @@
         "V3 허브",
         "Aeotec 스마트 홈 허브",
         "삼성 사운드바 (허브 내장)",
-        "삼성 TV (허브 내장)"
+        "삼성 TV (허브 내장)",
+        "SmartThings Hub V4"
       ]
     },
     {
@@ -833,7 +837,9 @@
         "이케아 스튀르바르",
         "이케아 무선디머",
         "이케아 로트레트",
-        "투야 씬스위치"
+        "투야 씬스위치",
+        "SmartThings Button",
+        "싱스원 스마트 버튼"
       ]
     },
     {
@@ -2674,6 +2680,16 @@
         },
         {
           "source": "smartthings_gallery",
+          "title": "ThingsOne T1 홈카메라는 재실센서다.",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=16519",
+          "author": "두더스마트싱스",
+          "author_type": "general",
+          "published_at": "2026-09-06T19:56:52+09:00",
+          "comment_count": 10,
+          "like_count": 11
+        },
+        {
+          "source": "smartthings_gallery",
           "title": "싱스원 T1 홈카메라 1.1.4 펌웨어 업데이트 떴다",
           "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=16596",
           "author": "ㅇㅇ",
@@ -2701,6 +2717,26 @@
           "published_at": "2026-10-09T15:15:08+09:00",
           "comment_count": 1,
           "like_count": 1
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "싱스원 T1 홈카메라 1.3.1 업데이트 뜸",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=17827",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2026-12-05T20:47:44+09:00",
+          "comment_count": 0,
+          "like_count": 0
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "싱스원 카메라 일주일쯤 써봄",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=16539",
+          "author": "스싱붕이",
+          "author_type": "general",
+          "published_at": "2026-09-07T21:53:13+09:00",
+          "comment_count": 3,
+          "like_count": 13
         }
       ],
       "capabilities": [],
@@ -2863,6 +2899,16 @@
           "published_at": "2026-07-02T22:58:21+09:00",
           "comment_count": 7,
           "like_count": 15
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "싱스원 카드 태그로 도어락 등록 개꿀팁 공유함 ㅋㅋㅋ",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=12120",
+          "author": "스싱붕이",
+          "author_type": "general",
+          "published_at": "2026-02-06T10:38:04+09:00",
+          "comment_count": 9,
+          "like_count": 14
         }
       ],
       "capabilities": [],
@@ -3961,46 +4007,6 @@
       "community_reviews": [
         {
           "source": "smartthings_gallery",
-          "title": "스마트싱스 허브 V4의 인증정보와 Zigbee Thread 안테나 스펙",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=9327",
-          "author": "스싱붕이",
-          "author_type": "general",
-          "published_at": "2025-07-22T22:55:50+09:00",
-          "comment_count": 7,
-          "like_count": 15
-        },
-        {
-          "source": "smartthings_gallery",
-          "title": "SmartThings Hub V4의 한국모델명은 IM6001-V4P03",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=9341",
-          "author": "스싱붕이",
-          "author_type": "general",
-          "published_at": "2025-07-23T20:29:19+09:00",
-          "comment_count": 1,
-          "like_count": 4
-        },
-        {
-          "source": "smartthings_gallery",
-          "title": "스마트싱스 허브 V4의 실물 디자인",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=9363",
-          "author": "ㅇㅇ",
-          "author_type": "general",
-          "published_at": "2025-07-25T09:20:57+09:00",
-          "comment_count": 16,
-          "like_count": 9
-        },
-        {
-          "source": "smartthings_gallery",
-          "title": "한국인이라면 안읽는 스마트싱스 허브 V4 간단 사용설명서 읽고가라",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=9382",
-          "author": "스싱붕이",
-          "author_type": "general",
-          "published_at": "2025-07-27T11:09:41+09:00",
-          "comment_count": 2,
-          "like_count": 6
-        },
-        {
-          "source": "smartthings_gallery",
           "title": "스마트싱스 허브 V4의 디자인, 패키지 사진 (싱스원 스마트홈 허브)",
           "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=10266",
           "author": "두더스마트싱스",
@@ -4011,42 +4017,32 @@
         },
         {
           "source": "smartthings_gallery",
-          "title": "40초 안에 스마트싱스 허브 V4 설치하는 법",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=12996",
-          "author": "두더스마트싱스",
-          "author_type": "general",
-          "published_at": "2026-03-28T20:42:32+09:00",
-          "comment_count": 8,
-          "like_count": 7
-        },
-        {
-          "source": "smartthings_gallery",
-          "title": "스마트싱스 허브 V4 0.61.6 펌웨어 받음",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=15089",
+          "title": "Thingsone 스마트홈 허브의 렌더링 이미지",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=9921",
           "author": "스싱붕이",
           "author_type": "general",
-          "published_at": "2026-06-23T08:52:46+09:00",
+          "published_at": "2025-08-29T01:17:07+09:00",
+          "comment_count": 0,
+          "like_count": 1
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "내가 누구? 싱스원 스마트홈 허브 오우너 (V4 허브)",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=10112",
+          "author": "스싱붕이",
+          "author_type": "general",
+          "published_at": "2025-09-11T08:10:24+09:00",
           "comment_count": 4,
-          "like_count": 0
+          "like_count": 11
         },
         {
           "source": "smartthings_gallery",
-          "title": "스마트싱스 허브 V4/V3 0.62.7 업데이트 후기",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=16621",
+          "title": "싱스원 스마트홈 허브 V4의 설치과정이 빨라진 이유 '캄 온보딩'",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=10262",
           "author": "두더스마트싱스",
           "author_type": "general",
-          "published_at": "2026-09-11T09:59:52+09:00",
-          "comment_count": 3,
-          "like_count": 10
-        },
-        {
-          "source": "smartthings_gallery",
-          "title": "크기비교: 스마트싱스 허브 V4 vs 스마트싱스 스테이션",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=10279",
-          "author": "두더스마트싱스",
-          "author_type": "general",
-          "published_at": "2025-09-23T00:00:55+09:00",
-          "comment_count": 3,
+          "published_at": "2025-09-21T19:38:25+09:00",
+          "comment_count": 6,
           "like_count": 7
         }
       ],
@@ -5025,7 +5021,7 @@
       "local_protocols": [
         "Zigbee"
       ],
-      "model_code": "BTP03",
+      "model_code": "IOT-BTP03",
       "smartthings_support": {
         "status": "official_wwst",
         "connection_type": "Hub Connected Device",
@@ -5068,7 +5064,7 @@
       "local_protocols": [
         "Zigbee"
       ],
-      "model_code": "MPP03",
+      "model_code": "IOT-MPP03",
       "smartthings_support": {
         "status": "official_wwst",
         "connection_type": "Hub Connected Device",
@@ -5113,7 +5109,7 @@
       "local_protocols": [
         "Zigbee"
       ],
-      "model_code": "MTP03",
+      "model_code": "IOT-MTP03",
       "smartthings_support": {
         "status": "official_wwst",
         "connection_type": "Hub Connected Device",
@@ -5900,16 +5896,6 @@
           "published_at": "2025-10-06T06:03:44+09:00",
           "comment_count": 5,
           "like_count": 10
-        },
-        {
-          "source": "smartthings_gallery",
-          "title": "ThingsOne T1 홈카메라는 재실센서다.",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=16519",
-          "author": "두더스마트싱스",
-          "author_type": "general",
-          "published_at": "2026-09-06T19:56:52+09:00",
-          "comment_count": 10,
-          "like_count": 11
         },
         {
           "source": "smartthings_gallery",
@@ -9466,16 +9452,6 @@
         "grade": "CleanThings"
       },
       "community_reviews": [
-        {
-          "source": "smartthings_gallery",
-          "title": "싱스원 T1 홈카메라 1.3.1 업데이트 뜸",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=17827",
-          "author": "ㅇㅇ",
-          "author_type": "general",
-          "published_at": "2026-12-05T20:47:44+09:00",
-          "comment_count": 0,
-          "like_count": 0
-        },
         {
           "source": "smartthings_gallery",
           "title": "IoT 센서 추천 (모션, 카운터/재실, 비전, 카메라)",
@@ -13181,6 +13157,512 @@
       ],
       "capabilities": [],
       "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "smartthings_hub_v4",
+      "device_type_ids": [
+        "hub"
+      ],
+      "brand": "SmartThings",
+      "model_name": "SmartThings Hub V4",
+      "category": "허브/연결",
+      "country": "South Korea",
+      "images": [
+        "images/devices/smartthings hub v4/b9903fbe-a817-4a6f-8d6e-b28da1580ce7.webp",
+        "images/devices/thingsone_smart_home_hub_v4/thingsone_smart_home_hub_v4_002.png",
+        "images/devices/thingsone_smart_home_hub_v4/thingsone_smart_home_hub_v4_003.png",
+        "images/devices/thingsone_smart_home_hub_v4/thingsone_smart_home_hub_v4_004.png"
+      ],
+      "protocols": [
+        "Matter",
+        "Thread",
+        "Zigbee",
+        "LAN",
+        "Wi-Fi"
+      ],
+      "local_protocols": [
+        "Zigbee",
+        "Thread"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "IM6001-V4P03",
+      "colors": [
+        {
+          "name": "화이트",
+          "hex": "#F4F4F2"
+        }
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "connection_type": "Direct Connected Device",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [
+        {
+          "source": "smartthings_gallery",
+          "title": "스마트싱스 허브 V4의 인증정보와 Zigbee Thread 안테나 스펙",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=9327",
+          "author": "스싱붕이",
+          "author_type": "general",
+          "published_at": "2025-07-22T22:55:50+09:00",
+          "comment_count": 7,
+          "like_count": 15
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "SmartThings Hub V4의 한국모델명은 IM6001-V4P03",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=9341",
+          "author": "스싱붕이",
+          "author_type": "general",
+          "published_at": "2025-07-23T20:29:19+09:00",
+          "comment_count": 1,
+          "like_count": 4
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "스마트싱스 허브 V4의 실물 디자인",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=9363",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2025-07-25T09:20:57+09:00",
+          "comment_count": 16,
+          "like_count": 9
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "한국인이라면 안읽는 스마트싱스 허브 V4 간단 사용설명서 읽고가라",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=9382",
+          "author": "스싱붕이",
+          "author_type": "general",
+          "published_at": "2025-07-27T11:09:41+09:00",
+          "comment_count": 2,
+          "like_count": 6
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "40초 안에 스마트싱스 허브 V4 설치하는 법",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=12996",
+          "author": "두더스마트싱스",
+          "author_type": "general",
+          "published_at": "2026-03-28T20:42:32+09:00",
+          "comment_count": 8,
+          "like_count": 7
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "스마트싱스 허브 V4 0.61.6 펌웨어 받음",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=15089",
+          "author": "스싱붕이",
+          "author_type": "general",
+          "published_at": "2026-06-23T08:52:46+09:00",
+          "comment_count": 4,
+          "like_count": 0
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "스마트싱스 허브 V4/V3 0.62.7 업데이트 후기",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=16621",
+          "author": "두더스마트싱스",
+          "author_type": "general",
+          "published_at": "2026-09-11T09:59:52+09:00",
+          "comment_count": 3,
+          "like_count": 10
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "ST V4 허브 리뷰 (1) - 개봉기",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=9517",
+          "author": "스싱붕이",
+          "author_type": "general",
+          "published_at": "2025-08-03T19:56:57+09:00",
+          "comment_count": 29,
+          "like_count": 20
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "v4 허브의 미국이름 = Aeotec Smart Home Hub 2",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=10013",
+          "author": "스싱붕이",
+          "author_type": "general",
+          "published_at": "2025-09-04T13:00:03+09:00",
+          "comment_count": 0,
+          "like_count": 0
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "내가 스싱허브 V4 분해 리뷰는 1등일듯",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=10086",
+          "author": "clearlife",
+          "author_type": "general",
+          "published_at": "2025-09-09T17:52:22+09:00",
+          "comment_count": 10,
+          "like_count": 15
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "스마트싱스 v4허브 왔음",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=10154",
+          "author": "스싱붕이",
+          "author_type": "general",
+          "published_at": "2025-09-13T17:17:35+09:00",
+          "comment_count": 6,
+          "like_count": 9
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "두더싱발 스싱 v4 왔네",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=10313",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2025-09-25T15:56:25+09:00",
+          "comment_count": 5,
+          "like_count": 8
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "V3 -&gt; V4 허브 기변 간단 후기",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=10321",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2025-09-25T21:59:07+09:00",
+          "comment_count": 3,
+          "like_count": 9
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "v4 오늘도착",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=10381",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2025-09-30T22:26:34+09:00",
+          "comment_count": 3,
+          "like_count": 9
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "스테이션 버리고 허브v4 사라",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=10547",
+          "author": "스싱붕이",
+          "author_type": "general",
+          "published_at": "2025-10-19T16:02:58+09:00",
+          "comment_count": 7,
+          "like_count": 0
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "스싱스 쓰면 기기 오프라인 잘떠서 허브v4담",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=10730",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2025-11-02T16:05:12+09:00",
+          "comment_count": 5,
+          "like_count": 12
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "V4 허브는 신이다",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=10762",
+          "author": "스싱붕이",
+          "author_type": "general",
+          "published_at": "2025-11-04T14:28:44+09:00",
+          "comment_count": 7,
+          "like_count": 17
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "V4가 스싱스에 비해 확실히 안정적인듯",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=11028",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2025-11-26T10:35:45+09:00",
+          "comment_count": 3,
+          "like_count": 4
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "스싱 허브 v4 가격 왜 다 나락갔냐;;",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=11533",
+          "author": "스싱붕이",
+          "author_type": "general",
+          "published_at": "2026-01-05T21:12:07+09:00",
+          "comment_count": 3,
+          "like_count": 0
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "허브v4 7만원 가치 있냐고 올렷던 사람인데",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=12194",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2026-02-10T19:17:04+09:00",
+          "comment_count": 1,
+          "like_count": 2
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "허브v4 1나 더 삼 ㅋㅋ",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=14604",
+          "author": "체리창가",
+          "author_type": "general",
+          "published_at": "2026-06-02T23:22:15+09:00",
+          "comment_count": 11,
+          "like_count": 15
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "v4 맘먹은김에 바로 삼",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=14778",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2026-06-09T17:19:42+09:00",
+          "comment_count": 12,
+          "like_count": 9
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "어제 v4 시킨거 옴 ㅎㅎ",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=14815",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2026-06-10T19:24:46+09:00",
+          "comment_count": 7,
+          "like_count": 10
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "허브 빨간약 먹여준다 (스싱스 vs 허브v4)",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=15579",
+          "author": "Minny.",
+          "author_type": "general",
+          "published_at": "2026-07-16T20:55:41+09:00",
+          "comment_count": 8,
+          "like_count": 11
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "V4 허브 샀어",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=16174",
+          "author": "스싱붕이",
+          "author_type": "general",
+          "published_at": "2026-08-20T15:37:32+09:00",
+          "comment_count": 11,
+          "like_count": 13
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "v4 그냥 지름..",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=17265",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2026-10-26T17:51:24+09:00",
+          "comment_count": 2,
+          "like_count": 11
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "크기비교: 스마트싱스 허브 V4 vs 스마트싱스 스테이션",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=10279",
+          "author": "두더스마트싱스",
+          "author_type": "general",
+          "published_at": "2025-09-23T00:00:55+09:00",
+          "comment_count": 3,
+          "like_count": 7
+        }
+      ],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/IM6001-V4P03/IM6001-V4P03/",
+          "price_krw": 81800,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "smartthings_button",
+      "device_type_ids": [
+        "remote_button"
+      ],
+      "brand": "SmartThings",
+      "model_name": "SmartThings Button",
+      "category": "라이프스타일/기타",
+      "country": "South Korea",
+      "images": [
+        "images/devices/thingsone_smart_button/thingsone_smart_button.png",
+        "images/devices/thingsone_smart_button/thingsone_smart_button_002.png",
+        "images/devices/thingsone_smart_button/thingsone_smart_button_003.png",
+        "images/devices/thingsone_smart_button/thingsone_smart_button_004.png"
+      ],
+      "protocols": [
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "IM6001-BTP01",
+      "colors": [
+        {
+          "name": "화이트",
+          "hex": "#F4F4F2"
+        }
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "connection_type": "Hub Connected Device",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [
+        {
+          "source": "smartthings_gallery",
+          "title": "스마트싱스 버튼 3세대 배터리 바꾼 후기",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=15055",
+          "author": "스싱붕이",
+          "author_type": "general",
+          "published_at": "2026-06-21T12:27:36+09:00",
+          "comment_count": 4,
+          "like_count": 15
+        }
+      ],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/BTP03/BTP03/",
+          "price_krw": 19600,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "smartthings_multipurpose_sensor",
+      "device_type_ids": [
+        "open_close_sensor"
+      ],
+      "brand": "SmartThings",
+      "model_name": "SmartThings Multipurpose Sensor",
+      "category": "센서/보안",
+      "country": "South Korea",
+      "images": [
+        "images/devices/thingsone_door_sensor/thingsone_door_sensor.png",
+        "images/devices/thingsone_door_sensor/thingsone_door_sensor_002.png",
+        "images/devices/thingsone_door_sensor/thingsone_door_sensor_003.png",
+        "images/devices/thingsone_door_sensor/thingsone_door_sensor_004.png",
+        "images/devices/thingsone_door_sensor/thingsone_door_sensor_005.png"
+      ],
+      "protocols": [
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "IM6001-MPP01",
+      "colors": [
+        {
+          "name": "화이트",
+          "hex": "#F4F4F2"
+        }
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "connection_type": "Hub Connected Device",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [
+        {
+          "source": "smartthings_gallery",
+          "title": "스마트싱스 공식 문열림센서에 온도+진동센서 있네",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=1209",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2023-03-16T18:40:07+09:00",
+          "comment_count": 0,
+          "like_count": 0
+        }
+      ],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/MPP03/MPP03/",
+          "price_krw": 22800,
+          "in_stock": true
+        }
+      ],
+      "category_specs": {}
+    },
+    {
+      "device_id": "smartthings_motion_sensor",
+      "device_type_ids": [
+        "motion_sensor"
+      ],
+      "brand": "SmartThings",
+      "model_name": "SmartThings Motion Sensor",
+      "category": "센서/보안",
+      "country": "South Korea",
+      "images": [
+        "images/devices/thingsone_motion_sensor/thingsone_motion_sensor.png",
+        "images/devices/thingsone_motion_sensor/thingsone_motion_sensor_002.png",
+        "images/devices/thingsone_motion_sensor/thingsone_motion_sensor_003.png",
+        "images/devices/thingsone_motion_sensor/thingsone_motion_sensor_004.png",
+        "images/devices/thingsone_motion_sensor/thingsone_motion_sensor_005.png",
+        "images/devices/thingsone_motion_sensor/thingsone_motion_sensor_006.png",
+        "images/devices/thingsone_motion_sensor/thingsone_motion_sensor_007.png"
+      ],
+      "protocols": [
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "IM6001-MTP01",
+      "colors": [
+        {
+          "name": "화이트",
+          "hex": "#F4F4F2"
+        }
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "connection_type": "Hub Connected Device",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "community_reviews": [
+        {
+          "source": "smartthings_gallery",
+          "title": "스마트싱스 모션센서 3세대 배터리 바꾼 후기",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=15109",
+          "author": "스싱붕이",
+          "author_type": "general",
+          "published_at": "2026-06-24T19:25:01+09:00",
+          "comment_count": 7,
+          "like_count": 9
+        }
+      ],
+      "capabilities": [],
+      "purchase_links": [
+        {
+          "store": "삼성닷컴",
+          "url": "https://www.samsung.com/sec/smartthings-accessories/MTP03/MTP03/",
+          "price_krw": 25300,
+          "in_stock": true
+        }
+      ],
       "category_specs": {}
     }
   ]
