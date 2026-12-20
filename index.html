@@ -959,6 +959,10 @@
         console.error('App Store Data Load Error:', error);
         APP_LINKS = [];
       }
+      try {
+        const rulesResponse = await fetch('datas/automation-rules.json', { cache: 'no-cache' });
+        if (rulesResponse.ok) { window.AUTOMATION_RULES = await rulesResponse.json(); applyAutomationRuleConfig(window.AUTOMATION_RULES); }
+      } catch (e) { console.warn('Automation rules load fallback:', e); }
     }
 
     function getDeviceId(input) {
@@ -1049,7 +1053,7 @@
     }
 
     // --- AUTOMATION RULES & ENGINE ---
-    const AUTOMATION_RULES = [
+    const AUTOMATION_RULES_FALLBACK = [
       {
         id: 'auto_light', name: '자동불 자동화', icon: 'Sun',
         desc: '동작감지센서나 재실센서를 통해 사람이 감지되면 자동으로 조명을 켭니다.',
@@ -1332,6 +1336,40 @@
         }
       }
     ];
+
+    // 자동화 규칙/프리셋/점수 설정은 datas/automation-rules.json(시트 원본)에서 온다.
+    // 아래 fallback 배열은 JSON을 불러오지 못했을 때만 쓰인다.
+    let AUTOMATION_RULES = AUTOMATION_RULES_FALLBACK;
+
+    function buildRuleCheck(rule) {
+      const groups = Array.isArray(rule.groups) ? rule.groups : [];
+      return (devs) => {
+        const matched = [];
+        for (const group of groups) {
+          const caps = Array.isArray(group.caps) ? group.caps : [];
+          const prefixes = Array.isArray(group.capPrefixes) ? group.capPrefixes : [];
+          const names = Array.isArray(group.deviceIncludes) ? group.deviceIncludes : [];
+          const hasCaps = d => caps.length
+            ? (group.capMatch === 'all' ? caps.every(c => d.caps.includes(c)) : caps.some(c => d.caps.includes(c)))
+            : false;
+          const hasPrefix = d => prefixes.length ? prefixes.some(prefix => d.caps.some(c => String(c).startsWith(prefix))) : false;
+          let found = (caps.length || prefixes.length) ? devs.filter(d => caps.length && prefixes.length ? (hasCaps(d) || hasPrefix(d)) : caps.length ? hasCaps(d) : hasPrefix(d)) : [];
+          if (names.length) {
+            const byName = devs.filter(d => names.some(n => String(d.device || '').includes(n)));
+            found = (group.deviceMatch === 'all' && (caps.length || prefixes.length)) ? found.filter(d => byName.includes(d)) : [...found, ...byName];
+          }
+          found = [...new Set(found)];
+          if (found.length < (Number(group.min) || 1)) return null;
+          matched.push(...found);
+        }
+        return matched.length ? [...new Set(matched)] : null;
+      };
+    }
+
+    function applyAutomationRuleConfig(config) {
+      if (!config || !Array.isArray(config.engineRules) || !config.engineRules.length) return;
+      AUTOMATION_RULES = config.engineRules.map(rule => ({ ...rule, check: buildRuleCheck(rule) }));
+    }
     
     // --- PROGRESSIVE AUTOMATION SCORE ENGINE ---
     const AutomationAnalyzer = (() => {
@@ -1365,42 +1403,54 @@
         const zwaveDevs = devices.filter(d => (d.protocol || '').toLowerCase().includes('z-wave'));
         const threadDevs = devices.filter(d => (d.protocol || '').toLowerCase().includes('thread'));
         
-        let baseScore = 20;
-        if (hubTypes.size >= 1) baseScore = 50;
-        if (hubTypes.size >= 2) baseScore = 60;
+        const rulesCfg = window.AUTOMATION_RULES || {};
+        const baseCfg = rulesCfg.baseScores || {};
+        let baseScore = Number.isFinite(baseCfg.default) ? baseCfg.default : 20;
+        if (hubTypes.size >= 1) baseScore = Number.isFinite(baseCfg.hub1) ? baseCfg.hub1 : 50;
+        if (hubTypes.size >= 2) baseScore = Number.isFinite(baseCfg.hub2Plus) ? baseCfg.hub2Plus : 60;
 
-        if (zigbeeDevs.length > 0 && !hubTypes.has('Zigbee')) {
-          reasons.push({ code: 'ZIGBEE_NO_HUB', severity: 'critical', impact: -50, message: 'Zigbee 기기가 있지만 허브가 없습니다.', related: zigbeeDevs });
-        }
-        if (zwaveDevs.length > 0 && !hubTypes.has('Z-Wave')) {
-          reasons.push({ code: 'ZWAVE_NO_HUB', severity: 'critical', impact: -50, message: 'Z-Wave 기기가 있지만 허브가 없습니다.', related: zwaveDevs });
-        }
-        if (threadDevs.length > 0 && !hubTypes.has('Thread')) {
-          reasons.push({ code: 'THREAD_NO_HUB', severity: 'critical', impact: -45, message: 'Thread 기기를 위한 허브가 필요합니다.', related: threadDevs });
-        }
+        const hubRules = Array.isArray(rulesCfg.hubRules) && rulesCfg.hubRules.length ? rulesCfg.hubRules : [
+          { code: 'ZIGBEE_NO_HUB', protocol: 'zigbee', requiredHub: 'Zigbee', severity: 'critical', impact: -50, message: 'Zigbee 기기가 있지만 허브가 없습니다.' },
+          { code: 'ZWAVE_NO_HUB', protocol: 'z-wave', requiredHub: 'Z-Wave', severity: 'critical', impact: -50, message: 'Z-Wave 기기가 있지만 허브가 없습니다.' },
+          { code: 'THREAD_NO_HUB', protocol: 'thread', requiredHub: 'Thread', severity: 'critical', impact: -45, message: 'Thread 기기를 위한 허브가 필요합니다.' }
+        ];
+        hubRules.forEach(rule => {
+          const matched = devices.filter(d => (d.protocol || '').toLowerCase().includes(String(rule.protocol || '').toLowerCase()));
+          if (matched.length > 0 && !hubTypes.has(rule.requiredHub)) {
+            reasons.push({ code: rule.code, severity: rule.severity || 'critical', impact: Number(rule.impact) || -50, message: rule.message, related: matched });
+          }
+        });
         
         const isolated = devices.filter(d => d.caps.length === 0).length;
         if (devices.length > 5 && (isolated / devices.length) > 0.6) {
            reasons.push({ code: 'ISOLATED_DEVICES', severity: 'major', impact: -12, message: '연동 불가능한 독립 기기 비율이 높습니다.', related: [] });
         }
         
+        const roomRuleMap = Object.fromEntries((Array.isArray(rulesCfg.roomRules) ? rulesCfg.roomRules : []).map(r => [r.code, r]));
+        const rr = (code, defSev, defImp, defMsg) => {
+          const cfg = roomRuleMap[code];
+          return { code, severity: cfg?.severity || defSev, impact: cfg && Number.isFinite(Number(cfg.impact)) ? Number(cfg.impact) : defImp, message: cfg?.message || defMsg };
+        };
+
         let emptyCount = 0;
         // r.rows 안전 접근
         rooms.forEach(r => { if ((r.rows || []).length === 0) emptyCount++; });
         
         if (rooms.length > 0 && emptyCount === rooms.length) {
-           reasons.push({ code: 'ALL_ROOMS_EMPTY', severity: 'critical', impact: -40, message: '모든 방이 비어있습니다. 기기를 추가하세요.', related: [] });
+           const rule = rr('ALL_ROOMS_EMPTY', 'critical', -40, '모든 방이 비어있습니다. 기기를 추가하세요.');
+           reasons.push({ ...rule, related: [] });
         } else if (emptyCount > 0) {
            rooms.forEach(r => {
              if ((r.rows || []).length === 0) {
-               reasons.push({ code: 'ROOM_EMPTY', severity: 'minor', impact: -3, message: `'${r.name}' 방이 비어있습니다.`, related: [] });
+               const rule = rr('ROOM_EMPTY', 'minor', -3, "'{room}' 방이 비어있습니다.");
+               reasons.push({ ...rule, message: rule.message.replace('{room}', r.name), related: [] });
              }
            });
         }
 
-        if (hubTypes.has('Zigbee')) reasons.push({ code: 'HUB_PRESENT_ZIGBEE', severity: 'major', impact: 20, message: 'Zigbee 허브 보유', related: [] });
-        if (hubTypes.has('Thread')) reasons.push({ code: 'HUB_PRESENT_THREAD', severity: 'major', impact: 20, message: 'Thread 허브 보유', related: [] });
-        if (hubTypes.has('Z-Wave')) reasons.push({ code: 'HUB_PRESENT_ZWAVE', severity: 'major', impact: 20, message: 'Z-Wave 허브 보유', related: [] });
+        if (hubTypes.has('Zigbee')) reasons.push({ ...rr('HUB_PRESENT_ZIGBEE', 'major', 20, 'Zigbee 허브 보유'), related: [] });
+        if (hubTypes.has('Thread')) reasons.push({ ...rr('HUB_PRESENT_THREAD', 'major', 20, 'Thread 허브 보유'), related: [] });
+        if (hubTypes.has('Z-Wave')) reasons.push({ ...rr('HUB_PRESENT_ZWAVE', 'major', 20, 'Z-Wave 허브 보유'), related: [] });
 
         const hubRooms = new Set();
         rooms.forEach((r, i) => {
@@ -1418,60 +1468,27 @@
             reasons.push({ code: 'MULTI_HUB_NETWORK', severity: 'major', impact: 10, message: '멀티 허브 네트워크 구성', related: [] });
         }
 
-        // Room Analysis
-        const roomDevs = rooms.map((r, i) => {
-            const rows = r.rows || []; // rows 방어
-            return { 
-                idx: i, 
-                name: r.name,
-                light: rows.filter(d => hasCap(d, 'light')),
-                sensor_motion: rows.filter(d => hasCap(d, 'sensor_motion') || hasCap(d, 'sensor_presence') || hasCap(d, 'switch')),
-                airq: rows.filter(d => hasCap(d, 'sensor_air')),
-                hvac: rows.filter(d => hasCap(d, 'hvac') || hasCap(d, 'ventilation')),
-                cook: rows.filter(d => hasCap(d, 'cooktop')),
-                hood: rows.filter(d => hasCap(d, 'hood')),
-                sec_dev: rows.filter(d => hasCap(d, 'doorlock') || hasCap(d, 'camera')),
-                sec_sens: rows.filter(d => hasCap(d, 'sensor_contact') || hasCap(d, 'sensor_motion')),
-                energy: rows.filter(d => hasCap(d, 'energy_monitor') || hasCap(d, 'smart_plug'))
-            };
-        });
-
+        // Room Analysis - 프리셋은 datas/automation-rules.json(시트)의 automationPresets를 따른다.
         let autoCount = 0;
-        let coverageSet = new Set(); 
-        
-        roomDevs.forEach(rd => {
-            if (rd.light.length > 0 && rd.sensor_motion.length > 0) {
-                 autoCount++; coverageSet.add('light');
-                 reasons.push({ code: 'AUTO_LIGHT', severity: 'info', impact: 0, message: `${rd.name}: 조명 자동화 가능`, related: [] });
-            } else if (rd.light.length > 0) {
-                 reasons.push({ code: 'MISS_AUTO_LIGHT', severity: 'minor', impact: -6, message: `${rd.name}: 조명 자동화 센서 부족`, related: [] });
-            }
+        let coverageSet = new Set();
+        const automationPresets = Array.isArray(rulesCfg.automationPresets) ? rulesCfg.automationPresets : [];
 
-            if (rd.airq.length > 0 && rd.hvac.length > 0) {
-                 autoCount++; coverageSet.add('air');
-                 reasons.push({ code: 'AUTO_AIR', severity: 'info', impact: 0, message: `${rd.name}: 공기질 자동화 가능`, related: [] });
-            } else if (rd.airq.length > 0) {
-                 reasons.push({ code: 'MISS_AUTO_AIR', severity: 'minor', impact: -8, message: `${rd.name}: 공기질 센서 활용 기기 부족`, related: [] });
-            }
-
-            if (rd.cook.length > 0 && rd.hood.length > 0) {
-                 autoCount++; coverageSet.add('kitchen');
-                 reasons.push({ code: 'AUTO_KITCHEN', severity: 'info', impact: 0, message: `${rd.name}: 주방 환기 자동화 가능`, related: [] });
-            } else if (rd.cook.length > 0) {
-                 reasons.push({ code: 'MISS_KITCHEN', severity: 'minor', impact: -6, message: `${rd.name}: 쿡탑 연동 후드 부족`, related: [] });
-            }
-
-            if (rd.sec_dev.length > 0 && rd.sec_sens.length > 0) {
-                 autoCount++; coverageSet.add('sec');
-                 reasons.push({ code: 'AUTO_SEC', severity: 'info', impact: 0, message: `${rd.name}: 보안 자동화 가능`, related: [] });
-            } else if (rd.sec_dev.length > 0) {
-                 reasons.push({ code: 'MISS_SEC', severity: 'major', impact: -10, message: `${rd.name}: 보안 기기 연동 센서 부족`, related: [] });
-            }
-            
-            if (rd.energy.length > 0 && rd.sensor_motion.length > 0) {
-                 autoCount++; 
-                 reasons.push({ code: 'AUTO_ENERGY', severity: 'info', impact: 0, message: `${rd.name}: 에너지 절약 자동화 가능`, related: [] });
-            }
+        rooms.forEach(room => {
+            const rows = room.rows || []; // rows 방어
+            automationPresets.forEach(preset => {
+                const primaryCaps = Array.isArray(preset.primaryCaps) ? preset.primaryCaps : [];
+                const triggerCaps = Array.isArray(preset.triggerCaps) ? preset.triggerCaps : [];
+                const primary = rows.filter(d => primaryCaps.some(c => hasCap(d, c)));
+                if (!primary.length) return;
+                const triggers = triggerCaps.length ? rows.filter(d => triggerCaps.some(c => hasCap(d, c))) : [];
+                if (!triggerCaps.length || triggers.length > 0) {
+                    autoCount++;
+                    if (preset.coverageKey) coverageSet.add(preset.coverageKey);
+                    reasons.push({ code: preset.passCode || ('AUTO_' + preset.id), severity: 'info', impact: 0, message: `${room.name}: ${preset.passMessage || preset.name || preset.id}`, related: [] });
+                } else if (preset.failCode) {
+                    reasons.push({ code: preset.failCode, severity: 'minor', impact: Number(preset.failImpact) || 0, message: `${room.name}: ${preset.failMessage || preset.name || preset.id}`, related: [] });
+                }
+            });
         });
 
         if (autoCount >= 1) {

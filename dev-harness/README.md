@@ -2,7 +2,7 @@
 
 이 폴더는 **사이트를 이해하고 안전하게 변경하기 위한 별도 작업 공간**입니다. 실제 웹사이트 파일은 수정하지 않으며, 문서·검증 스크립트·배포 전 절차만 여기 있습니다.
 
-> **마지막 업데이트:** 2026-12-20 · 엣지드라이버 안내 팝업(튜토리얼 모달 재사용), 가이드북 버튼/로고 정리, `Works with SmartThings` 표기, 이미지 규칙 정리(JPG 허용·1장 허용), 공식 이미지 60장(11개 제품: 삼성 3·Aqara 1·Eve 1·SwitchBot 2·Hue 1·TP-Link 2·MOES 1) 추가 + 시트/JSON 반영 · `connection_type` 다중값 처리
+> **마지막 업데이트:** 2026-12-20 · 엣지드라이버 안내 팝업, 가이드북 버튼/로고 정리, `Works with SmartThings` 표기, 이미지 규칙(JPG 허용·1장 허용), 공식 이미지 67장(13개 제품) 추가, `connection_type` 다중값 처리, **자동화 엔진/프리셋/점수를 `ShoppingThings_Automation_Rules` 시트 → `datas/automation-rules.json`으로 이관**
 
 ## 먼저 읽기
 

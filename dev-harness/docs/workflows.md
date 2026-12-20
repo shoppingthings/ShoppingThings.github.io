@@ -120,3 +120,11 @@ GitHub Actions에서 `npm run`은 `package.json`의 스크립트만 실행하고
 | `driver_type` 제거 | `datas/devices.json`에서 제거됨. `ExportDevicesJson.gs`는 기존 시트 호환을 위해 값이 있으면 읽어 `connection_type`으로 변환만 함 | 시트의 `driver_type` 컬럼은 삭제 가능 |
 | 연동 상태 문구 | `official_wwst` 원본값은 유지하고 화면에는 `Works with SmartThings`로 표시 | 시트에서도 문구를 바꾸려면 `smartthings_status` 값을 수정 (원본 토큰은 로직에서 사용) |
 | 배포 | 이 환경에 git CLI가 없어 커밋/푸시하지 못함 | 사용자가 커밋·푸시 (서비스 워커 캐시는 v9로 올려 둠) |
+
+## 9. 자동화 데이터 흐름
+
+- **원본:** `ShoppingThings_Automation_Rules` 스프레드시트 (ID `108mJeNvJiX4wya31MKTRTZfpwZXAfwwSJn94FauDYok`)
+- **탭:** `Base Scores`, `Hub Rules`, `Room Rules`, `Automation Presets`, `Automation Rules`
+- **내보내기:** Apps Script `tools/google-sheets/ExportAutomationRules.gs`의 `exportAutomationRulesJson()` → Drive `automation-rules.json` → `datas/automation-rules.json`
+- **사이트:** `index.html`이 로드 시 JSON을 읽어 규칙 28개·프리셋 5개·점수 설정을 구성 (실패 시 인라인 fallback)
+- **구조 변경 시:** 시트 탭(`setupAutomationSheets()`로 누락 컬럼/탭 생성) → `docs/data-schema.md` automation 섹션 갱신 → 재내보내기 → `npm run doctor`

@@ -4000,7 +4000,13 @@
       "category": "조명/스위치",
       "country": "Netherlands",
       "images": [
-        "images/devices/hue_dimmer_switch_v2/hue_dimmer_switch_v2.png"
+        "images/devices/hue_dimmer_switch_v2/hue_dimmer_switch_v2.png",
+        "images/devices/hue_dimmer_switch_v2/hue_dimmer_switch_v2_002.png",
+        "images/devices/hue_dimmer_switch_v2/hue_dimmer_switch_v2_003.png",
+        "images/devices/hue_dimmer_switch_v2/hue_dimmer_switch_v2_004.png",
+        "images/devices/hue_dimmer_switch_v2/hue_dimmer_switch_v2_005.png",
+        "images/devices/hue_dimmer_switch_v2/hue_dimmer_switch_v2_006.png",
+        "images/devices/hue_dimmer_switch_v2/hue_dimmer_switch_v2_007.png"
       ],
       "protocols": [
         "Zigbee"
@@ -9849,9 +9855,6 @@
         "requires_hub": false,
         "hub_requirements": []
       },
-      "clean_things": {
-        "verified_date": "2026-12-19"
-      },
       "community_reviews": [
         {
           "source": "smartthings_gallery",
@@ -9899,10 +9902,6 @@
           "Zigbee"
         ]
       },
-      "clean_things": {
-        "verified_date": "2026-12-19",
-        "reference_url": "https://zigbee.blakadder.com/Philips_LCT024.html"
-      },
       "community_reviews": [
         {
           "source": "smartthings_gallery",
@@ -9944,10 +9943,6 @@
         "requires_hub": false,
         "hub_requirements": []
       },
-      "clean_things": {
-        "verified_date": "2026-12-19",
-        "reference_url": "https://www.samsung.com/sec/monitors/samrt-ls32bm801ukxkr-d2c/LS32BM801UKXKR/"
-      },
       "community_reviews": [
         {
           "source": "smartthings_gallery",
@@ -9984,9 +9979,6 @@
       "smartthings_support": {
         "requires_hub": false,
         "hub_requirements": []
-      },
-      "clean_things": {
-        "reason_note": "Unbranded 2-wire IR electronic switch controlled via Galaxy Home Mini IR blaster"
       },
       "community_reviews": [
         {
@@ -10026,10 +10018,6 @@
         "hub_requirements": [
           "Zigbee"
         ]
-      },
-      "clean_things": {
-        "verified_date": "2026-12-19",
-        "reason_note": "No power metering; acts as Zigbee router/repeater; bulky size"
       },
       "community_reviews": [
         {
@@ -10077,11 +10065,6 @@
         "requires_hub": false,
         "hub_requirements": []
       },
-      "clean_things": {
-        "verified_date": "2026-12-19",
-        "reason_note": "LiDAR (LDS) + 3D sensor, Intel AI object recognition, Clean Station; Wi-Fi 2.4GHz verified via Samsung SVC",
-        "reference_url": "http://naver.me/58HWoFxW"
-      },
       "community_reviews": [
         {
           "source": "smartthings_gallery",
@@ -10121,10 +10104,6 @@
           "Zigbee"
         ]
       },
-      "clean_things": {
-        "verified_date": "2026-12-19",
-        "reference_url": "https://prod.danawa.com/info/?pcode=8439099"
-      },
       "community_reviews": [
         {
           "source": "smartthings_gallery",
@@ -10161,11 +10140,6 @@
         "connection_type": "Cloud Connected Device",
         "requires_hub": false,
         "hub_requirements": []
-      },
-      "clean_things": {
-        "verified_date": "2026-12-19",
-        "reason_note": "Post reports Wi-Fi disconnects frequently from Samsung SDS Smart Doorlock app",
-        "reference_url": "https://prod.danawa.com/info/?pcode=13430165"
       },
       "community_reviews": [
         {
@@ -10206,10 +10180,6 @@
           "Zigbee"
         ]
       },
-      "clean_things": {
-        "verified_date": "2026-12-19",
-        "reference_url": "https://daewha.net/product/%EC%A7%81%EB%B0%A9%EC%8A%A4%EB%A7%88%ED%8A%B8%ED%99%88%EC%82%BC%EC%84%B1-shp-dadt301cn/21/"
-      },
       "community_reviews": [
         {
           "source": "smartthings_gallery",
@@ -10245,10 +10215,6 @@
         "connection_type": "Direct Connected Device",
         "requires_hub": false,
         "hub_requirements": []
-      },
-      "clean_things": {
-        "verified_date": "2026-12-19",
-        "reason_note": "Original Air Monitor (non-Plus); useful for CO2 level checks"
       },
       "community_reviews": [
         {
@@ -10308,10 +10274,6 @@
         "requires_hub": false,
         "hub_requirements": []
       },
-      "clean_things": {
-        "verified_date": "2026-12-19",
-        "reference_url": "https://www.samsung.com/sec/support/model/AX40R3080WMD/"
-      },
       "community_reviews": [],
       "capabilities": [],
       "purchase_links": [],
@@ -10339,10 +10301,6 @@
         "hub_requirements": [
           "Zigbee"
         ]
-      },
-      "clean_things": {
-        "verified_date": "2026-12-19",
-        "reference_url": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0048408523"
       },
       "community_reviews": [
         {
@@ -10382,10 +10340,6 @@
         "hub_requirements": [
           "Zigbee"
         ]
-      },
-      "clean_things": {
-        "verified_date": "2026-12-19",
-        "reference_url": "https://www.ikea.com/kr/ko/p/tradfri-wireless-dimmer-white-30408597"
       },
       "community_reviews": [
         {
@@ -10445,10 +10399,6 @@
         "requires_hub": false,
         "hub_requirements": []
       },
-      "clean_things": {
-        "verified_date": "2026-12-19",
-        "reason_note": "Optional Zigbee via SmartThings dongle"
-      },
       "community_reviews": [
         {
           "source": "smartthings_gallery",
@@ -10497,11 +10447,6 @@
         "requires_hub": false,
         "hub_requirements": []
       },
-      "clean_things": {
-        "verified_date": "2026-12-19",
-        "reason_note": "China release ¥1,100 CNY; measures temp, humidity, PM2.5, PM10, formaldehyde, TVOC, noise, eCO2",
-        "reference_url": "https://www.samsungeshop.com.cn/product/GP-U9997HVLACA/GP-U9997HVLACA"
-      },
       "community_reviews": [
         {
           "source": "smartthings_gallery",
@@ -10540,11 +10485,6 @@
         "hub_requirements": [
           "Zigbee"
         ]
-      },
-      "clean_things": {
-        "verified_date": "2026-12-19",
-        "reason_note": "16A/3520W 4 AC outlets + 2 USB-A (2.1A); Edge driver needed for individual socket control; acts as Zigbee router",
-        "reference_url": "https://community.smartthings.com/t/useelink-sm-so301-uz-zigbee-power-strip/226640"
       },
       "community_reviews": [
         {
@@ -10585,11 +10525,6 @@
         "connection_type": "Cloud Connected Device",
         "requires_hub": false,
         "hub_requirements": []
-      },
-      "clean_things": {
-        "verified_date": "2026-12-19",
-        "reason_note": "10A/2300W; post notes bulky body blocks adjacent outlet",
-        "reference_url": "https://www.tp-link.com/kr/home-networking/smart-plug/tapo-p100/"
       },
       "community_reviews": [
         {
@@ -10640,10 +10575,6 @@
         "requires_hub": false,
         "hub_requirements": []
       },
-      "clean_things": {
-        "verified_date": "2026-12-19",
-        "reason_note": "Bundle includes Hub, Motion Sensor, Door/Window Sensor, Smart Button; launch 200k KRW / year-end sale 150k KRW"
-      },
       "community_reviews": [
         {
           "source": "smartthings_gallery",
@@ -10684,9 +10615,6 @@
       "smartthings_support": {
         "requires_hub": false,
         "hub_requirements": []
-      },
-      "clean_things": {
-        "verified_date": "2026-12-19"
       },
       "community_reviews": [
         {
@@ -10738,9 +10666,6 @@
           "Zigbee"
         ]
       },
-      "clean_things": {
-        "verified_date": "2026-12-19"
-      },
       "community_reviews": [
         {
           "source": "smartthings_gallery",
@@ -10781,9 +10706,6 @@
           "Z-Wave"
         ]
       },
-      "clean_things": {
-        "verified_date": "2026-12-19"
-      },
       "community_reviews": [
         {
           "source": "smartthings_gallery",
@@ -10821,9 +10743,6 @@
         "connection_type": "Direct Connected Device",
         "requires_hub": false,
         "hub_requirements": []
-      },
-      "clean_things": {
-        "verified_date": "2026-12-19"
       },
       "community_reviews": [
         {
@@ -10863,9 +10782,6 @@
         "requires_hub": false,
         "hub_requirements": []
       },
-      "clean_things": {
-        "verified_date": "2026-12-19"
-      },
       "community_reviews": [
         {
           "source": "smartthings_gallery",
@@ -10903,10 +10819,6 @@
         "hub_requirements": [
           "Z-Wave"
         ]
-      },
-      "clean_things": {
-        "verified_date": "2026-12-19",
-        "reason_note": "Real-time power update interval long/non-configurable per post"
       },
       "community_reviews": [
         {
@@ -10946,10 +10858,6 @@
           "Zigbee"
         ]
       },
-      "clean_things": {
-        "verified_date": "2026-12-19",
-        "reason_note": "5 buttons assignable to separate SmartThings routines"
-      },
       "community_reviews": [
         {
           "source": "smartthings_gallery",
@@ -10979,10 +10887,6 @@
       "smartthings_support": {
         "requires_hub": false,
         "hub_requirements": []
-      },
-      "clean_things": {
-        "verified_date": "2026-12-19",
-        "reason_note": "Stops mid-way raising heavy blackout combo blind"
       },
       "community_reviews": [
         {
@@ -11021,10 +10925,6 @@
         "hub_requirements": [
           "Zigbee"
         ]
-      },
-      "clean_things": {
-        "verified_date": "2026-12-19",
-        "reason_note": "Individual button control; no power metering"
       },
       "community_reviews": [
         {
@@ -11115,10 +11015,6 @@
           "Zigbee"
         ]
       },
-      "clean_things": {
-        "verified_date": "2026-12-19",
-        "reference_url": "https://www.spanningglobal.com/product/aqara-b1-smart-curtain-motor/"
-      },
       "community_reviews": [
         {
           "source": "smartthings_gallery",
@@ -11158,10 +11054,6 @@
         "connection_type": "Cloud Connected Device",
         "requires_hub": false,
         "hub_requirements": []
-      },
-      "clean_things": {
-        "verified_date": "2026-12-19",
-        "reference_url": "https://www.tp-link.com/kr/home-networking/smart-plug/tapo-p110/"
       },
       "community_reviews": [
         {
@@ -11210,10 +11102,6 @@
         "hub_requirements": [
           "Zigbee"
         ]
-      },
-      "clean_things": {
-        "verified_date": "2026-12-19",
-        "reason_note": "Under 20,000 KRW; 8 routine actions with Edge driver"
       },
       "community_reviews": [
         {
@@ -11275,10 +11163,6 @@
         "requires_hub": false,
         "hub_requirements": []
       },
-      "clean_things": {
-        "verified_date": "2026-12-19",
-        "reason_note": "Driver v1.3 unresponsive with routines per post"
-      },
       "community_reviews": [
         {
           "source": "smartthings_gallery",
@@ -11320,10 +11204,6 @@
         "requires_hub": false,
         "hub_requirements": []
       },
-      "clean_things": {
-        "verified_date": "2026-12-19",
-        "reason_note": "Supports brightness/color temp/modes; requires constant power"
-      },
       "community_reviews": [
         {
           "source": "smartthings_gallery",
@@ -11359,10 +11239,6 @@
         "connection_type": "Hub Connected Device;Cloud Connected Device",
         "requires_hub": false,
         "hub_requirements": []
-      },
-      "clean_things": {
-        "verified_date": "2026-12-19",
-        "reason_note": "Direct overseas purchase; planned to pair with Hub 2"
       },
       "community_reviews": [
         {
@@ -11422,10 +11298,6 @@
         "hub_requirements": [
           "Zigbee"
         ]
-      },
-      "clean_things": {
-        "reason_note": "Physical button 2-wire switch; ~$13 on AliExpress; works with Personal Tuya Devices Edge driver; Mariano Zigbee Multi Switch and Child Mc Edge driver (1/2/3Gang, AU/KR/Brazil, AC100V-250V, DCInside no=3997).",
-        "reference_url": "https://www.aliexpress.com/item/1005006352346499.html"
       },
       "community_reviews": [
         {
@@ -11506,10 +11378,6 @@
           "Bluetooth"
         ]
       },
-      "clean_things": {
-        "verified_date": "2026-12-19",
-        "reference_url": "https://device.report/switchbot"
-      },
       "community_reviews": [
         {
           "source": "smartthings_gallery",
@@ -11576,10 +11444,6 @@
         "requires_hub": false,
         "hub_requirements": []
       },
-      "clean_things": {
-        "verified_date": "2026-12-19",
-        "reference_url": "https://www.samsung.com/sec/monitors/smart-ls32cm80bukxkr-d2c/LS32CM801UKXKR/"
-      },
       "community_reviews": [
         {
           "source": "smartthings_gallery",
@@ -11634,10 +11498,6 @@
         "requires_hub": false,
         "hub_requirements": []
       },
-      "clean_things": {
-        "verified_date": "2026-12-19",
-        "reason_note": "$69.99; Matter bridge for SwitchBot Bluetooth devices, built-in temp/humidity sensor & IR remote"
-      },
       "community_reviews": [
         {
           "source": "smartthings_gallery",
@@ -11674,11 +11534,6 @@
         "connection_type": "Cloud Connected Device",
         "requires_hub": false,
         "hub_requirements": []
-      },
-      "clean_things": {
-        "verified_date": "2026-12-19",
-        "reason_note": "월패드/온도조절기 연동 허브(조명/엘리베이터/전열교환기), 브릿지앱+스마트싱스 계정 연동",
-        "reference_url": "https://sinux.kr/"
       },
       "community_reviews": [
         {
@@ -11737,11 +11592,6 @@
         "requires_hub": false,
         "hub_requirements": []
       },
-      "clean_things": {
-        "verified_date": "2026-12-19",
-        "reason_note": "스마트싱스 에너지 지원, 글 작성자 구매가 약 46만원 (정확한 용량/모델코드 미확인)",
-        "reference_url": "https://www.samsung.com/sec/dehumidifier/dehumidifier-ay18cg7500ggd-d2c/AY18CG7500GGD/"
-      },
       "community_reviews": [
         {
           "source": "smartthings_gallery",
@@ -11782,11 +11632,6 @@
       "smartthings_support": {
         "requires_hub": false,
         "hub_requirements": []
-      },
-      "clean_things": {
-        "verified_date": "2026-12-19",
-        "reason_note": "공식몰 판매가 27,900원 (2023년 4월 출시, 정가 59,900원; 프로토콜 미확인으로 공란)",
-        "reference_url": "https://www.gomiro.com/goods/goods_view.php?goodsNo=1000000152"
       },
       "community_reviews": [
         {
@@ -11845,11 +11690,6 @@
         "requires_hub": false,
         "hub_requirements": []
       },
-      "clean_things": {
-        "verified_date": "2026-12-19",
-        "reason_note": "SmartThings 연동 및 청소 알림 지원 (Wi-Fi 필요)",
-        "reference_url": "https://www.kkuda.kr/shop/samsung-ft-mf-kr-j8ho"
-      },
       "community_reviews": [
         {
           "source": "smartthings_gallery",
@@ -11894,11 +11734,6 @@
           "Thread"
         ]
       },
-      "clean_things": {
-        "verified_date": "2026-12-19",
-        "reason_note": "Matter over Thread 지원 스마트 플러그/전력량계, 해외가 $43.95",
-        "reference_url": "https://www.evehome.com/en/eve-energy"
-      },
       "community_reviews": [
         {
           "source": "smartthings_gallery",
@@ -11936,11 +11771,6 @@
         "connection_type": "Mobile Connected Device",
         "requires_hub": false,
         "hub_requirements": []
-      },
-      "clean_things": {
-        "verified_date": "2026-12-19",
-        "reason_note": "UWB 지원 위치추적기, 구매가 개당 29,900원 (갤러리 후기 기준)",
-        "reference_url": "https://www.10x10.co.kr/shopping/category_prd.asp?itemid=2584430"
       },
       "community_reviews": [
         {
@@ -12001,11 +11831,6 @@
           "Zigbee"
         ]
       },
-      "clean_things": {
-        "verified_date": "2026-12-19",
-        "reason_note": "색상/밝기 조절 가능 스마트 전구, E14/E26 소켓 구분",
-        "reference_url": "https://www.ikea.com/kr/ko/cat/tradfri-series-700598/"
-      },
       "community_reviews": [
         {
           "source": "smartthings_gallery",
@@ -12056,11 +11881,6 @@
           "Zigbee"
         ]
       },
-      "clean_things": {
-        "verified_date": "2026-12-19",
-        "reason_note": "최대 가로 140cm x 세로 195cm, 리모컨/리피터/충전기 동봉",
-        "reference_url": "https://www.ikea.com/ma/en/p/fyrtur-block-out-roller-blind-smart-wireless-battery-operated-grey-30408187/"
-      },
       "community_reviews": [
         {
           "source": "smartthings_gallery",
@@ -12092,11 +11912,6 @@
         "status": "third_party",
         "requires_hub": false,
         "hub_requirements": []
-      },
-      "clean_things": {
-        "verified_date": "2026-12-19",
-        "reason_note": "하이원 OEM 8핀 모듈 호환(시하스 DLM-300-Z 장착 시 Zigbee/ST 연동), 하위모델 CDL-605P",
-        "reference_url": "https://prod.danawa.com/info/?pcode=15695246"
       },
       "community_reviews": [
         {
@@ -12143,11 +11958,6 @@
         "requires_hub": false,
         "hub_requirements": []
       },
-      "clean_things": {
-        "verified_date": "2026-12-19",
-        "reason_note": "TV 주변 IR 기기 자동인식/등록 및 스마트싱스 맵 지원, 시세 134~160만원",
-        "reference_url": "https://nosearch.com/product/tv/tv/spec/KQ65QA67AFXKR"
-      },
       "community_reviews": [
         {
           "source": "smartthings_gallery",
@@ -12186,11 +11996,6 @@
         "hub_requirements": [
           "Zigbee"
         ]
-      },
-      "clean_things": {
-        "verified_date": "2026-12-19",
-        "reason_note": "SmartThings Station 연동 및 리포트 주기/최소변화량 설정 지원 (Air Care 미지원, 모델코드 미확인)",
-        "reference_url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=2407"
       },
       "community_reviews": [
         {
@@ -12241,11 +12046,6 @@
           "Zigbee"
         ]
       },
-      "clean_things": {
-        "verified_date": "2026-12-19",
-        "reason_note": "알리발 EU형 스마트플러그, Zigbee Metering Plug Tuya 엣지드라이버 사용, 전력량 측정 지원",
-        "reference_url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=2485"
-      },
       "community_reviews": [
         {
           "source": "smartthings_gallery",
@@ -12280,11 +12080,6 @@
         "requires_hub": false,
         "hub_requirements": []
       },
-      "clean_things": {
-        "verified_date": "2026-12-19",
-        "reason_note": "KB국민카드 x 대한항공 x AMEX x 삼성 SmartThings Find 위치추적 IoT 카드 (1천매 한정판 출시)",
-        "reference_url": "https://www.imaeil.com/page/view/2024062709282762984"
-      },
       "community_reviews": [
         {
           "source": "smartthings_gallery",
@@ -12310,6 +12105,9 @@
       "model_name": "BagID 스마트 러기지 태그 (E-Ink)",
       "category": "센서/보안",
       "country": "Norway",
+      "images": [
+        "images/devices/bagid_luggage_tag/bagid_luggage_tag.jpg"
+      ],
       "protocols": [
         "Galaxy Find Network"
       ],
@@ -12318,11 +12116,6 @@
         "connection_type": "Mobile Connected Device",
         "requires_hub": false,
         "hub_requirements": []
-      },
-      "clean_things": {
-        "verified_date": "2026-12-19",
-        "reason_note": "SDC23 소개, E-Ink 디스플레이/USB-C 충전/배터리 약 1년/Apple Find My 및 SmartThings Find 지원, 999 NOK (약 12만원)",
-        "reference_url": "https://bagid.com/"
       },
       "community_reviews": [
         {
@@ -12361,11 +12154,6 @@
         "connection_type": "Cloud Connected Device",
         "requires_hub": false,
         "hub_requirements": []
-      },
-      "clean_things": {
-        "verified_date": "2026-12-19",
-        "reason_note": "DC 24V, 105W/150W, 950x1800mm; Wi-Fi control via Navien Smart app, SmartThings C2C power on/off",
-        "reference_url": "https://www.navienhouse.com/products/G2000027857"
       },
       "community_reviews": [
         {
@@ -12406,11 +12194,6 @@
         "requires_hub": false,
         "hub_requirements": []
       },
-      "clean_things": {
-        "verified_date": "2026-12-19",
-        "reason_note": "2023년형 프리미엄 사운드바, 내장 SmartThings Hub 탑재",
-        "reference_url": "http://www.wikileaks-kr.org/news/articleView.html?idxno=136120"
-      },
       "community_reviews": [
         {
           "source": "smartthings_gallery",
@@ -12449,11 +12232,6 @@
         "hub_requirements": [
           "Zigbee"
         ]
-      },
-      "clean_things": {
-        "verified_date": "2026-12-19",
-        "reason_note": "자석 부착 무선 로터리 디머; SmartThings Edge driver invite https://api.smartthings.com/invite/Q1jP18n4oZML",
-        "reference_url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=2885"
       },
       "community_reviews": [
         {
@@ -12498,11 +12276,6 @@
           "Zigbee"
         ]
       },
-      "clean_things": {
-        "verified_date": "2026-12-19",
-        "reason_note": "CR2032 배터리, 구형 Zigbee 누수센서 (Mariano Edge driver로 SmartThings 연동)",
-        "reference_url": "https://imiesta.tistory.com/19"
-      },
       "community_reviews": [],
       "capabilities": [],
       "purchase_links": [],
@@ -12528,11 +12301,6 @@
         "connection_type": "Cloud Connected Device",
         "requires_hub": false,
         "hub_requirements": []
-      },
-      "clean_things": {
-        "verified_date": "2026-12-19",
-        "reason_note": "2700-6500K, 55W, IR remote included, Wi-Fi native app -> SmartThings C2C (~1s delay); user noted 6500K bug reverting to 5200K.",
-        "reference_url": "https://www.navimro.com/g/1729530/"
       },
       "community_reviews": [
         {
@@ -12571,10 +12339,6 @@
         "hub_requirements": [
           "Zigbee"
         ]
-      },
-      "clean_things": {
-        "verified_date": "2026-12-19",
-        "reason_note": "SmartThings app supported under HANSSEM; Zigbee curtain motor shown in store (https://youtu.be/uu-m39KmA4k)."
       },
       "community_reviews": [
         {
@@ -12623,10 +12387,6 @@
         "hub_requirements": [
           "Zigbee"
         ]
-      },
-      "clean_things": {
-        "verified_date": "2026-12-19",
-        "reason_note": "SmartThings app supported under HANSSEM; Bespoke-like colors."
       },
       "community_reviews": [
         {
@@ -12689,11 +12449,6 @@
         "requires_hub": false,
         "hub_requirements": []
       },
-      "clean_things": {
-        "verified_date": "2026-12-19",
-        "reason_note": "User needed 3.5uF capacitor instead of default capacitor to eliminate LED flickering/ghosting.",
-        "reference_url": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0048408520"
-      },
       "community_reviews": [
         {
           "source": "smartthings_gallery",
@@ -12743,11 +12498,6 @@
           "Zigbee"
         ]
       },
-      "clean_things": {
-        "verified_date": "2026-12-19",
-        "reason_note": "Edge driver https://bestow-regional.api.smartthings.com/invite/RBlE1mpzpNlE (Zigbee IR Remote Control). Post notes 2x AA batteries (official UFO-R11 lists AAA x2).",
-        "reference_url": "https://moeshouse.com/products/zigbee-smart-ir-remote-control"
-      },
       "community_reviews": [
         {
           "source": "smartthings_gallery",
@@ -12787,10 +12537,6 @@
           "Zigbee"
         ]
       },
-      "clean_things": {
-        "verified_date": "2026-12-19",
-        "reason_note": "Recognized as Yagusmart Switch via Edge driver https://api.smartthings.com/invite/Q1jP18n4oZML (button-battery-v1.4.4). Single/double/3s long press."
-      },
       "community_reviews": [
         {
           "source": "smartthings_gallery",
@@ -12829,11 +12575,6 @@
         "connection_type": "Direct Connected Device",
         "requires_hub": false,
         "hub_requirements": []
-      },
-      "clean_things": {
-        "verified_date": "2026-12-20",
-        "reason_note": "2024 all-in-one washer-dryer, 7\" LCD, auto detergent dispensing, auto door open, quiet, standard cycle ~2h20m.",
-        "reference_url": "https://www.samsung.com/sec/support/model/WD25DB8995BZ/"
       },
       "community_reviews": [
         {
@@ -12884,11 +12625,6 @@
           "Zigbee"
         ]
       },
-      "clean_things": {
-        "verified_date": "2026-12-20",
-        "reason_note": "Mariano Zigbee Switch Mc Edge driver (DCInside no=3997).",
-        "reference_url": "https://www.aliexpress.com/item/1005005168070181.html"
-      },
       "community_reviews": [
         {
           "source": "smartthings_gallery",
@@ -12927,11 +12663,6 @@
         "hub_requirements": [
           "Zigbee"
         ]
-      },
-      "clean_things": {
-        "verified_date": "2026-12-20",
-        "reason_note": "Works natively in SmartThings with no custom Edge driver needed (DCInside no=3997).",
-        "reference_url": "https://www.aliexpress.com/item/1005005601289812.html"
       },
       "community_reviews": [
         {
@@ -12972,11 +12703,6 @@
           "Zigbee"
         ]
       },
-      "clean_things": {
-        "verified_date": "2026-12-20",
-        "reason_note": "Mariano Zigbee Motion Sensor Mc Edge driver (DCInside no=3997).",
-        "reference_url": "https://www.aliexpress.com/item/1005006010327384.html"
-      },
       "community_reviews": [
         {
           "source": "smartthings_gallery",
@@ -13015,11 +12741,6 @@
         "hub_requirements": [
           "Zigbee"
         ]
-      },
-      "clean_things": {
-        "verified_date": "2026-12-20",
-        "reason_note": "Distinct 20A power monitor EU plug; separate from tuya_zigbee_smart_plug_eu (16A/3680W) (DCInside no=3997).",
-        "reference_url": "https://www.aliexpress.com/item/1005006025696749.html"
       },
       "community_reviews": [
         {
@@ -13060,11 +12781,6 @@
           "Zigbee"
         ]
       },
-      "clean_things": {
-        "verified_date": "2026-12-20",
-        "reason_note": "Mariano Zigbee Contact Mc Edge driver (DCInside no=3997).",
-        "reference_url": "https://www.aliexpress.com/item/1005005066429576.html"
-      },
       "community_reviews": [
         {
           "source": "smartthings_gallery",
@@ -13101,11 +12817,6 @@
         "hub_requirements": [
           "Zigbee"
         ]
-      },
-      "clean_things": {
-        "verified_date": "2026-12-20",
-        "reason_note": "Did not pair via 5 direct ST Edge drivers; requires Tuya Zigbee hub bridged via Tuya Cloud to SmartThings (DCInside no=3997).",
-        "reference_url": "https://www.aliexpress.com/item/1005006030373016.html"
       },
       "community_reviews": [
         {

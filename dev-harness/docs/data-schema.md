@@ -123,4 +123,21 @@
 웹 `initializeCatalog()`는 `schemaVersion === 2`일 때 `catalog.devices`를 기기 종류로, `catalog.products`를 제품으로 읽습니다.
 하네스는 현재 파이프라인 기준으로 **3만 허용**합니다. 과거 데이터를 복원해야 하면 하네스 검사를 우회하지 말고, 3으로 마이그레이션하는 절차를 먼저 진행하세요.
 
+## `datas/automation-rules.json`
+
+자동화 프리셋·점수·규칙 엔진 설정입니다. `schemaVersion`은 현재 2이며, 원본은 **`ShoppingThings_Automation_Rules` 스프레드시트**(ID `108mJeNvJiX4wya31MKTRTZfpwZXAfwwSJn94FauDYok`)입니다. 내보내기는 `tools/google-sheets/ExportAutomationRules.gs`의 `exportAutomationRulesJson()`이 담당합니다.
+
+| 시트 탭 | 필드 | JSON 위치 |
+| :--- | :--- | :--- |
+| `Base Scores` | `key`, `score` 또는 `value_json` | `baseScores` |
+| `Hub Rules` | `code`, `protocol`, `requiredHub`, `severity`, `impact`, `message` | `hubRules` |
+| `Room Rules` | `code`, `severity`, `impact`, `message` | `roomRules` |
+| `Automation Presets` | `id`, `name`, `coverageKey`, `primaryCaps`, `triggerCaps`, `passCode`, `passMessage`, `failCode`, `failImpact`, `failMessage` | `automationPresets` |
+| `Automation Rules` | `id`, `name`, `icon`, `desc`, `groups_json` | `engineRules` |
+
+- `primaryCaps`/`triggerCaps`는 `;` 또는 `,`로 구분합니다.
+- `groups_json`은 규칙 매칭 그룹 배열입니다: `caps`, `capPrefixes`, `deviceIncludes`, `capMatch(any/all)`, `deviceMatch(any/all)`, `min`.
+- `index.html`은 이 JSON을 읽어 `AUTOMATION_RULES`와 점수 분석기를 구성합니다. JSON이 없거나 비어 있으면 인라인 fallback을 사용합니다.
+- 시트 탭/누락 컬럼은 Apps Script `setupAutomationSheets()`로 만들 수 있습니다.
+
 > 사용자 체크리스트를 PNG/JSON으로 백업할 때 나오는 `schemaVersion: 10`는 **브라우저 localStorage 백업 버전**입니다. 카탈로그 JSON 버전과 아무 관계가 없으므로 혼동하지 마세요.

@@ -8,122 +8,6 @@ const SHOPPINGTHINGS_EXPORT = {
   fileName: 'devices.json',
   propertyKey: 'SHOPPINGTHINGS_DEVICES_JSON_FILE_ID',
 };
-
-function onOpen() {
-  SpreadsheetApp.getUi()
-    .createMenu('ShoppingThings JSON')
-    .addItem('Export devices.json', 'exportDevicesJson')
-    .addItem('Set up product sheets', 'setupProductCatalogSheets')
-    .addItem('Sync current catalog snapshot', 'syncCurrentCatalogSnapshot')
-    .addToUi();
-}
-
-function setupProductCatalogSheets(silent) {
-  const ss = SpreadsheetApp.getActiveSpreadsheet();
-  const definitions = [
-    ['Products', ['device_id', 'device_type_ids', 'brand', 'model_name', 'category', 'country', 'images', 'protocols', 'local_protocols', 'cloud_protocols', 'model_code', 'colors_json', 'smartthings_status', 'connection_type', 'requires_hub', 'clean_things_grade', 'verified_date', 'reason_note', 'reference_url']],
-    ['Product Protocols', ['device_id', 'protocol']],
-    ['Hub Requirements', ['device_id', 'protocol']],
-    ['Product Capabilities', ['device_id', 'capability']],
-    ['Community Reviews', ['device_id', 'source', 'title', 'url', 'author', 'author_type', 'published_at', 'image', 'comment_count', 'like_count']],
-    ['Purchase Links', ['device_id', 'store', 'url', 'price_krw', 'in_stock']],
-    ['Category Specs', ['device_id', 'key', 'value_json']],
-  ];
-  for (const [name, headers] of definitions) {
-    const sheet = ss.getSheetByName(name) || ss.insertSheet(name);
-    const existingWidth = Math.max(sheet.getLastColumn(), 1);
-    const existing = sheet.getLastRow() ? sheet.getRange(1, 1, 1, existingWidth).getValues()[0].map(text_) : [];
-    const present = new Set(existing.filter(Boolean));
-    const missing = headers.filter(header => !present.has(header));
-    if (!sheet.getLastRow()) sheet.getRange(1, 1, 1, headers.length).setValues([headers]);
-    else if (missing.length) sheet.getRange(1, existingWidth + 1, 1, missing.length).setValues([missing]);
-    sheet.setFrozenRows(1);
-    const width = sheet.getLastColumn();
-    sheet.getRange(1, 1, 1, width).setBackground('#008DF7').setFontColor('#FFFFFF').setFontWeight('bold');
-    sheet.autoResizeColumns(1, width);
-  }
-  const productSheet = ss.getSheetByName('Products');
-  setFormatForHeader_(ss.getSheetByName('Community Reviews'), 'published_at', '@');
-  const deviceIds = ss.getSheetByName('Devices').getRange('A2:A500');
-  const productIds = productSheet.getRange('A2:A1000');
-  const protocolsSheet = ss.getSheetByName('Protocols');
-  const availableProtocols = protocolsSheet.getRange(2, 1, Math.max(protocolsSheet.getLastRow() - 1, 1), 1).getValues().flat().map(text_);
-  const protocolRule = SpreadsheetApp.newDataValidation().requireValueInRange(protocolsSheet.getRange('A2:A100'), true).setAllowInvalid(false).build();
-  const productIdRule = SpreadsheetApp.newDataValidation().requireValueInRange(productIds, true).setAllowInvalid(false).build();
-  const deviceIdRule = SpreadsheetApp.newDataValidation().requireValueInRange(deviceIds, true).setAllowInvalid(false).build();
-  const boolRule = SpreadsheetApp.newDataValidation().requireValueInList(['TRUE', 'FALSE'], true).setAllowInvalid(false).build();
-  const connectionRule = SpreadsheetApp.newDataValidation().requireValueInList([
-    'Direct Connected Device',
-    'Hub Connected Device',
-    'Cloud Connected Device',
-    'Mobile Connected Device',
-    'Hub Connected Device;Cloud Connected Device',
-  ], true).setAllowInvalid(true).build();
-  for (const name of ['Product Protocols', 'Hub Requirements', 'Product Capabilities', 'Community Reviews', 'Purchase Links', 'Category Specs']) ss.getSheetByName(name).getRange('A2:A1000').setDataValidation(productIdRule);
-  setValidationForHeader_(productSheet, 'device_type_ids', 2, 1000, deviceIdRule);
-  setValidationForHeader_(productSheet, 'device_type_id', 2, 1000, deviceIdRule);
-  setValidationForHeader_(productSheet, 'requires_hub', 2, 1000, boolRule);
-  setValidationForHeader_(productSheet, 'connection_type', 2, 1000, connectionRule);
-  for (const name of ['Product Protocols', 'Hub Requirements']) ss.getSheetByName(name).getRange('B2:B1000').setDataValidation(protocolRule);
-  ss.getSheetByName('Purchase Links').getRange('E2:E1000').setDataValidation(boolRule);
-  ss.getSheetByName('Purchase Links').getRange('D2:D1000').setNumberFormat('#,##0');
-  if (!silent) SpreadsheetApp.getUi().alert('기기 제품·프로토콜·리뷰 관리 탭을 최신 데이터 구조에 맞췄습니다. 기존 데이터는 유지했습니다.');
-}
-
-function setFormatForHeader_(sheet, header, format) {
-  const headers = sheet.getRange(1, 1, 1, sheet.getLastColumn()).getValues()[0].map(text_);
-  const index = headers.indexOf(header);
-  if (index >= 0) sheet.getRange(2, index + 1, Math.max(sheet.getMaxRows() - 1, 1), 1).setNumberFormat(format);
-}
-
-function setValidationForHeader_(sheet, header, startRow, endRow, rule) {
-  const headers = sheet.getRange(1, 1, 1, sheet.getLastColumn()).getValues()[0].map(text_);
-  const index = headers.indexOf(header);
-  if (index >= 0) sheet.getRange(startRow, index + 1, endRow - startRow + 1, 1).setDataValidation(rule);
-}
-
-function exportDevicesJson() {
-  const ui = SpreadsheetApp.getUi();
-  try {
-    const payload = buildDevicesJson_();
-    const json = JSON.stringify(payload, null, 2) + '\n';
-    const properties = PropertiesService.getDocumentProperties();
-    const previousId = properties.getProperty(SHOPPINGTHINGS_EXPORT.propertyKey);
-    let file = null;
-
-    if (previousId) {
-      try {
-        const previous = DriveApp.getFileById(previousId);
-        if (!previous.isTrashed()) {
-          previous.setContent(json);
-          file = previous;
-        }
-      } catch (ignored) {
-        // The saved export may have been deleted or access may have changed.
-      }
-    }
-
-    if (!file) {
-      file = DriveApp.createFile(SHOPPINGTHINGS_EXPORT.fileName, json, 'application/json');
-      properties.setProperty(SHOPPINGTHINGS_EXPORT.propertyKey, file.getId());
-    }
-
-    const downloadUrl = 'https://drive.google.com/uc?export=download&id=' + encodeURIComponent(file.getId());
-    const html = HtmlService.createHtmlOutput(
-      '<div style="font:14px Arial,sans-serif;padding:20px;color:#0f172a">' +
-        '<h2 style="margin:0 0 12px">devices.json 준비 완료</h2>' +
-        '<p>검증을 통과한 JSON 파일을 Google Drive에 저장했습니다. 다음 내보내기는 같은 파일을 갱신합니다.</p>' +
-        '<p><a style="display:inline-block;background:#008DF7;color:white;padding:11px 18px;border-radius:8px;text-decoration:none;font-weight:bold" ' +
-          'href="' + downloadUrl + '" target="_blank">devices.json 다운로드</a></p>' +
-        '<p style="color:#64748b;font-size:12px">다운로드한 파일을 프로젝트의 datas/devices.json에 덮어쓴 뒤 배포하세요.</p>' +
-      '</div>'
-    ).setWidth(440).setHeight(230);
-    ui.showModalDialog(html, 'ShoppingThings JSON 내보내기');
-  } catch (error) {
-    ui.alert('내보내기를 중단했습니다', error.message || String(error), ui.ButtonSet.OK);
-  }
-}
-
 function driverTypeToConnectionType_(driverType, requiresHub) {
   const value = text_(driverType);
   if (!value) return '';
@@ -153,7 +37,7 @@ function buildDevicesJson_() {
   const hubRequirementsInput = readSheetRows_('Hub Requirements', ['device_id', 'protocol']);
   const productCapabilitiesInput = readSheetRows_('Product Capabilities', ['device_id', 'capability']);
   const reviewsInput = readSheetRows_('Community Reviews', [
-    'device_id', 'source', 'title', 'url', 'author?', 'author_type?', 'published_at?', 'published_date?', 'image?', 'comment_count?', 'like_count?',
+    'device_id', 'source', 'title', 'url', 'author?', 'author_type?', 'published_at?', 'published_date?', 'image?', 'comment_count?', 'like_count?', 'view_count?',
   ]);
   const purchaseLinksInput = readSheetRows_('Purchase Links', [
     'device_id', 'store', 'url', 'price_krw', 'in_stock',
@@ -361,8 +245,10 @@ function buildDevicesJson_() {
     const image = text_(row.image);
     const commentCountRaw = text_(row.comment_count);
     const likeCountRaw = text_(row.like_count);
+    const viewCountRaw = text_(row.view_count);
     const comment_count = commentCountRaw === '' ? null : Number(commentCountRaw);
     const like_count = likeCountRaw === '' ? null : Number(likeCountRaw);
+    const view_count = viewCountRaw === '' ? null : Number(viewCountRaw);
     if (!product) throw new Error('Community Reviews에 없는 device_id (행 ' + (index + 2) + ').');
     if (!source || !title || !/^https?:\/\//i.test(url)) throw new Error('Community Reviews 필수값을 확인하세요 (행 ' + (index + 2) + ').');
     if (published_date && !/^\d{4}-\d{2}-\d{2}$/.test(published_date)) throw new Error('published_date는 YYYY-MM-DD 형식이어야 합니다 (행 ' + (index + 2) + ').');
@@ -375,6 +261,7 @@ function buildDevicesJson_() {
       ...(image ? { image } : {}),
       ...(comment_count !== null && Number.isFinite(comment_count) ? { comment_count } : {}),
       ...(like_count !== null && Number.isFinite(like_count) ? { like_count } : {}),
+      ...(view_count !== null && Number.isFinite(view_count) ? { view_count } : {}),
     });
   }
 
