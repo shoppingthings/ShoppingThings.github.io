@@ -9877,6 +9877,14 @@
       "model_name": "필립스 휴 플레이 라이트바",
       "category": "조명/스위치",
       "country": "Netherlands",
+      "images": [
+        "images/devices/hue_play_light_bar/hue_play_light_bar.png",
+        "images/devices/hue_play_light_bar/hue_play_light_bar_002.png",
+        "images/devices/hue_play_light_bar/hue_play_light_bar_003.png",
+        "images/devices/hue_play_light_bar/hue_play_light_bar_004.png",
+        "images/devices/hue_play_light_bar/hue_play_light_bar_005.png",
+        "images/devices/hue_play_light_bar/hue_play_light_bar_006.png"
+      ],
       "protocols": [
         "Zigbee"
       ],
@@ -10563,6 +10571,9 @@
       "model_name": "Tapo P100 미니 스마트 Wi-Fi 플러그",
       "category": "에너지",
       "country": "China",
+      "images": [
+        "images/devices/tplink_tapo_p100/tplink_tapo_p100.jpg"
+      ],
       "protocols": [
         "Wi-Fi"
       ],
@@ -11133,6 +11144,9 @@
       "model_name": "Tapo P110 미니 스마트 Wi-Fi 에너지 모니터링 플러그",
       "category": "에너지",
       "country": "China",
+      "images": [
+        "images/devices/tplink_tapo_p110/tplink_tapo_p110.jpg"
+      ],
       "protocols": [
         "Wi-Fi"
       ],
@@ -11342,7 +11356,7 @@
         "Bluetooth"
       ],
       "smartthings_support": {
-        "connection_type": "Mobile Connected Device",
+        "connection_type": "Hub Connected Device;Cloud Connected Device",
         "requires_hub": false,
         "hub_requirements": []
       },
@@ -11402,6 +11416,7 @@
         "Zigbee"
       ],
       "smartthings_support": {
+        "status": "community_edge_driver",
         "connection_type": "Hub Connected Device",
         "requires_hub": true,
         "hub_requirements": [
@@ -11409,7 +11424,8 @@
         ]
       },
       "clean_things": {
-        "reason_note": "Physical button 2-wire switch; ~$13 on AliExpress; works with Personal Tuya Devices Edge driver"
+        "reason_note": "Physical button 2-wire switch; ~$13 on AliExpress; works with Personal Tuya Devices Edge driver; Mariano Zigbee Multi Switch and Child Mc Edge driver (1/2/3Gang, AU/KR/Brazil, AC100V-250V, DCInside no=3997).",
+        "reference_url": "https://www.aliexpress.com/item/1005006352346499.html"
       },
       "community_reviews": [
         {
@@ -11441,6 +11457,16 @@
           "published_at": "2023-05-15T15:29:54+09:00",
           "comment_count": 4,
           "like_count": 6
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "알리발 스싱 ootb 리뷰",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=3997",
+          "author": "스마트인민",
+          "author_type": "general",
+          "published_at": "2024-03-26T01:28:09+09:00",
+          "comment_count": 2,
+          "like_count": 11
         }
       ],
       "capabilities": [],
@@ -11456,6 +11482,16 @@
       "model_name": "스위치봇 봇 (SwitchBot Bot)",
       "category": "조명/스위치",
       "country": "China",
+      "images": [
+        "images/devices/switchbot_bot_s1/switchbot_bot_s1.jpg",
+        "images/devices/switchbot_bot_s1/switchbot_bot_s1_002.jpg",
+        "images/devices/switchbot_bot_s1/switchbot_bot_s1_003.jpg",
+        "images/devices/switchbot_bot_s1/switchbot_bot_s1_004.jpg",
+        "images/devices/switchbot_bot_s1/switchbot_bot_s1_005.jpg",
+        "images/devices/switchbot_bot_s1/switchbot_bot_s1_006.jpg",
+        "images/devices/switchbot_bot_s1/switchbot_bot_s1_007.jpg",
+        "images/devices/switchbot_bot_s1/switchbot_bot_s1_008.webp"
+      ],
       "protocols": [
         "Bluetooth"
       ],
@@ -11464,7 +11500,7 @@
       ],
       "model_code": "SWITCHBOT-S1",
       "smartthings_support": {
-        "connection_type": "Hub Connected Device",
+        "connection_type": "Hub Connected Device;Cloud Connected Device",
         "requires_hub": true,
         "hub_requirements": [
           "Bluetooth"
@@ -11569,6 +11605,17 @@
       "model_name": "스위치봇 허브2 (SwitchBot Hub 2)",
       "category": "허브/연결",
       "country": "China",
+      "images": [
+        "images/devices/switchbot_hub_2_w3202106/switchbot_hub_2_w3202106.png",
+        "images/devices/switchbot_hub_2_w3202106/switchbot_hub_2_w3202106_002.jpg",
+        "images/devices/switchbot_hub_2_w3202106/switchbot_hub_2_w3202106_003.jpg",
+        "images/devices/switchbot_hub_2_w3202106/switchbot_hub_2_w3202106_004.jpg",
+        "images/devices/switchbot_hub_2_w3202106/switchbot_hub_2_w3202106_005.jpg",
+        "images/devices/switchbot_hub_2_w3202106/switchbot_hub_2_w3202106_006.jpg",
+        "images/devices/switchbot_hub_2_w3202106/switchbot_hub_2_w3202106_007.jpg",
+        "images/devices/switchbot_hub_2_w3202106/switchbot_hub_2_w3202106_008.jpg",
+        "images/devices/switchbot_hub_2_w3202106/switchbot_hub_2_w3202106_009.jpg"
+      ],
       "protocols": [
         "Matter",
         "Wi-Fi",
@@ -11583,6 +11630,7 @@
       ],
       "model_code": "W3202106",
       "smartthings_support": {
+        "connection_type": "Hub Connected Device;Cloud Connected Device",
         "requires_hub": false,
         "hub_requirements": []
       },
@@ -11600,84 +11648,6 @@
           "published_at": "2023-04-21T20:25:43+09:00",
           "comment_count": 4,
           "like_count": 8
-        }
-      ],
-      "capabilities": [],
-      "purchase_links": [],
-      "category_specs": {}
-    },
-    {
-      "device_id": "lytmi_fantasy_3_tv_backlight",
-      "device_type_ids": [
-        "lighting"
-      ],
-      "brand": "Lytmi",
-      "model_name": "Lytmi Fantasy 3 TV Backlight Kit (HDMI 2.1)",
-      "category": "조명/스위치",
-      "country": "China",
-      "protocols": [
-        "Wi-Fi"
-      ],
-      "cloud_protocols": [
-        "Wi-Fi"
-      ],
-      "smartthings_support": {
-        "status": "third_party",
-        "requires_hub": false,
-        "hub_requirements": []
-      },
-      "clean_things": {
-        "verified_date": "2026-12-19",
-        "reason_note": "HDMI 2.1 지원 TV 백라이트 싱크박스, 2.4GHz Wi-Fi, 예구 구매가 $227",
-        "reference_url": "https://www.lytmi.co/products/lytmi-fantasy-3-tv-backlight-kit"
-      },
-      "community_reviews": [
-        {
-          "source": "smartthings_gallery",
-          "title": "이번에 지른 물건들",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=1548",
-          "author": "ㅇㅇ",
-          "author_type": "general",
-          "published_at": "2023-04-25T23:26:02+09:00",
-          "comment_count": 2,
-          "like_count": 0
-        }
-      ],
-      "capabilities": [],
-      "purchase_links": [],
-      "category_specs": {}
-    },
-    {
-      "device_id": "pulse_eight_usb_hdmi_cec_adapter",
-      "device_type_ids": [
-        "other"
-      ],
-      "brand": "Pulse-Eight",
-      "model_name": "Pulse-Eight USB-HDMI CEC 어댑터",
-      "category": "라이프스타일/기타",
-      "country": "United Kingdom",
-      "protocols": [],
-      "model_code": "P8-USBCECv1",
-      "smartthings_support": {
-        "status": "third_party",
-        "requires_hub": false,
-        "hub_requirements": []
-      },
-      "clean_things": {
-        "verified_date": "2026-12-19",
-        "reason_note": "HDMI 2.0 공식 지원 USB-HDMI CEC 어댑터, 구매가 $50",
-        "reference_url": "https://www.pulse-eight.com/p/104/usb-hdmi-cec-adapter"
-      },
-      "community_reviews": [
-        {
-          "source": "smartthings_gallery",
-          "title": "이번에 지른 물건들",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=1548",
-          "author": "ㅇㅇ",
-          "author_type": "general",
-          "published_at": "2023-04-25T23:26:02+09:00",
-          "comment_count": 2,
-          "like_count": 0
         }
       ],
       "capabilities": [],
@@ -11905,6 +11875,9 @@
       "model_name": "Eve Energy (Matter 스마트 플러그 & 전력량계)",
       "category": "에너지",
       "country": "Germany",
+      "images": [
+        "images/devices/eve_energy_matter/eve_energy_matter.png"
+      ],
       "protocols": [
         "Matter over Thread",
         "Matter",
@@ -12507,6 +12480,9 @@
       "model_name": "Aqara 누수 센서",
       "category": "센서/보안",
       "country": "China",
+      "images": [
+        "images/devices/aqara_water_leak_sensor/aqara_water_leak_sensor.webp"
+      ],
       "protocols": [
         "Zigbee"
       ],
@@ -12743,6 +12719,15 @@
       "model_name": "MOES 지그비 스마트 IR 리모컨",
       "category": "라이프스타일/기타",
       "country": "China",
+      "images": [
+        "images/devices/moes_zigbee_ir_remote/moes_zigbee_ir_remote.jpg",
+        "images/devices/moes_zigbee_ir_remote/moes_zigbee_ir_remote_002.jpg",
+        "images/devices/moes_zigbee_ir_remote/moes_zigbee_ir_remote_003.jpg",
+        "images/devices/moes_zigbee_ir_remote/moes_zigbee_ir_remote_004.jpg",
+        "images/devices/moes_zigbee_ir_remote/moes_zigbee_ir_remote_005.jpg",
+        "images/devices/moes_zigbee_ir_remote/moes_zigbee_ir_remote_006.jpg",
+        "images/devices/moes_zigbee_ir_remote/moes_zigbee_ir_remote_007.jpg"
+      ],
       "protocols": [
         "Zigbee"
       ],
@@ -12870,6 +12855,268 @@
           "published_at": "2024-03-15T21:20:19+09:00",
           "comment_count": 4,
           "like_count": 9
+        }
+      ],
+      "capabilities": [],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "tuya_zigbee_fingerbot_plus",
+      "device_type_ids": [
+        "other"
+      ],
+      "brand": "Tuya",
+      "model_name": "투야 지그비 핑거봇 플러스 (Tuya Zigbee Fingerbot Plus)",
+      "category": "라이프스타일/기타",
+      "country": "China",
+      "protocols": [
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "smartthings_support": {
+        "status": "community_edge_driver",
+        "connection_type": "Hub Connected Device",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "clean_things": {
+        "verified_date": "2026-12-20",
+        "reason_note": "Mariano Zigbee Switch Mc Edge driver (DCInside no=3997).",
+        "reference_url": "https://www.aliexpress.com/item/1005005168070181.html"
+      },
+      "community_reviews": [
+        {
+          "source": "smartthings_gallery",
+          "title": "알리발 스싱 ootb 리뷰",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=3997",
+          "author": "스마트인민",
+          "author_type": "general",
+          "published_at": "2024-03-26T01:28:09+09:00",
+          "comment_count": 2,
+          "like_count": 11
+        }
+      ],
+      "capabilities": [],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "tuya_zigbee_temp_hum_sensor",
+      "device_type_ids": [
+        "temp_hum_sensor"
+      ],
+      "brand": "Tuya",
+      "model_name": "투야 지그비 온습도 센서 (배터리형, non-LCD)",
+      "category": "센서/보안",
+      "country": "China",
+      "protocols": [
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "smartthings_support": {
+        "status": "community",
+        "connection_type": "Hub Connected Device",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "clean_things": {
+        "verified_date": "2026-12-20",
+        "reason_note": "Works natively in SmartThings with no custom Edge driver needed (DCInside no=3997).",
+        "reference_url": "https://www.aliexpress.com/item/1005005601289812.html"
+      },
+      "community_reviews": [
+        {
+          "source": "smartthings_gallery",
+          "title": "알리발 스싱 ootb 리뷰",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=3997",
+          "author": "스마트인민",
+          "author_type": "general",
+          "published_at": "2024-03-26T01:28:09+09:00",
+          "comment_count": 2,
+          "like_count": 11
+        }
+      ],
+      "capabilities": [],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "tuya_zigbee_pir_motion_sensor",
+      "device_type_ids": [
+        "motion_sensor"
+      ],
+      "brand": "Tuya",
+      "model_name": "투야 지그비 PIR 모션 센서",
+      "category": "센서/보안",
+      "country": "China",
+      "protocols": [
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "smartthings_support": {
+        "status": "community_edge_driver",
+        "connection_type": "Hub Connected Device",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "clean_things": {
+        "verified_date": "2026-12-20",
+        "reason_note": "Mariano Zigbee Motion Sensor Mc Edge driver (DCInside no=3997).",
+        "reference_url": "https://www.aliexpress.com/item/1005006010327384.html"
+      },
+      "community_reviews": [
+        {
+          "source": "smartthings_gallery",
+          "title": "알리발 스싱 ootb 리뷰",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=3997",
+          "author": "스마트인민",
+          "author_type": "general",
+          "published_at": "2024-03-26T01:28:09+09:00",
+          "comment_count": 2,
+          "like_count": 11
+        }
+      ],
+      "capabilities": [],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "tuya_zigbee_smart_plug_eu_20a",
+      "device_type_ids": [
+        "smart_plug"
+      ],
+      "brand": "Tuya",
+      "model_name": "투야 지그비 스마트 플러그 (EU, 20A, 전력량계)",
+      "category": "에너지",
+      "country": "China",
+      "protocols": [
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "smartthings_support": {
+        "status": "community",
+        "connection_type": "Hub Connected Device",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "clean_things": {
+        "verified_date": "2026-12-20",
+        "reason_note": "Distinct 20A power monitor EU plug; separate from tuya_zigbee_smart_plug_eu (16A/3680W) (DCInside no=3997).",
+        "reference_url": "https://www.aliexpress.com/item/1005006025696749.html"
+      },
+      "community_reviews": [
+        {
+          "source": "smartthings_gallery",
+          "title": "알리발 스싱 ootb 리뷰",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=3997",
+          "author": "스마트인민",
+          "author_type": "general",
+          "published_at": "2024-03-26T01:28:09+09:00",
+          "comment_count": 2,
+          "like_count": 11
+        }
+      ],
+      "capabilities": [],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "onenuo_tuya_zigbee_door_sensor",
+      "device_type_ids": [
+        "open_close_sensor"
+      ],
+      "brand": "ONENUO",
+      "model_name": "ONENUO 투야 지그비 도어 센서 (마그네틱)",
+      "category": "센서/보안",
+      "country": "China",
+      "protocols": [
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "smartthings_support": {
+        "status": "community_edge_driver",
+        "connection_type": "Hub Connected Device",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "clean_things": {
+        "verified_date": "2026-12-20",
+        "reason_note": "Mariano Zigbee Contact Mc Edge driver (DCInside no=3997).",
+        "reference_url": "https://www.aliexpress.com/item/1005005066429576.html"
+      },
+      "community_reviews": [
+        {
+          "source": "smartthings_gallery",
+          "title": "알리발 스싱 ootb 리뷰",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=3997",
+          "author": "스마트인민",
+          "author_type": "general",
+          "published_at": "2024-03-26T01:28:09+09:00",
+          "comment_count": 2,
+          "like_count": 11
+        }
+      ],
+      "capabilities": [],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "tuya_zigbee_temp_hum_sensor_zth05",
+      "device_type_ids": [
+        "temp_hum_sensor"
+      ],
+      "brand": "Tuya",
+      "model_name": "투야 지그비 온습도 센서 LCD (ZTH05)",
+      "category": "센서/보안",
+      "country": "China",
+      "protocols": [
+        "Zigbee"
+      ],
+      "model_code": "ZTH05",
+      "smartthings_support": {
+        "status": "community",
+        "connection_type": "Cloud Connected Device",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "clean_things": {
+        "verified_date": "2026-12-20",
+        "reason_note": "Did not pair via 5 direct ST Edge drivers; requires Tuya Zigbee hub bridged via Tuya Cloud to SmartThings (DCInside no=3997).",
+        "reference_url": "https://www.aliexpress.com/item/1005006030373016.html"
+      },
+      "community_reviews": [
+        {
+          "source": "smartthings_gallery",
+          "title": "알리발 스싱 ootb 리뷰",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=3997",
+          "author": "스마트인민",
+          "author_type": "general",
+          "published_at": "2024-03-26T01:28:09+09:00",
+          "comment_count": 2,
+          "like_count": 11
         }
       ],
       "capabilities": [],
