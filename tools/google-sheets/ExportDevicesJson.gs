@@ -31,7 +31,7 @@ function buildDevicesJson_() {
   const productsInput = readSheetRows_('Products', [
     'device_id', 'device_type_id?', 'device_type_ids?', 'brand', 'model_name', 'category', 'smartthings_status?',
     'driver_type?', 'connection_type?', 'requires_hub?', 'clean_things_grade?', 'verified_date?', 'reason_note?', 'reference_url?', 'country?', 'images?',
-    'protocols?', 'local_protocols?', 'cloud_protocols?', 'model_code?', 'colors_json?',
+    'protocols?', 'local_protocols?', 'cloud_protocols?', 'model_code?', 'colors_json?', 'view_count?',
   ]);
   const productProtocolsInput = readSheetRows_('Product Protocols', ['device_id', 'protocol']);
   const hubRequirementsInput = readSheetRows_('Hub Requirements', ['device_id', 'protocol']);
@@ -139,6 +139,9 @@ function buildDevicesJson_() {
     const inputCategory = text_(row.category);
     const smartthings_status = text_(row.smartthings_status);
     const requires_hub = boolean_(row.requires_hub, 'Products.requires_hub', index + 2);
+    const viewCountRaw = text_(row.view_count);
+    const view_count = viewCountRaw === '' ? null : Number(viewCountRaw);
+    if (view_count !== null && !Number.isFinite(view_count)) throw new Error('Products.view_count는 숫자여야 합니다 (행 ' + (index + 2) + ').');
     // driver_type은 기존 시트 호환용입니다. connection_type이 없으면 값만 변환해 사용하고 JSON에는 내보내지 않습니다.
     const connection_type = text_(row.connection_type) || driverTypeToConnectionType_(text_(row.driver_type), requires_hub);
     const clean_things_grade = text_(row.clean_things_grade);
@@ -181,6 +184,7 @@ function buildDevicesJson_() {
       ...(cloud_protocols.length ? { cloud_protocols } : {}),
       ...(model_code ? { model_code } : {}),
       ...(colors.length ? { colors } : {}),
+      ...(view_count !== null && Number.isFinite(view_count) ? { view_count } : {}),
       smartthings_support: {
         ...(smartthings_status ? { status: smartthings_status } : {}),
         ...(connection_type ? { connection_type } : {}),

@@ -128,3 +128,13 @@ GitHub Actions에서 `npm run`은 `package.json`의 스크립트만 실행하고
 - **내보내기:** Apps Script `tools/google-sheets/ExportAutomationRules.gs`의 `exportAutomationRulesJson()` → Drive `automation-rules.json` → `datas/automation-rules.json`
 - **사이트:** `index.html`이 로드 시 JSON을 읽어 규칙 28개·프리셋 5개·점수 설정을 구성 (실패 시 인라인 fallback)
 - **구조 변경 시:** 시트 탭(`setupAutomationSheets()`로 누락 컬럼/탭 생성) → `docs/data-schema.md` automation 섹션 갱신 → 재내보내기 → `npm run doctor`
+
+## 10. 빈 device_id 리뷰 정리
+
+`Community Reviews`의 `device_id`가 빈 행은 사이트에 표시되지 않습니다. 정리 절차:
+
+1. 제목/본문 키워드로 카탈로그 제품 후보를 추린다 (`review-candidates` 방식).
+2. 실제 글을 열어 **본문과 사진**으로 제품을 확인한다. 한 글에 여러 제품이 나올 수 있다.
+3. 카탈로그에 존재하는 제품만 `device_id`를 넣는다. 없는 제품은 비워 둔다.
+4. 여러 제품을 다루는 글은 기존 중복 행 수만큼 제품별로 나눠 넣고, 행이 부족하면 리뷰 행을 복제한다.
+5. **셀 수정 전에 활성 탭과 대상 행의 URL을 반드시 확인한다.** 시트가 동시에 편집되면 행 번호가 바뀐다.
