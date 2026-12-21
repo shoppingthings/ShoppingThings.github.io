@@ -226,15 +226,16 @@
       "groups": [
         {
           "caps": [
-            "sensor"
+            "sensor_motion",
+            "sensor_presence",
+            "sensor_contact"
           ]
         },
         {
           "caps": [
             "switch",
-            "power"
-          ],
-          "capMatch": "all"
+            "smart_plug"
+          ]
         }
       ]
     },
@@ -246,10 +247,16 @@
       "groups": [
         {
           "caps": [
-            "air_purifier"
+            "hvac"
+          ],
+          "deviceIncludes": [
+            "공기청정기"
           ]
         },
         {
+          "caps": [
+            "sensor_air"
+          ],
           "deviceIncludes": [
             "공기질 센서"
           ]
@@ -264,7 +271,7 @@
       "groups": [
         {
           "caps": [
-            "fan"
+            "hood"
           ],
           "deviceIncludes": [
             "후드"
@@ -273,7 +280,8 @@
         },
         {
           "caps": [
-            "sensor"
+            "cooktop",
+            "sensor_air"
           ]
         }
       ]
@@ -286,7 +294,8 @@
       "groups": [
         {
           "caps": [
-            "sensor"
+            "sensor_motion",
+            "sensor_presence"
           ]
         },
         {
@@ -299,7 +308,7 @@
     {
       "id": "cleaning_bot",
       "name": "청소 자동화",
-      "icon": "brush",
+      "icon": "Brush",
       "desc": "사용자가 외출하거나 마지막 사람이 집을 나설 때 로봇 청소기가 청소를 시작합니다.",
       "groups": [
         {
@@ -494,8 +503,7 @@
       "groups": [
         {
           "deviceIncludes": [
-            "연기",
-            "화재"
+            "연기"
           ]
         }
       ]

@@ -128,6 +128,7 @@ GitHub Actions에서 `npm run`은 `package.json`의 스크립트만 실행하고
 - **내보내기:** Apps Script `tools/google-sheets/ExportAutomationRules.gs`의 `exportAutomationRulesJson()` → Drive `automation-rules.json` → `datas/automation-rules.json`
 - **사이트:** `index.html`이 로드 시 JSON을 읽어 규칙 28개·프리셋 5개·점수 설정을 구성 (실패 시 인라인 fallback)
 - **구조 변경 시:** 시트 탭(`setupAutomationSheets()`로 누락 컬럼/탭 생성) → `docs/data-schema.md` automation 섹션 갱신 → 재내보내기 → `npm run doctor`
+- **프로토콜 정규화:** `Hub Rules.protocol`은 소문자 부분일치로 비교합니다. 예를 들어 `thread`는 `Matter over Thread` 기기도 포괄하므로, 허브 요구사항이 Matter over Thread인 제품에 THREAD_NO_HUB가 잘못 뜨지 않습니다.
 
 ## 10. 빈 device_id 리뷰 정리
 

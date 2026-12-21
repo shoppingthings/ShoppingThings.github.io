@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-22",
   "device_types": [
     {
       "id": "dryer",
@@ -953,6 +953,14 @@
       "icon": "other",
       "capabilities": [],
       "aliases": []
+    },
+    {
+      "id": "smartphone",
+      "name": "스마트폰",
+      "category": "라이프스타일/기타",
+      "icon": "other",
+      "capabilities": [],
+      "aliases": []
     }
   ],
   "protocols": [
@@ -1173,6 +1181,17 @@
         },
         {
           "source": "smartthings_gallery",
+          "title": "스마트싱스 스타터킷",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=522",
+          "author": "두더스마트싱스",
+          "author_type": "general",
+          "published_at": "2022-12-23T22:42:50+09:00",
+          "comment_count": 5,
+          "like_count": 5,
+          "view_count": 571
+        },
+        {
+          "source": "smartthings_gallery",
           "title": "얼마전에 허브 펌웨어 업데이트가 있었네",
           "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=2595",
           "author": "스싱마스터",
@@ -1192,6 +1211,28 @@
           "comment_count": 4,
           "like_count": 7,
           "view_count": 440
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "스마트싱스 허브 업뎃 떴다",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=3249",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2023-12-04T22:58:06+09:00",
+          "comment_count": 0,
+          "like_count": 1,
+          "view_count": 385
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "스마트싱스 허브 펌웨어 업데이트",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=3465",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2024-01-03T12:11:09+09:00",
+          "comment_count": 0,
+          "like_count": 2,
+          "view_count": 304
         },
         {
           "source": "smartthings_gallery",
@@ -1592,6 +1633,28 @@
         },
         {
           "source": "smartthings_gallery",
+          "title": "스싱 중고로 샀는데 고장품인것같다",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=3853",
+          "author": "신나예",
+          "author_type": "general",
+          "published_at": "2024-03-08T23:55:22+09:00",
+          "comment_count": 4,
+          "like_count": 0,
+          "view_count": 225
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "와 무상교체~",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=3869",
+          "author": "신나예",
+          "author_type": "general",
+          "published_at": "2024-03-12T12:05:07+09:00",
+          "comment_count": 3,
+          "like_count": 4,
+          "view_count": 188
+        },
+        {
+          "source": "smartthings_gallery",
           "title": "V3허브에 멀티허브 기능 업데이트",
           "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=3907",
           "author": "ㅇㅇ",
@@ -1611,6 +1674,17 @@
           "comment_count": 3,
           "like_count": 5,
           "view_count": 960
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "스테이션 입갤",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=4226",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2024-04-17T15:41:40+09:00",
+          "comment_count": 3,
+          "like_count": 8,
+          "view_count": 486
         },
         {
           "source": "smartthings_gallery",
@@ -2126,6 +2200,17 @@
           "comment_count": 8,
           "like_count": 16,
           "view_count": 761
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "삼성전자 중국에 스마트 공기 감지기라는 제품이 있다고 함",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=286",
+          "author": "스마트싱스유니버스",
+          "author_type": "general",
+          "published_at": "2022-07-26T18:40:43+09:00",
+          "comment_count": 4,
+          "like_count": 4,
+          "view_count": 691
         }
       ],
       "capabilities": [],
@@ -2547,6 +2632,17 @@
           "comment_count": 0,
           "like_count": 2,
           "view_count": 1219
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "렐키 멀티탭 왔음",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=2311",
+          "author": "세울",
+          "author_type": "general",
+          "published_at": "2023-08-01T14:53:37+09:00",
+          "comment_count": 7,
+          "like_count": 8,
+          "view_count": 1039
         }
       ],
       "capabilities": [],
@@ -3497,7 +3593,30 @@
       "clean_things": {
         "grade": "CleanThings"
       },
-      "community_reviews": [],
+      "community_reviews": [
+        {
+          "source": "smartthings_gallery",
+          "title": "다원 스마트 플러그 ㅆㅅㅌㅊ",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=446",
+          "author": "Nogojiri",
+          "author_type": "general",
+          "published_at": "2022-11-10T21:44:59+09:00",
+          "comment_count": 7,
+          "like_count": 9,
+          "view_count": 1026
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "다원플러그 말이 많네",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=1516",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2023-04-22T18:47:40+09:00",
+          "comment_count": 0,
+          "like_count": 0,
+          "view_count": 239
+        }
+      ],
       "capabilities": [],
       "purchase_links": [
         {
@@ -3654,6 +3773,28 @@
         },
         {
           "source": "smartthings_gallery",
+          "title": "돈지랄이라면 돈지랄",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=1898",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2023-06-06T21:36:47+09:00",
+          "comment_count": 4,
+          "like_count": 11,
+          "view_count": 480
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "다원 스마트 플러그 왔다 ㅋㅋㅋㅋ",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=2145",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2023-07-11T16:51:00+09:00",
+          "comment_count": 6,
+          "like_count": 6,
+          "view_count": 848
+        },
+        {
+          "source": "smartthings_gallery",
           "title": "다원 플러그",
           "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=2283",
           "author": "이거뭐고정닉하면되나",
@@ -3673,6 +3814,28 @@
           "comment_count": 4,
           "like_count": 7,
           "view_count": 712
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "전력량 볼 필요 없이 껏다켯다만 할거면 이케아플러그 추천",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=2922",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2023-10-31T12:05:59+09:00",
+          "comment_count": 9,
+          "like_count": 2,
+          "view_count": 436
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "다원플러그 말이 많네",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=1516",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2023-04-22T18:47:40+09:00",
+          "comment_count": 0,
+          "like_count": 0,
+          "view_count": 239
         }
       ],
       "capabilities": [],
@@ -5225,6 +5388,17 @@
       "community_reviews": [
         {
           "source": "smartthings_gallery",
+          "title": "방 전등 스위치 다원 스마트 스위치로 바꿈",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=465",
+          "author": "Nogojiri",
+          "author_type": "general",
+          "published_at": "2022-11-19T12:46:19+09:00",
+          "comment_count": 5,
+          "like_count": 1,
+          "view_count": 428
+        },
+        {
+          "source": "smartthings_gallery",
           "title": "질렀읍니다",
           "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=944",
           "author": "ㅇㅇ",
@@ -5233,6 +5407,28 @@
           "comment_count": 4,
           "like_count": 7,
           "view_count": 418
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "다원 지그비 스위치 또 연결 끊김",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=1747",
+          "author": "Nogojiri",
+          "author_type": "general",
+          "published_at": "2023-05-16T09:42:47+09:00",
+          "comment_count": 4,
+          "like_count": 1,
+          "view_count": 588
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "동작감지 센서 입갤 ㅋㅋㅋㅋ",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=2733",
+          "author": "Disone",
+          "author_type": "general",
+          "published_at": "2023-10-07T14:01:10+09:00",
+          "comment_count": 11,
+          "like_count": 18,
+          "view_count": 2768
         }
       ],
       "capabilities": [],
@@ -5531,6 +5727,17 @@
         "grade": "SpeciousThings"
       },
       "community_reviews": [
+        {
+          "source": "smartthings_gallery",
+          "title": "아카라 모션 센서 불량인듯...",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=1145",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2023-03-10T18:12:29+09:00",
+          "comment_count": 1,
+          "like_count": 0,
+          "view_count": 271
+        },
         {
           "source": "smartthings_gallery",
           "title": "lellki 멀티탭 &amp; 아카라 센서 2종 왔는데 질문좀",
@@ -6168,6 +6375,17 @@
           "comment_count": 5,
           "like_count": 10,
           "view_count": 868
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "스싱갤 2호 도착 ㅋㅋㅋㅋ",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=2818",
+          "author": "Disone",
+          "author_type": "general",
+          "published_at": "2023-10-19T22:35:40+09:00",
+          "comment_count": 4,
+          "like_count": 11,
+          "view_count": 490
         },
         {
           "source": "smartthings_gallery",
@@ -9849,6 +10067,17 @@
         },
         {
           "source": "smartthings_gallery",
+          "title": "시하스 비싸다고 선호도 구리긴 한데 다기능 센서 하나는 꼭 쟁여둬라",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=3094",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2023-11-14T22:37:51+09:00",
+          "comment_count": 2,
+          "like_count": 1,
+          "view_count": 332
+        },
+        {
+          "source": "smartthings_gallery",
           "title": "시하스 다기능 엣지 업데이트",
           "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=3412",
           "author": "스싱붕이",
@@ -11037,7 +11266,19 @@
           "Zigbee"
         ]
       },
-      "community_reviews": [],
+      "community_reviews": [
+        {
+          "source": "smartthings_gallery",
+          "title": "이새끼들 ㅈㄴ똑같이생겨서 소름이네",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=1568",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2023-04-27T18:12:37+09:00",
+          "comment_count": 4,
+          "like_count": 10,
+          "view_count": 512
+        }
+      ],
       "capabilities": [],
       "purchase_links": [],
       "category_specs": {}
@@ -11161,7 +11402,30 @@
       "clean_things": {
         "grade": "CleanThings"
       },
-      "community_reviews": [],
+      "community_reviews": [
+        {
+          "source": "smartthings_gallery",
+          "title": "스마트싱스 허브 업뎃 떴다",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=3249",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2023-12-04T22:58:06+09:00",
+          "comment_count": 0,
+          "like_count": 1,
+          "view_count": 385
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "스마트싱스 허브 펌웨어 업데이트",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=3465",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2024-01-03T12:11:09+09:00",
+          "comment_count": 0,
+          "like_count": 2,
+          "view_count": 304
+        }
+      ],
       "capabilities": [],
       "purchase_links": [],
       "category_specs": {}
@@ -11175,6 +11439,17 @@
       "model_name": "아카라 허브 M3",
       "category": "허브/연결",
       "country": "China",
+      "images": [
+        "images/devices/aqara_hub_m3/aqara_hub_m3.webp",
+        "images/devices/aqara_hub_m3/aqara_hub_m3_002.webp",
+        "images/devices/aqara_hub_m3/aqara_hub_m3_003.webp",
+        "images/devices/aqara_hub_m3/aqara_hub_m3_004.webp",
+        "images/devices/aqara_hub_m3/aqara_hub_m3_005.webp",
+        "images/devices/aqara_hub_m3/aqara_hub_m3_006.webp",
+        "images/devices/aqara_hub_m3/aqara_hub_m3_007.webp",
+        "images/devices/aqara_hub_m3/aqara_hub_m3_008.webp",
+        "images/devices/aqara_hub_m3/aqara_hub_m3_009.webp"
+      ],
       "protocols": [
         "Matter",
         "Thread",
@@ -11234,6 +11509,28 @@
       "community_reviews": [
         {
           "source": "smartthings_gallery",
+          "title": "이새끼들 ㅈㄴ똑같이생겨서 소름이네",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=1568",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2023-04-27T18:12:37+09:00",
+          "comment_count": 4,
+          "like_count": 10,
+          "view_count": 512
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "아카라 온습도랑 일반 화면달린 온습도기랑",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=3175",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2023-11-25T09:55:46+09:00",
+          "comment_count": 1,
+          "like_count": 0,
+          "view_count": 201
+        },
+        {
+          "source": "smartthings_gallery",
           "title": "아카라 T1 온습도계 뉴비 질문점여 ㅠ",
           "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=8429",
           "author": "스싱붕이",
@@ -11257,6 +11554,14 @@
       "model_name": "메로스 매터 스마트 플러그 (MSS315)",
       "category": "에너지",
       "country": "China",
+      "images": [
+        "images/devices/meross_smart_plug_matter/meross_smart_plug_matter.jpg",
+        "images/devices/meross_smart_plug_matter/meross_smart_plug_matter_002.jpg",
+        "images/devices/meross_smart_plug_matter/meross_smart_plug_matter_003.jpg",
+        "images/devices/meross_smart_plug_matter/meross_smart_plug_matter_004.jpg",
+        "images/devices/meross_smart_plug_matter/meross_smart_plug_matter_005.jpg",
+        "images/devices/meross_smart_plug_matter/meross_smart_plug_matter_006.jpg"
+      ],
       "protocols": [
         "Matter over Wi-Fi",
         "Matter",
@@ -11564,6 +11869,17 @@
       "community_reviews": [
         {
           "source": "smartthings_gallery",
+          "title": "이게 가격차이군용",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=3669",
+          "author": "신나예",
+          "author_type": "general",
+          "published_at": "2024-02-07T22:11:46+09:00",
+          "comment_count": 7,
+          "like_count": 11,
+          "view_count": 1006
+        },
+        {
+          "source": "smartthings_gallery",
           "title": "공기청정기와 에어모니터 플러스 비교",
           "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=606",
           "author": "ㅇㅇ",
@@ -11802,6 +12118,17 @@
           "comment_count": 4,
           "like_count": 10,
           "view_count": 2734
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "삼성전자 중국에 스마트 공기 감지기라는 제품이 있다고 함",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=286",
+          "author": "스마트싱스유니버스",
+          "author_type": "general",
+          "published_at": "2022-07-26T18:40:43+09:00",
+          "comment_count": 4,
+          "like_count": 4,
+          "view_count": 691
         }
       ],
       "capabilities": [],
@@ -12075,6 +12402,17 @@
         },
         {
           "source": "smartthings_gallery",
+          "title": "로스앤젤레스부터 시작된 위대한 여정",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=3315",
+          "author": "Disone",
+          "author_type": "general",
+          "published_at": "2023-12-15T22:04:47+09:00",
+          "comment_count": 3,
+          "like_count": 4,
+          "view_count": 246
+        },
+        {
+          "source": "smartthings_gallery",
           "title": "네스트 허브 2세대 후기와 원하는 개선 방향 제시",
           "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=3399",
           "author": "Disone",
@@ -12083,6 +12421,17 @@
           "comment_count": 18,
           "like_count": 0,
           "view_count": 765
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "네스트허브 얘는 학습능력이 없나",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=4023",
+          "author": "이누보자키",
+          "author_type": "general",
+          "published_at": "2024-03-28T17:21:36+09:00",
+          "comment_count": 1,
+          "like_count": 0,
+          "view_count": 202
         },
         {
           "source": "smartthings_gallery",
@@ -12105,6 +12454,17 @@
           "comment_count": 1,
           "like_count": 1,
           "view_count": 332
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "보닌 구글홈미니 추가함",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=4024",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2024-03-28T17:53:24+09:00",
+          "comment_count": 4,
+          "like_count": 0,
+          "view_count": 795
         }
       ],
       "capabilities": [],
@@ -12476,6 +12836,17 @@
       "community_reviews": [
         {
           "source": "smartthings_gallery",
+          "title": "오늘 이케아 가서 추가로 산 애들",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=1154",
+          "author": "이거뭐고정닉하면되나",
+          "author_type": "general",
+          "published_at": "2023-03-11T00:02:13+09:00",
+          "comment_count": 6,
+          "like_count": 9,
+          "view_count": 1886
+        },
+        {
+          "source": "smartthings_gallery",
           "title": "이케아 스마트전구 트로드프리 후기",
           "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=2052",
           "author": "ㅇㅇ",
@@ -12713,6 +13084,28 @@
       "community_reviews": [
         {
           "source": "smartthings_gallery",
+          "title": "알리발 주황코드에 이런 플러그 꼽지 마라...",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=1448",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2023-04-13T02:29:33+09:00",
+          "comment_count": 8,
+          "like_count": 13,
+          "view_count": 897
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "주황플러그 고주파음 우렁차네 ㅋㅋㅋ",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=1650",
+          "author": "dd",
+          "author_type": "general",
+          "published_at": "2023-05-06T23:12:31+09:00",
+          "comment_count": 0,
+          "like_count": 2,
+          "view_count": 229
+        },
+        {
+          "source": "smartthings_gallery",
           "title": "알리산 스마트 플러그는 잘 작동할까? (결론 : 잘됨)",
           "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=2485",
           "author": "신나예",
@@ -12844,6 +13237,17 @@
           "comment_count": 5,
           "like_count": 12,
           "view_count": 1365
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "이야 온열매트 이거 의외네",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=2905",
+          "author": "신나예",
+          "author_type": "general",
+          "published_at": "2023-10-30T20:06:30+09:00",
+          "comment_count": 7,
+          "like_count": 9,
+          "view_count": 1825
         }
       ],
       "capabilities": [],
@@ -13212,6 +13616,17 @@
       "community_reviews": [
         {
           "source": "smartthings_gallery",
+          "title": "투야 지그비 IR 리모컨 잘되네",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=3425",
+          "author": "펩시제로",
+          "author_type": "general",
+          "published_at": "2023-12-29T08:32:39+09:00",
+          "comment_count": 16,
+          "like_count": 10,
+          "view_count": 3933
+        },
+        {
+          "source": "smartthings_gallery",
           "title": "MOES IR 리모컨 +MOES 4구 스위치 리뷰",
           "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=3524",
           "author": "신나예",
@@ -13220,6 +13635,17 @@
           "comment_count": 9,
           "like_count": 13,
           "view_count": 8980
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "투야 지그비 IR 리모컨 유선이랑 무선이랑 크기 차이 심하네 ㅋㅋ",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=3554",
+          "author": "펩시제로",
+          "author_type": "general",
+          "published_at": "2024-01-15T13:35:11+09:00",
+          "comment_count": 5,
+          "like_count": 8,
+          "view_count": 906
         }
       ],
       "capabilities": [],
@@ -13250,6 +13676,17 @@
         ]
       },
       "community_reviews": [
+        {
+          "source": "smartthings_gallery",
+          "title": "Moes4구 스위치",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=4262",
+          "author": "스싱붕이",
+          "author_type": "general",
+          "published_at": "2024-04-21T18:10:03+09:00",
+          "comment_count": 3,
+          "like_count": 0,
+          "view_count": 299
+        },
         {
           "source": "smartthings_gallery",
           "title": "MOES IR 리모컨 +MOES 4구 스위치 리뷰",
@@ -13311,6 +13748,17 @@
         },
         {
           "source": "smartthings_gallery",
+          "title": "이쁘긴 하네",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=3905",
+          "author": "&amp;amp;nbsp;",
+          "author_type": "general",
+          "published_at": "2024-03-15T10:18:57+09:00",
+          "comment_count": 6,
+          "like_count": 9,
+          "view_count": 563
+        },
+        {
+          "source": "smartthings_gallery",
           "title": "AI 콤보 진짜 짧후기",
           "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=3911",
           "author": "&amp;amp;nbsp;",
@@ -13319,6 +13767,17 @@
           "comment_count": 4,
           "like_count": 9,
           "view_count": 5236
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "삼성스토어에서 스마트싱스 제품 체험",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=4187",
+          "author": "햄식이",
+          "author_type": "general",
+          "published_at": "2024-04-15T08:47:24+09:00",
+          "comment_count": 2,
+          "like_count": 7,
+          "view_count": 597
         },
         {
           "source": "smartthings_gallery",
@@ -13457,6 +13916,17 @@
           "published_at": "2024-03-26T01:28:09+09:00",
           "comment_count": 2,
           "like_count": 11
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "알리발 스싱 ootb 리뷰",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=3997",
+          "author": "스마트인민",
+          "author_type": "general",
+          "published_at": "2024-03-26T01:28:09+09:00",
+          "comment_count": 2,
+          "like_count": 11,
+          "view_count": 1844
         }
       ],
       "capabilities": [],
@@ -13489,6 +13959,28 @@
       "community_reviews": [
         {
           "source": "smartthings_gallery",
+          "title": "알리발 지그비 2000원 3종세트 간단 리뷰",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=1456",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2023-04-14T14:32:31+09:00",
+          "comment_count": 8,
+          "like_count": 9,
+          "view_count": 1397
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "알리 지그비 온습도계",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=4256",
+          "author": "스마트인민",
+          "author_type": "general",
+          "published_at": "2024-04-21T09:24:50+09:00",
+          "comment_count": 1,
+          "like_count": 4,
+          "view_count": 2083
+        },
+        {
+          "source": "smartthings_gallery",
           "title": "알리발 스싱 ootb 리뷰",
           "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=3997",
           "author": "스마트인민",
@@ -13496,6 +13988,17 @@
           "published_at": "2024-03-26T01:28:09+09:00",
           "comment_count": 2,
           "like_count": 11
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "알리발 스싱 ootb 리뷰",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=3997",
+          "author": "스마트인민",
+          "author_type": "general",
+          "published_at": "2024-03-26T01:28:09+09:00",
+          "comment_count": 2,
+          "like_count": 11,
+          "view_count": 1844
         }
       ],
       "capabilities": [],
@@ -13535,6 +14038,28 @@
           "published_at": "2024-03-26T01:28:09+09:00",
           "comment_count": 2,
           "like_count": 11
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "알리발 지그비 2000원 3종세트 간단 리뷰",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=1456",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2023-04-14T14:32:31+09:00",
+          "comment_count": 8,
+          "like_count": 9,
+          "view_count": 1397
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "알리발 스싱 ootb 리뷰",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=3997",
+          "author": "스마트인민",
+          "author_type": "general",
+          "published_at": "2024-03-26T01:28:09+09:00",
+          "comment_count": 2,
+          "like_count": 11,
+          "view_count": 1844
         }
       ],
       "capabilities": [],
@@ -13567,6 +14092,28 @@
       "community_reviews": [
         {
           "source": "smartthings_gallery",
+          "title": "투야 ELIVCO 알리 지그비 플러그",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=4031",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2024-03-29T00:25:29+09:00",
+          "comment_count": 5,
+          "like_count": 5,
+          "view_count": 1655
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "알리 천원마트 투야 지그비 플러그",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=4313",
+          "author": "스싱붕이",
+          "author_type": "general",
+          "published_at": "2024-04-27T15:29:39+09:00",
+          "comment_count": 8,
+          "like_count": 5,
+          "view_count": 1854
+        },
+        {
+          "source": "smartthings_gallery",
           "title": "알리발 스싱 ootb 리뷰",
           "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=3997",
           "author": "스마트인민",
@@ -13574,6 +14121,17 @@
           "published_at": "2024-03-26T01:28:09+09:00",
           "comment_count": 2,
           "like_count": 11
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "알리발 스싱 ootb 리뷰",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=3997",
+          "author": "스마트인민",
+          "author_type": "general",
+          "published_at": "2024-03-26T01:28:09+09:00",
+          "comment_count": 2,
+          "like_count": 11,
+          "view_count": 1844
         }
       ],
       "capabilities": [],
@@ -13613,6 +14171,28 @@
           "published_at": "2024-03-26T01:28:09+09:00",
           "comment_count": 2,
           "like_count": 11
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "알리발 지그비 2000원 3종세트 간단 리뷰",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=1456",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2023-04-14T14:32:31+09:00",
+          "comment_count": 8,
+          "like_count": 9,
+          "view_count": 1397
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "알리발 스싱 ootb 리뷰",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=3997",
+          "author": "스마트인민",
+          "author_type": "general",
+          "published_at": "2024-03-26T01:28:09+09:00",
+          "comment_count": 2,
+          "like_count": 11,
+          "view_count": 1844
         }
       ],
       "capabilities": [],
@@ -13650,6 +14230,17 @@
           "published_at": "2024-03-26T01:28:09+09:00",
           "comment_count": 2,
           "like_count": 11
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "알리발 스싱 ootb 리뷰",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=3997",
+          "author": "스마트인민",
+          "author_type": "general",
+          "published_at": "2024-03-26T01:28:09+09:00",
+          "comment_count": 2,
+          "like_count": 11,
+          "view_count": 1844
         }
       ],
       "capabilities": [],
@@ -14055,6 +14646,28 @@
           "comment_count": 4,
           "like_count": 15,
           "view_count": 972
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "스마트싱스 스타터킷",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=522",
+          "author": "두더스마트싱스",
+          "author_type": "general",
+          "published_at": "2022-12-23T22:42:50+09:00",
+          "comment_count": 5,
+          "like_count": 5,
+          "view_count": 571
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "렐키 멀티탭 왔음",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=2311",
+          "author": "세울",
+          "author_type": "general",
+          "published_at": "2023-08-01T14:53:37+09:00",
+          "comment_count": 7,
+          "like_count": 8,
+          "view_count": 1039
         }
       ],
       "capabilities": [],
@@ -14116,6 +14729,17 @@
           "comment_count": 0,
           "like_count": 0,
           "view_count": 278
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "스마트싱스 스타터킷",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=522",
+          "author": "두더스마트싱스",
+          "author_type": "general",
+          "published_at": "2022-12-23T22:42:50+09:00",
+          "comment_count": 5,
+          "like_count": 5,
+          "view_count": 571
         }
       ],
       "capabilities": [],
@@ -14179,6 +14803,28 @@
           "comment_count": 7,
           "like_count": 9,
           "view_count": 1020
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "스마트싱스 스타터킷",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=522",
+          "author": "두더스마트싱스",
+          "author_type": "general",
+          "published_at": "2022-12-23T22:42:50+09:00",
+          "comment_count": 5,
+          "like_count": 5,
+          "view_count": 571
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "동작감지 센서 입갤 ㅋㅋㅋㅋ",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=2733",
+          "author": "Disone",
+          "author_type": "general",
+          "published_at": "2023-10-07T14:01:10+09:00",
+          "comment_count": 11,
+          "like_count": 18,
+          "view_count": 2768
         }
       ],
       "capabilities": [],
@@ -14351,7 +14997,19 @@
         "reason_note": "스마트싱스 지원",
         "reference_url": "https://www.samsung.com/sec/dehumidifier/dehumidifier-ay18cg7500gnd-d2c/AY18CG7500GND/"
       },
-      "community_reviews": [],
+      "community_reviews": [
+        {
+          "source": "smartthings_gallery",
+          "title": "제습기를 추가햇다",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=1964",
+          "author": "푸딩푸딩푸딩",
+          "author_type": "general",
+          "published_at": "2023-06-18T00:09:34+09:00",
+          "comment_count": 4,
+          "like_count": 10,
+          "view_count": 564
+        }
+      ],
       "capabilities": [],
       "purchase_links": [],
       "category_specs": {}
@@ -14587,6 +15245,17 @@
           "comment_count": 0,
           "like_count": 0,
           "view_count": 193
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "이케아 트로드프리 후기",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=1928",
+          "author": "아우우",
+          "author_type": "general",
+          "published_at": "2023-06-09T22:22:28+09:00",
+          "comment_count": 12,
+          "like_count": 9,
+          "view_count": 1413
         }
       ],
       "capabilities": [],
@@ -14811,6 +15480,17 @@
           "comment_count": 5,
           "like_count": 2,
           "view_count": 781
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "스마트모니터 M7 리모컨 UI 업데이트됨",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=2401",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2023-08-15T17:30:46+09:00",
+          "comment_count": 4,
+          "like_count": 6,
+          "view_count": 840
         }
       ],
       "capabilities": [],
@@ -15087,6 +15767,17 @@
         },
         {
           "source": "smartthings_gallery",
+          "title": "알리서 closed당한 멀탭이 오긴왔다",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=1131",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2023-03-09T20:09:01+09:00",
+          "comment_count": 4,
+          "like_count": 4,
+          "view_count": 256
+        },
+        {
+          "source": "smartthings_gallery",
           "title": "lellki 멀티탭 &amp; 아카라 센서 2종 왔는데 질문좀",
           "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=1278",
           "author": "ㅇㅅㅇ",
@@ -15095,6 +15786,39 @@
           "comment_count": 8,
           "like_count": 1,
           "view_count": 530
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "렐키 멀티탭 왔음",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=2311",
+          "author": "세울",
+          "author_type": "general",
+          "published_at": "2023-08-01T14:53:37+09:00",
+          "comment_count": 7,
+          "like_count": 8,
+          "view_count": 1039
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "렐키 멀티탭 세팅해서 쓰는데 좋네",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=2581",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2023-09-10T09:43:01+09:00",
+          "comment_count": 0,
+          "like_count": 1,
+          "view_count": 348
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "렐키 멀티탭 왜 지랄났지",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=3728",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2024-02-18T02:37:14+09:00",
+          "comment_count": 0,
+          "like_count": 0,
+          "view_count": 274
         },
         {
           "source": "smartthings_gallery",
@@ -15199,6 +15923,28 @@
           "comment_count": 4,
           "like_count": 7,
           "view_count": 418
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "다원 지그비 스위치 또 연결 끊김",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=1747",
+          "author": "Nogojiri",
+          "author_type": "general",
+          "published_at": "2023-05-16T09:42:47+09:00",
+          "comment_count": 4,
+          "like_count": 1,
+          "view_count": 588
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "동작감지 센서 입갤 ㅋㅋㅋㅋ",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=2733",
+          "author": "Disone",
+          "author_type": "general",
+          "published_at": "2023-10-07T14:01:10+09:00",
+          "comment_count": 11,
+          "like_count": 18,
+          "view_count": 2768
         }
       ],
       "capabilities": [],
@@ -15257,6 +16003,28 @@
           "comment_count": 4,
           "like_count": 7,
           "view_count": 418
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "다원 지그비 스위치 또 연결 끊김",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=1747",
+          "author": "Nogojiri",
+          "author_type": "general",
+          "published_at": "2023-05-16T09:42:47+09:00",
+          "comment_count": 4,
+          "like_count": 1,
+          "view_count": 588
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "동작감지 센서 입갤 ㅋㅋㅋㅋ",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=2733",
+          "author": "Disone",
+          "author_type": "general",
+          "published_at": "2023-10-07T14:01:10+09:00",
+          "comment_count": 11,
+          "like_count": 18,
+          "view_count": 2768
         }
       ],
       "capabilities": [],
@@ -18776,6 +19544,17 @@
           "comment_count": 2,
           "like_count": 0,
           "view_count": 192
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "오늘 이케아 가서 추가로 산 애들",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=1154",
+          "author": "이거뭐고정닉하면되나",
+          "author_type": "general",
+          "published_at": "2023-03-11T00:02:13+09:00",
+          "comment_count": 6,
+          "like_count": 9,
+          "view_count": 1886
         }
       ],
       "capabilities": [],
@@ -19210,6 +19989,1093 @@
           "comment_count": 10,
           "like_count": 10,
           "view_count": 814
+        }
+      ],
+      "capabilities": [],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "samsung_sds_shp_dp950",
+      "device_type_ids": [
+        "doorlock"
+      ],
+      "brand": "Samsung SDS",
+      "model_name": "삼성 디지털 도어락 SHP-DP950",
+      "category": "센서/보안",
+      "country": "South Korea",
+      "protocols": [
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "SHP-DP950",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "connection_type": "Hub Connected Device",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "clean_things": {
+        "verified_date": "2026-12-21",
+        "reason_note": "지그비 모듈(SHP-DADT301 등) 장착 시 스마트싱스 허브 연동 지원",
+        "reference_url": "https://hoyafinancial.com/%EC%8A%A4%EB%A7%88%ED%8A%B8%EC%8B%B1%EC%8A%A4-%EC%8A%A4%ED%85%8C%EC%9D%B4%EC%85%98-%EC%82%BC%EC%84%B1-%EB%8F%84%EC%96%B4%EB%9D%BD-%EC%97%B0%EB%8F%99-%EB%B0%A9%EB%B2%95-%EB%B0%8F-%ED%9B%84%EA%B8%B0/"
+      },
+      "community_reviews": [
+        {
+          "source": "smartthings_gallery",
+          "title": "삼성 도어락 스마트싱스 연동",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=209",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2021-07-04T03:23:38+09:00",
+          "comment_count": 1,
+          "like_count": 0,
+          "view_count": 2186
+        }
+      ],
+      "capabilities": [],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "samsung_sds_shp_dp960",
+      "device_type_ids": [
+        "doorlock"
+      ],
+      "brand": "Samsung SDS",
+      "model_name": "삼성 디지털 도어락 SHP-DP960",
+      "category": "센서/보안",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "SHP-DP960",
+      "smartthings_support": {
+        "status": "third_party",
+        "connection_type": "Cloud Connected Device",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "clean_things": {
+        "verified_date": "2026-12-21",
+        "reason_note": "기본 Wi-Fi 모델은 스마트싱스 연동 제한·끊김 이슈 있음 (지그비 모듈 장착 시 연동 사례 존재)",
+        "reference_url": "https://community.samsung.com/kr/conversations/smartthings/%EC%8A%A4%EB%A7%88%ED%8A%B8-%EC%8B%B1%EC%8A%A4-%EC%82%BC%EC%84%B1%EB%94%94%EC%A7%80%ED%84%B8-%EB%8F%84%EC%96%B4%EB%9D%BD-%EC%A7%80%EC%9B%90-%EA%B4%80%EB%A0%A8/r1_3551607"
+      },
+      "community_reviews": [
+        {
+          "source": "smartthings_gallery",
+          "title": "삼성 도어락 스마트싱스 연동",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=209",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2021-07-04T03:23:38+09:00",
+          "comment_count": 1,
+          "like_count": 0,
+          "view_count": 2186
+        }
+      ],
+      "capabilities": [],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "samsung_sds_shp_dadt301",
+      "device_type_ids": [
+        "doorlock"
+      ],
+      "brand": "Samsung SDS",
+      "model_name": "삼성 도어락 전용 지그비 모듈 SHP-DADT301",
+      "category": "센서/보안",
+      "country": "South Korea",
+      "protocols": [
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "SHP-DADT301",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "connection_type": "Hub Connected Device",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "clean_things": {
+        "verified_date": "2026-12-21",
+        "reason_note": "삼성(직방) 도어락 전용 지그비 통신 모듈 - 스마트싱스 허브 연동 지원",
+        "reference_url": "https://namu.wiki/w/SmartThings/%EC%A7%80%EC%9B%90"
+      },
+      "community_reviews": [
+        {
+          "source": "smartthings_gallery",
+          "title": "삼성 도어락 스마트싱스 연동",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=209",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2021-07-04T03:23:38+09:00",
+          "comment_count": 1,
+          "like_count": 0,
+          "view_count": 2186
+        }
+      ],
+      "capabilities": [],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "samsung_bespoke_qooker_2021",
+      "device_type_ids": [
+        "oven"
+      ],
+      "brand": "Samsung",
+      "model_name": "삼성 비스포크 큐커 (2021년형)",
+      "category": "주방 가전",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "MO22A7797",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "connection_type": "Cloud Connected Device",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "clean_things": {
+        "verified_date": "2026-12-21",
+        "reason_note": "2021년형 비스포크 큐커 멀티 22L - SmartThings Cooking(스캔쿡·멀티쿡) 및 앱 제어 지원",
+        "reference_url": "https://www.samsung.com/sec/qooker-multi-ovens/qooker-mo22a7797cw2-d2c/MO22A7797CW2/"
+      },
+      "community_reviews": [
+        {
+          "source": "smartthings_gallery",
+          "title": "비스포크 큐커",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=214",
+          "author": "씽스",
+          "author_type": "general",
+          "published_at": "2021-08-15T21:02:11+09:00",
+          "comment_count": 1,
+          "like_count": 6,
+          "view_count": 1019
+        }
+      ],
+      "capabilities": [],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "samsung_bespoke_airdresser_2020",
+      "device_type_ids": [
+        "airdresser"
+      ],
+      "brand": "Samsung",
+      "model_name": "삼성 비스포크 에어드레서 (2020년형)",
+      "category": "생활 가전",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "DF10T9700CG",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "connection_type": "Cloud Connected Device",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "clean_things": {
+        "verified_date": "2026-12-21",
+        "reason_note": "2020년형 에어드레서 대용량 - Wi-Fi 및 SmartThings 모바일 앱 지원",
+        "reference_url": "https://www.samsung.com/sec/support/model/DF10T9700CG/"
+      },
+      "community_reviews": [
+        {
+          "source": "smartthings_gallery",
+          "title": "에어드레서 잘못 샀다",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=221",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2021-09-23T14:36:08+09:00",
+          "comment_count": 0,
+          "like_count": 0,
+          "view_count": 300
+        }
+      ],
+      "capabilities": [],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "smartthings_air_detector_em1003s",
+      "device_type_ids": [
+        "air_quality_sensor"
+      ],
+      "brand": "SmartThings",
+      "model_name": "SmartThings 스마트 공기 감지기 (EM1003S)",
+      "category": "센서/보안",
+      "country": "China",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "EM1003S",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "connection_type": "Cloud Connected Device",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "clean_things": {
+        "verified_date": "2026-12-21",
+        "reason_note": "중국 출시 SmartThings 공기질 센서 (GP-U9997HVLACA) - 클라우드(Wi-Fi) 기반 Works With SmartThings 공식 지원",
+        "reference_url": "https://help.zwaveproducts.com/aeotec/smartthings/smartthings.html"
+      },
+      "community_reviews": [
+        {
+          "source": "smartthings_gallery",
+          "title": "삼성전자 중국에 스마트 공기 감지기라는 제품이 있다고 함",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=286",
+          "author": "스마트싱스유니버스",
+          "author_type": "general",
+          "published_at": "2022-07-26T18:40:43+09:00",
+          "comment_count": 4,
+          "like_count": 4,
+          "view_count": 691
+        }
+      ],
+      "capabilities": [],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "tplink_tapo_p100",
+      "device_type_ids": [
+        "smart_plug"
+      ],
+      "brand": "TP-Link",
+      "model_name": "티피링크 Tapo P100 미니 스마트 Wi-Fi 플러그",
+      "category": "에너지",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "Tapo P100",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "connection_type": "Cloud Connected Device",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "clean_things": {
+        "verified_date": "2026-12-21",
+        "reason_note": "2.4 GHz Wi-Fi 스마트 플러그 - TP-Link 공식 SmartThings 연동 지원",
+        "reference_url": "https://www.tp-link.com/au/support/faq/3158/"
+      },
+      "community_reviews": [
+        {
+          "source": "smartthings_gallery",
+          "title": "타포 P100별로인점",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=368",
+          "author": "Gumball",
+          "author_type": "general",
+          "published_at": "2022-10-08T04:27:47+09:00",
+          "comment_count": 3,
+          "like_count": 1,
+          "view_count": 397
+        }
+      ],
+      "capabilities": [],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "samsung_biorhythm_iot_ceiling_light_si_gfuc40b1a1d",
+      "device_type_ids": [
+        "ceiling_light"
+      ],
+      "brand": "Samsung",
+      "model_name": "삼성 생체리듬 IoT 방등 (SI-GFUC40B1A1D)",
+      "category": "조명/스위치",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "SI-GFUC40B1A1D",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "connection_type": "Cloud Connected Device",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "clean_things": {
+        "verified_date": "2026-12-21",
+        "reason_note": "삼성전자 공식 생체리듬 IoT 방등(리모컨 포함) - 스마트싱스 앱 밝기·색온도·조명모드 및 빅스비 제어 지원",
+        "reference_url": "https://www.samsung.com/sec/business/lamp/biorhythm-iot-room-remotecontrol/SI-GFUC40B1A1D/"
+      },
+      "community_reviews": [
+        {
+          "source": "smartthings_gallery",
+          "title": "생체리듬 IoT 방등 SI-GFUC40B1A1D",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=1181",
+          "author": "싱스",
+          "author_type": "general",
+          "published_at": "2023-03-13T17:28:49+09:00",
+          "comment_count": 4,
+          "like_count": 11,
+          "view_count": 1000
+        }
+      ],
+      "capabilities": [],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "easyroll_smart_blind",
+      "device_type_ids": [
+        "curtain_blind"
+      ],
+      "brand": "EASYROLL",
+      "model_name": "이지롤 스마트 전동 블라인드 (Wi-Fi)",
+      "category": "라이프스타일/기타",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "MK_30_MA / MK_38_MA",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "connection_type": "Cloud Connected Device",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "clean_things": {
+        "verified_date": "2026-12-21",
+        "reason_note": "Wi-Fi 방식 스마트 전동 블라인드 - 삼성 스마트싱스 공식 클라우드(C2C) 연동 지원(허브 불필요)",
+        "reference_url": "https://m.easyroll.kr/sub/product01.html"
+      },
+      "community_reviews": [
+        {
+          "source": "smartthings_gallery",
+          "title": "이지롤 전동 블라인드 설치완료",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=1165",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2023-03-11T21:12:52+09:00",
+          "comment_count": 11,
+          "like_count": 10,
+          "view_count": 1255
+        }
+      ],
+      "capabilities": [],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "milfra_zigbee_wall_switch",
+      "device_type_ids": [
+        "switch_dimmer"
+      ],
+      "brand": "Milfra",
+      "model_name": "Milfra 지그비 스마트 벽 스위치 (2선식 물리)",
+      "category": "조명/스위치",
+      "country": "China",
+      "protocols": [
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "smartthings_support": {
+        "status": "community_edge_driver",
+        "connection_type": "Hub Connected Device",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "clean_things": {
+        "verified_date": "2026-12-21",
+        "reason_note": "알리익스프레스 판매 2선식(중성선 불필요) 지그비 물리 벽스위치 - Personal Tuya Devices 및 iquix 커스텀 엣지 드라이버로 SmartThings 연동",
+        "reference_url": "https://community.samsung.com/kr/conversations/smartthings/%ED%9B%84%EA%B8%B0-%ED%8C%81-30-%EC%84%9C%EB%A7%88%ED%8A%B8%ED%95%A8-%EC%98%81%ED%86%A0%ED%99%95%EC%9E%A5-milfra-%EB%B2%BD-%EC%8A%A4%EC%9C%84%EC%B9%98-%EC%84%A4%EC%B9%98-amp-%EB%A3%A8%ED%8B%B4%EB%A7%8C%EB%93%A4%EA%B8%B0-%EC%A7%80%EA%B7%B8%EB%B9%84-%EB%B2%BD%EC%8A%A4%EC%9C%84%EC%B9%98-2%ED%83%84/r1_35908102"
+      },
+      "community_reviews": [
+        {
+          "source": "smartthings_gallery",
+          "title": "알리 Milfra 벽스위치 후기 남긴다",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=1294",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2023-03-24T19:04:35+09:00",
+          "comment_count": 13,
+          "like_count": 9,
+          "view_count": 2390
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "며칠 전 갤에 올라온 알리 벽스위치",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=1331",
+          "author": "이거뭐고정닉하면되나",
+          "author_type": "general",
+          "published_at": "2023-03-28T19:51:16+09:00",
+          "comment_count": 10,
+          "like_count": 7,
+          "view_count": 1231
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "아 진짜 미치겠네 ㅋㅋㅋㅋㅋ",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=1415",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2023-04-08T19:59:41+09:00",
+          "comment_count": 4,
+          "like_count": 2,
+          "view_count": 726
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "지그비 milfra 벽스위치 설치",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=1740",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2023-05-15T15:29:54+09:00",
+          "comment_count": 4,
+          "like_count": 6,
+          "view_count": 1020
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "시하스 벽 스위치 설치 완료....",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=3512",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2024-01-09T19:47:03+09:00",
+          "comment_count": 5,
+          "like_count": 7,
+          "view_count": 1733
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "알리발 스싱 ootb 리뷰",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=3997",
+          "author": "스마트인민",
+          "author_type": "general",
+          "published_at": "2024-03-26T01:28:09+09:00",
+          "comment_count": 2,
+          "like_count": 11,
+          "view_count": 1844
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "3구 이제품이야",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=4019",
+          "author": "마담!",
+          "author_type": "general",
+          "published_at": "2024-03-28T14:39:22+09:00",
+          "comment_count": 4,
+          "like_count": 5,
+          "view_count": 536
+        }
+      ],
+      "capabilities": [],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "miro_smart_diffuser_msd100",
+      "device_type_ids": [
+        "other"
+      ],
+      "brand": "Miro",
+      "model_name": "미로 스마트 디퓨저 MSD100",
+      "category": "라이프스타일/기타",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "MSD100",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "connection_type": "Cloud Connected Device",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "clean_things": {
+        "verified_date": "2026-12-21",
+        "reason_note": "2023년 4월 출시 - Wi-Fi 2.4GHz 기반 미로 스마트홈 클라우드 연동으로 SmartThings 지원",
+        "reference_url": "https://www.costco.co.kr/FurnitureBeddingHome/Home-Decor/MirrorsCandlesFramesDecor-Accessories/MIRO-Smart-Diffuser/p/667776"
+      },
+      "community_reviews": [
+        {
+          "source": "smartthings_gallery",
+          "title": "미로꺼 스마트 디퓨저 왔다",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=1926",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2023-06-09T18:56:06+09:00",
+          "comment_count": 3,
+          "like_count": 8,
+          "view_count": 927
+        }
+      ],
+      "capabilities": [],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "loonas_tuya_curtain_motor",
+      "device_type_ids": [
+        "curtain_blind"
+      ],
+      "brand": "Loonas",
+      "model_name": "루나스(Loonas) 투야 스마트 전동 커튼 모터",
+      "category": "라이프스타일/기타",
+      "country": "China",
+      "protocols": [
+        "Zigbee",
+        "Wi-Fi"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "CMD80E",
+      "smartthings_support": {
+        "status": "community_edge_driver",
+        "connection_type": "Hub Connected Device",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "clean_things": {
+        "verified_date": "2026-12-21",
+        "reason_note": "교체형 Tuya Wi-Fi/Zigbee 모듈(CMD80E) 및 RF433 리모컨 지원 - SmartThings Tuya 커튼 커스텀 엣지 드라이버로 연동",
+        "reference_url": "https://ko.aliexpress.com/item/1005009610007260.html"
+      },
+      "community_reviews": [
+        {
+          "source": "smartthings_gallery",
+          "title": "전동 커튼 설치 완료",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=1773",
+          "author": "나소흑",
+          "author_type": "general",
+          "published_at": "2023-05-18T17:10:01+09:00",
+          "comment_count": 3,
+          "like_count": 11,
+          "view_count": 1724
+        }
+      ],
+      "capabilities": [],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "sihas_msm_300",
+      "device_type_ids": [
+        "remote_button"
+      ],
+      "brand": "SiHAS",
+      "model_name": "시하스 ZigBee 스마트 멀티 펑션 스위치 (MSM-300)",
+      "category": "라이프스타일/기타",
+      "country": "South Korea",
+      "protocols": [
+        "Zigbee"
+      ],
+      "local_protocols": [
+        "Zigbee"
+      ],
+      "model_code": "MSM-300",
+      "smartthings_support": {
+        "status": "third_party",
+        "connection_type": "Cloud Connected Device",
+        "requires_hub": true,
+        "hub_requirements": [
+          "Zigbee"
+        ]
+      },
+      "clean_things": {
+        "verified_date": "2026-12-21",
+        "reason_note": "4버튼 지그비 멀티 펑션 스위치 - SmartThings 허브 직결 불가(시하스 SGW-300 전용 게이트웨이 필요) 후 클라우드 연동 지원",
+        "reference_url": "https://sihas.co.kr/untitled-38"
+      },
+      "community_reviews": [
+        {
+          "source": "smartthings_gallery",
+          "title": "하 돈날린듯.. 시하스 ㅅㅂ",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=1952",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2023-06-15T20:21:13+09:00",
+          "comment_count": 24,
+          "like_count": 6,
+          "view_count": 1559
+        }
+      ],
+      "capabilities": [],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "kepco_ami_energy_meter",
+      "device_type_ids": [
+        "energy_monitoring"
+      ],
+      "brand": "KEPCO",
+      "model_name": "한전 AMI 전력량계 (스마트싱스 에너지 연동)",
+      "category": "에너지",
+      "country": "South Korea",
+      "protocols": [
+        "LAN"
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "connection_type": "Cloud Connected Device",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "clean_things": {
+        "verified_date": "2026-12-21",
+        "reason_note": "한국전력공사 AMI(지능형 원격 검침 장치) - 삼성 스마트싱스 에너지 공식 데이터 연계 서비스 지원",
+        "reference_url": "https://news.samsung.com/kr/%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-%ED%95%9C%EA%B5%AD%EC%A0%84%EB%A0%A5%EA%B3%B5%EC%82%AC-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%97%B0%EA%B3%84%ED%95%B4-%EC%8A%A4%EB%A7%88%ED%8A%B8%EC%8B%B1"
+      },
+      "community_reviews": [
+        {
+          "source": "smartthings_gallery",
+          "title": "한전 전력량계 좋네ㅋㅋㅋ",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=2115",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2023-07-08T11:57:02+09:00",
+          "comment_count": 8,
+          "like_count": 6,
+          "view_count": 753
+        }
+      ],
+      "capabilities": [],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "samsung_bespoke_windfree_infinite_system_ac",
+      "device_type_ids": [
+        "aircon"
+      ],
+      "brand": "Samsung",
+      "model_name": "삼성 비스포크 무풍 시스템에어컨 인피니트 라인",
+      "category": "에어케어 가전",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "AJ072CN1FBC1",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "connection_type": "Cloud Connected Device",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "clean_things": {
+        "verified_date": "2026-12-21",
+        "reason_note": "2023년 5월 출시 - SmartThings 앱 연동 및 재실 감지·AI 절약 모드 등 공식 지원",
+        "reference_url": "https://www.samsung.com/sec/support/model/AJ072CN1FBC1/"
+      },
+      "community_reviews": [
+        {
+          "source": "smartthings_gallery",
+          "title": "삼성 에어컨을 사면 딸려오는 기능",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=2066",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2023-07-02T13:28:27+09:00",
+          "comment_count": 4,
+          "like_count": 7,
+          "view_count": 675
+        }
+      ],
+      "capabilities": [],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "samsung_galaxy_z_flip5",
+      "device_type_ids": [
+        "smartphone"
+      ],
+      "brand": "Samsung",
+      "model_name": "갤럭시 Z 플립5 (Galaxy Z Flip5)",
+      "category": "라이프스타일/기타",
+      "country": "South Korea",
+      "protocols": [
+        "Bluetooth",
+        "Wi-Fi"
+      ],
+      "local_protocols": [
+        "Bluetooth"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "SM-F731N",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "connection_type": "Mobile Connected Device",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [
+        {
+          "source": "smartthings_gallery",
+          "title": "지플립 개좋음",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=2860",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2023-10-25T11:09:46+09:00",
+          "comment_count": 7,
+          "like_count": 8,
+          "view_count": 554
+        }
+      ],
+      "capabilities": [],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "google_home_mini",
+      "device_type_ids": [
+        "speaker"
+      ],
+      "brand": "Google",
+      "model_name": "구글 홈 미니 (1세대)",
+      "category": "TV/엔터테인먼트",
+      "country": "United States",
+      "protocols": [
+        "Wi-Fi",
+        "Bluetooth"
+      ],
+      "local_protocols": [
+        "Wi-Fi",
+        "Bluetooth"
+      ],
+      "model_code": "H0A",
+      "smartthings_support": {
+        "status": "community_edge_driver",
+        "connection_type": "Direct Connected Device",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "clean_things": {
+        "reference_url": "https://en.wikipedia.org/wiki/Google_Nest_(smart_speakers)"
+      },
+      "community_reviews": [
+        {
+          "source": "smartthings_gallery",
+          "title": "중고 쉽지 않네..",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=3061",
+          "author": "Disone",
+          "author_type": "general",
+          "published_at": "2023-11-12T22:22:15+09:00",
+          "comment_count": 0,
+          "like_count": 0,
+          "view_count": 239
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "보닌 구글홈미니 추가함",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=4024",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2024-03-28T17:53:24+09:00",
+          "comment_count": 4,
+          "like_count": 0,
+          "view_count": 795
+        }
+      ],
+      "capabilities": [],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "samsung_ballie",
+      "device_type_ids": [
+        "home_robot"
+      ],
+      "brand": "Samsung",
+      "model_name": "삼성 AI 홈 로봇 볼리 (Ballie)",
+      "category": "라이프스타일/기타",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi",
+        "Bluetooth"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "RO-BDF",
+      "colors": [
+        {
+          "name": "옐로우",
+          "hex": "#F2C94C"
+        },
+        {
+          "name": "화이트",
+          "hex": "#F4F4F2"
+        }
+      ],
+      "smartthings_support": {
+        "status": "official_wwst",
+        "connection_type": "Cloud Connected Device",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "clean_things": {
+        "reference_url": "https://www.g-enews.com/article/Global-Biz/2025/12/202512080706205076fbbec65dfb_1"
+      },
+      "community_reviews": [
+        {
+          "source": "smartthings_gallery",
+          "title": "볼리 ㅈㄴ 커여운데 ㅋㅋㅋㅋㅌ",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=3507",
+          "author": "펩시제로",
+          "author_type": "general",
+          "published_at": "2024-01-09T08:18:35+09:00",
+          "comment_count": 5,
+          "like_count": 8,
+          "view_count": 458
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "볼리 추가 영상",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=3518",
+          "author": "스싱붕이",
+          "author_type": "general",
+          "published_at": "2024-01-10T12:52:37+09:00",
+          "comment_count": 0,
+          "like_count": 2,
+          "view_count": 170
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "볼리 이거 실화냐",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=3519",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2024-01-10T15:00:00+09:00",
+          "comment_count": 6,
+          "like_count": 13,
+          "view_count": 695
+        },
+        {
+          "source": "smartthings_gallery",
+          "title": "볼리 이거 뭐냐 ㅋㅋㅋㅋㅋㅋ",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=3521",
+          "author": "Disone",
+          "author_type": "general",
+          "published_at": "2024-01-10T18:02:00+09:00",
+          "comment_count": 9,
+          "like_count": 14,
+          "view_count": 813
+        }
+      ],
+      "capabilities": [],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "samsung_bluesky_3100",
+      "device_type_ids": [
+        "air_purifier"
+      ],
+      "brand": "Samsung",
+      "model_name": "삼성 블루스카이 3100 공기청정기",
+      "category": "에어케어 가전",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "AX033B310GWD",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "connection_type": "Direct Connected Device",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "clean_things": {
+        "reference_url": "https://www.samsung.com/sec/support/model/AX033B310GWD/"
+      },
+      "community_reviews": [
+        {
+          "source": "smartthings_gallery",
+          "title": "이게 가격차이군용",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=3669",
+          "author": "신나예",
+          "author_type": "general",
+          "published_at": "2024-02-07T22:11:46+09:00",
+          "comment_count": 7,
+          "like_count": 11,
+          "view_count": 1006
+        }
+      ],
+      "capabilities": [],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "samsung_bespoke_grande_ai_dryer_dv20b9720be",
+      "device_type_ids": [
+        "dryer"
+      ],
+      "brand": "Samsung",
+      "model_name": "삼성 비스포크 그랑데 AI 건조기 20kg (DV20B)",
+      "category": "생활 가전",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "DV20B9720BE",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "connection_type": "Direct Connected Device",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "clean_things": {
+        "reference_url": "https://www.samsung.com/sec/support/model/DV20B9720BE"
+      },
+      "community_reviews": [
+        {
+          "source": "smartthings_gallery",
+          "title": "비스포크 그랑데 AI 건조기 질렀읍니다",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=3872",
+          "author": "ㅇㅇ",
+          "author_type": "general",
+          "published_at": "2024-03-12T13:03:09+09:00",
+          "comment_count": 5,
+          "like_count": 7,
+          "view_count": 987
+        }
+      ],
+      "capabilities": [],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "samsung_bespoke_cube_air_infinite_33",
+      "device_type_ids": [
+        "air_purifier"
+      ],
+      "brand": "Samsung",
+      "model_name": "삼성 비스포크 큐브 Air Infinite Line (33㎡, 10평)",
+      "category": "에어케어 가전",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "AX033DB990UGD",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "connection_type": "Direct Connected Device",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "clean_things": {
+        "reference_url": "https://www.samsung.com/sec/air-cleaner/air-purifier-ax033db990gd-d2c2/AX033DB990UGD/"
+      },
+      "community_reviews": [
+        {
+          "source": "smartthings_gallery",
+          "title": "비스포크 큐브 에어 Infinite (10평) 후기",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=4072",
+          "author": "Dvorak1911",
+          "author_type": "general",
+          "published_at": "2024-04-02T21:42:46+09:00",
+          "comment_count": 8,
+          "like_count": 1,
+          "view_count": 3096
+        }
+      ],
+      "capabilities": [],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "sihas_pcm_300_w",
+      "device_type_ids": [
+        "other"
+      ],
+      "brand": "SiHAS",
+      "model_name": "시하스 PC & 프로젝터 제어기 PCM-300-W",
+      "category": "라이프스타일/기타",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "PCM-300-W",
+      "smartthings_support": {
+        "status": "community_edge_driver",
+        "connection_type": "Cloud Connected Device",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "clean_things": {
+        "reference_url": "https://sihas.shinasys.com:444/static/docs/manual/PCM-300-W%20%EB%A7%A4%EB%89%B4%EC%96%BC_%EC%B5%9C%EC%A2%85250110%20%EC%82%AC%EB%B3%B8.pdf"
+      },
+      "community_reviews": [
+        {
+          "source": "smartthings_gallery",
+          "title": "시하스 신제품 pc온오프 모듈",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=4330",
+          "author": "clearlife",
+          "author_type": "general",
+          "published_at": "2024-04-30T11:58:51+09:00",
+          "comment_count": 1,
+          "like_count": 4,
+          "view_count": 283
         }
       ],
       "capabilities": [],
