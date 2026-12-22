@@ -23,14 +23,14 @@ function driverTypeToConnectionType_(driverType, requiresHub) {
 }
 
 function buildDevicesJson_() {
-  const devicesInput = readSheetRows_('Devices', ['id', 'name', 'category', 'icon']);
+  const devicesInput = readSheetRows_('Devices', ['id', 'name', 'category', 'icon', 'st_supported_label?']);
   const capabilitiesInput = readSheetRows_('Capabilities', ['deviceId', 'capability']);
   const aliasesInput = readSheetRows_('Aliases', ['deviceId', 'alias']);
   const protocolsInput = readSheetRows_('Protocols', ['protocol']);
   const presetsInput = readSheetRows_('Presets', ['name', 'deviceId', 'device', 'protocol', 'qty']);
   const productsInput = readSheetRows_('Products', [
     'device_id', 'device_type_id?', 'device_type_ids?', 'brand', 'model_name', 'category', 'smartthings_status?',
-    'driver_type?', 'connection_type?', 'requires_hub?', 'clean_things_grade?', 'verified_date?', 'reason_note?', 'reference_url?', 'country?', 'images?',
+    'driver_type?', 'connection_type?', 'connection_subtype?', 'requires_hub?', 'clean_things_grade?', 'verified_date?', 'reason_note?', 'reference_url?', 'country?', 'images?',
     'protocols?', 'local_protocols?', 'cloud_protocols?', 'model_code?', 'colors_json?', 'view_count?',
   ]);
   const productProtocolsInput = readSheetRows_('Product Protocols', ['device_id', 'protocol']);
@@ -54,11 +54,12 @@ function buildDevicesJson_() {
   const aliasesById = new Map();
   for (const row of devicesInput) {
     const id = text_(row.id);
-    const name = text_(row.name);
+    // 앱 미노출 기기는 name이 의도적으로 비어 있을 수 있다. 공식 영문 라벨 → id 순으로 대체한다.
+    const name = text_(row.name) || text_(row.st_supported_label) || id;
     const category = text_(row.category);
-    const icon = text_(row.icon);
+    const icon = /^[a-z0-9_]+$/.test(text_(row.icon)) ? text_(row.icon) : 'other';
     if (!/^[a-z0-9_]+$/.test(id)) throw new Error('기기 id는 영문 소문자, 숫자, 밑줄만 사용할 수 있습니다: ' + id);
-    if (!name || !category || !/^[a-z0-9_]+$/.test(icon)) throw new Error('Devices 탭의 필수값을 확인하세요: ' + id);
+    if (!name || !category) throw new Error('Devices 탭의 필수값을 확인하세요: ' + id);
     if (idSet.has(id)) throw new Error('중복 기기 id: ' + id);
     const nameKey = key_(name);
     if (nameToId.has(nameKey)) throw new Error('중복 기기 name: ' + name);
@@ -144,6 +145,7 @@ function buildDevicesJson_() {
     if (view_count !== null && !Number.isFinite(view_count)) throw new Error('Products.view_count는 숫자여야 합니다 (행 ' + (index + 2) + ').');
     // driver_type은 기존 시트 호환용입니다. connection_type이 없으면 값만 변환해 사용하고 JSON에는 내보내지 않습니다.
     const connection_type = text_(row.connection_type) || driverTypeToConnectionType_(text_(row.driver_type), requires_hub);
+    const connection_subtype = text_(row.connection_subtype);
     const clean_things_grade = text_(row.clean_things_grade);
     const verified_date = dateText_(row.verified_date);
     const reason_note = text_(row.reason_note);
@@ -188,6 +190,7 @@ function buildDevicesJson_() {
       smartthings_support: {
         ...(smartthings_status ? { status: smartthings_status } : {}),
         ...(connection_type ? { connection_type } : {}),
+        ...(connection_subtype ? { connection_subtype } : {}),
         ...(requires_hub !== null ? { requires_hub } : {}),
         hub_requirements: [],
       },
