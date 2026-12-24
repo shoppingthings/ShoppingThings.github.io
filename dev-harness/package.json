@@ -9,7 +9,8 @@
     "validate": "node scripts/validate-catalog.mjs",
     "audit:images": "node scripts/audit-images.mjs",
     "check": "node scripts/static-check.mjs",
-    "doctor": "node scripts/doctor.mjs"
+    "doctor": "node scripts/doctor.mjs",
+    "sync:github": "node scripts/sync-to-github.mjs"
   },
   "engines": {
     "node": ">=18"

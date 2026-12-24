@@ -2,7 +2,7 @@
 
 이 폴더는 **사이트를 이해하고 안전하게 변경하기 위한 별도 작업 공간**입니다. 실제 웹사이트 파일은 수정하지 않으며, 문서·검증 스크립트·배포 전 절차만 여기 있습니다.
 
-> **마지막 업데이트:** 2026-12-20 · 엣지드라이버 안내 팝업, 가이드북 버튼/로고 정리, `Works with SmartThings` 표기, 이미지 규칙(JPG 허용·1장 허용), 공식 이미지 67장(13개 제품) 추가, `connection_type` 다중값 처리, **자동화 엔진/프리셋/점수를 `ShoppingThings_Automation_Rules` 시트 → `datas/automation-rules.json`으로 이관, 가이드북 카드 아이콘 우측 정렬, 리뷰 조회수/마지막 업데이트 표시, 삼성 제습기 4종(2023~) 이미지·시트 추가**
+> **마지막 업데이트:** 2026-12-24 · Samsung 웨어러블·액세서리 6종 공식 제품컷 19장 추가(워치6·링·핏3·스마트태그3·Z 플립5·AI 도어캠, 1920×1280)·Export 489개 제품 적용(참조 685건 누락 0, 이미지 없는 제품 262개), 시트 `Work Log & Direction` 행 98–100에 작업·의도·이유 기록, QA 로그 로컬 원본 `docs/qa-log.tsv` 신설·QA 기준 변경 기록 규칙 확정·SEO 세부 체크리스트 9장(9-6 실제 검색 확인 포함) 추가·리뷰-제품 매칭 QA 항목 추가·리뷰 중복 선별감사 목록(`docs/review-match-audit.tsv`, P1 52·P2 24·P3 55) 생성·GitHub 관리 방식 확정(로컬 `I:` 작업본이 정본, 배포 시에만 `Documents\github` 배포본으로 동기화 — `scripts/sync-to-github.mjs` 신설, dry-run 기본·스냅샷/로컬 QA 로그 제외·배포본 전용 파일 자동삭제 없음·커밋/푸시는 사용자 몫, `docs/workflows.md` 5장 갱신)
 
 ## 먼저 읽기
 
@@ -11,7 +11,8 @@
 3. [`docs/design-guidelines.md`](./docs/design-guidelines.md) — One UI + ShoppingThings 실제 스타일 명세 (UI 수정 전 필독)
 4. [`docs/data-schema.md`](./docs/data-schema.md) — `devices.json` 필드 계약
 5. [`docs/image-sourcing.md`](./docs/image-sourcing.md) — 제품 이미지 수집/저장 규칙
-6. [`docs/workflows.md`](./docs/workflows.md) — 제품 추가 / 이미지 / UI / 스키마 / 배포 절차
+6. [`docs/qa-checklist.md`](./docs/qa-checklist.md) — 배포 전 브라우저 기능 점검 체크리스트
+7. [`docs/workflows.md`](./docs/workflows.md) — 제품 추가 / 이미지 / UI / 스키마 / 배포 절차
 
 ## 명령
 

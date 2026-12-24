@@ -81,8 +81,18 @@ node scripts/doctor.mjs --json   # CI/자동화용 JSON 출력
 
 ## 5. 배포
 
-- 저장소 루트 전체가 GitHub Pages 소스입니다. 빌드 결과물 복사 없이 커밋/푸시하면 됩니다.
-- 이 환경에는 `git` CLI가 없으므로 커밋·푸시는 사용자에게 요청합니다.
+- **작업본은 이 폴더(`I:\개발 작업\웹\ShoppingThings`)이고 GitHub에 직접 작업하지 않습니다.** `.git`이 있는 배포본은 `C:\Users\samsung\Documents\github\ShoppingThings.github.io`이며, 저장소 루트 전체가 GitHub Pages 소스입니다.
+- 배포할 때만 작업본 → 배포본으로 동기화합니다. 기본값은 비교만 하는 dry-run이며, 커밋/푸시는 하지 않습니다.
+
+  ```powershell
+  cd dev-harness
+  npm run sync:github             # 신규/변경/배포본에만 있는 파일 목록만 확인 (아무것도 복사하지 않음)
+  npm run sync:github -- --apply  # 확인 후 복사 (제외: 스냅샷 index_1.html·index 261206.html, .phcode.json, 로컬 QA 로그 2종)
+  ```
+
+- 배포본에만 있는 파일은 자동으로 삭제하지 않습니다. 의도적으로 정리할 파일이 있으면 목록을 보고 GitHub Desktop에서 별도로 확인합니다.
+- `datas/devices.json`의 `protocols`에서 항목이 제거되면 스크립트가 경고합니다. BLE처럼 의도하지 않은 제거면 시트에서 다시 내보내기 전에 푸시하지 마세요.
+- 복사 후 커밋·푸시는 사용자가 GitHub Desktop에서 합니다(`git` CLI는 PATH에 없습니다). 배포본이 clean(`main` = `origin/main`)인지 먼저 확인하세요.
 - 푸시 후 확인:
   - <https://shoppingthings.github.io/>
   - <https://shoppingthings.github.io/?view=catalog>

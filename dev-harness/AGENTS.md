@@ -8,7 +8,7 @@
 2. **`index.html`이 정본입니다.** `index_1.html`, `index 261206.html`은 스냅샷입니다. 삭제하거나 덮어쓰지 마세요. `device.html`, `device/index.html`은 리다이렉트입니다.
 3. **빌드/의존성을 추가하지 마세요.** 사이트는 정적 배포이며, 하네스도 Node 18 내장 모듈만 씁니다.
 4. **한국어 문구와 디자인 가이드를 유지하세요.** UI를 고치기 전에 [`docs/design-guidelines.md`](./docs/design-guidelines.md)를 읽으세요. 색상 정본은 One UI 원문이 아니라 현재 사이트의 `#008DF7` 계열입니다. `비권장/Legacy` 컴포넌트는 새 화면에 쓰지 마세요.
-5. **사용자 확인 없이 배포/푸시하지 마세요.** 이 환경에는 git CLI가 없습니다. 커밋과 GitHub Pages 반영은 사용자가 합니다.
+5. **사용자 확인 없이 배포/푸시하지 마세요.** 작업본은 `I:\개발 작업\웹\ShoppingThings`(`.git` 없음)이고, GitHub 배포본은 `C:\Users\samsung\Documents\github\ShoppingThings.github.io`입니다. 여기서 직접 작업하지 않고, 배포 시에만 `npm run sync:github`(dry-run 기본 → `--apply`로 복사)로 동기화하세요. 커밋과 GitHub Pages 반영은 사용자가 GitHub Desktop으로 합니다.
 6. **작업할 때마다 `README.md`의 `마지막 업데이트` 줄을 갱신하세요.** `YYYY-MM-DD · 이번 작업 요약` 형식으로 한 줄을 적고, 날짜는 실제 오늘 날짜를 씁니다.
 
 ## 작업 유형별 절차
@@ -54,6 +54,7 @@
 
 - [ ] `cd dev-harness && npm run doctor`가 **오류 0건** (경고는 이유를 설명할 수 있어야 함)
 - [ ] 변경한 데이터/UI가 `npm run dev` 미리보기에서 실제로 보임
+- [ ] [`docs/qa-checklist.md`](./docs/qa-checklist.md)의 관련 항목을 확인하고 실패 항목은 “알려진 문제”에 기록함
 - [ ] 새 이미지가 `images/devices/<폴더>/` 규칙을 지킴
 - [ ] 한국어 문구 오타/깨짐 없음
 - [ ] `README.md`의 `마지막 업데이트` 줄을 이번 작업 내용으로 갱신함
