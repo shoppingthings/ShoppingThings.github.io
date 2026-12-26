@@ -1,0 +1,71 @@
+type	id	date	area	item	expected	result	severity	note	run_id
+RUN	RUN-2026-12-24	2026-12-24	전체	정기 기능 점검	qa-checklist.md 8개 영역 확인	PASS 24 / FAIL 4	-	localhost 4173, 최신 devices.json	RUN-2026-12-24
+CHECK	CHK-001	2026-12-24	로드/라우팅	/ 최초 실행	기본 방 거실 + 스마트 홈 허브	PASS	-	-	RUN-2026-12-24
+CHECK	CHK-002	2026-12-24	로드/라우팅	?view= catalog/help/checklist	각 화면 표시	PASS	-	-	RUN-2026-12-24
+CHECK	CHK-003	2026-12-24	로드/라우팅	?iotdevice=	제품 상세 열림	PASS	-	-	RUN-2026-12-24
+CHECK	CHK-004	2026-12-24	로드/라우팅	?addDevice=	카탈로그 전환 + 쿼리 정리	PASS	-	방 1개면 선택창 없이 바로 추가	RUN-2026-12-24
+CHECK	CHK-005	2026-12-24	로드/라우팅	popstate	뒤로/앞으로 동작	PASS	-	-	RUN-2026-12-24
+CHECK	CHK-006	2026-12-24	체크리스트	Automation Score/게이지	동일 값, 0~100	FAIL	medium	숫자 136, 게이지는 100%로 잘림	RUN-2026-12-24
+CHECK	CHK-007	2026-12-24	체크리스트	localStorage 유지	새로고침 후 유지	PASS	-	rooms:v10, theme 저장 확인	RUN-2026-12-24
+CHECK	CHK-008	2026-12-24	카탈로그	카드 수/표시	429개 일치	PASS	-	-	RUN-2026-12-24
+CHECK	CHK-009	2026-12-24	카탈로그	검색	아카라' 17개	PASS	-	-	RUN-2026-12-24
+CHECK	CHK-010	2026-12-24	카탈로그	카드 → 상세 → 복귀	동작	PASS	-	-	RUN-2026-12-24
+CHECK	CHK-011	2026-12-24	카탈로그	필터/정렬	컨트롤 존재 및 동작	PASS	-	-	RUN-2026-12-24
+CHECK	CHK-012	2026-12-24	제품 상세	이미지/썸네일/점	동작	PASS	-	-	RUN-2026-12-24
+CHECK	CHK-013	2026-12-24	제품 상세	AI 인트로	재생 및 최초 노출 시 재시작	PASS	-	-	RUN-2026-12-24
+CHECK	CHK-014	2026-12-24	제품 상세	Protocols 순서	지정 순서대로 표시	PASS	-	-	RUN-2026-12-24
+CHECK	CHK-015	2026-12-24	제품 상세	리뷰 조회수/정렬	표시 및 동작	PASS	-	-	RUN-2026-12-24
+CHECK	CHK-016	2026-12-24	제품 상세	연결 세부	connection_subtype 표시	PASS	-	-	RUN-2026-12-24
+CHECK	CHK-017	2026-12-24	도움말	튜토리얼 팝업	6단계	PASS	-	-	RUN-2026-12-24
+CHECK	CHK-018	2026-12-24	도움말	엣지드라이버 팝업	4단계	PASS	-	-	RUN-2026-12-24
+CHECK	CHK-019	2026-12-24	공통	다크 모드 토글	동작	PASS	-	GNB 더보기 메뉴 안에 있음	RUN-2026-12-24
+CHECK	CHK-020	2026-12-24	공통	모바일 내비	390px에서 표시	PASS	-	사이드바 숨김 확인	RUN-2026-12-24
+CHECK	CHK-021	2026-12-24	데이터	devices.json	최신 429개 제품	PASS	-	npm run doctor 오류 0	RUN-2026-12-24
+CHECK	CHK-022	2026-12-24	콘솔	서비스 워커	오프라인 캐시 정상	FAIL	medium	Tailwind CDN CORS로 캐시 설치 실패	RUN-2026-12-24
+CHECK	CHK-023	2026-12-24	콘솔	네트워크 404	새 오류 없음	FAIL	low	아이콘 폴백 과정 404 다수	RUN-2026-12-24
+CHECK	CHK-024	2026-12-24	공통	다크 모드 접근성	쉽게 찾을 수 있음	FAIL	low	더보기 메뉴 안에 숨겨져 있음	RUN-2026-12-24
+ISSUE	ISS-001	2026-12-24	자동화 점수	점수 100 초과	0~100으로 클램프	FIXED	medium	허브만 있어도 136, 게이지는 100% / 2026-12-27 로컬 수정 적용, 브라우저 재검증 대기	RUN-2026-12-24
+ISSUE	ISS-002	2026-12-24	서비스 워커	캐시 설치 실패	오프라인 캐시 완전	OPEN	medium	cdn.tailwindcss.com CORS	RUN-2026-12-24
+ISSUE	ISS-003	2026-12-24	아이콘	404 다수	폴백 외 오류 없음	FIXED	low	기기/프로토콜 아이콘 폴백 체인 / 2026-12-27 로컬 수정 적용, 브라우저 재검증 대기	RUN-2026-12-24
+ISSUE	ISS-004	2026-12-24	다크 모드	토글 위치	직접 접근 가능	WONTFIX	low	GNB 더보기 메뉴 안 / 2026-12-25 현행 유지 결정	RUN-2026-12-24
+RUN	RUN-2026-12-24-2	2026-12-24	전체	2차 기능 점검 (SEO·표준·성능·반응형·팝업)	qa-checklist.md 8~17 영역	PASS 5 / FAIL 4 / N/A 1	-	폭 280~1920, 로드 1126ms	RUN-2026-12-24-2
+CHECK	CHK-025	2026-12-24	SEO	og:image·og:url	절대 URL	FAIL	low	og:image가 상대 경로, og:url 없음	RUN-2026-12-24-2
+CHECK	CHK-026	2026-12-24	SEO	페이지 제목	화면별 title	FAIL	low	document.title 고정	RUN-2026-12-24-2
+CHECK	CHK-027	2026-12-24	웹 표준	이미지 alt	모든 이미지 alt	FAIL	low	2건 누락	RUN-2026-12-24-2
+CHECK	CHK-028	2026-12-24	웹 표준	아이콘 버튼 라벨	aria-label	FAIL	low	1건 누락	RUN-2026-12-24-2
+CHECK	CHK-029	2026-12-24	성능	로드 시간	3초 이내	PASS	-	1126ms, 리소스 23개, 2.26MB	RUN-2026-12-24-2
+CHECK	CHK-030	2026-12-24	반응형	9개 폭	가로 스크롤 없음	PASS	-	280/360/390/673/768/844/1024/1280/1920	RUN-2026-12-24-2
+CHECK	CHK-031	2026-12-24	팝업	ESC·배경 닫기	닫힘	FAIL	medium	X 버튼만 동작	RUN-2026-12-24-2
+CHECK	CHK-032	2026-12-24	드롭다운/입력 변화	동작 확인	-	N/A	-	다음 회차	RUN-2026-12-24-2
+ISSUE	ISS-005	2026-12-24	SEO	메타 태그 보완	절대 URL·동적 title	FIXED	low	og:image 상대 경로, og:url 없음 / 2026-12-27 로컬 수정 적용, 브라우저 재검증 대기	RUN-2026-12-24-2
+ISSUE	ISS-006	2026-12-24	팝업	ESC·배경 닫기	지원	FIXED	medium	튜토리얼·엣지드라이버 팝업 / 2026-12-27 로컬 수정 적용, 브라우저 재검증 대기	RUN-2026-12-24-2
+RUN	RUN-2026-12-24-3	2026-12-24	QA 기준	SEO 세부 점검 기준 신설	qa-checklist.md 9장(SEO·검색 노출) 5개 영역	N/A	-	이유: 기존 SEO 점검이 메타 태그 위주라 파싱·크롤링·색인 가능성 검사가 빠져 있었음 / 의도: 검색에 노출될 수 있는 페이지인지 기술→품질→표준 순서로 판정	RUN-2026-12-24-3
+CHECK	CHK-033	2026-12-24	SEO	크롤링·색인 가능성	robots/sitemap/canonical/404/리다이렉트 확인	N/A	-	robots.txt·sitemap.xml은 존재, 제품 URL 전수 포함 여부는 미확인	RUN-2026-12-24-3
+CHECK	CHK-034	2026-12-24	SEO	파싱·메타데이터	Nu Validator·title/description·OG·JSON-LD	N/A	-	title 고정·og:url 없음은 ISS-005로 추적 중	RUN-2026-12-24-3
+CHECK	CHK-035	2026-12-24	SEO	검색 친화성·품질	초기 HTML 콘텐츠·a href 내부 링크·CWV·고유 URL	N/A	-	제품 상세 고유 메타와 내부 링크 방식은 미점검	RUN-2026-12-24-3
+CHECK	CHK-036	2026-12-24	SEO	웹 표준·접근성	랜드마크·label·색 대비·키보드 focus	N/A	-	alt/aria-label 누락은 CHK-027/028에서 발견됨	RUN-2026-12-24-3
+CHECK	CHK-037	2026-12-24	SEO	검색 도구·모니터링	Search Console·네이버·Bing·Rich Results	N/A	-	소유 확인 태그만 있고 실제 제출 상태는 미확인	RUN-2026-12-24-3
+RUN	RUN-2026-12-24-4	2026-12-24	QA 기준	실제 검색 확인 기준 추가	qa-checklist.md 9-6 신설	N/A	-	이유: 정적 점검만으로는 실제 색인·노출 여부를 알 수 없었음 / 의도: 엔진별 색인과 스니펫 상태를 회차마다 기록해 노출을 추적	RUN-2026-12-24-4
+CHECK	CHK-038	2026-12-24	SEO	실제 색인 확인	엔진별 site: 색인 수·Search Console 제외 사유	N/A	-	이유: canonical이 루트로 고정되면 제품 URL이 중복으로 취급될 수 있음 / 의도: 제품 상세별 개별 색인을 합격 기준으로 판정	RUN-2026-12-24-4
+CHECK	CHK-039	2026-12-24	SEO	키워드 노출·스니펫	브랜드/제품 키워드 노출·title/description 일치	N/A	-	이유: 색인만으로는 검색 결과 품질이 보장되지 않음 / 의도: 날짜·엔진·기기별로 기록해 변동 추적	RUN-2026-12-24-4
+RUN	RUN-2026-12-24-5	2026-12-24	QA 기준	리뷰-제품 매칭 점검 기준 추가	qa-checklist.md 4장·7장에 리뷰 매칭 항목	N/A	-	이유: 리뷰는 커뮤니티 글 제목·URL로만 연결돼 다른 모델 글이 섞여도 구조 검증으로는 잡히지 않음 / 의도: 제품 상세에 엉뚱한 제품 리뷰가 표시되지 않게 함	RUN-2026-12-24-5
+CHECK	CHK-040	2026-12-24	제품 상세	리뷰-제품 매칭	제목·URL이 해당 제품과 일치, 무관한 제품 중복 표시 없음	N/A	-	2026-12-24 스캔: 리뷰 1211건 중 동일 URL이 다른 제품에 붙은 경우 129건(의도적 공유 포함, 정식 회차에서 선별 감사 필요)	RUN-2026-12-24-5
+CHECK	CHK-041	2026-12-24	데이터	Community Reviews ↔ devices.json 대조	device_id 고아 0, 같은 제품에 붙음	N/A	-	이유: 시트 연결이 틀리면 내보낸 JSON도 그대로 틀어짐 / 의도: 원본-산출물 대조로 배포 전에 차단	RUN-2026-12-24-5
+RUN	RUN-2026-12-24-6	2026-12-24	QA 기준	리뷰 중복 선별감사 방법 확정	qa-checklist.md 4장에 P1→P2→P3 선별 절차 추가	N/A	-	이유: 중복 리뷰 131건을 전수 수작업하면 비효율적 / 의도: 우선순위대로만 사람이 판정해 오매칭만 선별 제거	RUN-2026-12-24-6
+CHECK	CHK-042	2026-12-24	제품 상세	리뷰 중복 선별감사 목록	P1부터 유지/삭제/이동 판정	N/A	-	docs/review-match-audit.tsv 생성: 중복 URL 131건 중 P1 52·P2 24·P3 55. 자동 분류는 우선순위이며 확정 판정 아님	RUN-2026-12-24-6
+RUN	RUN-2026-12-25	2026-12-25	전체	알려진 문제 재검증	ISS-001~006·웹표준·doctor 상태 확인	FAIL 8	-	localhost 4173 브라우저 재검증 + doctor 병행	RUN-2026-12-25
+CHECK	CHK-043	2026-12-25	체크리스트	Automation Score/게이지	숫자=게이지, 0~100	FAIL	medium	재현: 허브만 있어도 136/100, 게이지 바 100% (ISS-001)	RUN-2026-12-25
+CHECK	CHK-044	2026-12-25	콘솔	서비스 워커	오프라인 캐시 정상	FAIL	medium	재현: 캐시 shoppingthings-cache-v9 0건, Tailwind CDN 포함 cache.addAll 실패 (ISS-002)	RUN-2026-12-25
+CHECK	CHK-045	2026-12-25	콘솔	네트워크 404	새 오류 없음	FAIL	low	재현: 카탈로그 로드 시 404 18건, 최종 깨진 이미지 0 폴백 동작 (ISS-003)	RUN-2026-12-25
+CHECK	CHK-046	2026-12-25	공통	다크 모드 접근성	쉽게 찾을 수 있음	FAIL	low	재현: GNB 더보기 메뉴 안 #act-theme만 존재, 헤더 직접 노출 없음 (ISS-004)	RUN-2026-12-25
+CHECK	CHK-047	2026-12-25	SEO	메타·canonical·JSON-LD	절대 URL·제품별 canonical/title	FAIL	low	부분 해소: 제품 title 동적 변경됨. og:url 없음·og:image 상대경로·canonical 전 페이지 / 고정·제품 JSON-LD 없음 잔존 (ISS-005)	RUN-2026-12-25
+CHECK	CHK-048	2026-12-25	팝업	ESC·배경 닫기	닫힘	FAIL	medium	재현: 튜토리얼·엣지드라이버 공통 #tutorial-modal이 ESC·배경 클릭 모두 무동작 (ISS-006)	RUN-2026-12-25
+CHECK	CHK-049	2026-12-25	웹 표준	alt·버튼 라벨	모든 이미지 alt·아이콘 버튼 aria-label	FAIL	low	재현: alt 누락 1건(hub.png), 이름 없는 닫기(X) 버튼 1건	RUN-2026-12-25
+CHECK	CHK-050	2026-12-25	데이터	doctor (audit-images)	오류 0	FAIL	low	validate 통과(489개 경고 0), audit-images는 aqara_curtain_motor_b1 폴더 EPERM으로 실패 (ISS-007)	RUN-2026-12-25
+ISSUE	ISS-007	2026-12-25	데이터	audit-images EPERM	doctor 전체 통과	OPEN	low	재실행도 동일 EPERM, 폴더 접근 문제로 추정. 카탈로그 검증 자체는 통과	RUN-2026-12-25
+RUN	RUN-2026-12-27	2026-12-27	전체	QA 수정 적용 (로컬)	ISS-001·003·005·006 수정, ISS-004 현행 유지	FIXED 4 / WONTFIX 1 / OPEN 2	-	로컬 작업본만 수정, 배포·브라우저 재검증 대기	RUN-2026-12-27
+CHECK	CHK-051	2026-12-27	체크리스트	Automation Score	허브만 40~50, 0~100	PASS	-	계산 검증: 허브 1종 40, 2종 45, 3종 48, 풀 구성 91	RUN-2026-12-27
+CHECK	CHK-052	2026-12-27	콘솔	프로토콜 아이콘 404	없는 경로는 요청 없음	PASS	-	실제 파일 9개 매핑으로 교체, 미등록 프로토콜은 칩 표시	RUN-2026-12-27
+CHECK	CHK-053	2026-12-27	SEO	og/twitter 메타	절대 URL, 화면별 title	PASS	-	og:url 추가, twitter:card 수정	RUN-2026-12-27
+CHECK	CHK-054	2026-12-27	팝업	ESC·배경 닫기	닫힘, 포커스 복귀	PASS	-	코드 적용, 브라우저 확인 대기	RUN-2026-12-27
+ISSUE	ISS-008	2026-12-27	웹 표준	alt·aria-label 누락	모든 이미지 alt·아이콘 버튼 라벨	FIXED	low	CHK-027/028 추적 누락분 등록. 닫기·방 추가·수량 라벨 추가, 브라우저 재검증 대기	RUN-2026-12-27

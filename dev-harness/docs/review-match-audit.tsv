@@ -1,0 +1,132 @@
+priority	verdict	device_ids	categories	shared_type	mentioned_in_title	review_title	review_url	memo
+P1		aeotec_pico_duo_switch;aeotec_pico_shutter;aeotec_pico_switch	조명/스위치;센서/기타	N		국내에 안나오는 WWST 이너릴레이	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=9526	
+P1		aeotec_smart_home_hub;ikea_inspelning_plug;smartthings_hub_v3	허브/연결;센서/기타	N		0.57.13 버전 허브 업데이트 키ㅡㅡㅡㅡㅡ타	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=8535	
+P1		aqara_curtain_motor_b1;ikea_tradfri_color_bulb;lellki_zigbee_power_strip_wp33;smartthings_station	센서/기타;조명/스위치;허브/연결	N		스싱 영입 이후 구매한 것들..	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=985	
+P1		aqara_door_sensor_t1;smartthings_station	센서/기타;허브/연결	N		뉴비 아카라 도어센서 T1 샀워 (후기)	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=14149	
+P1		aqara_motion_sensor_p1;lellki_zigbee_power_strip_wp33	센서/기타	N	lellki_zigbee_power_strip_wp33	lellki 멀티탭 &amp; 아카라 센서 2종 왔는데 질문좀	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=1278	
+P1		arduino_nano_matter;smartthings_station	센서/기타;허브/연결	N		아두이노 나노 매터 ← 요놈 스마트싱스에도 연결 되네	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=8904	
+P1		eve_energy_matter;smartthings_station	센서/기타;허브/연결	N		스마트싱스 스테이션에 eve제품 연결 영상떴다	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=1963	
+P1		galaxy_smarttag1;galaxy_smarttag2;kb_skypass_iot_card;smartthings_station;solum_smarttag_plus	센서/기타;허브/연결	N	kb_skypass_iot_card	IoT 카드 실사용자로서 딱정해주는 리뷰	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=6028	
+P1		galaxy_smarttag1;kb_skypass_iot_card	센서/기타	Y	kb_skypass_iot_card	Iot카드 &gt;&gt;&gt;&gt;&gt;&gt;&gt; 갤럭시 스마트태그1	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=5322	
+P1		galaxy_smarttag2;hue_bridge;hue_white_ambiance_1100;ikea_tredansen_blind;powermanager_ai_switch_1gang;powermanager_ai_switch_2gang;powermanager_ai_switch_3gang;samsung_air_monitor_plus;samsung_bespoke_air_purifier;samsung_bespoke_windowfit_aw06c7155;samsung_galaxy_home_mini;samsung_the_frame_65_2022;sihas_csm_300_zb;sihas_sbm_300_wz;sihas_tsm_300_zb;smartthings_station;thingsone_motion_sensor_mtp03	센서/기타;허브/연결;조명/스위치;생활 가전;TV/영상/음향	N		2년 동안 스마트홈에 600만 원 쓴 사람의 모든 기기 총평	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=6505	
+P1		galaxy_smarttag2;kb_skypass_iot_card	센서/기타	Y	kb_skypass_iot_card	IoT 카드 1주일 사용 후기	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=5306	
+P1		galaxy_smarttag2;smartthings_station	센서/기타;허브/연결	N		추매	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=7375	
+P1		google_nest_doorbell_wired_2nd;google_nest_hub	센서/기타;TV/영상/음향	N		네스트 도어벨 상시전원 해봤다	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=5807	
+P1		google_nest_hub;smartthings_station	TV/영상/음향;허브/연결	N		위즈 조명 이야기.jpg	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=6079	
+P1		hanssem_iot_curtain_motor;hanssem_iot_switch	센서/기타;조명/스위치	N	hanssem_iot_curtain_motor;hanssem_iot_switch	한샘 IoT 스위치, 커튼모터 디자인	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=3227	
+P1		hejhome_zigbee_temp_hum_sensor;smartthings_station	센서/기타;허브/연결	N		이거 헤이홈 온습도계 원래 오프라인 자주됨?	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=5190	
+P1		hue_bridge;hue_play_gradient_pc_24_27;philips_hue_play_light_bar	허브/연결;조명/스위치	N		싱붕이 그라디언트 샀다	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=11147	
+P1		hue_bridge;hue_play_gradient_pc_32_34	허브/연결;조명/스위치	N		독마존 도박한 스붕이 오늘 택배와서 설치해봤다. 필립스 휴 32인치 후기	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=10816	
+P1		ikea_alpstuga_e2495;samsung_air_monitor_plus;sihas_aqm_300_w;sonoff_sawf08p	센서/기타	Y	sonoff_sawf08p	&#x1f4a1;CO2 및 공기질 센서 추천 목록	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=13931	
+P1		ikea_alpstuga_e2495;samsung_air_monitor_plus;sihas_aqm_300_w;sonoff_sawf08p	센서/기타	Y	sonoff_sawf08p	찾아본 co2 센서 정리	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=15352	
+P1		ikea_dirigera_hub;ikea_vallhorn_motion;ikea_vindstyrka_air_quality	허브/연결;센서/기타	N		이케아 세일한다	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=6165	
+P1		ikea_styrbar_remote;ikea_tradfri_color_bulb	센서/기타;조명/스위치	N		오늘 이케아 가서 추가로 산 애들	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=1154	
+P1		ikea_styrbar_remote;ikea_tradfri_led2201g8	센서/기타;조명/스위치	N	ikea_tradfri_led2201g8	트로드프리 LED 스타터키트 리뷰	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=13626	
+P1		ikea_tradfri_bulb;tuya_zigbee_smart_knob	조명/스위치;센서/기타	N		MOES 노브로 이케아 트로드프리 전등 제어하기	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=4946	
+P1		ikea_tredansen_blind;samsung_air_monitor_plus;samsung_bespoke_air_purifier;samsung_bespoke_window_fit_aw06c7155;samsung_bespoke_windowfit_aw06c7155;samsung_the_frame_65_2022	센서/기타;생활 가전;TV/영상/음향	N		나의 IoT 가전들 아쉬운 점 편	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=6447	
+P1		inic_isc01_circulator;moes_zigbee_ir_remote;smartthings_station	생활 가전;센서/기타;허브/연결	N	moes_zigbee_ir_remote	Moes IR 리모컨 + 각종 기기들 학습 후기	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=8687	
+P1		kb_skypass_iot_card;smartthings_station	센서/기타;허브/연결	N		스싱카드 의외의 기능	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=5179	
+P1		lellki_zigbee_power_strip_wp33;samsung_galaxy_home_mini;smartthings_button	센서/기타;TV/영상/음향	N		렐키 멀티탭 왔음	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=2311	
+P1		milfra_ks811_wifi;tuya_wifi_smart_plug;tuya_wifi_wall_switch_b811_1	조명/스위치;센서/기타	N		iot린이 일단 전등 스위치랑 전기장판용 플러그 해봄	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=915	
+P1		milfra_zigbee_wall_switch;onenuo_tuya_zigbee_door_sensor;tuya_zigbee_fingerbot_plus;tuya_zigbee_pir_motion_sensor;tuya_zigbee_smart_plug_eu_20a;tuya_zigbee_temp_hum_sensor;tuya_zigbee_temp_hum_sensor_zth05	조명/스위치;센서/기타	N		알리발 스싱 ootb 리뷰	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=3997	
+P1		milfra_zigbee_wall_switch;sihas_sbm_300_wz;sihas_sqm_300_wz;smabil_zigbee_4gang_switch	조명/스위치	Y	smabil_zigbee_4gang_switch	스마트싱스 되는 몇몇 KS규격 Zigbee 더블타입 스위치 좌표	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=12900	
+P1		minibig_hub_mini_plus;minibig_smart_window_opener;tuya_zigbee_co2_sensor	허브/연결;센서/기타	N		추가로 산 것들 빨리 왔으면 좋겠다	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=6587	
+P1		moes_zigbee_switch;sihas_csm_300_zb;smartthings_station	조명/스위치;센서/기타;허브/연결	N	moes_zigbee_switch	moes 지그비 스위치 2갱 설치 후기	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=5996	
+P1		moes_zigbee_switch;smartthings_station	조명/스위치;허브/연결	N	moes_zigbee_switch	moes 지그비 스위치를 공식 드라이버로 바꾼 후기	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=9416	
+P1		nanoleaf_essentials_bulb;smartthings_station	조명/스위치;허브/연결	N		스싱 스테이션 + 나노리프 에센셜, 스크린 미러	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=3389	
+P1		powermanager_ai_switch_1gang;powermanager_ai_switch_2gang;powermanager_ai_switch_3gang;samsung_galaxy_home_mini	조명/스위치;TV/영상/음향	N		다원 스위치 후기남김 중성선 없는거	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=7632	
+P1		powermanager_ai_switch_1gang;powermanager_ai_switch_2gang;powermanager_ai_switch_3gang;smartthings_motion_sensor	조명/스위치;센서/기타	N		동작감지 센서 입갤 ㅋㅋㅋㅋ	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=2733	
+P1		powermanager_smart_plug_zb;smartthings_station	센서/기타;허브/연결	N		컴퓨터 원격으로 켜려고 입문함	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=6389	
+P1		samsung_air_monitor_plus;samsung_bespoke_air_purifier	센서/기타;생활 가전	N		공기청정기와 에어모니터 플러스 비교	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=606	
+P1		samsung_air_monitor_plus;samsung_bespoke_air_purifier	센서/기타;생활 가전	N		새해부터 공기질이 씹창났잖아?	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=6700	
+P1		samsung_air_monitor_plus;samsung_bespoke_cube_air_infinite_line	센서/기타;생활 가전	N		싱붕이 공청기샀다	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=7069	
+P1		samsung_air_monitor_plus;samsung_bespoke_cube_air_infinite_line;samsung_galaxy_home_mini;smartthings_station	센서/기타;생활 가전;TV/영상/음향;허브/연결	N		스마트홈 유저의 삼성 비스포크 큐브 에어 인피니트라인 후기 (리유저블)	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=6929	
+P1		samsung_bespoke_ai_air_combo_aj020ferpbc1;sihas_dio_300_z	생활 가전;센서/기타	N		에어콤보 후드제어 성귱	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=13085	
+P1		samsung_bespoke_ai_combo_wd80h25bhs;samsung_bespoke_ai_combo_wd90h25ahs;samsung_bespoke_ai_combo_wd90h25bhb	생활 가전	Y	samsung_bespoke_ai_combo_wd90h25ahs	비스포크 AI 콤보 2026년형 모델 차이 알아봤다	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=12945	
+P1		samsung_bespoke_ai_windfree_combo_gallery_pro_2026;samsung_bespoke_ai_windfree_pro_ar70h12caawneu	생활 가전	Y	samsung_bespoke_ai_windfree_combo_gallery_pro_2026	삼성 AI 무풍 에어컨 프로 2026년형 정보 알아봤다	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=12115	
+P1		samsung_galaxy_home_mini;smartthings_hub_v4	TV/영상/음향;허브/연결	N		갤 홈미니 몇년동안 날씨 묻는 용도로 썼는데	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=10759	
+P1		samsung_neo_qled_kq75qnc95afxkr;smartthings_hub_v3	TV/영상/음향;허브/연결	Y	samsung_neo_qled_kq75qnc95afxkr	Neo qled그거 멀티허브 되던디요	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=4481	
+P1		samsung_neo_qled_kq75qnc95afxkr;smartthings_hub_v3	TV/영상/음향;허브/연결	Y	samsung_neo_qled_kq75qnc95afxkr	Neo qled 멀티허브 사진	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=4484	
+P1		sihas_dlm_300_z;smartthings_station	센서/기타;허브/연결	N		도어락 원격제어 하고 싶어서 스테이션 지름	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=7265	
+P1		sihas_sbm_300_wz;sihas_usm_300_zb	조명/스위치;센서/기타	N		시하스 스위치랑 다기능센서 질렀다	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=4952	
+P1		smartthings_button;smartthings_hub_v3;smartthings_motion_sensor;smartthings_multipurpose_sensor	센서/기타;허브/연결	N		스마트싱스 스타터킷	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=522	
+P1		switchbot_contact_sensor;switchbot_hub2	센서/기타;허브/연결	N		스위치봊 ㅈ같다	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=5489	
+P2		aqara_bath_heater_t1_br_x01e;ikea_myggspray_e2494	센서/기타	N		아카라 욕실히터 청젠뜨 후기 꼭사라	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=14903	
+P2		aqara_climate_sensor_w100_th_s04d;aqara_climate_sensor_w100_th_s04e	센서/기타	Y	aqara_climate_sensor_w100_th_s04d;aqara_climate_sensor_w100_th_s04e	정보 : 아카라 Climate Sensor W100은 모델이 2개임	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=9783	
+P2		aqara_door_sensor_t1;aqara_temp_hum_t1	센서/기타	N		온습도 센서, 열림 감지 센서로 자동화 완료 ㅋㅋ	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=2821	
+P2		aqara_doorbell_g4;aqara_doorlock_l100	센서/기타	N		아카라 도어벨 월요일 설치하기로 함	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=8932	
+P2		aqara_doorbell_g4;aqara_doorlock_l100	센서/기타	N		오 신기해	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=10047	
+P2		aqara_fp1;sihas_csm_300_zb;sihas_dms_300_zb;sihas_usm_300_zb;smartthings_home_camera_360	센서/기타	N		IoT 센서 추천 (모션, 카운터/재실, 비전, 카메라)	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=569	
+P2		google_nest_hub;samsung_soundbar_hw_q990f	TV/영상/음향	N		스싱 한달 사용 각 제품 후기	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=12539	
+P2		hue_bridge;smartthings_station	허브/연결	N		필립스 휴 그라디언트 라이트스트랩 샀다	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=5223	
+P2		ikea_alpstuga_e2495;ikea_bilresa_dual_e2489;ikea_myggbett_e2492;ikea_myggspray_e2494;ikea_timmerflotte_th	센서/기타	N		이케아 제품들 사봤는데, 알프스투가가 최고존엄	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=12077	
+P2		ikea_alpstuga_e2495;ikea_klippbok_leak;ikea_myggbett_e2492;ikea_myggspray_e2494;ikea_timmerflotte_th	센서/기타	N		이케아 신형 센서류 정리	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=11117	
+P2		ikea_alpstuga_e2495;ikea_timmerflotte_th	센서/기타	N		2026년 이케아 신제품 - 알프스투가, 티머플로테 국내최초 유튜브 리뷰	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=12125	
+P2		ikea_bilresa_dual_e2489;ikea_myggbett_e2492;ikea_myggspray_e2494	센서/기타	N		이케아 빌레사, 미그스프레이, 미그벳 리뷰 - 유튜브	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=12267	
+P2		ikea_bilresa_wheel_e2490;ikea_grillplats_plug_e2491;ikea_klippbok_leak;ikea_myggbett_e2492;ikea_styrbar_remote	센서/기타	N		이케아 IoT 제품 5종 3개월 후기(대부분 하자 있음)	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=14735	
+P2		ikea_fyrtur_blind;ikea_tretakt_plug;ikea_vallhorn_motion	센서/기타	N		이케아 전동블라인드,신형 플러그,모션센서 후기 + 잡 꿀팁	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=5825	
+P2		ikea_grillplats_plug_e2491;ikea_myggbett_e2492	센서/기타	N		이케아 기흥점 매터 플러그, 도어센서 (그릴플랏스, 뮈그베트) 판매시작	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=12607	
+P2		ikea_grillplats_plug_remote_set;ikea_inspelning_plug;ikea_styrbar_remote	센서/기타	N		인스펠닝 존나사옴	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=16119	
+P2		ikea_inspelning_plug;ikea_styrbar_remote;ikea_tretakt_plug	센서/기타	N		이케아 광명점 재고떨이	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=16074	
+P2		moes_zigbee_4g_wireless_switch;moes_zigbee_ir_remote	센서/기타	Y	moes_zigbee_4g_wireless_switch;moes_zigbee_ir_remote	MOES IR 리모컨 +MOES 4구 스위치 리뷰	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=3524	
+P2		onenuo_tuya_zigbee_door_sensor;tuya_zigbee_pir_motion_sensor;tuya_zigbee_temp_hum_sensor	센서/기타	N		알리발 지그비 2000원 3종세트 간단 리뷰	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=1456	
+P2		samsung_bespoke_cube_air_infinite_line;samsung_bespoke_dehumidifier	생활 가전	N		인피니트 공기청정기는 바깥공기가 좋을때 환기 추천하는 IoT 기능 있음	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=9736	
+P2		samsung_bluesky_3100;samsung_dehumidifier_ay70h23100gtd	생활 가전	N		제습기 스미트싱스	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=12628	
+P2		samsung_music_frame_ls60d;samsung_soundbar_hw_q990f	TV/영상/음향	N		이럴거면 q990을 사는건데...	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=12754	
+P2		samsung_soundbar_hw_q990h;samsung_soundbar_hw_qs90h;samsung_soundbar_hw_s800d	TV/영상/음향	Y	samsung_soundbar_hw_q990h;samsung_soundbar_hw_qs90h;samsung_soundbar_hw_s800d	삼성 사운드바 Q990H, QS90H, S800D 스펙 비교	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=13882	
+P2		sonoff_snzb03p;sonoff_snzb06p	센서/기타	N	sonoff_snzb03p;sonoff_snzb06p	소노프 SONOFF 모션센서, 재실센서, 지그비 브릿지 후기	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=12222	
+P3		aeotec_smart_home_hub;smartthings_hub_v2;smartthings_hub_v3;smartthings_hub_v4	허브/연결	Y		스마트싱스 허브 업데이트 0.58.10 릴리즈	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=10237	
+P3		aeotec_smart_home_hub;smartthings_hub_v3	허브/연결	Y		스마트싱스 허브 업뎃 떴다	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=3249	
+P3		aeotec_smart_home_hub;smartthings_hub_v3	허브/연결	Y		스마트싱스 허브 펌웨어 업데이트	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=3465	
+P3		aeotec_smart_home_hub;smartthings_hub_v3	허브/연결	Y		허브 업뎃 ㄱㄱ	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=5836	
+P3		aeotec_smart_home_hub;smartthings_hub_v3	허브/연결	Y		스마트싱스 허브 매터 1.3 지원 업데이트	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=5983	
+P3		aeotec_smart_home_hub;smartthings_hub_v3	허브/연결	Y		새로운 허브 업데이트 키ㅡㅡㅡㅡ타	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=6134	
+P3		aeotec_smart_home_hub;smartthings_hub_v3	허브/연결	Y		허브 0.55.4 펌웨어 업데이트 떴다	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=6402	
+P3		aeotec_smart_home_hub;smartthings_hub_v3	허브/연결	Y		스마트싱스 허브 0.56.9 업데이트 키ㅡㅡㅡ타	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=7176	
+P3		aeotec_smart_home_hub;smartthings_hub_v3	허브/연결	Y		허브 업데이트 떴다 0.56.11	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=7584	
+P3		aqara_door_sensor_mccgq11lm;aqara_door_sensor_t1	센서/기타	Y		아카라 도어센서 삼성닷컴보다 알리가 싸다고 생각했는데	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=8866	
+P3		aqara_knob_h1_wireless;ikea_bilresa_wheel_e2490	센서/기타	Y		아카라는 야스지!	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=14784	
+P3		aqara_temp_hum_t1;tuya_zigbee_temp_hum	센서/기타	Y		이새끼들 ㅈㄴ똑같이생겨서 소름이네	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=1568	
+P3		commax_cdl_615p;sihas_dlm_300_z	센서/기타	Y		지그비 도어락 설치함	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=2118	
+P3		galaxy_smarttag2;kb_skypass_iot_card	센서/기타	Y		"여행 준비 완료"	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=7079	
+P3		galaxy_smarttag2;solum_smarttag_plus	센서/기타	Y		스마트태그 3종	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=2823	
+P3		galaxy_watch_3;galaxy_watch_4	웨어러블	Y		갤럭시워치4 스마트싱스 기능	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=223	
+P3		google_home_mini;google_nest_hub	TV/영상/음향	Y		보닌 구글홈미니 추가함	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=4024	
+P3		google_home_mini;google_nest_hub	TV/영상/음향	Y		4마넌의 행복(스싱이랑 조금 관련 없음 그냥 자랑)	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=5303	
+P3		google_home_mini;samsung_galaxy_home_mini	TV/영상/음향	Y		구글홈미니 당근해왔어	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=13276	
+P3		hue_enrave;hue_enrave_ceiling	조명/스위치	Y		영화감상 (필립스 휴 다츄라)	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=6144	
+P3		hue_enrave;hue_enrave_ceiling;hue_infuse;hue_infuse_ceiling	조명/스위치	Y		필립스 휴 인퓨즈, 휴 인레이브, 휴 다츄라 구입	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=6120	
+P3		hue_play_gradient_pc_24_27;hue_play_light_bar_double;philips_hue_play_light_bar	조명/스위치	Y		필립스 휴 그라디언트 스트랩을 또 구매함	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=7856	
+P3		ikea_grillplats_plug_e2491;ikea_inspelning_plug	센서/기타	Y		이케아 플러그 보고 주기에 관한 오해	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=12662	
+P3		ikea_inspelning_plug;ikea_tretakt_plug	센서/기타	Y		근데 이케아 입문용으로 좋음	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=8551	
+P3		ikea_kajplats_led2406g4kr;ikea_tradfri_bulb	조명/스위치	Y		트로드프리 다 버려야겠다	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=13248	
+P3		ikea_tradfri_bulb;ikea_tradfri_color_bulb	조명/스위치	Y		이케아 트로드프리 806루멘 전구색만 플리커 안보이네	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=4717	
+P3		ikea_tradfri_bulb;ikea_tradfri_color_bulb	조명/스위치	Y		이케아 트로드프리 전구 플리커링 정보	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=4937	
+P3		ikea_tradfri_plug;powermanager_smart_plug_zb	센서/기타	Y		전력량 볼 필요 없이 껏다켯다만 할거면 이케아플러그 추천	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=2922	
+P3		ikea_tretakt_plug;powermanager_smart_plug_zb	센서/기타	Y		다원 -&gt; 트레탁트 교체했다.	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=6745	
+P3		kb_skypass_iot_card;thingsone_smart_card_tag	센서/기타	Y		와 이거 겁나 신기하네	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=12568	
+P3		manhot_matter_wifi_wall_switch;manhot_zigbee_wall_switch	조명/스위치	Y		지그비, 매터 스마트 스위치 비교 (동시클릭, 릴레이 소리 등)	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=13045	
+P3		milfra_ks811_wifi;tuya_wifi_wall_switch_b811_1	조명/스위치	Y		알리 스마트 스위치 샀는데 좀 예쁜듯	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=5599	
+P3		milfra_zigbee_wall_switch;sihas_sbm_300_wz	조명/스위치	Y		시하스 벽 스위치 설치 완료....	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=3512	
+P3		moes_zigbee_switch_zs_us1;moes_zigbee_switch_zs_us2;moes_zigbee_switch_zs_us3	조명/스위치	Y		알리에서 산 스위치 고주파음 나서 포기했음	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=1051	
+P3		moes_zigbee_temp_hum_sensor;sonoff_snzb02p;tuya_zigbee_temp_hum	센서/기타	Y		온습도계 방황기.	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=6799	
+P3		moes_zigbee_temp_hum_sensor;sonoff_snzb02p;tuya_zigbee_temp_hum	센서/기타	Y		온습도계 다왔다. 크기비교한다	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=6813	
+P3		nanoleaf_4d_165;nanoleaf_essentials_bulb	조명/스위치	Y		나노리프 제품 3종 후기	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=14464	
+P3		powermanager_ai_switch_1gang;powermanager_ai_switch_2gang;powermanager_ai_switch_3gang	조명/스위치	Y		질렀읍니다	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=944	
+P3		powermanager_ai_switch_1gang;powermanager_ai_switch_2gang;powermanager_ai_switch_3gang	조명/스위치	Y		다원 지그비 스위치 또 연결 끊김	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=1747	
+P3		powermanager_ai_switch_1gang;powermanager_ai_switch_2gang;powermanager_ai_switch_3gang	조명/스위치	Y		다원 지그비 조명 스위치를 걸러야 하는 이유	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=12794	
+P3		powermanager_smart_plug_signature;powermanager_smart_plug_zb	센서/기타	Y		다원플러그 말이 많네	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=1516	
+P3		powermanager_smart_plug_signature;powermanager_smart_plug_zb	센서/기타	Y		다원 지그비 플러그 고주파 A/S 후기	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=6088	
+P3		samsung_air_monitor;samsung_air_monitor_plus	센서/기타	Y		에어모니터 플러스와 에어모니터	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=415	
+P3		samsung_air_monitor;samsung_air_monitor_plus;smartthings_air_detector_em1003s	센서/기타	Y		삼성전자 중국에 스마트 공기 감지기라는 제품이 있다고 함	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=286	
+P3		samsung_bespoke_ai_air_combo_aj020ferpbc1;samsung_bespoke_ai_air_combo_aj020ferpbc2	생활 가전	Y		Ai 에어콤보 리뷰 떴다	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=8413	
+P3		samsung_bespoke_ai_windfree_combo_gallery_pro_2026;samsung_bespoke_ai_windfree_pro_ar70h12caawneu	생활 가전	Y		[삼성 모듈러홈] 비스포크 AI 무풍프로 에어컨 둘러보기(벽걸이,갤러리)	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=12139	
+P3		samsung_bespoke_air_purifier;samsung_bluesky_3100	생활 가전	Y		이게 가격차이군용	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=3669	
+P3		samsung_bespoke_air_purifier;samsung_bluesky_3100	생활 가전	Y		당근에서 공청기 하나 업어옴	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=14275	
+P3		samsung_bluesky_3100;samsung_windfree_cube_ax90r9880wfd	생활 가전	Y		이거 삼성 공청기 잘 아는사람?	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=12520	
+P3		samsung_music_studio_5;samsung_music_studio_7	TV/영상/음향	Y		뮤직 스튜디오 5, 7 소개영상	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=13821	
+P3		samsung_sds_shp_dadt301;samsung_sds_shp_dp950;samsung_sds_shp_dp960	센서/기타	Y		삼성 도어락 스마트싱스 연동	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=209	
+P3		sihas_tqm_300_zb;sihas_tsm_300_zb	센서/기타	Y		시하스 온습도센서 브라켓 준다	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=10743	
+P3		smartthings_hub_v3;smartthings_hub_v4;smartthings_station	허브/연결	Y		스마트싱스 허브 4세대는 Matter 1.4.0 지원부터 시작	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=9365	
+P3		smartthings_hub_v4;smartthings_station	허브/연결	Y		크기비교: 스마트싱스 허브 V4 vs 스마트싱스 스테이션	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=10279	
+P3		wiz_gradient_floor_light;wiz_hdmi_sync_box_tv_backlight	조명/스위치	Y		필립스 위즈 설치함	https://gall.dcinside.com/mgallery/board/view/?id=smartthings&no=13430	
