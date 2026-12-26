@@ -1,4 +1,4 @@
-const CACHE_NAME = 'shoppingthings-cache-v9';
+const CACHE_NAME = 'shoppingthings-cache-v10';
 // 캐시할 파일 목록: HTML에서 fetch하는 데이터 파일을 포함합니다.
 const urlsToCache = [
   '/',
@@ -13,10 +13,7 @@ const urlsToCache = [
   'images/icons/general/symbol_shoppingthings_512h.ico',
   'images/icons/general/symbol_shoppingthings_512h.png',
 
-  // --- 라이브러리 (CDN 파일을 오프라인에서 사용하려면 캐시 필요) ---
-  'https://cdn.tailwindcss.com',
-  'https://cdnjs.cloudflare.com/ajax/libs/html-to-image/1.11.11/html-to-image.min.js',
-  'https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap',
+  // 외부 CDN은 precache에 넣지 않습니다. CORS/응답 실패가 설치 전체를 막을 수 있습니다.
 ];
 
 // 설치: 서비스 워커가 설치될 때 에셋을 캐시에 추가합니다.
@@ -26,7 +23,7 @@ self.addEventListener('install', (event) => {
       .then((cache) => {
         console.log('Service Worker: Caching assets.');
         // 필수 리소스 캐시
-        return cache.addAll(urlsToCache);
+        return Promise.allSettled(urlsToCache.map((url) => cache.add(url)));
       })
       .catch((error) => {
         console.error('Service Worker: Failed to cache assets during install:', error);
