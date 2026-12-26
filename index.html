@@ -22,10 +22,12 @@
   </script>
   <meta property="og:description" content="스마트홈 IoT 기기 쇼핑리스트와 스마트싱스 호환성, 자동화 점수를 분석해주는 체크리스트입니다." />
   <meta property="og:type" content="website" />
-  <meta property="og:image" content="images/icons/general/logo_shoppingthings_512h.png" />
+  <meta property="og:url" content="https://shoppingthings.github.io/" />
+  <meta property="og:image" content="https://shoppingthings.github.io/images/icons/general/logo_shoppingthings_512h.png" />
   <!--Opengraphs X twitter-->
   <meta name="twitter:title" content="ShoppingThings" />
-  <meta name="twitter:card" content="images/icons/general/card_shoppingthings_1100x740.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://shoppingthings.github.io/images/icons/general/card_shoppingthings_1100x740.png" />
   <meta name="twitter:description" content="스마트홈 IoT 쇼핑리스트와 스마트싱스 호환성, 자동화 점수를 분석해주는 체크리스트입니다." />
   <!--PWA-->
   <link rel="manifest" href="manifest.json">
@@ -825,11 +827,11 @@
   </div>
   
   <!-- Tutorial Modal -->
-  <div id="tutorial-modal" class="fixed inset-0 z-[100] hidden bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
+  <div id="tutorial-modal" role="dialog" aria-modal="true" aria-label="튜토리얼" class="fixed inset-0 z-[100] hidden bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
      <div class="bg-white dark:bg-slate-900 rounded-3xl w-full max-w-lg overflow-hidden shadow-2xl relative flex flex-col max-h-[90vh]">
         <!-- Header -->
         <div class="p-4 flex justify-end">
-           <button onclick="TutorialController.close()" class="p-2 text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></button>
+           <button onclick="TutorialController.close()" aria-label="튜토리얼 닫기" class="p-2 text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></button>
         </div>
         
         <!-- Slides -->
@@ -1435,9 +1437,6 @@
           if (d.caps.includes('hub_thread')) hubTypes.add('Thread');
           if (d.caps.includes('hub_zwave')) hubTypes.add('Z-Wave');
           
-          // protocol undefined 방지
-          const proto = (d.protocol || '').toLowerCase();
-          if (proto.includes('wi-fi') || proto.includes('matter')) hubTypes.add('Wi-Fi');
         });
 
         // protocol 안전 접근
@@ -1447,9 +1446,9 @@
         
         const rulesCfg = window.AUTOMATION_RULES || {};
         const baseCfg = rulesCfg.baseScores || {};
-        let baseScore = Number.isFinite(baseCfg.default) ? baseCfg.default : 20;
-        if (hubTypes.size >= 1) baseScore = Number.isFinite(baseCfg.hub1) ? baseCfg.hub1 : 50;
-        if (hubTypes.size >= 2) baseScore = Number.isFinite(baseCfg.hub2Plus) ? baseCfg.hub2Plus : 60;
+        let baseScore = Number.isFinite(baseCfg.default) ? baseCfg.default : 15;
+        if (hubTypes.size >= 1) baseScore = Number.isFinite(baseCfg.hub1) ? baseCfg.hub1 : 30;
+        if (hubTypes.size >= 2) baseScore = Number.isFinite(baseCfg.hub2Plus) ? baseCfg.hub2Plus : 32;
 
         const hubRules = Array.isArray(rulesCfg.hubRules) && rulesCfg.hubRules.length ? rulesCfg.hubRules : [
           { code: 'ZIGBEE_NO_HUB', protocol: 'zigbee', requiredHub: 'Zigbee', severity: 'critical', impact: -50, message: 'Zigbee 기기가 있지만 허브가 없습니다.' },
@@ -1490,9 +1489,10 @@
            });
         }
 
-        if (hubTypes.has('Zigbee')) reasons.push({ ...rr('HUB_PRESENT_ZIGBEE', 'major', 20, 'Zigbee 허브 보유'), related: [] });
-        if (hubTypes.has('Thread')) reasons.push({ ...rr('HUB_PRESENT_THREAD', 'major', 20, 'Thread 허브 보유'), related: [] });
-        if (hubTypes.has('Z-Wave')) reasons.push({ ...rr('HUB_PRESENT_ZWAVE', 'major', 20, 'Z-Wave 허브 보유'), related: [] });
+        if (hubTypes.size > 0) {
+          const coverageImpact = Math.min(16, 10 + 3 * (hubTypes.size - 1));
+          reasons.push({ code: 'HUB_PROTOCOL_COVERAGE', severity: 'major', impact: coverageImpact, message: `허브 프로토콜 커버리지 (${[...hubTypes].join(', ')})`, related: [] });
+        }
 
         const hubRooms = new Set();
         rooms.forEach((r, i) => {
@@ -1504,10 +1504,10 @@
            });
            if(hasHubInRoom) hubRooms.add(i);
         });
-        if(hubRooms.size > 0) reasons.push({ code: 'HUB_IN_SAME_ROOM', severity: 'minor', impact: 6, message: '허브가 기기와 같은 공간에 배치됨', related: [] });
+        if(hubRooms.size > 0 && devices.length > hubTypes.size) reasons.push({ code: 'HUB_IN_SAME_ROOM', severity: 'minor', impact: 3, message: '허브가 기기와 같은 공간에 배치됨', related: [] });
 
         if (hubTypes.size >= 2) {
-            reasons.push({ code: 'MULTI_HUB_NETWORK', severity: 'major', impact: 10, message: '멀티 허브 네트워크 구성', related: [] });
+            reasons.push({ code: 'MULTI_HUB_NETWORK', severity: 'major', impact: 0, message: '멀티 허브 네트워크 구성', related: [] });
         }
 
         // Room Analysis - 프리셋은 datas/automation-rules.json(시트)의 automationPresets를 따른다.
@@ -1534,16 +1534,16 @@
         });
 
         if (autoCount >= 1) {
-            reasons.push({ code: 'AUTOMATION_SINGLE', severity: 'info', impact: 18, message: '자동화 규칙 발견 (양호 도달)', related: [] });
+            reasons.push({ code: 'AUTOMATION_SINGLE', severity: 'info', impact: 15, message: '자동화 규칙 발견 (양호 도달)', related: [] });
         }
         
         if (autoCount > 1) {
             const extra = autoCount - 1;
-            reasons.push({ code: 'AUTOMATION_EXTRA', severity: 'info', impact: 22 * extra, message: `추가 자동화 ${extra}건 발견`, related: [] });
+            reasons.push({ code: 'AUTOMATION_EXTRA', severity: 'info', impact: Math.min(15, 5 * extra), message: `추가 자동화 ${extra}건 발견`, related: [] });
         }
 
         if (coverageSet.size >= 3) {
-            reasons.push({ code: 'COVERAGE_BONUS', severity: 'major', impact: 10, message: '핵심 3개 이상 영역 커버', related: [] });
+            reasons.push({ code: 'COVERAGE_BONUS', severity: 'major', impact: 6, message: '핵심 3개 이상 영역 커버', related: [] });
         }
 
         // d.protocol 체크 시 undefined 방지
@@ -1553,7 +1553,7 @@
         
         const sensorCount = devices.filter(d => d.caps.some(c=>c.startsWith('sensor'))).length;
         if (sensorCount >= 3) {
-             reasons.push({ code: 'ROBUSTNESS_BONUS', severity: 'minor', impact: 6, message: '센서 중복성/신뢰성 확보', related: [] });
+             reasons.push({ code: 'ROBUSTNESS_BONUS', severity: 'minor', impact: 4, message: '센서 중복성/신뢰성 확보', related: [] });
         }
 
         return { reasons, baseScore, devices };
@@ -1562,7 +1562,7 @@
       function computeScore(analysis) {
         let score = analysis.baseScore;
         analysis.reasons.forEach(r => score += r.impact);
-        return Math.round(score);
+        return Math.max(0, Math.min(100, Math.round(score)));
       }
 
       return { analyze, computeScore };
@@ -1816,6 +1816,7 @@
         { title: "기기 다시 연결하기 🔄", desc: "이미 등록된 기기는 <strong>⋮ → Driver</strong>에서 드라이버를 바꿀 수 있어요.<br>적용되지 않으면 기기를 삭제하고 <strong>기기 추가(+) → 주변 기기 검색</strong>으로 다시 페어링하세요.", icon: "🔄", isLast: true, actionLabel: "확인", action: "TutorialController.close()" }
       ];
       let deck = steps;
+      let lastFocused = null;
 
       function render() {
         const track = document.getElementById('tuto-track');
@@ -1874,14 +1875,27 @@
       function open(kind) {
         deck = kind === 'edge' ? edgeGuideSteps : steps;
         currentStep = 0;
+        lastFocused = document.activeElement;
         const modal = document.getElementById('tutorial-modal');
         modal.classList.remove('hidden');
         render();
+        const closeBtn = modal.querySelector('button[aria-label="튜토리얼 닫기"]');
+        if (closeBtn) closeBtn.focus();
       }
       
       function close() {
         document.getElementById('tutorial-modal').classList.add('hidden');
+        if (lastFocused && typeof lastFocused.focus === 'function') lastFocused.focus();
+        lastFocused = null;
       }
+
+      document.addEventListener('keydown', (e) => {
+        const modal = document.getElementById('tutorial-modal');
+        if (e.key === 'Escape' && modal && !modal.classList.contains('hidden')) close();
+      });
+      document.addEventListener('click', (e) => {
+        if (e.target && e.target.id === 'tutorial-modal') close();
+      });
 
       return { open, close, next, prev };
     })();
@@ -2332,6 +2346,7 @@
     
     function switchView(viewName) {
       state.currentView = viewName;
+      document.title = ({ checklist: 'ShoppingThings — 스마트홈 기기 쇼핑 체크리스트', catalog: '기기 카탈로그 | ShoppingThings', help: '도움말 | ShoppingThings' })[viewName] || 'ShoppingThings';
       const checklistView = document.getElementById('view-checklist');
       const catalogView = document.getElementById('view-catalog');
       const helpView = document.getElementById('view-help');
@@ -2589,21 +2604,20 @@
 
     // ---- 프로토콜 아이콘 (images/icons/protocols/) ----
     const PROTOCOL_ICON_CACHE = new Map();
+    const PROTOCOL_ICON_FILES = {
+      'wi-fi': 'icon_wifi.svg', 'wifi': 'icon_wifi.svg',
+      'z-wave': 'icon_z-wave.svg', 'zwave': 'icon_z-wave.svg',
+      'thread': 'icon_thread.svg', 'zigbee': 'icon_zigbee.svg',
+      'matter': 'icon_matter.svg', 'bluetooth': 'icon_bluetooth.svg',
+      'lan': 'icon_lan.svg', 'hca': 'icon_hca.png',
+      'galaxy find network': 'icon_galaxyfindnetwork.svg'
+    };
     function protocolIconCandidates(name) {
-      const raw = String(name).trim(), lower = raw.toLowerCase();
-      const mapped = lower.startsWith('matter over ') ? 'matter' : (lower.includes('hca') || lower.includes('home connectivity') ? 'hca' : lower);
-      const bases = [...new Set([
-        'icon_' + mapped.replace(/[^a-z0-9가-힣]+/g, ''),
-        'icon_' + mapped.replace(/[^a-z0-9가-힣]+/g, '-').replace(/^-+|-+$/g, ''),
-        mapped.replace(/[^a-z0-9가-힣]+/g, '-').replace(/^-+|-+$/g, ''),
-        mapped.replace(/[^a-z0-9가-힣]+/g, ''),
-        raw,
-        lower,
-        lower.replace(/\s+/g, '_')
-      ])].filter(Boolean);
-      const list = [];
-      bases.forEach(base => ['svg', 'png', 'webp'].forEach(ext => list.push('images/icons/protocols/' + encodeURIComponent(base) + '.' + ext)));
-      return list;
+      const lower = String(name).trim().toLowerCase();
+      const key = lower.startsWith('matter over ') ? 'matter'
+        : (lower.includes('hca') || lower.includes('home connectivity')) ? 'hca' : lower;
+      const file = PROTOCOL_ICON_FILES[key];
+      return file ? ['images/icons/protocols/' + file] : [];
     }
     function protocolIconFallback(img) {
       const name = img.dataset.protocol, list = protocolIconCandidates(name);
@@ -2632,6 +2646,7 @@
         const cached = PROTOCOL_ICON_CACHE.get(name);
         if (cached === false) return '<span class="protocol-chip">' + escapeHtml(name) + '</span>';
         const src = cached || protocolIconCandidates(name)[0];
+        if (!src) return '<span class="protocol-chip">' + escapeHtml(name) + '</span>';
         return '<img src="' + src + '" alt="' + escapeHtml(name) + '" title="' + escapeHtml(name) + '" data-protocol="' + escapeHtml(name) + '" data-i="0" onload="protocolIconOk(this)" onerror="protocolIconFallback(this)">';
       }).join('') + '</div>';
     }
@@ -3118,7 +3133,7 @@
             ${r.name || '이름없음'}
           </button>
         `).join('');
-        html += `<button data-action="add-room" class="oui-chip text-brand hover:bg-brand/10 flex items-center gap-1">${getIcon('Plus', 14)} ${window.innerWidth >= 768 ? '방 추가' : ''}</button>`;
+        html += `<button data-action="add-room" aria-label="방 추가" class="oui-chip text-brand hover:bg-brand/10 flex items-center gap-1">${getIcon('Plus', 14)} ${window.innerWidth >= 768 ? '방 추가' : ''}</button>`;
         return html;
       };
       
@@ -3264,7 +3279,7 @@
                     <span class="md:hidden text-xs font-bold text-slate-400">수량</span>
                     <div class="flex items-center bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-xl px-2 py-1">
                       <button data-action="qty-dec" data-room="${rIdx}" data-row="${rowIdx}" class="w-6 h-6 flex items-center justify-center text-slate-400 hover:text-brand font-bold">-</button>
-                      <input type="number" value="${row.qty}" class="qty-input w-8 text-center bg-transparent font-bold text-slate-800 dark:text-slate-200 outline-none text-sm" data-room="${rIdx}" data-row="${rowIdx}">
+                      <input type="number" aria-label="수량" value="${row.qty}" class="qty-input w-8 text-center bg-transparent font-bold text-slate-800 dark:text-slate-200 outline-none text-sm" data-room="${rIdx}" data-row="${rowIdx}">
                       <button data-action="qty-inc" data-room="${rIdx}" data-row="${rowIdx}" class="w-6 h-6 flex items-center justify-center text-slate-400 hover:text-brand font-bold">+</button>
                     </div>
                   </div>

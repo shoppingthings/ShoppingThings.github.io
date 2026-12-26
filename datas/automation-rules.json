@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
   "baseScores": {
-    "default": 20,
-    "hub1": 50,
-    "hub2Plus": 60
+    "default": 15,
+    "hub1": 30,
+    "hub2Plus": 32
   },
   "hubRules": [
     {
@@ -47,31 +47,31 @@
     {
       "code": "HUB_PRESENT_ZIGBEE",
       "severity": "major",
-      "impact": 20,
+      "impact": 0,
       "message": "Zigbee 허브 보유"
     },
     {
       "code": "HUB_PRESENT_THREAD",
       "severity": "major",
-      "impact": 20,
+      "impact": 0,
       "message": "Thread 허브 보유"
     },
     {
       "code": "HUB_PRESENT_ZWAVE",
       "severity": "major",
-      "impact": 20,
+      "impact": 0,
       "message": "Z-Wave 허브 보유"
     },
     {
       "code": "HUB_IN_SAME_ROOM",
       "severity": "minor",
-      "impact": 6,
+      "impact": 3,
       "message": "허브가 기기와 같은 공간에 배치됨"
     },
     {
       "code": "MULTI_HUB_NETWORK",
       "severity": "major",
-      "impact": 10,
+      "impact": 0,
       "message": "멀티 허브 네트워크 구성"
     }
   ],
