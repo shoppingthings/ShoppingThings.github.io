@@ -8,7 +8,7 @@
 | 키 | 타입 | 필수 | 규칙 |
 | :--- | :--- | :---: | :--- |
 | `schemaVersion` | number | ✓ | `3`. 변경 시 Apps Script · 웹 · 하네스 · 문서 동시 수정 |
-| `last_updated` | string | ✓ | `YYYY-MM-DD`. 90일 초과 시 하네스가 경고 |
+| `last_updated` | string | ✓ | `YYYY-MM-DD`. 시트 Start Here!B3 수동 입력값을 Export가 그대로 복사하므로, Export 전에 B3를 오늘 날짜로 갱신할 것. 90일 초과 시 하네스가 경고 |
 | `device_types` | array | ✓ | 하나 이상. 기기 종류/프로필 |
 | `protocols` | string[] | ✓ | 하나 이상. 대소문자 무시 중복 금지 |
 | `presets` | array | ✓ | 빈 배열 가능 |
