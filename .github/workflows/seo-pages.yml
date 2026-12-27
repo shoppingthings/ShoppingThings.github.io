@@ -1,0 +1,23 @@
+name: Generate SEO device pages
+on:
+  push:
+    branches: [main]
+    paths: ['datas/devices.json','tools/generate-seo-pages.mjs']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  generate:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 20}
+      - run: node tools/generate-seo-pages.mjs
+      - run: |
+          git config user.name github-actions[bot]
+          git config user.email github-actions[bot]@users.noreply.github.com
+          git add device sitemap.xml
+          git diff --cached --quiet || git commit -m "Generate SEO device pages and sitemap"
+          git push
