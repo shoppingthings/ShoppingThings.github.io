@@ -55,8 +55,15 @@
 | `images` | string[]? | 전부 `images/`로 시작. 관례는 `images/devices/<폴더>/<파일>` |
 | `protocols` | string[] | `protocols` 마스터에 존재 |
 | `local_protocols` / `cloud_protocols` | string[]? | `protocols`의 부분집합인 것이 이상적 |
-| `model_code` | string? | 예: `IM6001-V3P01` |
-| `colors` | array? | `{ name: string, hex: "#RRGGBB", model_code?: string }` |
+| `model_code` | string? | 예: `IM6001-V3P01`. 색상 배리언트가 있으면 스마트싱스 스테이션(`EP-P9500`)처럼 **공통 베이스 코드**만 적고, 색상별 전체 코드는 `colors[].model_code`에 적습니다. `A / B / C`처럼 슬래시로 나열하지 않습니다 |
+| `colors` | array? | `{ name: string, hex: "#RRGGBB", model_code?: string, image?: string }`. 시트 `Products.colors_json`에 같은 형태로 입력합니다 |
+
+### 색상 배리언트 (`colors`)
+
+- 같은 세대 색상 배리언트는 항목을 나누지 않고 한 항목의 `colors`로 묶습니다. 제품 이름에 색상을 넣지 않습니다.
+- `colors[].model_code`: 그 색상의 전체 모델코드. 기기 카드·상세는 선택된 색상의 코드 하나만 표시합니다(기본 첫 색상).
+- `colors[].image`: 그 색상의 대표 썸네일 경로(`images/devices/<기기 폴더>/<파일>`). 카드·상세에서 색상을 누르면 썸네일이 이 이미지로 바뀝니다. 색상별 파일은 같은 기기 폴더 안에 두고 파일명에 색상을 구분할 수 있게 합니다(예: `<device_id>_black.png`). 폴더를 색상별로 나눠도 되지만 경로는 `colors[].image`에 명시합니다.
+- `colors[].image`가 없으면 썸네일은 바뀌지 않습니다. 단, `images` 개수와 `colors` 개수가 같으면 순서대로 대응하는 것으로 보고 그 이미지를 씁니다(과도기 규칙 — 새 데이터는 `image`를 명시하세요).
 
 ### `smartthings_support`
 

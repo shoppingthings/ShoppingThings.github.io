@@ -2530,7 +2530,7 @@
           id: 'product:' + product.device_id,
           productId: product.device_id,
           modelCode: typeof product.model_code === 'string' ? product.model_code : '',
-          colors: Array.isArray(product.colors) ? product.colors.filter(color => color && typeof color.name === 'string' && typeof color.hex === 'string').map(color => ({name:color.name,hex:color.hex,modelCode:typeof color.model_code==='string'?color.model_code:''})) : [],
+          colors: Array.isArray(product.colors) ? product.colors.filter(color => color && typeof color.name === 'string' && typeof color.hex === 'string').map(color => ({name:color.name,hex:color.hex,modelCode:typeof color.model_code==='string'?color.model_code:'',image:typeof color.image==='string'?color.image:''})) : [],
           name: product.model_name,
           category: type?.category || productCategory || '기타',
           categories,
@@ -2768,7 +2768,7 @@
       showImage(0);detailView.querySelector('[data-detail-prev]').onclick=()=>showImage(current-1);detailView.querySelector('[data-detail-next]').onclick=()=>showImage(current+1);dots.onclick=e=>{const b=e.target.closest('[data-detail-index]');if(b)showImage(Number(b.dataset.detailIndex));};thumbs.onclick=e=>{const b=e.target.closest('[data-detail-index]');if(b)showImage(Number(b.dataset.detailIndex));};
       const colorArea=document.getElementById('detail-colors'),codeFor=color=>color?.model_code||(product.model_code||'').split('/')[0].trim()||'모델 코드 정보 없음';
       if(colors.length)colorArea.innerHTML=colors.map((color,i)=>'<button type="button" data-detail-color="'+i+'" aria-label="'+escapeHtml(color.name||'컬러')+'" aria-pressed="'+(i===0)+'" class="h-6 w-6 rounded-full border border-slate-300 shadow-sm dark:border-slate-600 '+(i===0?'ring-2 ring-brand ring-offset-2 dark:ring-offset-slate-900':'')+'" style="background-color:'+(/^#[0-9a-f]{6}$/i.test(color.hex||'')?color.hex:'#d1d5db')+'"></button>').join('');
-      document.getElementById('detail-model-code').textContent=codeFor(colors[0]);colorArea.onclick=e=>{const b=e.target.closest('[data-detail-color]');if(!b)return;const selected=Number(b.dataset.detailColor);document.getElementById('detail-model-code').textContent=codeFor(colors[selected]);colorArea.querySelectorAll('[data-detail-color]').forEach((dot,i)=>{dot.setAttribute('aria-pressed',String(i===selected));dot.classList.toggle('ring-2',i===selected);dot.classList.toggle('ring-brand',i===selected);dot.classList.toggle('ring-offset-2',i===selected);dot.classList.toggle('dark:ring-offset-slate-900',i===selected);});};
+      document.getElementById('detail-model-code').textContent=codeFor(colors[0]);colorArea.onclick=e=>{const b=e.target.closest('[data-detail-color]');if(!b)return;const selected=Number(b.dataset.detailColor);document.getElementById('detail-model-code').textContent=codeFor(colors[selected]);if(colors[selected]?.image){main.src=colors[selected].image;}else if(images.length===colors.length)showImage(selected);colorArea.querySelectorAll('[data-detail-color]').forEach((dot,i)=>{dot.setAttribute('aria-pressed',String(i===selected));dot.classList.toggle('ring-2',i===selected);dot.classList.toggle('ring-brand',i===selected);dot.classList.toggle('ring-offset-2',i===selected);dot.classList.toggle('dark:ring-offset-slate-900',i===selected);});};
       document.getElementById('detail-add-home').onclick=()=>openCatalogRoomPicker(item);
       detailView.querySelector('[data-back-catalog]').onclick=()=>{history.replaceState({},'',location.pathname+'?view=catalog'+location.hash);switchView('catalog');};
     }
@@ -2879,6 +2879,9 @@
             const colorIndex = Number(colorButton.dataset.catalogColorIndex);
             CATALOG_COLOR_SELECTION.set(item.id, colorIndex);
             const color = item.colors[colorIndex];
+            const thumb = article.querySelector('[data-catalog-image]');
+            const colorImage = color?.image || (item.images.length === item.colors.length ? item.images[colorIndex] : null);
+            if (thumb && colorImage) { CATALOG_IMAGE_PAGES.set(item.id, colorIndex); slideSwapImage(thumb, colorImage, 1); article.querySelectorAll('[data-catalog-image-index]').forEach(dot => dot.setAttribute('aria-current', String(Number(dot.dataset.catalogImageIndex) === colorIndex))); }
             const codeEl = article.querySelector('[data-catalog-model-code]');
             if (codeEl) codeEl.textContent = color?.modelCode || (item.modelCode || '').split('/')[0].trim() || '정보 없음';
             article.querySelectorAll('[data-catalog-color-index]').forEach(b => {
