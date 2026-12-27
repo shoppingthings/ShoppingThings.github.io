@@ -3137,7 +3137,62 @@
     "confidence": "medium"
    }
   ],
-  "capabilities": []
+  "capabilities": [
+   {
+    "id": "battery",
+    "name": "배터리",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "firmwareUpdate",
+    "name": "펌웨어 업데이트",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "illuminanceMeasurement",
+    "name": "조도 측정",
+    "source": "type_profile",
+    "confidence": "medium"
+   },
+   {
+    "id": "main",
+    "name": "main",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "motionSensor",
+    "name": "모션 감지",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "stse.detectionFrequency",
+    "name": "stse.detectionFrequency",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "stse.sensitivityAdjustment",
+    "name": "stse.sensitivityAdjustment",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "temperatureMeasurement",
+    "name": "온도 측정",
+    "source": "type_profile",
+    "confidence": "medium"
+   }
+  ]
  },
  "aqara_hub_m2": {
   "specs": [
@@ -3601,14 +3656,8 @@
    {
     "id": "battery",
     "name": "배터리",
-    "source": "edge_fingerprint",
-    "confidence": "high"
-   },
-   {
-    "id": "firmwareUpdate",
-    "name": "펌웨어 업데이트",
-    "source": "edge_fingerprint",
-    "confidence": "high"
+    "source": "type_profile",
+    "confidence": "medium"
    },
    {
     "id": "illuminanceMeasurement",
@@ -3617,34 +3666,16 @@
     "confidence": "medium"
    },
    {
-    "id": "main",
-    "name": "main",
-    "source": "edge_fingerprint",
-    "confidence": "high"
-   },
-   {
     "id": "motionSensor",
     "name": "모션 감지",
-    "source": "edge_fingerprint",
-    "confidence": "high"
+    "source": "type_profile",
+    "confidence": "medium"
    },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "edge_fingerprint",
-    "confidence": "high"
-   },
-   {
-    "id": "stse.detectionFrequency",
-    "name": "stse.detectionFrequency",
-    "source": "edge_fingerprint",
-    "confidence": "high"
-   },
-   {
-    "id": "stse.sensitivityAdjustment",
-    "name": "stse.sensitivityAdjustment",
-    "source": "edge_fingerprint",
-    "confidence": "high"
+    "source": "type_profile",
+    "confidence": "medium"
    },
    {
     "id": "temperatureMeasurement",
