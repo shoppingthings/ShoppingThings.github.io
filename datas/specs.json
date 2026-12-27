@@ -738,13 +738,6 @@
     "confidence": "high"
    },
    {
-    "field_id": "fcc_id",
-    "name_ko": "FCC ID",
-    "value": "2AKIT-CHH03",
-    "unit": "",
-    "confidence": "medium"
-   },
-   {
     "field_id": "field_of_view",
     "name_ko": "시야각",
     "value": "110",
@@ -1334,13 +1327,6 @@
     "confidence": "high"
    },
    {
-    "field_id": "fcc_id",
-    "name_ko": "FCC ID",
-    "value": "2AKIT-THS04",
-    "unit": "",
-    "confidence": "high"
-   },
-   {
     "field_id": "humidity_accuracy",
     "name_ko": "습도 정확도",
     "value": "2",
@@ -1444,13 +1430,6 @@
     "field_id": "display",
     "name_ko": "디스플레이",
     "value": "true (3.4-inch LCD)",
-    "unit": "",
-    "confidence": "high"
-   },
-   {
-    "field_id": "fcc_id",
-    "name_ko": "FCC ID",
-    "value": "2AKIT-THS04",
     "unit": "",
     "confidence": "high"
    },
@@ -2073,13 +2052,6 @@
     "confidence": "high"
    },
    {
-    "field_id": "fcc_id",
-    "name_ko": "FCC ID",
-    "value": "2AKIT-MCCGQ11LM",
-    "unit": "",
-    "confidence": "high"
-   },
-   {
     "field_id": "gap_distance",
     "name_ko": "감지 간격",
     "value": "22",
@@ -2154,14 +2126,14 @@
    },
    {
     "field_id": "matter_product_id",
-    "name_ko": "matter_product_id",
+    "name_ko": "Matter Product ID (PID)",
     "value": "0x2002",
     "unit": "",
     "confidence": "medium"
    },
    {
     "field_id": "matter_vendor_id",
-    "name_ko": "matter_vendor_id",
+    "name_ko": "Matter Vendor ID (VID)",
     "value": "0x115F",
     "unit": "",
     "confidence": "medium"
@@ -2320,13 +2292,6 @@
     "field_id": "chime_included",
     "name_ko": "차임 포함",
     "value": "true",
-    "unit": "",
-    "confidence": "high"
-   },
-   {
-    "field_id": "fcc_id",
-    "name_ko": "FCC ID",
-    "value": "2AKIT-SVDC01",
     "unit": "",
     "confidence": "high"
    },
@@ -3596,13 +3561,6 @@
     "confidence": "high"
    },
    {
-    "field_id": "fcc_id",
-    "name_ko": "FCC ID",
-    "value": "2AKIT-MSS02",
-    "unit": "",
-    "confidence": "high"
-   },
-   {
     "field_id": "field_of_view",
     "name_ko": "시야각",
     "value": "170",
@@ -3774,14 +3732,14 @@
    },
    {
     "field_id": "matter_product_id",
-    "name_ko": "matter_product_id",
+    "name_ko": "Matter Product ID (PID)",
     "value": "0x2807",
     "unit": "",
     "confidence": "medium"
    },
    {
     "field_id": "matter_vendor_id",
-    "name_ko": "matter_vendor_id",
+    "name_ko": "Matter Vendor ID (VID)",
     "value": "0x115F",
     "unit": "",
     "confidence": "medium"
@@ -4194,13 +4152,6 @@
     "field_id": "display",
     "name_ko": "디스플레이",
     "value": "false",
-    "unit": "",
-    "confidence": "medium"
-   },
-   {
-    "field_id": "fcc_id",
-    "name_ko": "FCC ID",
-    "value": "2AKIT-AS013",
     "unit": "",
     "confidence": "medium"
    },
@@ -5415,7 +5366,7 @@
    },
    {
     "field_id": "manufacturer_id",
-    "name_ko": "제조사 ID (Manufacturer Code)",
+    "name_ko": "Z-Wave 제조사 ID (Manufacturer ID)",
     "value": "0x018C",
     "unit": "hex",
     "confidence": "high"
@@ -10800,13 +10751,6 @@
     "confidence": "high"
    },
    {
-    "field_id": "fcc_id",
-    "name_ko": "FCC ID",
-    "value": "2AGBW9290030675X",
-    "unit": "",
-    "confidence": "high"
-   },
-   {
     "field_id": "illuminance_sensor",
     "name_ko": "조도 센서 내장",
     "value": "true",
@@ -13440,13 +13384,6 @@
     "confidence": "high"
    },
    {
-    "field_id": "fcc_id",
-    "name_ko": "FCC ID",
-    "value": "FHO-E2202",
-    "unit": "",
-    "confidence": "medium"
-   },
-   {
     "field_id": "manufacturer_name",
     "name_ko": "제조사 이름 (Manufacturer Name)",
     "value": "IKEA of Sweden AB",
@@ -14227,14 +14164,14 @@
    },
    {
     "field_id": "matter_product_id",
-    "name_ko": "matter_product_id",
+    "name_ko": "Matter Product ID (PID)",
     "value": "0x8007",
     "unit": "",
     "confidence": "medium"
    },
    {
     "field_id": "matter_vendor_id",
-    "name_ko": "matter_vendor_id",
+    "name_ko": "Matter Vendor ID (VID)",
     "value": "0x117C",
     "unit": "",
     "confidence": "medium"
@@ -14300,14 +14237,14 @@
    },
    {
     "field_id": "matter_product_id",
-    "name_ko": "matter_product_id",
+    "name_ko": "Matter Product ID (PID)",
     "value": "12288 (0x3000)",
     "unit": "",
     "confidence": "high"
    },
    {
     "field_id": "matter_vendor_id",
-    "name_ko": "matter_vendor_id",
+    "name_ko": "Matter Vendor ID (VID)",
     "value": "4476 (0x117C)",
     "unit": "",
     "confidence": "high"
@@ -14589,14 +14526,14 @@
    },
    {
     "field_id": "matter_product_id",
-    "name_ko": "matter_product_id",
+    "name_ko": "Matter Product ID (PID)",
     "value": "0x8005",
     "unit": "",
     "confidence": "medium"
    },
    {
     "field_id": "matter_vendor_id",
-    "name_ko": "matter_vendor_id",
+    "name_ko": "Matter Vendor ID (VID)",
     "value": "0x117C",
     "unit": "",
     "confidence": "medium"
@@ -15401,13 +15338,6 @@
     "value": "10",
     "unit": "m",
     "confidence": "high"
-   },
-   {
-    "field_id": "fcc_id",
-    "name_ko": "FCC ID",
-    "value": "FHO-E2134",
-    "unit": "",
-    "confidence": "medium"
    },
    {
     "field_id": "field_of_view",
@@ -21175,13 +21105,6 @@
     "confidence": "high"
    },
    {
-    "field_id": "fcc_id",
-    "name_ko": "FCC ID",
-    "value": "2AUJ3-MIR-MC100",
-    "unit": "",
-    "confidence": "medium"
-   },
-   {
     "field_id": "gap_distance",
     "name_ko": "감지 간격",
     "value": "23±5",
@@ -21325,13 +21248,6 @@
     "value": "8",
     "unit": "m",
     "confidence": "high"
-   },
-   {
-    "field_id": "fcc_id",
-    "name_ko": "FCC ID",
-    "value": "2AUJ3-MIR-IR100",
-    "unit": "",
-    "confidence": "medium"
    },
    {
     "field_id": "field_of_view",
@@ -22325,14 +22241,14 @@
    },
    {
     "field_id": "product_id",
-    "name_ko": "Product ID (PID)",
+    "name_ko": "Matter Product ID (PID)",
     "value": "0x0892",
     "unit": "hex",
     "confidence": "medium"
    },
    {
     "field_id": "vendor_id",
-    "name_ko": "Vendor ID (VID)",
+    "name_ko": "Matter Vendor ID (VID)",
     "value": "0x1189",
     "unit": "hex",
     "confidence": "medium"
@@ -23505,13 +23421,6 @@
     "value": "true",
     "unit": "",
     "confidence": "high"
-   },
-   {
-    "field_id": "fcc_id",
-    "name_ko": "FCC ID",
-    "value": "2AC7Z-ESP32WROVERB",
-    "unit": "",
-    "confidence": "medium"
    },
    {
     "field_id": "manufacturer_name",
@@ -31905,14 +31814,14 @@
    },
    {
     "field_id": "zigbee_manufacturer_name",
-    "name_ko": "zigbee_manufacturer_name",
+    "name_ko": "Zigbee 제조사 이름 (Manufacturer Name)",
     "value": "ShinaSystem",
     "unit": "",
     "confidence": "medium"
    },
    {
     "field_id": "zigbee_model_id",
-    "name_ko": "zigbee_model_id",
+    "name_ko": "Zigbee 모델 ID (Model Identifier)",
     "value": "DLM-300Z",
     "unit": "",
     "confidence": "medium"
@@ -32410,14 +32319,14 @@
    },
    {
     "field_id": "zigbee_manufacturer_name",
-    "name_ko": "zigbee_manufacturer_name",
+    "name_ko": "Zigbee 제조사 이름 (Manufacturer Name)",
     "value": "ShinaSystem",
     "unit": "",
     "confidence": "medium"
    },
    {
     "field_id": "zigbee_model_id",
-    "name_ko": "zigbee_model_id",
+    "name_ko": "Zigbee 모델 ID (Model Identifier)",
     "value": "DLM-300Z",
     "unit": "",
     "confidence": "medium"
@@ -32480,14 +32389,14 @@
    },
    {
     "field_id": "zigbee_manufacturer_name",
-    "name_ko": "zigbee_manufacturer_name",
+    "name_ko": "Zigbee 제조사 이름 (Manufacturer Name)",
     "value": "ShinaSystem",
     "unit": "",
     "confidence": "medium"
    },
    {
     "field_id": "zigbee_model_id",
-    "name_ko": "zigbee_model_id",
+    "name_ko": "Zigbee 모델 ID (Model Identifier)",
     "value": "DLM-300Z",
     "unit": "",
     "confidence": "medium"
@@ -34892,13 +34801,6 @@
     "confidence": "medium"
    },
    {
-    "field_id": "fcc_id",
-    "name_ko": "FCC ID",
-    "value": "2AF4S-STH-ETH-250",
-    "unit": "",
-    "confidence": "medium"
-   },
-   {
     "field_id": "local_execution",
     "name_ko": "로컬 실행",
     "value": "true",
@@ -35208,13 +35110,6 @@
     "confidence": "medium"
    },
    {
-    "field_id": "fcc_id",
-    "name_ko": "FCC ID",
-    "value": "2AF4S-IM6001-MTP01",
-    "unit": "",
-    "confidence": "medium"
-   },
-   {
     "field_id": "field_of_view",
     "name_ko": "시야각",
     "value": "120",
@@ -35275,13 +35170,6 @@
     "field_id": "battery_type",
     "name_ko": "배터리",
     "value": "CR2450",
-    "unit": "",
-    "confidence": "high"
-   },
-   {
-    "field_id": "fcc_id",
-    "name_ko": "FCC ID",
-    "value": "2AF4S-IM6001-MPP01",
     "unit": "",
     "confidence": "high"
    },
@@ -35350,13 +35238,6 @@
     "value": "Wi-Fi",
     "unit": "",
     "confidence": "high"
-   },
-   {
-    "field_id": "fcc_id",
-    "name_ko": "FCC ID",
-    "value": "A3LEPP9500",
-    "unit": "",
-    "confidence": "medium"
    },
    {
     "field_id": "local_execution",
@@ -35525,13 +35406,6 @@
     "field_id": "display",
     "name_ko": "디스플레이",
     "value": "true",
-    "unit": "",
-    "confidence": "high"
-   },
-   {
-    "field_id": "fcc_id",
-    "name_ko": "FCC ID",
-    "value": "2APN5-SAWF08P",
     "unit": "",
     "confidence": "high"
    },
@@ -35841,13 +35715,6 @@
     "confidence": "high"
    },
    {
-    "field_id": "fcc_id",
-    "name_ko": "FCC ID",
-    "value": "2APN5-SNZB02B",
-    "unit": "",
-    "confidence": "high"
-   },
-   {
     "field_id": "humidity_accuracy",
     "name_ko": "습도 정확도",
     "value": "±2%RH",
@@ -35943,13 +35810,6 @@
     "field_id": "display",
     "name_ko": "디스플레이",
     "value": "true",
-    "unit": "",
-    "confidence": "high"
-   },
-   {
-    "field_id": "fcc_id",
-    "name_ko": "FCC ID",
-    "value": "2APN5-SNZB02DR2",
     "unit": "",
     "confidence": "high"
    },
@@ -36133,13 +35993,6 @@
     "field_id": "battery_type",
     "name_ko": "배터리",
     "value": "CR2477",
-    "unit": "",
-    "confidence": "high"
-   },
-   {
-    "field_id": "fcc_id",
-    "name_ko": "FCC ID",
-    "value": "2APN5SNZB02P",
     "unit": "",
     "confidence": "high"
    },
@@ -36342,13 +36195,6 @@
     "confidence": "high"
    },
    {
-    "field_id": "fcc_id",
-    "name_ko": "FCC ID",
-    "value": "2APN5SNZB-03P",
-    "unit": "",
-    "confidence": "medium"
-   },
-   {
     "field_id": "field_of_view",
     "name_ko": "시야각",
     "value": "110",
@@ -36495,13 +36341,6 @@
     "confidence": "high"
    },
    {
-    "field_id": "fcc_id",
-    "name_ko": "FCC ID",
-    "value": "2APN5SNZB04P",
-    "unit": "",
-    "confidence": "high"
-   },
-   {
     "field_id": "gap_distance",
     "name_ko": "감지 간격",
     "value": "20",
@@ -36586,13 +36425,6 @@
     "value": "2xAAA",
     "unit": "",
     "confidence": "medium"
-   },
-   {
-    "field_id": "fcc_id",
-    "name_ko": "FCC ID",
-    "value": "2APN5-SNZB04PR2",
-    "unit": "",
-    "confidence": "high"
    },
    {
     "field_id": "gap_distance",
@@ -36955,13 +36787,6 @@
     "confidence": "high"
    },
    {
-    "field_id": "fcc_id",
-    "name_ko": "FCC ID",
-    "value": "2AKXB-W1201500",
-    "unit": "",
-    "confidence": "high"
-   },
-   {
     "field_id": "gap_distance",
     "name_ko": "감지 간격",
     "value": "<30",
@@ -37013,13 +36838,6 @@
  },
  "switchbot_curtain": {
   "specs": [
-   {
-    "field_id": "fcc_id",
-    "name_ko": "FCC ID",
-    "value": "2AKXB-W0701601",
-    "unit": "",
-    "confidence": "high"
-   },
    {
     "field_id": "manufacturer_name",
     "name_ko": "제조사 이름 (Manufacturer Name)",
@@ -37276,13 +37094,6 @@
     "name_ko": "측정 거리",
     "value": "5",
     "unit": "m",
-    "confidence": "medium"
-   },
-   {
-    "field_id": "fcc_id",
-    "name_ko": "FCC ID",
-    "value": "2AF4S-IM6001-MTP01",
-    "unit": "",
     "confidence": "medium"
    },
    {
@@ -40081,7 +39892,7 @@
    },
    {
     "field_id": "bluetooth_company",
-    "name_ko": "bluetooth_company",
+    "name_ko": "Bluetooth 제조사 (Company)",
     "value": "MiaoMiaoCe Technology (Beijing) Co., Ltd.",
     "unit": "",
     "confidence": "medium"

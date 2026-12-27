@@ -2693,12 +2693,17 @@
         if(!__specsCache){ const r=await fetch('datas/specs.json'); if(!r.ok) throw 0; __specsCache=await r.json(); }
         const d=__specsCache[product.device_id]; if(!d||(!d.specs?.length&&!d.capabilities?.length)){el.remove();return;}
         const fmt=v=>v==='true'?'예':v==='false'?'아니오':v;
-        const rows=(d.specs||[]).map(x=>'<div class="flex flex-col gap-1 px-5 py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"><dt class="shrink-0 text-sm font-bold text-slate-400">'+escapeHtml(x.name_ko)+'</dt><dd class="text-sm font-semibold text-slate-800 dark:text-slate-100 sm:text-right">'+escapeHtml(fmt(String(x.value)))+(x.unit&&x.unit!=='-'?' '+escapeHtml(x.unit):'')+'</dd></div>').join('');
+        const protocolFields=new Set(['manufacturer_name','model_id','manufacturer_id','vendor_id','product_id','matter_vendor_id','matter_product_id','matter_bridge','matter_controller','thread_border_router','zigbee_manufacturer_name','zigbee_model_id','bluetooth_company']);
+        const visibleSpecs=(d.specs||[]).filter(x=>x.field_id!=='fcc_id');
+        const specRows=list=>list.map(x=>'<div class="flex flex-col gap-1 px-5 py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"><dt class="shrink-0 text-sm font-bold text-slate-400">'+escapeHtml(x.name_ko)+'</dt><dd class="text-sm font-semibold text-slate-800 dark:text-slate-100 sm:text-right">'+escapeHtml(fmt(String(x.value)))+(x.unit&&x.unit!=='-'?' '+escapeHtml(x.unit):'')+'</dd></div>').join('');
+        const rows=specRows(visibleSpecs.filter(x=>!protocolFields.has(x.field_id)));
+        const protocolRows=specRows(visibleSpecs.filter(x=>protocolFields.has(x.field_id)));
         const srcLabel={real_device:'실제 기기 실측',edge_fingerprint:'Edge 드라이버 fingerprint',type_profile:'기기 유형 프로파일 상속'};
         const chips=(d.capabilities||[]).map(c=>'<span class="inline-flex items-center gap-1.5 rounded-full bg-brand/10 px-3 py-1.5 text-xs font-bold text-brand" title="'+escapeHtml(c.id)+' · '+escapeHtml(srcLabel[c.source]||c.source||'')+'">'+escapeHtml(c.name||c.id)+'</span>').join('');
         const inherited=(d.capabilities||[]).some(c=>c.source==='type_profile');
         el.innerHTML='<h2 class="mb-4 text-xl font-black text-slate-900 dark:text-white">제품 스펙</h2>'
           +(rows?'<dl class="divide-y divide-slate-100 rounded-3xl border border-slate-200 bg-white dark:divide-slate-800 dark:border-slate-700 dark:bg-slate-900">'+rows+'</dl>':'')
+          +(protocolRows?'<h3 class="mb-3 mt-8 text-base font-black text-slate-900 dark:text-white">프로토콜·식별 정보</h3><dl class="divide-y divide-slate-100 rounded-3xl border border-slate-200 bg-white dark:divide-slate-800 dark:border-slate-700 dark:bg-slate-900">'+protocolRows+'</dl>':'')
           +(chips?'<h3 class="mb-3 mt-8 text-base font-black text-slate-900 dark:text-white">SmartThings에서 보이는 기능</h3><div class="flex flex-wrap gap-2">'+chips+'</div><p class="mt-3 text-xs leading-relaxed text-slate-400">이 기기를 SmartThings에 연결했을 때 앱에서 보이는 capability예요.'+(inherited?' 일부는 같은 기기 유형의 프로파일을 기준으로 한 예상이며, 실제 기기와 다를 수 있어요.':'')+'</p>':'');
       }catch(e){ el.remove(); }
     }
