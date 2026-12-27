@@ -910,6 +910,7 @@
       });
     }
     const CATALOG_IMAGE_PAGES = new Map();
+    const CATALOG_COLOR_SELECTION = new Map();
     const CATALOG_FILTERS = { category: [], type: [], brand: [], protocol: [], connection: [], hub: [], ws: [], clean: [], country: [], color: [] };
     let CATALOG_OPEN_FILTER = '';
     let APP_LINKS = [];
@@ -2765,7 +2766,7 @@
       let current=0;const main=document.getElementById('detail-main-image'),dots=document.getElementById('detail-dots'),thumbs=document.getElementById('detail-thumbnails');
       function showImage(index){const target=Math.max(0,Math.min(images.length-1,index));const dir=target>=current?1:-1;const moved=target!==current;current=target;if(!main.getAttribute('src'))main.src=images[current];else if(moved)slideSwapImage(main,images[current],dir);const pv=detailView.querySelector('[data-detail-prev]'),nx=detailView.querySelector('[data-detail-next]');if(pv)pv.hidden=current<=0;if(nx)nx.hidden=current>=images.length-1;dots.innerHTML=images.map((_,i)=>'<button type="button" class="catalog-image-dot" data-detail-index="'+i+'" aria-label="'+(i+1)+'번째 이미지" aria-current="'+(i===current)+'"></button>').join('');thumbs.innerHTML=images.map((src,i)=>'<button type="button" data-detail-index="'+i+'" class="rounded-lg border p-1 '+(i===current?'border-brand ring-2 ring-brand/20':'border-slate-200 dark:border-slate-700')+'"><img class="h-12 w-12 object-contain" src="'+escapeHtml(src)+'" alt=""></button>').join('');}
       showImage(0);detailView.querySelector('[data-detail-prev]').onclick=()=>showImage(current-1);detailView.querySelector('[data-detail-next]').onclick=()=>showImage(current+1);dots.onclick=e=>{const b=e.target.closest('[data-detail-index]');if(b)showImage(Number(b.dataset.detailIndex));};thumbs.onclick=e=>{const b=e.target.closest('[data-detail-index]');if(b)showImage(Number(b.dataset.detailIndex));};
-      const colorArea=document.getElementById('detail-colors'),codeFor=color=>color?.model_code||product.model_code||'모델 코드 정보 없음';
+      const colorArea=document.getElementById('detail-colors'),codeFor=color=>color?.model_code||(product.model_code||'').split('/')[0].trim()||'모델 코드 정보 없음';
       if(colors.length)colorArea.innerHTML=colors.map((color,i)=>'<button type="button" data-detail-color="'+i+'" aria-label="'+escapeHtml(color.name||'컬러')+'" aria-pressed="'+(i===0)+'" class="h-6 w-6 rounded-full border border-slate-300 shadow-sm dark:border-slate-600 '+(i===0?'ring-2 ring-brand ring-offset-2 dark:ring-offset-slate-900':'')+'" style="background-color:'+(/^#[0-9a-f]{6}$/i.test(color.hex||'')?color.hex:'#d1d5db')+'"></button>').join('');
       document.getElementById('detail-model-code').textContent=codeFor(colors[0]);colorArea.onclick=e=>{const b=e.target.closest('[data-detail-color]');if(!b)return;const selected=Number(b.dataset.detailColor);document.getElementById('detail-model-code').textContent=codeFor(colors[selected]);colorArea.querySelectorAll('[data-detail-color]').forEach((dot,i)=>{dot.setAttribute('aria-pressed',String(i===selected));dot.classList.toggle('ring-2',i===selected);dot.classList.toggle('ring-brand',i===selected);dot.classList.toggle('ring-offset-2',i===selected);dot.classList.toggle('dark:ring-offset-slate-900',i===selected);});};
       document.getElementById('detail-add-home').onclick=()=>openCatalogRoomPicker(item);
@@ -2837,6 +2838,9 @@
         const currentImagePage = Math.max(0, Math.min(CATALOG_IMAGE_PAGES.get(item.id) || 0, imageUrls.length - 1));
         CATALOG_IMAGE_PAGES.set(item.id, currentImagePage);
         const protocols = item.protocols.length ? item.protocols : ['정보 없음'];
+        const selectedColorIndex = Math.max(0, Math.min(CATALOG_COLOR_SELECTION.get(item.id) || 0, Math.max(0, item.colors.length - 1)));
+        const selectedColor = item.colors[selectedColorIndex];
+        const displayModelCode = selectedColor?.modelCode || (item.modelCode || '').split('/')[0].trim() || '정보 없음';
         return `<article data-product-url="?iotdevice=${encodeURIComponent(item.productId)}" tabindex="0" class="group flex h-full cursor-pointer flex-col overflow-hidden rounded-3xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all focus:outline-none focus:ring-2 focus:ring-brand/40">
           ${(item.requiresHub === true || item.protocols.length) ? `<div class="flex items-center gap-2 px-4 pt-4">${item.requiresHub === true ? '<span class="shrink-0 text-sm font-extrabold text-slate-500 dark:text-slate-300">허브 필요</span>' : ''}<div class="ml-auto min-w-0">${protocolIconsBlock(item.protocols, true)}</div></div>` : ''}
           <div class="catalog-image-frame group/image relative w-full aspect-square overflow-hidden bg-transparent p-6 flex items-center justify-center">
@@ -2850,8 +2854,8 @@
           <div class="flex flex-1 flex-col p-4">
             <button type="button" data-catalog-brand="${escapeHtml(item.brand || '정보 없음')}" class="inline-flex w-fit max-w-full items-center gap-0.5 text-left text-sm md:text-[15px] font-bold text-brand hover:underline"><span class="truncate">${escapeHtml(item.brand || '브랜드 정보 없음')}</span>${getIcon('ChevronRight', 16, 'shrink-0')}</button>
             <h3 class="font-name mt-1.5 min-h-[3.5rem] text-lg md:text-xl leading-snug text-slate-900 dark:text-white"><a class="hover:text-brand" href="?iotdevice=${encodeURIComponent(item.productId)}">${escapeHtml(item.name)}</a></h3>
-            <p class="mt-1 text-sm font-semibold text-slate-400">${escapeHtml(item.modelCode || '정보 없음')}</p>
-            ${item.colors.length ? `<div class="mt-3 flex min-h-7 items-center justify-start gap-2" aria-label="컬러">${item.colors.map(color => `<span class="inline-flex h-5 w-5 rounded-full border border-slate-300 dark:border-slate-600 shadow-sm" style="background-color:${/^#[0-9a-f]{6}$/i.test(color.hex) ? color.hex : '#d1d5db'}" title="${escapeHtml(color.name)}" aria-label="${escapeHtml(color.name)}"></span>`).join('')}</div>` : ''}
+            <p data-catalog-model-code class="mt-1 text-sm font-semibold text-slate-400">${escapeHtml(displayModelCode)}</p>
+            ${item.colors.length ? `<div class="mt-3 flex min-h-7 items-center justify-start gap-2" role="group" aria-label="컬러 선택">${item.colors.map((color, colorIndex) => `<button type="button" data-catalog-color-index="${colorIndex}" data-device-key="${escapeHtml(item.id)}" aria-pressed="${colorIndex === selectedColorIndex}" class="inline-flex h-5 w-5 rounded-full border shadow-sm transition-transform hover:scale-110 ${colorIndex === selectedColorIndex ? 'border-brand ring-2 ring-brand/40 ring-offset-1 dark:ring-offset-slate-900' : 'border-slate-300 dark:border-slate-600'}" style="background-color:${/^#[0-9a-f]{6}$/i.test(color.hex) ? color.hex : '#d1d5db'}" title="${escapeHtml(color.name)}" aria-label="${escapeHtml(color.name)} 선택"></button>`).join('')}</div>` : ''}
             <dl class="mt-4 space-y-3 border-t border-slate-100 dark:border-slate-800 pt-4 text-left">
               <div><dt class="text-xs font-semibold text-slate-400">스마트싱스 지원</dt><dd class="mt-0.5 text-sm md:text-[15px] font-bold leading-snug text-left text-slate-700 dark:text-slate-200">${escapeHtml(supportLabel(item))}</dd></div>
               <div><dt class="text-xs font-semibold text-slate-400">나라</dt><dd class="mt-0.5 text-sm md:text-[15px] font-bold leading-snug text-left text-slate-700 dark:text-slate-200">${escapeHtml(item.country || '정보 없음')}</dd></div>
@@ -2868,6 +2872,28 @@
           if (addButton) { const item = getCatalogItems().find(candidate => candidate.id === addButton.dataset.addCatalogDevice); if (item) openCatalogRoomPicker(item); return; }
           const brandButton = event.target.closest('[data-catalog-brand]');
           if (brandButton) { const brand = brandButton.dataset.catalogBrand; if (brand) { const i = CATALOG_FILTERS.brand.indexOf(brand); if (i >= 0) CATALOG_FILTERS.brand.splice(i, 1); else CATALOG_FILTERS.brand.push(brand); } CATALOG_OPEN_FILTER = ''; renderDeviceCatalog(); return; }
+          const colorButton = event.target.closest('[data-catalog-color-index]');
+          if (colorButton) {
+            const article = colorButton.closest('article'), item = getCatalogItems().find(candidate => candidate.id === colorButton.dataset.deviceKey);
+            if (!item || !article) return;
+            const colorIndex = Number(colorButton.dataset.catalogColorIndex);
+            CATALOG_COLOR_SELECTION.set(item.id, colorIndex);
+            const color = item.colors[colorIndex];
+            const codeEl = article.querySelector('[data-catalog-model-code]');
+            if (codeEl) codeEl.textContent = color?.modelCode || (item.modelCode || '').split('/')[0].trim() || '정보 없음';
+            article.querySelectorAll('[data-catalog-color-index]').forEach(b => {
+              const active = Number(b.dataset.catalogColorIndex) === colorIndex;
+              b.setAttribute('aria-pressed', String(active));
+              b.classList.toggle('border-brand', active);
+              b.classList.toggle('ring-2', active);
+              b.classList.toggle('ring-brand/40', active);
+              b.classList.toggle('ring-offset-1', active);
+              b.classList.toggle('dark:ring-offset-slate-900', active);
+              b.classList.toggle('border-slate-300', !active);
+              b.classList.toggle('dark:border-slate-600', !active);
+            });
+            return;
+          }
           const control = event.target.closest('[data-catalog-image-step], [data-catalog-image-index]');
           if (control) {
             const article = control.closest('article'), image = article?.querySelector('[data-catalog-image]'), item = getCatalogItems().find(candidate => candidate.id === control.dataset.deviceKey);
