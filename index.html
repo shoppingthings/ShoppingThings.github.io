@@ -4008,7 +4008,12 @@
       const originalText = btn.innerHTML;
       
       // 로딩 표시
-      btn.innerHTML = `${getIcon('Camera', 20, 'animate-pulse')} <span class="font-bold text-xs">캡처중...</span>`;
+      btn.innerHTML = `<span class="capture-spinner" aria-hidden="true"></span> <span class="font-bold text-xs">캡처중...</span>`;
+      btn.setAttribute('aria-busy', 'true');
+      btn.disabled = true;
+      btn.style.opacity = '0.65';
+      btn.style.pointerEvents = 'none';
+      btn.style.cursor = 'wait';
       
       // 캡처 도중 레이아웃이 밀릴 때 애니메이션이 발생하면 좌표가 꼬입니다.
       // 캡처 순간에만 모든 트랜지션을 강제로 끕니다.
@@ -4019,6 +4024,14 @@
            transition: none !important; 
            animation: none !important; 
         }
+        @keyframes capture-spin { to { transform: rotate(360deg); } }
+        #btn-export-mobile .capture-spinner {
+           display: inline-block; width: 18px; height: 18px; flex: none;
+           border: 2.5px solid rgba(255,255,255,.35); border-top-color: #fff;
+           border-radius: 9999px; animation: capture-spin .7s linear infinite !important;
+        }
+        #btn-export-mobile { animation: capture-pulse 1.2s ease-in-out infinite !important; }
+        @keyframes capture-pulse { 0%,100% { transform: scale(1); } 50% { transform: scale(1.04); } }
       `;
       document.head.appendChild(style);
 
@@ -4149,6 +4162,11 @@
          tile.remove();
          if(style) style.remove(); // 스타일 오버라이드 제거 (애니메이션 복구)
          btn.innerHTML = originalText;
+         btn.removeAttribute('aria-busy');
+         btn.disabled = false;
+         btn.style.removeProperty('opacity');
+         btn.style.removeProperty('pointer-events');
+         btn.style.removeProperty('cursor');
       };
 
       try {
@@ -4171,7 +4189,14 @@
         // 캡처 전에 스크롤을 맨 위로 올려야 헤더가 잘리지 않을 수 있습니다.
         // window.scrollTo(0, 0); (사용자 경험상 튈 수 있으나 캡처 정확도는 올라감)
 
-        const blob = await htmlToImage.toBlob(document.body, options);
+        let blob;
+        try {
+          blob = await htmlToImage.toBlob(document.body, options);
+        } catch (firstError) {
+          // 외부 폰트 스타일시트(Google Fonts) 임베드 시 보안 에러가 날 수 있어 폰트 임베드를 건너뛰고 재시도
+          console.warn('Export retry without font embedding:', firstError);
+          blob = await htmlToImage.toBlob(document.body, { ...options, skipFonts: true });
+        }
         
         if (!blob) throw new Error('이미지 생성 결과가 비어있습니다.');
         downloadBlob(blob, `ShoppingThings_IoT_Checklist_${dateStr}.png`);
