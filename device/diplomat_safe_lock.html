@@ -2692,7 +2692,7 @@
       try{
         if(!__specsCache){ const r=await fetch('datas/specs.json'); if(!r.ok) throw 0; __specsCache=await r.json(); }
         const d=__specsCache[product.device_id]; if(!d||(!d.specs?.length&&!d.capabilities?.length)){el.remove();return;}
-        const fmt=v=>v==='true'?'예':v==='false'?'아니오':v;
+        const fmt=v=>{const s=String(v).toLowerCase();return s==='true'?'예':s==='false'?'아니오':v;};
         const protocolFields=new Set(['manufacturer_name','model_id','manufacturer_id','vendor_id','product_id','matter_vendor_id','matter_product_id','matter_bridge','matter_controller','thread_border_router','zigbee_manufacturer_name','zigbee_model_id','bluetooth_company']);
         const visibleSpecs=(d.specs||[]).filter(x=>x.field_id!=='fcc_id');
         const specRows=list=>list.map(x=>'<div class="flex flex-col gap-1 px-5 py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"><dt class="shrink-0 text-sm font-bold text-slate-400">'+escapeHtml(x.name_ko)+'</dt><dd class="text-sm font-semibold text-slate-800 dark:text-slate-100 sm:text-right">'+escapeHtml(fmt(String(x.value)))+(x.unit&&x.unit!=='-'?' '+escapeHtml(x.unit):'')+'</dd></div>').join('');
