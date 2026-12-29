@@ -42,7 +42,7 @@ function buildDevicesJson_() {
   const purchaseLinksInput = readSheetRows_('Purchase Links', [
     'device_id', 'store', 'url', 'price_krw', 'in_stock',
   ]);
-  const categorySpecsInput = readSheetRows_('Category Specs', ['device_id', 'key', 'value_json']);
+  const categorySpecsInput = readCategorySpecs_();
 
   if (!devicesInput.length) throw new Error('Devices 탭에 기기를 하나 이상 입력하세요.');
   if (!protocolsInput.length) throw new Error('Protocols 탭에 프로토콜을 하나 이상 입력하세요.');
@@ -286,15 +286,29 @@ function buildDevicesJson_() {
     product.purchase_links.push({ store, url, ...(price_krw !== null ? { price_krw } : {}), in_stock });
   }
 
-  for (const [index, row] of categorySpecsInput.entries()) {
-    const product = productById.get(text_(row.device_id));
-    const specKey = text_(row.key);
-    if (!product) throw new Error('Category Specs에 없는 device_id (행 ' + (index + 2) + ').');
-    if (!specKey || Object.prototype.hasOwnProperty.call(product.category_specs, specKey)) throw new Error('비어 있거나 중복된 category_specs key (행 ' + (index + 2) + ').');
-    try {
-      product.category_specs[specKey] = JSON.parse(text_(row.value_json));
-    } catch (error) {
-      throw new Error('Category Specs.value_json이 올바른 JSON이 아닙니다 (행 ' + (index + 2) + ').');
+  if (categorySpecsInput.mode === 'legacy') {
+    for (const [index, row] of categorySpecsInput.rows.entries()) {
+      const product = productById.get(text_(row.device_id));
+      const specKey = text_(row.key);
+      if (!product) throw new Error('Category Specs에 없는 device_id (행 ' + (index + 2) + ').');
+      if (!specKey || Object.prototype.hasOwnProperty.call(product.category_specs, specKey)) throw new Error('비어 있거나 중복된 category_specs key (행 ' + (index + 2) + ').');
+      try {
+        product.category_specs[specKey] = JSON.parse(text_(row.value_json));
+      } catch (error) {
+        throw new Error('Category Specs.value_json이 올바른 JSON이 아닙니다 (행 ' + (index + 2) + ').');
+      }
+    }
+  } else {
+    // 신규 구조: 기기 종류별 스펙 필드 정의 탭. 제품별 값은 아직 내보내지 않고 정의만 검증한다.
+    const seenSpec = new Set();
+    for (const [index, row] of categorySpecsInput.rows.entries()) {
+      const deviceType = text_(row.device_type);
+      const fieldId = text_(row.field_id);
+      if (!idSet.has(deviceType)) throw new Error('Category Specs에 없는 device_type: ' + deviceType + ' (행 ' + (index + 2) + ').');
+      if (!fieldId) throw new Error('Category Specs에 빈 field_id가 있습니다 (행 ' + (index + 2) + ').');
+      const specKey = deviceType + '::' + fieldId;
+      if (seenSpec.has(specKey)) throw new Error('Category Specs 중복 정의: ' + specKey + ' (행 ' + (index + 2) + ').');
+      seenSpec.add(specKey);
     }
   }
 
@@ -361,6 +375,25 @@ function readSheetRows_(sheetName, requiredHeaders) {
       const header = requestedHeader.endsWith('?') ? requestedHeader.slice(0, -1) : requestedHeader;
       return [header, indexes[header] < 0 ? '' : row[indexes[header]]];
     })));
+}
+
+function readCategorySpecs_() {
+  const sheet = SpreadsheetApp.getActive().getSheetByName('Category Specs');
+  if (!sheet) throw new Error('필요한 탭을 찾지 못했습니다: Category Specs');
+  const values = sheet.getDataRange().getValues();
+  if (!values.length) throw new Error('Category Specs 탭에 헤더가 없습니다.');
+  const headers = values[0].map(value => text_(value));
+  if (headers.includes('device_id')) {
+    return { mode: 'legacy', rows: readSheetRows_('Category Specs', ['device_id', 'key', 'value_json']) };
+  }
+  const required = ['device_type', 'field_id'];
+  for (const header of required) {
+    if (!headers.includes(header)) throw new Error('Category Specs 탭에 ' + header + ' 헤더가 없습니다.');
+  }
+  const rows = values.slice(1)
+    .filter(row => row.some(value => text_(value) !== ''))
+    .map(row => Object.fromEntries(required.map(header => [header, row[headers.indexOf(header)]])));
+  return { mode: 'definitions', rows };
 }
 
 function text_(value) {

@@ -56,7 +56,7 @@
   <url><loc>https://shoppingthings.github.io/device/thingsone_motion_sensor.html</loc></url>
   <url><loc>https://shoppingthings.github.io/device/nanoleaf_essentials_bulb_3pack.html</loc></url>
   <url><loc>https://shoppingthings.github.io/device/aqara_light_sensor_t1.html</loc></url>
-  <url><loc>https://shoppingthings.github.io/device/aqara_motion_sensor_p1.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/aqara_high_precision_motion_sensor.html</loc></url>
   <url><loc>https://shoppingthings.github.io/device/aqara_smart_plug.html</loc></url>
   <url><loc>https://shoppingthings.github.io/device/aqara_doorlock_k100.html</loc></url>
   <url><loc>https://shoppingthings.github.io/device/aqara_door_sensor_p2.html</loc></url>
@@ -92,16 +92,16 @@
   <url><loc>https://shoppingthings.github.io/device/samsung_music_frame_wicked.html</loc></url>
   <url><loc>https://shoppingthings.github.io/device/sihas_aqm_300_w.html</loc></url>
   <url><loc>https://shoppingthings.github.io/device/sihas_hqm_300_wlv.html</loc></url>
-  <url><loc>https://shoppingthings.github.io/device/sihas_ccm_300_wz10.html</loc></url>
-  <url><loc>https://shoppingthings.github.io/device/sihas_wcm_300.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/sihas_ccm_300_wz10_zigbee.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/sihas_wcm_300_zigbee.html</loc></url>
   <url><loc>https://shoppingthings.github.io/device/sihas_ccm_300_w.html</loc></url>
   <url><loc>https://shoppingthings.github.io/device/sihas_acm_300_w.html</loc></url>
-  <url><loc>https://shoppingthings.github.io/device/sihas_pmm_300_1p.html</loc></url>
-  <url><loc>https://shoppingthings.github.io/device/sihas_pmm_300_3p.html</loc></url>
-  <url><loc>https://shoppingthings.github.io/device/sihas_sbm_300_rc.html</loc></url>
-  <url><loc>https://shoppingthings.github.io/device/sihas_sqm_300_wz.html</loc></url>
-  <url><loc>https://shoppingthings.github.io/device/sihas_sbm_300_wrzr.html</loc></url>
-  <url><loc>https://shoppingthings.github.io/device/sihas_sbm_300_wz.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/sihas_pmm_300_1p_zigbee.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/sihas_pmm_300_3p_zigbee.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/sihas_sbm_300_rc_zigbee.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/sihas_sqm_300_wz_zigbee.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/sihas_sbm_300_wrzr_zigbee.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/sihas_sbm_300_wz_zigbee.html</loc></url>
   <url><loc>https://shoppingthings.github.io/device/sihas_stm_300_w.html</loc></url>
   <url><loc>https://shoppingthings.github.io/device/sihas_lcm_300_w.html</loc></url>
   <url><loc>https://shoppingthings.github.io/device/sihas_ism_300_z.html</loc></url>
@@ -109,7 +109,7 @@
   <url><loc>https://shoppingthings.github.io/device/sihas_fam_300.html</loc></url>
   <url><loc>https://shoppingthings.github.io/device/sihas_gcm_300w.html</loc></url>
   <url><loc>https://shoppingthings.github.io/device/sihas_tcm_300_w.html</loc></url>
-  <url><loc>https://shoppingthings.github.io/device/sihas_tcm_300.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/sihas_tcm_300_zigbee.html</loc></url>
   <url><loc>https://shoppingthings.github.io/device/sihas_dlm_300_z.html</loc></url>
   <url><loc>https://shoppingthings.github.io/device/sihas_dio_300_z.html</loc></url>
   <url><loc>https://shoppingthings.github.io/device/sihas_hp_920f_dlm.html</loc></url>
@@ -117,8 +117,7 @@
   <url><loc>https://shoppingthings.github.io/device/sihas_sdm_300_cg.html</loc></url>
   <url><loc>https://shoppingthings.github.io/device/sihas_sdm_300_w.html</loc></url>
   <url><loc>https://shoppingthings.github.io/device/sihas_pim_300_w.html</loc></url>
-  <url><loc>https://shoppingthings.github.io/device/sihas_rxm_300_w.html</loc></url>
-  <url><loc>https://shoppingthings.github.io/device/sihas_hpm_300_wz.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/sihas_hpm_300_wz_zigbee.html</loc></url>
   <url><loc>https://shoppingthings.github.io/device/sihas_tqm_300_zb.html</loc></url>
   <url><loc>https://shoppingthings.github.io/device/sihas_sbm_300_zb.html</loc></url>
   <url><loc>https://shoppingthings.github.io/device/sihas_sqm_300_zb4.html</loc></url>
@@ -128,7 +127,6 @@
   <url><loc>https://shoppingthings.github.io/device/sihas_osm_300_zb.html</loc></url>
   <url><loc>https://shoppingthings.github.io/device/sihas_dsm_300_zb.html</loc></url>
   <url><loc>https://shoppingthings.github.io/device/sihas_bsm_300_zb.html</loc></url>
-  <url><loc>https://shoppingthings.github.io/device/sihas_sgw_300.html</loc></url>
   <url><loc>https://shoppingthings.github.io/device/sihas_dms_300_zb.html</loc></url>
   <url><loc>https://shoppingthings.github.io/device/sihas_rbm_300_w.html</loc></url>
   <url><loc>https://shoppingthings.github.io/device/sihas_hqm_300_zbrf.html</loc></url>
@@ -484,11 +482,42 @@
   <url><loc>https://shoppingthings.github.io/device/kt_relax_home_camera_ktgkw_hc01.html</loc></url>
   <url><loc>https://shoppingthings.github.io/device/samsung_ai_door_cam_sdc_xkorbs1.html</loc></url>
   <url><loc>https://shoppingthings.github.io/device/aqara_camera_hub_g350.html</loc></url>
-  <url><loc>https://shoppingthings.github.io/device/ikea_fyrtur_blind.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/samsung_canvas_the_hifi_s99h.html</loc></url>
   <url><loc>https://shoppingthings.github.io/device/tuya_zigbee_cob_led_strip_24v.html</loc></url>
   <url><loc>https://shoppingthings.github.io/device/tuya_s06_pro_ir_remote.html</loc></url>
   <url><loc>https://shoppingthings.github.io/device/solum_smarttag_plus.html</loc></url>
   <url><loc>https://shoppingthings.github.io/device/ikea_tradfri_color_bulb.html</loc></url>
   <url><loc>https://shoppingthings.github.io/device/samsung_infinite_ai_air_purifier_100.html</loc></url>
   <url><loc>https://shoppingthings.github.io/device/samsung_infinite_ai_air_purifier_33.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/aqara_motion_sensor_p1.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/tplink_tapo_t315.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/girier_jr_zpm01.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/tuya_zg_204zm.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/hobeian_zg_101zl.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/moes_ers_10tzbvk_aa.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/tuya_th03pro_wifi.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/xiaomi_fan_pro_2_bplds03dm.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/smartmi_humidifier_3_ca6.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/xiaomi_air_purifier_4_mb5.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/xiaomi_humidifier_2_mjjsq05dy.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/tuya_zs06_zigbee_ir_remote.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/tuya_co2_sensor_tze204_ogkdpgy2.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/samsung_nz85c6058gk.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/aqara_floor_lamp_t1_lb_l18d.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/aqara_permanent_outdoor_lights_h1.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/samsung_infinite_ai_induction_cc99f63u1ds.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/samsung_bespoke_ai_washer_wf90j.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/samsung_bespoke_ai_wd70j.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/philips_hue_play_screen_sync.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/thingsone_motion_sensor_iot_mtp03.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/sihas_ccm_300_wz10_wifi.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/sihas_wcm_300_wifi.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/sihas_pmm_300_1p_wifi.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/sihas_pmm_300_3p_wifi.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/sihas_sbm_300_rc_wifi.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/sihas_sqm_300_wz_wifi.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/sihas_sbm_300_wrzr_wifi.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/sihas_sbm_300_wz_wifi.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/sihas_tcm_300_wifi.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/sihas_hpm_300_wz_wifi.html</loc></url>
 </urlset>

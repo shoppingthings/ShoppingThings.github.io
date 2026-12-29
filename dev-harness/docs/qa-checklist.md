@@ -48,6 +48,9 @@
 - [ ] 섹션을 처음 볼 때 인트로가 한 번 다시 재생된다
 - [ ] `제품 데이터`·`구매 정보` 글자 크기와 행 간격이 서로 일치한다
 - [ ] `Protocols` 값이 정해진 순서(Zigbee → Z-Wave → LAN → HCA → Galaxy Find Network → Wi-Fi → Matter → Thread → Bluetooth)로 나온다
+- [ ] `제품 스펙` 섹션(`datas/specs.json` lazy-load)이 상세에서만 로드되고, 스펙 행과 프로토콜 식별정보가 분리 표시된다 (`fcc_id` 숨김, `true/false`→예/아니오, 단위 포함)
+- [ ] `SmartThings에서 보이는 기능` capability 칩이 표시되고, 상속(`type_profile`)이 섞이면 "예상" 문구가 함께 보인다
+- [ ] 스펙이 없는 제품·`specs.json` 로드 실패 시 스펙 섹션이 사라지며 상세 나머지는 정상 동작한다
 - [ ] 리뷰 카드에 추천·댓글·조회수와 마지막 업데이트 날짜가 표시된다
 - [ ] 리뷰 정렬(최신순/인기도순/오래된순)이 동작한다
 - [ ] 리뷰 제목·내용이 해당 제품(브랜드·모델명·통칭)과 맞는다 — 다른 제품 전용 리뷰가 섞이지 않았다
@@ -124,9 +127,11 @@
 
 - [ ] 첫 로드가 3초 이내 (로컬 기준 1초 이내 권장)
 - [ ] `datas/devices.json` 크기와 파싱 시간이 허용 범위
-- [ ] 카탈로그 429개 카드 렌더링이 1초 이내
+- [ ] 카탈로그 전체 카드 렌더링이 1초 이내 (제품 수 증가 시 재측정)
 - [ ] 메모리 누수 없음 (화면 전환 반복 후)
 - [ ] 서비스 워커 캐시가 정상 설치된다
+- [ ] 서비스 워커 v10: 로컬 precache가 `allSettled`로 설치되고 캐시에 항목이 남으며 구 캐시가 정리된다 (CDN은 precache에 넣지 않음)
+- [ ] 오프라인/캐시 미스 시 `datas/specs.json`이 없어도 상세는 스펙 섹션 없이 정상 동작하고, CDN 미캐시로 인한 스타일 한계가 알려진 범위인지 확인한다
 
 ## 14. 반응형 · 화면
 
@@ -200,12 +205,16 @@
 - [ ] JSON-LD가 유효하다: 홈 `WebSite`, 제품 상세 `Product` + `BreadcrumbList` + `Offer`
 - [ ] JSON-LD 값이 화면에 보이는 내용과 일치한다 (제품명·가격 날조 금지)
 - [ ] canonical · og:url · sitemap · JSON-LD의 URL이 서로 일치한다
+- [ ] 동적 메타는 렌더 후와 정적 HTML을 나눠 확인한다: 제품 상세에서 canonical·description·og·Product JSON-LD가 제품별로 바뀌고, 정적 head(루트)에도 상대 `og:image` 같은 잔존 오류가 없다
+- [ ] `og:url` 엘리먼트가 실제로 존재한다 (JS가 없는 엘리먼트를 `setAttribute`로 만들지는 못한다)
 
 ### 9-3. 검색 친화성 · 품질
 
 - [ ] 핵심 콘텐츠(제품명·설명·리뷰)가 초기 HTML에 있거나 크롤러 렌더링으로 읽힌다
 - [ ] 내부 이동이 `<a href>`로 되어 있다 (onclick/div만으로 이동하지 않는다)
 - [ ] 제품 상세마다 고유 URL · title · description · canonical을 가진다
+- [ ] SEO 생성 페이지(`tools/generate-seo-pages.mjs` 산출물 `device/<id>.html`)를 배포한다면: `<noscript>` 본문·제품별 title/canonical/OG/Product JSON-LD·`/?iotdevice=` 복귀가 동작하고, 생성 시 지워지는 `device/index.html` 리다이렉트와 sitemap URL 방식(`?iotdevice=` vs `/device/`)이 의도와 일치한다
+- [ ] 생성 페이지 수×복사본 용량(파일당 `index.html` 전체 복사본)이 배포 한도와 동기화 시간 안에 드는지 확인한다
 - [ ] Lighthouse SEO 90 이상, Core Web Vitals(LCP/CLS/INP) 목표치 충족
 - [ ] 모바일 390px에서 콘텐츠가 잘리지 않고 viewport 설정이 올바르다
 - [ ] 이미지에 `width`/`height` 또는 `aspect-ratio`가 있어 레이아웃 이동(CLS)이 없다
@@ -243,18 +252,19 @@
 - [ ] 검색 결과 스니펫이 실제 title/description과 일치하고 잘림·중복이 없는지 확인한다
 - [ ] sitemap 제출 URL과 실제 색인 URL을 대조해 미색인 목록을 남긴다
 
-## 알려진 문제 (2026-12-24 점검 기준, 2026-12-25 재검증)
+## 알려진 문제 (2026-12-24 점검 기준, 2026-12-28 재검증)
 
 | 항목 | 내용 | 상태 |
 | :--- | :--- | :--- |
-| Automation Score | 허브만 있어도 136/100으로 표시됨. 게이지 바는 100%로 잘려 숫자와 불일치 (재검증) | 미수정 |
-| 서비스 워커 | 캐시 `shoppingthings-cache-v9` 0건. Tailwind CDN 포함 `cache.addAll` 실패 패턴 유지 (재검증) | 미수정 |
-| 아이콘 404 | 카탈로그 로드 시 404 18건(기기/프로토콜 아이콘 폴백 과정). 최종 깨진 이미지는 없음 | 미수정 |
+| Automation Score | 기본 상태 48/100, 게이지 48%로 일치 (2026-12-28 재검증) | 해소 |
+| 서비스 워커 | v10 precache 26건 설치되고 구 v9 정리됨. CDN·`specs.json`은 의도적 미포함 (재검증) | 해소 |
+| 아이콘 404 | 카탈로그 로드 시 404 7건으로 감소(프로필 아이콘 폴백 6 + 갤럭시 홈 미니 webp 1). 최종 깨진 이미지는 없음 | 미수정 |
 | 다크 모드 | 토글 `#act-theme`가 GNB 더보기 메뉴 안에만 있어 발견하기 어려움 (재검증) | 개선 검토 |
-| SEO | `og:image` 상대 경로, `og:url` 없음, `twitter:card`에 이미지 경로, canonical 전 페이지 `/` 고정, 제품 상세 JSON-LD 없음. 제품 `title`만 동적 변경됨 | 미수정 |
-| 웹 표준 | 이미지 alt 누락 1건(`hub.png`), 이름 없는 닫기 버튼 1건 | 미수정 |
-| 팝업 | 튜토리얼·엣지드라이버 팝업(`#tutorial-modal` 공통)이 ESC/배경 클릭으로 닫히지 않음 (재검증) | 미수정 |
-| doctor | `audit-images`가 `images/devices/aqara_curtain_motor_b1` 폴더 EPERM으로 실패. 카탈로그 검증 자체는 통과 | 확인 필요 |
+| SEO | 정적 head·런타임 메타는 수정됨(절대 `og:image`, `og:url` 존재, 제품별 canonical/Product JSON-LD). `BreadcrumbList`/`Offer` 없음, SEO 생성 페이지(`device/*.html`)는 미배포 상태 | 부분 해소 |
+| 웹 표준 | 이미지 alt 누락 1건(`hub.png`, 재검증), 이름 없는 닫기 버튼 1건(12-25 확인) | 미수정 |
+| 팝업 | ESC·배경 클릭 모두 닫힘 확인 (2026-12-28 재검증) | 해소 |
+| 상세 스펙 표기 | 일부 boolean 스펙 값이 영문 `Yes`로 표시되고, `specs.json`에 제품 없는 고아 키 1개 | 확인 필요 |
+| doctor | 전체 통과(경고: jpg 205개·미사용 이미지 13개·`one-ui-design-system.md` 누락). EPERM 재현 안 됨 | 해소 |
 | SSO | 현재 사이트에 로그인 기능 없음 (비로그인 사용 전제) | 해당 없음 |
 
 ## 최근 점검 기록
@@ -264,3 +274,4 @@
 | 2026-12-24 | 통과 24 / 문제 4 | 라우팅·카탈로그·상세·도움말·자동화·다크모드·모바일 내비 확인 |
 | 2026-12-24 (2차) | 반응형 9구간 통과 / SEO·표준·팝업 문제 추가 | 280~1920px 가로 스크롤 없음, 로드 1.1초, SEO·alt·ESC 닫기 문제 발견 |
 | 2026-12-25 | 알려진 문제 재검증 FAIL 8 | ISS-001~006·웹 표준·doctor 재현 확인. 상세는 `qa-log.tsv` RUN-2026-12-25 |
+| 2026-12-28 | 대규모 변경 QA PASS 6 / FAIL 2 | 스펙·동적 SEO·SW v10 검증, ISS-001/002/006/007 해소 확인. 상세는 `qa-log.tsv` RUN-2026-12-28-2 |
