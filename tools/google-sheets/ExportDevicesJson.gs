@@ -37,7 +37,7 @@ function buildDevicesJson_() {
   const hubRequirementsInput = readSheetRows_('Hub Requirements', ['device_id', 'protocol']);
   const productCapabilitiesInput = readSheetRows_('Product Capabilities', ['device_id', 'capability']);
   const reviewsInput = readSheetRows_('Community Reviews', [
-    'device_id', 'source', 'title', 'url', 'author?', 'author_type?', 'published_at?', 'published_date?', 'image?', 'comment_count?', 'like_count?', 'view_count?',
+    'device_id', 'source', 'title', 'url', 'author?', 'author_type?', 'published_at?', 'published_date?', 'image?', 'comment_count?', 'like_count?', 'view_count?', 'post_prefix?',
   ]);
   const purchaseLinksInput = readSheetRows_('Purchase Links', [
     'device_id', 'store', 'url', 'price_krw', 'in_stock',
@@ -256,6 +256,7 @@ function buildDevicesJson_() {
     const comment_count = commentCountRaw === '' ? null : Number(commentCountRaw);
     const like_count = likeCountRaw === '' ? null : Number(likeCountRaw);
     const view_count = viewCountRaw === '' ? null : Number(viewCountRaw);
+    const post_prefix = text_(row.post_prefix);
     if (!product) throw new Error('Community Reviews에 없는 device_id (행 ' + (index + 2) + ').');
     if (!source || !title || !/^https?:\/\//i.test(url)) throw new Error('Community Reviews 필수값을 확인하세요 (행 ' + (index + 2) + ').');
     if (published_date && !/^\d{4}-\d{2}-\d{2}$/.test(published_date)) throw new Error('published_date는 YYYY-MM-DD 형식이어야 합니다 (행 ' + (index + 2) + ').');
@@ -269,6 +270,7 @@ function buildDevicesJson_() {
       ...(comment_count !== null && Number.isFinite(comment_count) ? { comment_count } : {}),
       ...(like_count !== null && Number.isFinite(like_count) ? { like_count } : {}),
       ...(view_count !== null && Number.isFinite(view_count) ? { view_count } : {}),
+      ...(post_prefix ? { post_prefix } : {}),
     });
   }
 

@@ -1,4 +1,21 @@
 {
+ "abko_padbank_pb4s": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "switch",
+    "name": "전원",
+    "source": "wwst_news",
+    "confidence": "medium"
+   }
+  ]
+ },
  "aeotec_pico_duo_switch": {
   "specs": [
    {
@@ -469,6 +486,29 @@
    }
   ]
  },
+ "apex_intec_wellbing_led_giot": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "switch",
+    "name": "전원",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "switchLevel",
+    "name": "레벨 조절",
+    "source": "wwst_news",
+    "confidence": "medium"
+   }
+  ]
+ },
  "aqara_bath_heater_t1_br_x01e": {
   "specs": [
    {
@@ -559,6 +599,35 @@
     "id": "switch8",
     "name": "switch8",
     "source": "type_profile",
+    "confidence": "medium"
+   }
+  ]
+ },
+ "aqara_bathroom_heater_h1": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "fanSpeed",
+    "name": "Fan Speed",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "switch",
+    "name": "전원",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "thermostatMode",
+    "name": "Thermostat Mode",
+    "source": "wwst_news",
     "confidence": "medium"
    }
   ]
@@ -2870,6 +2939,29 @@
    }
   ]
  },
+ "aqara_doorlock_j200": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "battery",
+    "name": "배터리",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "lock",
+    "name": "도어락",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_news",
+    "confidence": "medium"
+   }
+  ]
+ },
  "aqara_doorlock_k100": {
   "specs": [
    {
@@ -4120,6 +4212,35 @@
    }
   ]
  },
+ "aqara_led_strip_driver_znddmk11lm": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "colorTemperature",
+    "name": "색온도",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "switch",
+    "name": "전원",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "switchLevel",
+    "name": "레벨 조절",
+    "source": "wwst_news",
+    "confidence": "medium"
+   }
+  ]
+ },
  "aqara_light_sensor_t1": {
   "specs": [
    {
@@ -4416,6 +4537,29 @@
     "id": "switch",
     "name": "전원",
     "source": "type_profile",
+    "confidence": "medium"
+   }
+  ]
+ },
+ "aqara_light_switch_h2_us": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "button",
+    "name": "버튼",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "switch",
+    "name": "전원",
+    "source": "wwst_news",
     "confidence": "medium"
    }
   ]
@@ -5693,6 +5837,23 @@
    }
   ]
  },
+ "broadlink_universal_remote_rm4": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "bridge",
+    "name": "브릿지",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_news",
+    "confidence": "medium"
+   }
+  ]
+ },
  "brunt_blind_engine": {
   "specs": [],
   "capabilities": [
@@ -6143,107 +6304,65 @@
    }
   ]
  },
- "commax_cdl_615p": {
-  "specs": [
-   {
-    "field_id": "auto_lock",
-    "name_ko": "자동 잠금",
-    "value": "TRUE",
-    "unit": "",
-    "confidence": "medium"
-   },
-   {
-    "field_id": "battery_type",
-    "name_ko": "배터리",
-    "value": "AA",
-    "unit": "",
-    "confidence": "medium"
-   },
-   {
-    "field_id": "emergency_power",
-    "name_ko": "비상 전원",
-    "value": "TRUE",
-    "unit": "",
-    "confidence": "medium"
-   },
-   {
-    "field_id": "fire_detection",
-    "name_ko": "화재 감지 연동",
-    "value": "TRUE",
-    "unit": "",
-    "confidence": "low"
-   },
-   {
-    "field_id": "lock_type",
-    "name_ko": "형태",
-    "value": "푸시풀",
-    "unit": "",
-    "confidence": "medium"
-   },
-   {
-    "field_id": "manufacturer_name",
-    "name_ko": "manufacturer_name",
-    "value": "COMMAX",
-    "unit": "",
-    "confidence": "medium"
-   },
-   {
-    "field_id": "model_id",
-    "name_ko": "model_id",
-    "value": "CDL-615P",
-    "unit": "",
-    "confidence": "medium"
-   },
-   {
-    "field_id": "tamper_alert",
-    "name_ko": "파손/탈착 경보",
-    "value": "TRUE",
-    "unit": "",
-    "confidence": "low"
-   },
-   {
-    "field_id": "unlock_methods",
-    "name_ko": "열림 방식",
-    "value": "지문;비밀번호;카드",
-    "unit": "",
-    "confidence": "medium"
-   }
-  ],
+ "cas_bfa_s6": {
+  "specs": [],
   "capabilities": [
    {
-    "id": "battery",
-    "name": "배터리",
-    "source": "type_profile",
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_news",
     "confidence": "medium"
-   },
+   }
+  ]
+ },
+ "cendori_v1000mos_bce": {
+  "specs": [],
+  "capabilities": [
    {
-    "id": "firmwareUpdate",
-    "name": "펌웨어 업데이트",
-    "source": "type_profile",
-    "confidence": "medium"
-   },
-   {
-    "id": "lock",
-    "name": "도어락",
-    "source": "type_profile",
-    "confidence": "medium"
-   },
-   {
-    "id": "lockCodes",
-    "name": "Lock Codes",
-    "source": "type_profile",
+    "id": "fanSpeed",
+    "name": "Fan Speed",
+    "source": "wwst_news",
     "confidence": "medium"
    },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "type_profile",
+    "source": "wwst_news",
     "confidence": "medium"
    },
    {
-    "id": "tamperAlert",
-    "name": "탬퍼 알림",
-    "source": "type_profile",
+    "id": "switch",
+    "name": "전원",
+    "source": "wwst_news",
+    "confidence": "medium"
+   }
+  ]
+ },
+ "cityfarm_green_maker_ctfwh01": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "relativeHumidityMeasurement",
+    "name": "습도 측정",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "switch",
+    "name": "전원",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "temperatureMeasurement",
+    "name": "온도 측정",
+    "source": "wwst_news",
     "confidence": "medium"
    }
   ]
@@ -6415,6 +6534,69 @@
    }
   ]
  },
+ "cuckoo_crp_nhtrnl0610tfgw": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "switch",
+    "name": "전원",
+    "source": "wwst_news",
+    "confidence": "medium"
+   }
+  ]
+ },
+ "cuckoo_crp_nhtrnl1010tfgw": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "switch",
+    "name": "전원",
+    "source": "wwst_news",
+    "confidence": "medium"
+   }
+  ]
+ },
+ "daesung_dhr_160": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "temperatureMeasurement",
+    "name": "온도 측정",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "thermostatHeatingSetpoint",
+    "name": "난방 설정 온도",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "thermostatMode",
+    "name": "Thermostat Mode",
+    "source": "wwst_news",
+    "confidence": "medium"
+   }
+  ]
+ },
  "dawon_power_strip_pm_m130_we": {
   "specs": [
    {
@@ -6504,6 +6686,23 @@
     "id": "switch",
     "name": "전원",
     "source": "type_profile",
+    "confidence": "medium"
+   }
+  ]
+ },
+ "dawon_zigbee_signal_interlock": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "contactSensor",
+    "name": "문열림 감지",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_news",
     "confidence": "medium"
    }
   ]
@@ -6719,6 +6918,29 @@
    }
   ]
  },
+ "dreame_navo_e10": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "battery",
+    "name": "배터리",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "lock",
+    "name": "도어락",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_news",
+    "confidence": "medium"
+   }
+  ]
+ },
  "dreame_x50_master": {
   "specs": [
    {
@@ -6871,6 +7093,62 @@
     "id": "windowShadePreset",
     "name": "Window Shade Preset",
     "source": "type_profile",
+    "confidence": "medium"
+   }
+  ]
+ },
+ "easytag_card_tracker_1s": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "battery",
+    "name": "배터리",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_news",
+    "confidence": "medium"
+   }
+  ]
+ },
+ "ehong_tag1": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "battery",
+    "name": "배터리",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_news",
+    "confidence": "medium"
+   }
+  ]
+ },
+ "eunsung_dbike_505_erg": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_news",
+    "confidence": "medium"
+   }
+  ]
+ },
+ "eunsung_speedy_z80_erg": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_news",
     "confidence": "medium"
    }
   ]
@@ -7051,6 +7329,98 @@
     "id": "switch",
     "name": "전원",
     "source": "type_profile",
+    "confidence": "medium"
+   }
+  ]
+ },
+ "firstled_dynamic_lite_series": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "button",
+    "name": "버튼",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "switch",
+    "name": "전원",
+    "source": "wwst_news",
+    "confidence": "medium"
+   }
+  ]
+ },
+ "firstled_guanzhi_series": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "button",
+    "name": "버튼",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "switch",
+    "name": "전원",
+    "source": "wwst_news",
+    "confidence": "medium"
+   }
+  ]
+ },
+ "firstled_matrix_series": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "button",
+    "name": "버튼",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "switch",
+    "name": "전원",
+    "source": "wwst_news",
+    "confidence": "medium"
+   }
+  ]
+ },
+ "firstled_punk_series": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "button",
+    "name": "버튼",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "switch",
+    "name": "전원",
+    "source": "wwst_news",
     "confidence": "medium"
    }
   ]
@@ -9849,6 +10219,76 @@
    }
   ]
  },
+ "haojai_switch_hjmt_3b3s1d": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "battery",
+    "name": "배터리",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "button",
+    "name": "버튼",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "switch",
+    "name": "전원",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "switchLevel",
+    "name": "레벨 조절",
+    "source": "wwst_news",
+    "confidence": "medium"
+   }
+  ]
+ },
+ "haojai_switch_hjmt_6b3s1d": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "battery",
+    "name": "배터리",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "button",
+    "name": "버튼",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "switch",
+    "name": "전원",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "switchLevel",
+    "name": "레벨 조절",
+    "source": "wwst_news",
+    "confidence": "medium"
+   }
+  ]
+ },
  "hatinlu_s_pillow_relax": {
   "specs": [
    {
@@ -9895,6 +10335,29 @@
    }
   ],
   "capabilities": []
+ },
+ "havells_adonia_whv2": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "switch",
+    "name": "전원",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "temperatureMeasurement",
+    "name": "온도 측정",
+    "source": "wwst_news",
+    "confidence": "medium"
+   }
+  ]
  },
  "heiman_smart_smoke_sensor_s1_m": {
   "specs": [
@@ -11269,112 +11732,6 @@
     "confidence": "medium"
    },
    {
-    "field_id": "color_support",
-    "name_ko": "컬러 지원",
-    "value": "백색",
-    "unit": "",
-    "confidence": "high"
-   },
-   {
-    "field_id": "color_temp_range",
-    "name_ko": "색온도 범위",
-    "value": "2200-6500",
-    "unit": "K",
-    "confidence": "medium"
-   },
-   {
-    "field_id": "dimming",
-    "name_ko": "조광",
-    "value": "TRUE",
-    "unit": "",
-    "confidence": "high"
-   },
-   {
-    "field_id": "install_type",
-    "name_ko": "설치 방식",
-    "value": "직부",
-    "unit": "",
-    "confidence": "high"
-   },
-   {
-    "field_id": "manufacturer_name",
-    "name_ko": "제조사 이름 (Manufacturer Name)",
-    "value": "Philips",
-    "unit": "-",
-    "confidence": "high"
-   },
-   {
-    "field_id": "motion_sensor",
-    "name_ko": "모션센서 내장",
-    "value": "FALSE",
-    "unit": "",
-    "confidence": "medium"
-   },
-   {
-    "field_id": "night_light",
-    "name_ko": "수면등/상시등",
-    "value": "TRUE",
-    "unit": "",
-    "confidence": "medium"
-   },
-   {
-    "field_id": "remote_included",
-    "name_ko": "리모컨 포함",
-    "value": "TRUE",
-    "unit": "",
-    "confidence": "medium"
-   }
-  ],
-  "capabilities": [
-   {
-    "id": "refresh",
-    "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
-   },
-   {
-    "id": "samsungim.hueSyncMode",
-    "name": "samsungim.hueSyncMode",
-    "source": "type_profile",
-    "confidence": "medium"
-   },
-   {
-    "id": "statelessSwitchLevelStep",
-    "name": "Stateless Switch Level Step",
-    "source": "type_profile",
-    "confidence": "medium"
-   },
-   {
-    "id": "switch",
-    "name": "전원",
-    "source": "type_profile",
-    "confidence": "medium"
-   },
-   {
-    "id": "switchLevel",
-    "name": "레벨 조절",
-    "source": "type_profile",
-    "confidence": "medium"
-   }
-  ]
- },
- "hue_enrave_ceiling": {
-  "specs": [
-   {
-    "field_id": "ai_adaptive_lighting",
-    "name_ko": "AI 적응형 조명",
-    "value": "TRUE",
-    "unit": "",
-    "confidence": "medium"
-   },
-   {
-    "field_id": "backlight",
-    "name_ko": "백라이트",
-    "value": "없음",
-    "unit": "",
-    "confidence": "medium"
-   },
-   {
     "field_id": "brightness",
     "name_ko": "밝기",
     "value": "6100",
@@ -12534,112 +12891,6 @@
   ]
  },
  "hue_infuse": {
-  "specs": [
-   {
-    "field_id": "ai_adaptive_lighting",
-    "name_ko": "AI 적응형 조명",
-    "value": "TRUE",
-    "unit": "",
-    "confidence": "medium"
-   },
-   {
-    "field_id": "backlight",
-    "name_ko": "백라이트",
-    "value": "없음",
-    "unit": "",
-    "confidence": "medium"
-   },
-   {
-    "field_id": "color_support",
-    "name_ko": "컬러 지원",
-    "value": "RGB",
-    "unit": "",
-    "confidence": "high"
-   },
-   {
-    "field_id": "color_temp_range",
-    "name_ko": "색온도 범위",
-    "value": "2000-6500",
-    "unit": "K",
-    "confidence": "high"
-   },
-   {
-    "field_id": "dimming",
-    "name_ko": "조광",
-    "value": "TRUE",
-    "unit": "",
-    "confidence": "high"
-   },
-   {
-    "field_id": "install_type",
-    "name_ko": "설치 방식",
-    "value": "직부",
-    "unit": "",
-    "confidence": "high"
-   },
-   {
-    "field_id": "manufacturer_name",
-    "name_ko": "제조사 이름 (Manufacturer Name)",
-    "value": "Philips",
-    "unit": "-",
-    "confidence": "high"
-   },
-   {
-    "field_id": "motion_sensor",
-    "name_ko": "모션센서 내장",
-    "value": "FALSE",
-    "unit": "",
-    "confidence": "medium"
-   },
-   {
-    "field_id": "night_light",
-    "name_ko": "수면등/상시등",
-    "value": "TRUE",
-    "unit": "",
-    "confidence": "medium"
-   },
-   {
-    "field_id": "remote_included",
-    "name_ko": "리모컨 포함",
-    "value": "TRUE",
-    "unit": "",
-    "confidence": "medium"
-   }
-  ],
-  "capabilities": [
-   {
-    "id": "refresh",
-    "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
-   },
-   {
-    "id": "samsungim.hueSyncMode",
-    "name": "samsungim.hueSyncMode",
-    "source": "type_profile",
-    "confidence": "medium"
-   },
-   {
-    "id": "statelessSwitchLevelStep",
-    "name": "Stateless Switch Level Step",
-    "source": "type_profile",
-    "confidence": "medium"
-   },
-   {
-    "id": "switch",
-    "name": "전원",
-    "source": "type_profile",
-    "confidence": "medium"
-   },
-   {
-    "id": "switchLevel",
-    "name": "레벨 조절",
-    "source": "type_profile",
-    "confidence": "medium"
-   }
-  ]
- },
- "hue_infuse_ceiling": {
   "specs": [
    {
     "field_id": "ai_adaptive_lighting",
@@ -15046,6 +15297,41 @@
    }
   ]
  },
+ "hyundai_sonata_the_edge_hybrid": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "lock",
+    "name": "도어락",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "switch",
+    "name": "전원",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "temperatureMeasurement",
+    "name": "온도 측정",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "thermostatMode",
+    "name": "Thermostat Mode",
+    "source": "wwst_news",
+    "confidence": "medium"
+   }
+  ]
+ },
  "hyundai_the_all_new_grandeur": {
   "specs": [
    {
@@ -15149,6 +15435,41 @@
     "name": "Thermostat Mode",
     "source": "type_profile",
     "confidence": "low"
+   }
+  ]
+ },
+ "hyundai_the_all_new_grandeur_hybrid": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "lock",
+    "name": "도어락",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "switch",
+    "name": "전원",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "temperatureMeasurement",
+    "name": "온도 측정",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "thermostatMode",
+    "name": "Thermostat Mode",
+    "source": "wwst_news",
+    "confidence": "medium"
    }
   ]
  },
@@ -15378,6 +15699,41 @@
    }
   ]
  },
+ "hyundai_the_all_new_kona_hybrid": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "lock",
+    "name": "도어락",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "switch",
+    "name": "전원",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "temperatureMeasurement",
+    "name": "온도 측정",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "thermostatMode",
+    "name": "Thermostat Mode",
+    "source": "wwst_news",
+    "confidence": "medium"
+   }
+  ]
+ },
  "hyundai_the_all_new_nexo_nh2": {
   "specs": [
    {
@@ -15576,6 +15932,41 @@
    }
   ]
  },
+ "hyundai_the_all_new_palisade_hybrid": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "lock",
+    "name": "도어락",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "switch",
+    "name": "전원",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "temperatureMeasurement",
+    "name": "온도 측정",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "thermostatMode",
+    "name": "Thermostat Mode",
+    "source": "wwst_news",
+    "confidence": "medium"
+   }
+  ]
+ },
  "hyundai_the_all_new_santa_fe": {
   "specs": [
    {
@@ -15672,6 +16063,41 @@
     "name": "Thermostat Mode",
     "source": "type_profile",
     "confidence": "low"
+   }
+  ]
+ },
+ "hyundai_the_all_new_santa_fe_hybrid": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "lock",
+    "name": "도어락",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "switch",
+    "name": "전원",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "temperatureMeasurement",
+    "name": "온도 측정",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "thermostatMode",
+    "name": "Thermostat Mode",
+    "source": "wwst_news",
+    "confidence": "medium"
    }
   ]
  },
@@ -15898,6 +16324,41 @@
     "name": "Thermostat Mode",
     "source": "type_profile",
     "confidence": "low"
+   }
+  ]
+ },
+ "hyundai_the_new_tucson_hybrid": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "lock",
+    "name": "도어락",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "switch",
+    "name": "전원",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "temperatureMeasurement",
+    "name": "온도 측정",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "thermostatMode",
+    "name": "Thermostat Mode",
+    "source": "wwst_news",
+    "confidence": "medium"
    }
   ]
  },
@@ -16473,6 +16934,60 @@
     "confidence": "medium"
    }
   ]
+ },
+ "ikea_fyrtur_blind": {
+  "specs": [
+   {
+    "field_id": "manufacturer_name",
+    "name_ko": "제조사 이름 (Manufacturer Name)",
+    "value": "IKEA",
+    "unit": "-",
+    "confidence": "high"
+   },
+   {
+    "field_id": "model_id",
+    "name_ko": "모델 ID (Model Identifier)",
+    "value": "E1757",
+    "unit": "-",
+    "confidence": "high"
+   },
+   {
+    "field_id": "position_control",
+    "name_ko": "위치 제어 %",
+    "value": "TRUE",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "power_source",
+    "name_ko": "전원",
+    "value": "배터리",
+    "unit": "",
+    "confidence": "medium"
+   },
+   {
+    "field_id": "slat_tilt",
+    "name_ko": "슬랫 각도 조절",
+    "value": "FALSE",
+    "unit": "",
+    "confidence": "medium"
+   },
+   {
+    "field_id": "solar_panel",
+    "name_ko": "태양광 패널",
+    "value": "없음",
+    "unit": "",
+    "confidence": "medium"
+   },
+   {
+    "field_id": "type",
+    "name_ko": "종류",
+    "value": "롤스크린",
+    "unit": "",
+    "confidence": "high"
+   }
+  ],
+  "capabilities": []
  },
  "ikea_grillplats_plug_e2491": {
   "specs": [
@@ -19407,6 +19922,29 @@
    }
   ]
  },
+ "jung_matter_button_matsls995ww": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "battery",
+    "name": "배터리",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "button",
+    "name": "버튼",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_news",
+    "confidence": "medium"
+   }
+  ]
+ },
  "kb_skypass_iot_card": {
   "specs": [
    {
@@ -21416,6 +21954,35 @@
    }
   ]
  },
+ "ledvance_plug_compact_eu_em_t": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "energyMeter",
+    "name": "에너지 측정",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "powerMeter",
+    "name": "전력 측정",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "switch",
+    "name": "전원",
+    "source": "wwst_news",
+    "confidence": "medium"
+   }
+  ]
+ },
  "ledvance_smart_ceiling_55w_sq": {
   "specs": [
    {
@@ -21752,93 +22319,6 @@
    }
   ]
  },
- "lg_puricare_bath_air_system_m_x0120basr": {
-  "specs": [
-   {
-    "field_id": "airflow",
-    "name_ko": "풍량",
-    "value": "120",
-    "unit": "m³/h",
-    "confidence": "high"
-   },
-   {
-    "field_id": "damper",
-    "name_ko": "역류방지 댐퍼",
-    "value": "TRUE",
-    "unit": "",
-    "confidence": "medium"
-   },
-   {
-    "field_id": "install_size",
-    "name_ko": "설치 규격/타공",
-    "value": "405x260mm",
-    "unit": "mm",
-    "confidence": "high"
-   },
-   {
-    "field_id": "noise_level",
-    "name_ko": "소음",
-    "value": "38",
-    "unit": "dB",
-    "confidence": "high"
-   },
-   {
-    "field_id": "oscillation",
-    "name_ko": "회전/스윙",
-    "value": "TRUE",
-    "unit": "",
-    "confidence": "high"
-   },
-   {
-    "field_id": "power",
-    "name_ko": "소비전력",
-    "value": "1580",
-    "unit": "W",
-    "confidence": "high"
-   },
-   {
-    "field_id": "remote_control",
-    "name_ko": "리모컨/앱 제어",
-    "value": "TRUE",
-    "unit": "",
-    "confidence": "high"
-   },
-   {
-    "field_id": "speed_levels",
-    "name_ko": "풍속 단계",
-    "value": "4",
-    "unit": "단",
-    "confidence": "high"
-   },
-   {
-    "field_id": "type",
-    "name_ko": "종류",
-    "value": "환풍기",
-    "unit": "",
-    "confidence": "high"
-   }
-  ],
-  "capabilities": [
-   {
-    "id": "fanMode",
-    "name": "팬 모드",
-    "source": "type_profile",
-    "confidence": "medium"
-   },
-   {
-    "id": "refresh",
-    "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
-   },
-   {
-    "id": "switch",
-    "name": "전원",
-    "source": "type_profile",
-    "confidence": "medium"
-   }
-  ]
- },
  "linptech_wd1_zigbee_window_opener": {
   "specs": [
    {
@@ -21941,6 +22421,29 @@
     "id": "refresh",
     "name": "새로고침",
     "source": "type_profile",
+    "confidence": "medium"
+   }
+  ]
+ },
+ "mamaba_matter_curtain_motor": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "windowShade",
+    "name": "블라인드/커튼",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "windowShadeLevel",
+    "name": "블라인드 위치",
+    "source": "wwst_news",
     "confidence": "medium"
    }
   ]
@@ -23853,6 +24356,23 @@
    }
   ]
  },
+ "meross_power_strip_msp844": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "switch",
+    "name": "전원",
+    "source": "wwst_news",
+    "confidence": "medium"
+   }
+  ]
+ },
  "meross_power_strip_mss425fc": {
   "specs": [
    {
@@ -24161,6 +24681,40 @@
    }
   ]
  },
+ "meross_relay_switch_mss715": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "switch",
+    "name": "전원",
+    "source": "wwst_news",
+    "confidence": "medium"
+   }
+  ]
+ },
+ "meross_relay_switch_mss815": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "switch",
+    "name": "전원",
+    "source": "wwst_news",
+    "confidence": "medium"
+   }
+  ]
+ },
  "meross_smart_plug_matter": {
   "specs": [
    {
@@ -24215,6 +24769,23 @@
     "id": "switch",
     "name": "전원",
     "source": "type_profile",
+    "confidence": "medium"
+   }
+  ]
+ },
+ "micflip_smart_tag_p04": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "battery",
+    "name": "배터리",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_news",
     "confidence": "medium"
    }
   ]
@@ -25499,6 +26070,35 @@
    }
   ]
  },
+ "multiir_iclever_air_quality_pmt1006s": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "airQualitySensor",
+    "name": "공기질",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "relativeHumidityMeasurement",
+    "name": "습도 측정",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "temperatureMeasurement",
+    "name": "온도 측정",
+    "source": "wwst_news",
+    "confidence": "medium"
+   }
+  ]
+ },
  "multiir_leak_mir_wa100": {
   "specs": [
    {
@@ -26447,6 +27047,35 @@
    }
   ]
  },
+ "navien_matt_4season_air_emw750": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "switch",
+    "name": "전원",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "temperatureMeasurement",
+    "name": "온도 측정",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "thermostatMode",
+    "name": "Thermostat Mode",
+    "source": "wwst_news",
+    "confidence": "medium"
+   }
+  ]
+ },
  "navien_matt_4season_air_emw753": {
   "specs": [
    {
@@ -26628,6 +27257,35 @@
    }
   ]
  },
+ "navien_matt_4season_pro_emf500": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "switch",
+    "name": "전원",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "temperatureMeasurement",
+    "name": "온도 측정",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "thermostatMode",
+    "name": "Thermostat Mode",
+    "source": "wwst_news",
+    "confidence": "medium"
+   }
+  ]
+ },
  "navien_matt_4season_pro_emf520": {
   "specs": [
    {
@@ -26712,6 +27370,46 @@
     "name": "난방 설정 온도",
     "source": "type_profile",
     "confidence": "low"
+   }
+  ]
+ },
+ "netatmo_thermostat_hub": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "bridge",
+    "name": "브릿지",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "temperatureMeasurement",
+    "name": "온도 측정",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "thermostatMode",
+    "name": "Thermostat Mode",
+    "source": "wwst_news",
+    "confidence": "medium"
+   }
+  ]
+ },
+ "omron_hem_7142t2_ap2": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_news",
+    "confidence": "medium"
    }
   ]
  },
@@ -28849,16 +29547,16 @@
    },
    {
     "field_id": "manufacturer_name",
-    "name_ko": "manufacturer_name",
+    "name_ko": "제조사 이름 (Manufacturer Name)",
     "value": "Resideo",
-    "unit": "",
+    "unit": "-",
     "confidence": "medium"
    },
    {
     "field_id": "model_id",
-    "name_ko": "model_id",
+    "name_ko": "모델 ID (Model Identifier)",
     "value": "DT300STM000",
-    "unit": "",
+    "unit": "-",
     "confidence": "high"
    },
    {
@@ -31317,13 +32015,6 @@
     "confidence": "high"
    },
    {
-    "field_id": "filter_type",
-    "name_ko": "필터",
-    "value": "스테인리스",
-    "unit": "",
-    "confidence": "high"
-   },
-   {
     "field_id": "lighting",
     "name_ko": "조명",
     "value": "LED 8W",
@@ -33234,6 +33925,23 @@
     "id": "windMode",
     "name": "바람 모드",
     "source": "type_profile",
+    "confidence": "medium"
+   }
+  ]
+ },
+ "samsung_bidet_sbd_xan955t": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "switch",
+    "name": "전원",
+    "source": "wwst_news",
     "confidence": "medium"
    }
   ]
@@ -37282,9 +37990,9 @@
    },
    {
     "field_id": "manufacturer_name",
-    "name_ko": "제조사 이름 (Manufacturer Name)",
+    "name_ko": "manufacturer_name",
     "value": "Samsung Electronics",
-    "unit": "-",
+    "unit": "",
     "confidence": "high"
    },
    {
@@ -37303,9 +38011,9 @@
    },
    {
     "field_id": "model_id",
-    "name_ko": "모델 ID (Model Identifier)",
+    "name_ko": "model_id",
     "value": "HW-Q990F",
-    "unit": "-",
+    "unit": "",
     "confidence": "high"
    },
    {
@@ -44002,6 +44710,23 @@
    }
   ]
  },
+ "skytag_card_st2303s": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "battery",
+    "name": "배터리",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_news",
+    "confidence": "medium"
+   }
+  ]
+ },
  "smabil_zigbee_4gang_switch": {
   "specs": [],
   "capabilities": [
@@ -45638,6 +46363,29 @@
    }
   ]
  },
+ "sonoff_snzb01b": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "battery",
+    "name": "배터리",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "button",
+    "name": "버튼",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_news",
+    "confidence": "medium"
+   }
+  ]
+ },
  "sonoff_snzb01p": {
   "specs": [
    {
@@ -46391,6 +47139,35 @@
     "name": "온도 측정",
     "source": "edge_fingerprint",
     "confidence": "high"
+   }
+  ]
+ },
+ "sonoff_snzb02ul": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "battery",
+    "name": "배터리",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "relativeHumidityMeasurement",
+    "name": "습도 측정",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "temperatureMeasurement",
+    "name": "온도 측정",
+    "source": "wwst_news",
+    "confidence": "medium"
    }
   ]
  },
@@ -47707,6 +48484,35 @@
    }
   ]
  },
+ "taruie_ac_remote_te_acrt_jp": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "temperatureMeasurement",
+    "name": "온도 측정",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "thermostatCoolingSetpoint",
+    "name": "냉방 설정 온도",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "thermostatMode",
+    "name": "Thermostat Mode",
+    "source": "wwst_news",
+    "confidence": "medium"
+   }
+  ]
+ },
  "thingsone_door_sensor": {
   "specs": [
    {
@@ -48515,6 +49321,69 @@
     "id": "switch",
     "name": "전원",
     "source": "type_profile",
+    "confidence": "medium"
+   }
+  ]
+ },
+ "thirdreality_smart_bridge_mz1": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "bridge",
+    "name": "브릿지",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_news",
+    "confidence": "medium"
+   }
+  ]
+ },
+ "totem_gelubu_r60_max": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "battery",
+    "name": "배터리",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "lock",
+    "name": "도어락",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_news",
+    "confidence": "medium"
+   }
+  ]
+ },
+ "totem_gelubu_s93": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "battery",
+    "name": "배터리",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "lock",
+    "name": "도어락",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_news",
     "confidence": "medium"
    }
   ]
@@ -50746,6 +51615,58 @@
    }
   ]
  },
+ "vividstorm_smart_screen_120h": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "switch",
+    "name": "전원",
+    "source": "wwst_news",
+    "confidence": "medium"
+   }
+  ]
+ },
+ "wiz_gradient_floor_lamp": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "colorControl",
+    "name": "색상",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "colorTemperature",
+    "name": "색온도",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "switch",
+    "name": "전원",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "switchLevel",
+    "name": "레벨 조절",
+    "source": "wwst_news",
+    "confidence": "medium"
+   }
+  ]
+ },
  "wiz_gradient_floor_light": {
   "specs": [
    {
@@ -50845,6 +51766,41 @@
     "id": "switchLevel",
     "name": "레벨 조절",
     "source": "type_profile",
+    "confidence": "medium"
+   }
+  ]
+ },
+ "wiz_gradient_light_bars": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "colorControl",
+    "name": "색상",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "colorTemperature",
+    "name": "색온도",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "switch",
+    "name": "전원",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "switchLevel",
+    "name": "레벨 조절",
+    "source": "wwst_news",
     "confidence": "medium"
    }
   ]
@@ -51476,6 +52432,75 @@
    }
   ]
  },
+ "zemismart_sdm01_1z1": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "energyMeter",
+    "name": "에너지 측정",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "powerMeter",
+    "name": "전력 측정",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_news",
+    "confidence": "medium"
+   }
+  ]
+ },
+ "zemismart_sdm01_3z1": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "energyMeter",
+    "name": "에너지 측정",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "powerMeter",
+    "name": "전력 측정",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_news",
+    "confidence": "medium"
+   }
+  ]
+ },
+ "zemismart_sdm02_2z1": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "energyMeter",
+    "name": "에너지 측정",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "powerMeter",
+    "name": "전력 측정",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_news",
+    "confidence": "medium"
+   }
+  ]
+ },
  "zemismart_spm01_1z2": {
   "specs": [
    {
@@ -51609,6 +52634,29 @@
    }
   ]
  },
+ "zemismart_spm02_3z3": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "energyMeter",
+    "name": "에너지 측정",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "powerMeter",
+    "name": "전력 측정",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_news",
+    "confidence": "medium"
+   }
+  ]
+ },
  "zemismart_zm16b": {
   "specs": [
    {
@@ -51697,6 +52745,41 @@
     "id": "windowShadePreset",
     "name": "Window Shade Preset",
     "source": "type_profile",
+    "confidence": "medium"
+   }
+  ]
+ },
+ "zemismart_zmcir01_ir_thermostat": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "temperatureMeasurement",
+    "name": "온도 측정",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "thermostatCoolingSetpoint",
+    "name": "냉방 설정 온도",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "thermostatHeatingSetpoint",
+    "name": "난방 설정 온도",
+    "source": "wwst_news",
+    "confidence": "medium"
+   },
+   {
+    "id": "thermostatMode",
+    "name": "Thermostat Mode",
+    "source": "wwst_news",
     "confidence": "medium"
    }
   ]

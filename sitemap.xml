@@ -179,7 +179,6 @@
   <url><loc>https://shoppingthings.github.io/device/samsung_bluesky_3100_ax033b310.html</loc></url>
   <url><loc>https://shoppingthings.github.io/device/airmade_amh_9902uv.html</loc></url>
   <url><loc>https://shoppingthings.github.io/device/xiaomi_mijia_humidifier_3_800.html</loc></url>
-  <url><loc>https://shoppingthings.github.io/device/commax_cdl_615p.html</loc></url>
   <url><loc>https://shoppingthings.github.io/device/samsung_qled_tv_kq65qa67afxkr.html</loc></url>
   <url><loc>https://shoppingthings.github.io/device/tuya_zigbee_co2_sensor.html</loc></url>
   <url><loc>https://shoppingthings.github.io/device/tuya_zigbee_smart_plug_eu.html</loc></url>
@@ -387,8 +386,6 @@
   <url><loc>https://shoppingthings.github.io/device/wiz_matter_a19_60w_color.html</loc></url>
   <url><loc>https://shoppingthings.github.io/device/switchbot_contact_sensor.html</loc></url>
   <url><loc>https://shoppingthings.github.io/device/philips_wiz_a60_rgb_matter_8_5w.html</loc></url>
-  <url><loc>https://shoppingthings.github.io/device/hue_infuse_ceiling.html</loc></url>
-  <url><loc>https://shoppingthings.github.io/device/hue_enrave_ceiling.html</loc></url>
   <url><loc>https://shoppingthings.github.io/device/ikea_dirigera_hub.html</loc></url>
   <url><loc>https://shoppingthings.github.io/device/girier_jr_zmp03.html</loc></url>
   <url><loc>https://shoppingthings.github.io/device/samsung_the_frame_65_2022.html</loc></url>
@@ -453,7 +450,6 @@
   <url><loc>https://shoppingthings.github.io/device/tuya_zigbee_presence_zg204zk.html</loc></url>
   <url><loc>https://shoppingthings.github.io/device/samsung_bespoke_ai_combo_wd90h25bhb.html</loc></url>
   <url><loc>https://shoppingthings.github.io/device/samsung_bespoke_ai_combo_wd80h25bhs.html</loc></url>
-  <url><loc>https://shoppingthings.github.io/device/lg_puricare_bath_air_system_m_x0120basr.html</loc></url>
   <url><loc>https://shoppingthings.github.io/device/manhot_matter_wifi_wall_switch.html</loc></url>
   <url><loc>https://shoppingthings.github.io/device/manhot_zigbee_wall_switch.html</loc></url>
   <url><loc>https://shoppingthings.github.io/device/ikea_kajplats_led2406g4kr.html</loc></url>
@@ -520,4 +516,65 @@
   <url><loc>https://shoppingthings.github.io/device/sihas_sbm_300_wz_wifi.html</loc></url>
   <url><loc>https://shoppingthings.github.io/device/sihas_tcm_300_wifi.html</loc></url>
   <url><loc>https://shoppingthings.github.io/device/sihas_hpm_300_wz_wifi.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/broadlink_universal_remote_rm4.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/daesung_dhr_160.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/aqara_led_strip_driver_znddmk11lm.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/zemismart_zmcir01_ir_thermostat.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/sonoff_snzb02ul.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/havells_adonia_whv2.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/eunsung_dbike_505_erg.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/eunsung_speedy_z80_erg.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/sonoff_snzb01b.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/firstled_guanzhi_series.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/firstled_punk_series.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/firstled_matrix_series.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/firstled_dynamic_lite_series.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/hyundai_sonata_the_edge_hybrid.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/hyundai_the_all_new_santa_fe_hybrid.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/hyundai_the_all_new_palisade_hybrid.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/hyundai_the_all_new_kona_hybrid.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/hyundai_the_new_tucson_hybrid.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/hyundai_the_all_new_grandeur_hybrid.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/totem_gelubu_r60_max.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/aqara_doorlock_j200.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/zemismart_sdm02_2z1.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/zemismart_spm02_3z3.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/zemismart_sdm01_3z1.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/zemismart_sdm01_1z1.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/dreame_navo_e10.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/aqara_bathroom_heater_h1.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/cuckoo_crp_nhtrnl0610tfgw.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/cuckoo_crp_nhtrnl1010tfgw.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/cityfarm_green_maker_ctfwh01.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/ledvance_plug_compact_eu_em_t.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/ikea_fyrtur_blind.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/taruie_ac_remote_te_acrt_jp.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/haojai_switch_hjmt_3b3s1d.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/haojai_switch_hjmt_6b3s1d.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/easytag_card_tracker_1s.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/totem_gelubu_s93.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/netatmo_thermostat_hub.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/aqara_light_switch_h2_us.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/wiz_gradient_light_bars.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/wiz_gradient_floor_lamp.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/omron_hem_7142t2_ap2.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/meross_relay_switch_mss715.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/meross_relay_switch_mss815.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/meross_power_strip_msp844.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/navien_matt_4season_pro_emf500.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/navien_matt_4season_air_emw750.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/vividstorm_smart_screen_120h.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/multiir_iclever_air_quality_pmt1006s.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/ehong_tag1.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/mamaba_matter_curtain_motor.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/abko_padbank_pb4s.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/jung_matter_button_matsls995ww.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/cas_bfa_s6.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/samsung_bidet_sbd_xan955t.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/micflip_smart_tag_p04.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/apex_intec_wellbing_led_giot.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/thirdreality_smart_bridge_mz1.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/skytag_card_st2303s.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/dawon_zigbee_signal_interlock.html</loc></url>
+  <url><loc>https://shoppingthings.github.io/device/cendori_v1000mos_bce.html</loc></url>
 </urlset>
