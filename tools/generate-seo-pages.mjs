@@ -2,8 +2,11 @@ import {readFileSync,writeFileSync,mkdirSync,rmSync,existsSync} from 'fs';
 const d=JSON.parse(readFileSync('datas/devices.json','utf8'));
 const shell=readFileSync('index.html','utf8');
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const redirectPath='device/index.html';
+const redirect=existsSync(redirectPath)?readFileSync(redirectPath,'utf8'):null;
 if(existsSync('device'))rmSync('device',{recursive:true});
 mkdirSync('device',{recursive:true});
+if(redirect!==null)writeFileSync(redirectPath,redirect);
 const urls=['https://shoppingthings.github.io/','https://shoppingthings.github.io/?view=catalog'];
 for(const p of d.devices){
  const url=`https://shoppingthings.github.io/device/${p.device_id}.html`;
