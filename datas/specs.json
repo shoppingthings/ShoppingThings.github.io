@@ -27047,6 +27047,267 @@
    }
   ]
  },
+ "navien_eme_520": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "switch",
+    "name": "전원",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "temperatureMeasurement",
+    "name": "온도 측정",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "thermostatMode",
+    "name": "Thermostat Mode",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   }
+  ]
+ },
+ "navien_eqm": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "switch",
+    "name": "전원",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "temperatureMeasurement",
+    "name": "온도 측정",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "thermostatMode",
+    "name": "Thermostat Mode",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   }
+  ]
+ },
+ "navien_eqm_572": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "switch",
+    "name": "전원",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "temperatureMeasurement",
+    "name": "온도 측정",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "thermostatMode",
+    "name": "Thermostat Mode",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   }
+  ]
+ },
+ "navien_eqm_580": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "switch",
+    "name": "전원",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "temperatureMeasurement",
+    "name": "온도 측정",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "thermostatMode",
+    "name": "Thermostat Mode",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   }
+  ]
+ },
+ "navien_eqm_581": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "switch",
+    "name": "전원",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "temperatureMeasurement",
+    "name": "온도 측정",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "thermostatMode",
+    "name": "Thermostat Mode",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   }
+  ]
+ },
+ "navien_eqm_582": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "switch",
+    "name": "전원",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "temperatureMeasurement",
+    "name": "온도 측정",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "thermostatMode",
+    "name": "Thermostat Mode",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   }
+  ]
+ },
+ "navien_eqm_590": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "switch",
+    "name": "전원",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "temperatureMeasurement",
+    "name": "온도 측정",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "thermostatMode",
+    "name": "Thermostat Mode",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   }
+  ]
+ },
+ "navien_eqm_591": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "switch",
+    "name": "전원",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "temperatureMeasurement",
+    "name": "온도 측정",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "thermostatMode",
+    "name": "Thermostat Mode",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   }
+  ]
+ },
+ "navien_eqm_595": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "switch",
+    "name": "전원",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "temperatureMeasurement",
+    "name": "온도 측정",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "thermostatMode",
+    "name": "Thermostat Mode",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   }
+  ]
+ },
  "navien_matt_4season_air_emw750": {
   "specs": [],
   "capabilities": [
@@ -27370,6 +27631,527 @@
     "name": "난방 설정 온도",
     "source": "type_profile",
     "confidence": "low"
+   }
+  ]
+ },
+ "navien_nr_30d": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "temperatureMeasurement",
+    "name": "온도 측정",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "thermostatHeatingSetpoint",
+    "name": "난방 설정 온도",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "thermostatMode",
+    "name": "Thermostat Mode",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   }
+  ]
+ },
+ "navien_nr_31d": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "temperatureMeasurement",
+    "name": "온도 측정",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "thermostatHeatingSetpoint",
+    "name": "난방 설정 온도",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "thermostatMode",
+    "name": "Thermostat Mode",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   }
+  ]
+ },
+ "navien_nr_35d": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "temperatureMeasurement",
+    "name": "온도 측정",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "thermostatHeatingSetpoint",
+    "name": "난방 설정 온도",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "thermostatMode",
+    "name": "Thermostat Mode",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   }
+  ]
+ },
+ "navien_nr_36d": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "temperatureMeasurement",
+    "name": "온도 측정",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "thermostatHeatingSetpoint",
+    "name": "난방 설정 온도",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "thermostatMode",
+    "name": "Thermostat Mode",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   }
+  ]
+ },
+ "navien_nr_40d": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "temperatureMeasurement",
+    "name": "온도 측정",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "thermostatHeatingSetpoint",
+    "name": "난방 설정 온도",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "thermostatMode",
+    "name": "Thermostat Mode",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   }
+  ]
+ },
+ "navien_nr_60ds": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "temperatureMeasurement",
+    "name": "온도 측정",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "thermostatHeatingSetpoint",
+    "name": "난방 설정 온도",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "thermostatMode",
+    "name": "Thermostat Mode",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   }
+  ]
+ },
+ "navien_nr_63p": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "temperatureMeasurement",
+    "name": "온도 측정",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "thermostatHeatingSetpoint",
+    "name": "난방 설정 온도",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "thermostatMode",
+    "name": "Thermostat Mode",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   }
+  ]
+ },
+ "navien_nr_65d": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "temperatureMeasurement",
+    "name": "온도 측정",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "thermostatHeatingSetpoint",
+    "name": "난방 설정 온도",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "thermostatMode",
+    "name": "Thermostat Mode",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   }
+  ]
+ },
+ "navien_nr_65p": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "temperatureMeasurement",
+    "name": "온도 측정",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "thermostatHeatingSetpoint",
+    "name": "난방 설정 온도",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "thermostatMode",
+    "name": "Thermostat Mode",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   }
+  ]
+ },
+ "navien_nr_67d": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "temperatureMeasurement",
+    "name": "온도 측정",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "thermostatHeatingSetpoint",
+    "name": "난방 설정 온도",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "thermostatMode",
+    "name": "Thermostat Mode",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   }
+  ]
+ },
+ "navien_nr_67p": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "temperatureMeasurement",
+    "name": "온도 측정",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "thermostatHeatingSetpoint",
+    "name": "난방 설정 온도",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "thermostatMode",
+    "name": "Thermostat Mode",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   }
+  ]
+ },
+ "navien_nr_68d": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "temperatureMeasurement",
+    "name": "온도 측정",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "thermostatHeatingSetpoint",
+    "name": "난방 설정 온도",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "thermostatMode",
+    "name": "Thermostat Mode",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   }
+  ]
+ },
+ "navien_nrm_35d": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "temperatureMeasurement",
+    "name": "온도 측정",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "thermostatHeatingSetpoint",
+    "name": "난방 설정 온도",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "thermostatMode",
+    "name": "Thermostat Mode",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   }
+  ]
+ },
+ "navien_nrm_65d": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "temperatureMeasurement",
+    "name": "온도 측정",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "thermostatHeatingSetpoint",
+    "name": "난방 설정 온도",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "thermostatMode",
+    "name": "Thermostat Mode",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   }
+  ]
+ },
+ "navien_nrt_10pw": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "fanSpeed",
+    "name": "Fan Speed",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "switch",
+    "name": "전원",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   }
+  ]
+ },
+ "navien_nrt_20d": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "fanSpeed",
+    "name": "Fan Speed",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "switch",
+    "name": "전원",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   }
+  ]
+ },
+ "navien_nrt_20ds": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "fanSpeed",
+    "name": "Fan Speed",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "switch",
+    "name": "전원",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   }
+  ]
+ },
+ "navien_nrt_20dsw": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "fanSpeed",
+    "name": "Fan Speed",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "switch",
+    "name": "전원",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   }
+  ]
+ },
+ "navien_nrt_21d": {
+  "specs": [],
+  "capabilities": [
+   {
+    "id": "fanSpeed",
+    "name": "Fan Speed",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
+   },
+   {
+    "id": "switch",
+    "name": "전원",
+    "source": "wwst_partner_page",
+    "confidence": "medium"
    }
   ]
  },

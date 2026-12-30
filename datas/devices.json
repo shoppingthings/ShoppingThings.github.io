@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "device_types": [
     {
       "id": "dryer",
@@ -5136,6 +5136,7 @@
       "smartthings_support": {
         "status": "official_wwst",
         "connection_type": "Hub Connected Device",
+        "connection_subtype": "Bridged Device",
         "requires_hub": true,
         "hub_requirements": [
           "Zigbee"
@@ -7576,6 +7577,7 @@
       "smartthings_support": {
         "status": "official_wwst",
         "connection_type": "Hub Connected Device",
+        "connection_subtype": "Bridged Device",
         "requires_hub": true,
         "hub_requirements": [
           "Zigbee"
@@ -8195,6 +8197,7 @@
       "smartthings_support": {
         "status": "official_wwst",
         "connection_type": "Hub Connected Device",
+        "connection_subtype": "Bridged Device",
         "requires_hub": true,
         "hub_requirements": [
           "Zigbee"
@@ -8272,6 +8275,7 @@
       "smartthings_support": {
         "status": "official_wwst",
         "connection_type": "Hub Connected Device",
+        "connection_subtype": "Bridged Device",
         "requires_hub": true,
         "hub_requirements": [
           "Zigbee"
@@ -8351,6 +8355,7 @@
       "smartthings_support": {
         "status": "official_wwst",
         "connection_type": "Hub Connected Device",
+        "connection_subtype": "Bridged Device",
         "requires_hub": true,
         "hub_requirements": [
           "Zigbee"
@@ -8422,6 +8427,7 @@
       "smartthings_support": {
         "status": "official_wwst",
         "connection_type": "Hub Connected Device",
+        "connection_subtype": "Bridged Device",
         "requires_hub": true,
         "hub_requirements": [
           "Zigbee"
@@ -8610,6 +8616,7 @@
       "smartthings_support": {
         "status": "official_wwst",
         "connection_type": "Hub Connected Device",
+        "connection_subtype": "Bridged Device",
         "requires_hub": true,
         "hub_requirements": [
           "Zigbee"
@@ -8691,6 +8698,7 @@
       "smartthings_support": {
         "status": "official_wwst",
         "connection_type": "Hub Connected Device",
+        "connection_subtype": "Bridged Device",
         "requires_hub": true,
         "hub_requirements": [
           "Zigbee"
@@ -8741,6 +8749,7 @@
       "smartthings_support": {
         "status": "official_wwst",
         "connection_type": "Hub Connected Device",
+        "connection_subtype": "Bridged Device",
         "requires_hub": true,
         "hub_requirements": [
           "Zigbee"
@@ -9705,6 +9714,7 @@
       "smartthings_support": {
         "status": "official_wwst",
         "connection_type": "Hub Connected Device",
+        "connection_subtype": "Bridged Device",
         "requires_hub": true,
         "hub_requirements": [
           "Zigbee"
@@ -10546,6 +10556,7 @@
       "smartthings_support": {
         "status": "official_wwst",
         "connection_type": "Hub Connected Device",
+        "connection_subtype": "Bridged Device",
         "requires_hub": true,
         "hub_requirements": [
           "Zigbee"
@@ -10808,6 +10819,7 @@
       "smartthings_support": {
         "status": "official_wwst",
         "connection_type": "Hub Connected Device",
+        "connection_subtype": "Bridged Device",
         "requires_hub": true,
         "hub_requirements": [
           "Zigbee"
@@ -15071,6 +15083,7 @@
       "smartthings_support": {
         "status": "official_wwst",
         "connection_type": "Hub Connected Device",
+        "connection_subtype": "Bridged Device",
         "requires_hub": true,
         "hub_requirements": [
           "Zigbee"
@@ -15160,6 +15173,7 @@
       "smartthings_support": {
         "status": "official_wwst",
         "connection_type": "Hub Connected Device",
+        "connection_subtype": "Bridged Device",
         "requires_hub": true,
         "hub_requirements": [
           "Zigbee"
@@ -15280,6 +15294,7 @@
       "smartthings_support": {
         "status": "official_wwst",
         "connection_type": "Hub Connected Device",
+        "connection_subtype": "Bridged Device",
         "requires_hub": true,
         "hub_requirements": [
           "Zigbee"
@@ -15347,6 +15362,7 @@
       "smartthings_support": {
         "status": "official_wwst",
         "connection_type": "Hub Connected Device",
+        "connection_subtype": "Bridged Device",
         "requires_hub": true,
         "hub_requirements": [
           "Zigbee"
@@ -15387,6 +15403,7 @@
       "smartthings_support": {
         "status": "official_wwst",
         "connection_type": "Hub Connected Device",
+        "connection_subtype": "Bridged Device",
         "requires_hub": true,
         "hub_requirements": [
           "Zigbee"
@@ -15437,6 +15454,7 @@
       "smartthings_support": {
         "status": "official_wwst",
         "connection_type": "Hub Connected Device",
+        "connection_subtype": "Bridged Device",
         "requires_hub": true,
         "hub_requirements": [
           "Zigbee"
@@ -15487,6 +15505,7 @@
       "smartthings_support": {
         "status": "community_edge_driver",
         "connection_type": "Hub Connected Device;Cloud Connected Device",
+        "connection_subtype": "Bridged Device",
         "requires_hub": false,
         "hub_requirements": []
       },
@@ -15643,6 +15662,7 @@
       "smartthings_support": {
         "status": "community_edge_driver",
         "connection_type": "Hub Connected Device;Cloud Connected Device",
+        "connection_subtype": "Bridged Device",
         "requires_hub": false,
         "hub_requirements": []
       },
@@ -16304,6 +16324,7 @@
       "smartthings_support": {
         "status": "official_wwst",
         "connection_type": "Hub Connected Device",
+        "connection_subtype": "Bridged Device",
         "requires_hub": true,
         "hub_requirements": [
           "Zigbee"
@@ -17472,6 +17493,7 @@
       "smartthings_support": {
         "status": "official_wwst",
         "connection_type": "Hub Connected Device",
+        "connection_subtype": "Bridged Device",
         "requires_hub": true,
         "hub_requirements": [
           "Zigbee"
@@ -17514,6 +17536,7 @@
       "smartthings_support": {
         "status": "official_wwst",
         "connection_type": "Hub Connected Device",
+        "connection_subtype": "Bridged Device",
         "requires_hub": true,
         "hub_requirements": [
           "Zigbee"
@@ -18991,6 +19014,7 @@
       "smartthings_support": {
         "status": "community",
         "connection_type": "Hub Connected Device",
+        "connection_subtype": "Bridged Device",
         "requires_hub": true,
         "hub_requirements": [
           "Zigbee"
@@ -21241,6 +21265,7 @@
       "smartthings_support": {
         "status": "official_wwst",
         "connection_type": "Hub Connected Device",
+        "connection_subtype": "Bridged Device",
         "requires_hub": true,
         "hub_requirements": [
           "Zigbee"
@@ -21328,6 +21353,7 @@
       "smartthings_support": {
         "status": "community_edge_driver",
         "connection_type": "Hub Connected Device",
+        "connection_subtype": "Bridged Device",
         "requires_hub": true,
         "hub_requirements": [
           "Zigbee"
@@ -21444,6 +21470,7 @@
       "smartthings_support": {
         "status": "community_edge_driver",
         "connection_type": "Hub Connected Device",
+        "connection_subtype": "Bridged Device",
         "requires_hub": true,
         "hub_requirements": [
           "Zigbee"
@@ -22040,6 +22067,7 @@
       "smartthings_support": {
         "status": "community_edge_driver",
         "connection_type": "Hub Connected Device",
+        "connection_subtype": "Bridged Device",
         "requires_hub": true,
         "hub_requirements": [
           "Zigbee"
@@ -22746,6 +22774,7 @@
       "smartthings_support": {
         "status": "official_wwst",
         "connection_type": "Hub Connected Device",
+        "connection_subtype": "Bridged Device",
         "requires_hub": true,
         "hub_requirements": [
           "Zigbee"
@@ -24491,6 +24520,7 @@
       "smartthings_support": {
         "status": "official_wwst",
         "connection_type": "Hub Connected Device",
+        "connection_subtype": "Bridged Device",
         "requires_hub": true,
         "hub_requirements": [
           "Zigbee"
@@ -24537,6 +24567,7 @@
       "smartthings_support": {
         "status": "official_wwst",
         "connection_type": "Hub Connected Device",
+        "connection_subtype": "Bridged Device",
         "requires_hub": true,
         "hub_requirements": [
           "Zigbee"
@@ -25940,6 +25971,7 @@
       "smartthings_support": {
         "status": "official_wwst",
         "connection_type": "Hub Connected Device",
+        "connection_subtype": "Bridged Device",
         "requires_hub": true,
         "hub_requirements": [
           "Zigbee"
@@ -25989,6 +26021,7 @@
       "smartthings_support": {
         "status": "official_wwst",
         "connection_type": "Hub Connected Device",
+        "connection_subtype": "Bridged Device",
         "requires_hub": true,
         "hub_requirements": [
           "Matter over Thread",
@@ -26178,6 +26211,7 @@
       "smartthings_support": {
         "status": "official_wwst",
         "connection_type": "Hub Connected Device",
+        "connection_subtype": "Bridged Device",
         "requires_hub": true,
         "hub_requirements": [
           "Zigbee"
@@ -27892,6 +27926,7 @@
       "smartthings_support": {
         "status": "official_wwst",
         "connection_type": "Hub Connected Device",
+        "connection_subtype": "Bridged Device",
         "requires_hub": true,
         "hub_requirements": [
           "Zigbee"
@@ -28242,6 +28277,7 @@
       "smartthings_support": {
         "status": "official_wwst",
         "connection_type": "Hub Connected Device",
+        "connection_subtype": "Bridged Device",
         "requires_hub": true,
         "hub_requirements": [
           "Matter over Thread",
@@ -30357,6 +30393,7 @@
       "smartthings_support": {
         "status": "official_wwst",
         "connection_type": "Hub Connected Device",
+        "connection_subtype": "Bridged Device",
         "requires_hub": true,
         "hub_requirements": [
           "Bluetooth"
@@ -30860,6 +30897,7 @@
       "smartthings_support": {
         "status": "official_wwst",
         "connection_type": "Hub Connected Device",
+        "connection_subtype": "Bridged Device",
         "requires_hub": true,
         "hub_requirements": [
           "Zigbee"
@@ -30949,6 +30987,7 @@
       "smartthings_support": {
         "status": "official_wwst",
         "connection_type": "Hub Connected Device",
+        "connection_subtype": "Bridged Device",
         "requires_hub": true,
         "hub_requirements": [
           "Zigbee"
@@ -31783,6 +31822,7 @@
       "smartthings_support": {
         "status": "community_edge_driver",
         "connection_type": "Hub Connected Device",
+        "connection_subtype": "Bridged Device",
         "requires_hub": true,
         "hub_requirements": [
           "Zigbee"
@@ -31952,6 +31992,7 @@
       "smartthings_support": {
         "status": "official_wwst",
         "connection_type": "Hub Connected Device",
+        "connection_subtype": "Bridged Device",
         "requires_hub": true,
         "hub_requirements": [
           "Zigbee"
@@ -32068,6 +32109,7 @@
       "smartthings_support": {
         "status": "official_wwst",
         "connection_type": "Hub Connected Device",
+        "connection_subtype": "Bridged Device",
         "requires_hub": true,
         "hub_requirements": [
           "Matter"
@@ -33912,6 +33954,7 @@
       "smartthings_support": {
         "status": "official_wwst",
         "connection_type": "Hub Connected Device",
+        "connection_subtype": "Bridged Device",
         "requires_hub": true,
         "hub_requirements": [
           "Thread",
@@ -33989,6 +34032,7 @@
       "smartthings_support": {
         "status": "official_wwst",
         "connection_type": "Hub Connected Device",
+        "connection_subtype": "Bridged Device",
         "requires_hub": true,
         "hub_requirements": [
           "Thread",
@@ -34432,6 +34476,7 @@
       "smartthings_support": {
         "status": "community_edge_driver",
         "connection_type": "Hub Connected Device",
+        "connection_subtype": "Bridged Device",
         "requires_hub": true,
         "hub_requirements": [
           "Zigbee"
@@ -36971,6 +37016,7 @@
       "smartthings_support": {
         "status": "official_wwst",
         "connection_type": "Hub Connected Device",
+        "connection_subtype": "Bridged Device",
         "requires_hub": true,
         "hub_requirements": [
           "Zigbee"
@@ -37665,6 +37711,7 @@
       "smartthings_support": {
         "status": "community_edge_driver",
         "connection_type": "Hub Connected Device",
+        "connection_subtype": "Bridged Device",
         "requires_hub": true,
         "hub_requirements": [
           "Zigbee"
@@ -37970,6 +38017,7 @@
       "smartthings_support": {
         "status": "official_wwst",
         "connection_type": "Hub Connected Device",
+        "connection_subtype": "Bridged Device",
         "requires_hub": true,
         "hub_requirements": [
           "Zigbee"
@@ -38696,6 +38744,7 @@
       "smartthings_support": {
         "status": "official_wwst",
         "connection_type": "Hub Connected Device",
+        "connection_subtype": "Bridged Device",
         "requires_hub": true,
         "hub_requirements": [
           "Zigbee"
@@ -38893,6 +38942,7 @@
       "smartthings_support": {
         "status": "official_wwst",
         "connection_type": "Hub Connected Device",
+        "connection_subtype": "Bridged Device",
         "requires_hub": true,
         "hub_requirements": [
           "Zigbee"
@@ -39561,6 +39611,7 @@
       "smartthings_support": {
         "status": "official_wwst",
         "connection_type": "Hub Connected Device",
+        "connection_subtype": "Bridged Device",
         "requires_hub": true,
         "hub_requirements": [
           "Matter over Thread",
@@ -39616,6 +39667,7 @@
       "smartthings_support": {
         "status": "official_wwst",
         "connection_type": "Hub Connected Device",
+        "connection_subtype": "Bridged Device",
         "requires_hub": true,
         "hub_requirements": [
           "Matter over Thread",
@@ -40441,6 +40493,7 @@
       "smartthings_support": {
         "status": "official_wwst",
         "connection_type": "Hub Connected Device",
+        "connection_subtype": "Bridged Device",
         "requires_hub": true,
         "hub_requirements": [
           "Zigbee"
@@ -41443,6 +41496,7 @@
       "smartthings_support": {
         "status": "official_wwst",
         "connection_type": "Hub Connected Device",
+        "connection_subtype": "Bridged Device",
         "requires_hub": true,
         "hub_requirements": [
           "Zigbee"
@@ -41648,6 +41702,7 @@
       "smartthings_support": {
         "status": "official_wwst",
         "connection_type": "Hub Connected Device",
+        "connection_subtype": "Bridged Device",
         "requires_hub": true,
         "hub_requirements": []
       },
@@ -42861,6 +42916,897 @@
           "post_prefix": "소식"
         }
       ],
+      "capabilities": [
+        "switch",
+        "fanSpeed",
+        "refresh"
+      ],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "navien_eqm",
+      "device_type_ids": [
+        "heating_mat"
+      ],
+      "brand": "KD Navien",
+      "model_name": "경동나비엔 숙면매트 EQM 시리즈",
+      "category": "센서/기타",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "EQM",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "connection_type": "Cloud Connected Device",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [
+        "switch",
+        "thermostatMode",
+        "temperatureMeasurement",
+        "refresh"
+      ],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "navien_eme_520",
+      "device_type_ids": [
+        "heating_mat"
+      ],
+      "brand": "KD Navien",
+      "model_name": "경동나비엔 숙면매트 카본 EME-520",
+      "category": "센서/기타",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "EME-520",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "connection_type": "Cloud Connected Device",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [
+        "switch",
+        "thermostatMode",
+        "temperatureMeasurement",
+        "refresh"
+      ],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "navien_eqm_591",
+      "device_type_ids": [
+        "heating_mat"
+      ],
+      "brand": "KD Navien",
+      "model_name": "경동나비엔 숙면매트 온수 EQM-591",
+      "category": "센서/기타",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "EQM-591",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "connection_type": "Cloud Connected Device",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [
+        "switch",
+        "thermostatMode",
+        "temperatureMeasurement",
+        "refresh"
+      ],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "navien_eqm_595",
+      "device_type_ids": [
+        "heating_mat"
+      ],
+      "brand": "KD Navien",
+      "model_name": "경동나비엔 숙면매트 온수 EQM-595",
+      "category": "센서/기타",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "EQM-595",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "connection_type": "Cloud Connected Device",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [
+        "switch",
+        "thermostatMode",
+        "temperatureMeasurement",
+        "refresh"
+      ],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "navien_eqm_590",
+      "device_type_ids": [
+        "heating_mat"
+      ],
+      "brand": "KD Navien",
+      "model_name": "경동나비엔 숙면매트 온수 EQM-590",
+      "category": "센서/기타",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "EQM-590",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "connection_type": "Cloud Connected Device",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [
+        "switch",
+        "thermostatMode",
+        "temperatureMeasurement",
+        "refresh"
+      ],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "navien_eqm_582",
+      "device_type_ids": [
+        "heating_mat"
+      ],
+      "brand": "KD Navien",
+      "model_name": "경동나비엔 숙면매트 온수 EQM-582",
+      "category": "센서/기타",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "EQM-582",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "connection_type": "Cloud Connected Device",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [
+        "switch",
+        "thermostatMode",
+        "temperatureMeasurement",
+        "refresh"
+      ],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "navien_eqm_581",
+      "device_type_ids": [
+        "heating_mat"
+      ],
+      "brand": "KD Navien",
+      "model_name": "경동나비엔 숙면매트 온수 EQM-581",
+      "category": "센서/기타",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "EQM-581",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "connection_type": "Cloud Connected Device",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [
+        "switch",
+        "thermostatMode",
+        "temperatureMeasurement",
+        "refresh"
+      ],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "navien_eqm_580",
+      "device_type_ids": [
+        "heating_mat"
+      ],
+      "brand": "KD Navien",
+      "model_name": "경동나비엔 숙면매트 온수 EQM-580",
+      "category": "센서/기타",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "EQM-580",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "connection_type": "Cloud Connected Device",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [
+        "switch",
+        "thermostatMode",
+        "temperatureMeasurement",
+        "refresh"
+      ],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "navien_eqm_572",
+      "device_type_ids": [
+        "heating_mat"
+      ],
+      "brand": "KD Navien",
+      "model_name": "경동나비엔 숙면매트 온수 EQM-572",
+      "category": "센서/기타",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "EQM-572",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "connection_type": "Cloud Connected Device",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [
+        "switch",
+        "thermostatMode",
+        "temperatureMeasurement",
+        "refresh"
+      ],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "navien_nr_40d",
+      "device_type_ids": [
+        "thermostat"
+      ],
+      "brand": "KD Navien",
+      "model_name": "경동나비엔 스마트 룸콘 NR-40D",
+      "category": "생활 가전",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "NR-40D",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "connection_type": "Cloud Connected Device",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [
+        "thermostatMode",
+        "temperatureMeasurement",
+        "thermostatHeatingSetpoint",
+        "refresh"
+      ],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "navien_nr_65d",
+      "device_type_ids": [
+        "thermostat"
+      ],
+      "brand": "KD Navien",
+      "model_name": "경동나비엔 스마트 룸콘 NR-65D",
+      "category": "생활 가전",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "NR-65D",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "connection_type": "Cloud Connected Device",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [
+        "thermostatMode",
+        "temperatureMeasurement",
+        "thermostatHeatingSetpoint",
+        "refresh"
+      ],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "navien_nr_30d",
+      "device_type_ids": [
+        "thermostat"
+      ],
+      "brand": "KD Navien",
+      "model_name": "경동나비엔 스마트 룸콘 NR-30D",
+      "category": "생활 가전",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "NR-30D",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "connection_type": "Cloud Connected Device",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [
+        "thermostatMode",
+        "temperatureMeasurement",
+        "thermostatHeatingSetpoint",
+        "refresh"
+      ],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "navien_nr_31d",
+      "device_type_ids": [
+        "thermostat"
+      ],
+      "brand": "KD Navien",
+      "model_name": "경동나비엔 스마트 룸콘 NR-31D",
+      "category": "생활 가전",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "NR-31D",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "connection_type": "Cloud Connected Device",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [
+        "thermostatMode",
+        "temperatureMeasurement",
+        "thermostatHeatingSetpoint",
+        "refresh"
+      ],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "navien_nr_35d",
+      "device_type_ids": [
+        "thermostat"
+      ],
+      "brand": "KD Navien",
+      "model_name": "경동나비엔 스마트 룸콘 NR-35D",
+      "category": "생활 가전",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "NR-35D",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "connection_type": "Cloud Connected Device",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [
+        "thermostatMode",
+        "temperatureMeasurement",
+        "thermostatHeatingSetpoint",
+        "refresh"
+      ],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "navien_nr_36d",
+      "device_type_ids": [
+        "thermostat"
+      ],
+      "brand": "KD Navien",
+      "model_name": "경동나비엔 스마트 룸콘 NR-36D",
+      "category": "생활 가전",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "NR-36D",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "connection_type": "Cloud Connected Device",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [
+        "thermostatMode",
+        "temperatureMeasurement",
+        "thermostatHeatingSetpoint",
+        "refresh"
+      ],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "navien_nrm_35d",
+      "device_type_ids": [
+        "thermostat"
+      ],
+      "brand": "KD Navien",
+      "model_name": "경동나비엔 스마트 룸콘 NRM-35D",
+      "category": "생활 가전",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "NRM-35D",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "connection_type": "Cloud Connected Device",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [
+        "thermostatMode",
+        "temperatureMeasurement",
+        "thermostatHeatingSetpoint",
+        "refresh"
+      ],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "navien_nr_63p",
+      "device_type_ids": [
+        "thermostat"
+      ],
+      "brand": "KD Navien",
+      "model_name": "경동나비엔 스마트 룸콘 NR-63P",
+      "category": "생활 가전",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "NR-63P",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "connection_type": "Cloud Connected Device",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [
+        "thermostatMode",
+        "temperatureMeasurement",
+        "thermostatHeatingSetpoint",
+        "refresh"
+      ],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "navien_nr_65p",
+      "device_type_ids": [
+        "thermostat"
+      ],
+      "brand": "KD Navien",
+      "model_name": "경동나비엔 스마트 룸콘 NR-65P",
+      "category": "생활 가전",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "NR-65P",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "connection_type": "Cloud Connected Device",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [
+        "thermostatMode",
+        "temperatureMeasurement",
+        "thermostatHeatingSetpoint",
+        "refresh"
+      ],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "navien_nr_67d",
+      "device_type_ids": [
+        "thermostat"
+      ],
+      "brand": "KD Navien",
+      "model_name": "경동나비엔 스마트 룸콘 NR-67D",
+      "category": "생활 가전",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "NR-67D",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "connection_type": "Cloud Connected Device",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [
+        "thermostatMode",
+        "temperatureMeasurement",
+        "thermostatHeatingSetpoint",
+        "refresh"
+      ],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "navien_nr_67p",
+      "device_type_ids": [
+        "thermostat"
+      ],
+      "brand": "KD Navien",
+      "model_name": "경동나비엔 스마트 룸콘 NR-67P",
+      "category": "생활 가전",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "NR-67P",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "connection_type": "Cloud Connected Device",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [
+        "thermostatMode",
+        "temperatureMeasurement",
+        "thermostatHeatingSetpoint",
+        "refresh"
+      ],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "navien_nr_68d",
+      "device_type_ids": [
+        "thermostat"
+      ],
+      "brand": "KD Navien",
+      "model_name": "경동나비엔 스마트 룸콘 NR-68D",
+      "category": "생활 가전",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "NR-68D",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "connection_type": "Cloud Connected Device",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [
+        "thermostatMode",
+        "temperatureMeasurement",
+        "thermostatHeatingSetpoint",
+        "refresh"
+      ],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "navien_nr_60ds",
+      "device_type_ids": [
+        "thermostat"
+      ],
+      "brand": "KD Navien",
+      "model_name": "경동나비엔 스마트 룸콘 NR-60DS",
+      "category": "생활 가전",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "NR-60DS",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "connection_type": "Cloud Connected Device",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [
+        "thermostatMode",
+        "temperatureMeasurement",
+        "thermostatHeatingSetpoint",
+        "refresh"
+      ],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "navien_nrm_65d",
+      "device_type_ids": [
+        "thermostat"
+      ],
+      "brand": "KD Navien",
+      "model_name": "경동나비엔 스마트 룸콘 NRM-65D",
+      "category": "생활 가전",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "NRM-65D",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "connection_type": "Cloud Connected Device",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [
+        "thermostatMode",
+        "temperatureMeasurement",
+        "thermostatHeatingSetpoint",
+        "refresh"
+      ],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "navien_nrt_20dsw",
+      "device_type_ids": [
+        "vent"
+      ],
+      "brand": "KD Navien",
+      "model_name": "경동나비엔 환기청정기 룸콘 NRT-20DSW",
+      "category": "생활 가전",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "NRT-20DSW",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "connection_type": "Cloud Connected Device",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [
+        "switch",
+        "fanSpeed",
+        "refresh"
+      ],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "navien_nrt_20ds",
+      "device_type_ids": [
+        "vent"
+      ],
+      "brand": "KD Navien",
+      "model_name": "경동나비엔 환기청정기 룸콘 NRT-20DS",
+      "category": "생활 가전",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "NRT-20DS",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "connection_type": "Cloud Connected Device",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [
+        "switch",
+        "fanSpeed",
+        "refresh"
+      ],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "navien_nrt_20d",
+      "device_type_ids": [
+        "vent"
+      ],
+      "brand": "KD Navien",
+      "model_name": "경동나비엔 환기청정기 룸콘 NRT-20D",
+      "category": "생활 가전",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "NRT-20D",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "connection_type": "Cloud Connected Device",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [
+        "switch",
+        "fanSpeed",
+        "refresh"
+      ],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "navien_nrt_10pw",
+      "device_type_ids": [
+        "vent"
+      ],
+      "brand": "KD Navien",
+      "model_name": "경동나비엔 환기청정기 룸콘 NRT-10PW",
+      "category": "생활 가전",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "NRT-10PW",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "connection_type": "Cloud Connected Device",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
+      "capabilities": [
+        "switch",
+        "fanSpeed",
+        "refresh"
+      ],
+      "purchase_links": [],
+      "category_specs": {}
+    },
+    {
+      "device_id": "navien_nrt_21d",
+      "device_type_ids": [
+        "vent"
+      ],
+      "brand": "KD Navien",
+      "model_name": "경동나비엔 환기청정기 룸콘 NRT-21D",
+      "category": "생활 가전",
+      "country": "South Korea",
+      "protocols": [
+        "Wi-Fi"
+      ],
+      "cloud_protocols": [
+        "Wi-Fi"
+      ],
+      "model_code": "NRT-21D",
+      "smartthings_support": {
+        "status": "official_wwst",
+        "connection_type": "Cloud Connected Device",
+        "requires_hub": false,
+        "hub_requirements": []
+      },
+      "community_reviews": [],
       "capabilities": [
         "switch",
         "fanSpeed",
