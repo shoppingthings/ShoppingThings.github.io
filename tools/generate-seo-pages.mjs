@@ -10,6 +10,7 @@
 // specs.json만 바뀐 푸시는 워크플로 트리거에 걸리지 않으므로 이 파일 변경으로 재생성을 트리거한다.
 // 2027-01-01: 프로토콜 아이콘 버튼 박스 128x64 통일, 연결 요약 그라데이션 복원(index.html CSS).
 // 2027-01-01 디자인 원래 모습 복원 + 폰트 Pretendard 교체 (프리렌더 재생성 트리거)
+// 2027-01-01: 제품 스펙 그룹 분할(기본 정보/성능/전원·충전/연결/크기·설치/부가기능 아이콘 토글, index.html과 동일 코드).
 // 2026-12-31 Edge fingerprint 전수 매칭 반영: Zigbee manufacturer/model ID 70제품, capability 69제품 wholesale 교체(specs.json 재생성).
 import { readFileSync, writeFileSync, mkdirSync, rmSync, existsSync } from 'fs';
 
@@ -284,6 +285,49 @@ function protocolCardIcons(name) {
           + '<p class="pc-empty-sub">공개된 프로토콜 사양이 아직 없어요.</p></div>';
       return '<article class="pc-card">' + head + body + '</article>';
     }
+    // 제품 스펙 그룹 분할: 프로토콜 아이콘 토글과 같은 패턴. 그룹 버튼(아이콘+이름+개수)을
+    // 누르면 그 그룹만 펼쳐진다(한 번에 하나, 첫 그룹 기본 펼침).
+    // 그룹은 시트 Category Specs.group 열이 원본이고 specs.json의 group으로 내려온다.
+    // group이 없는 구 데이터는 field_id 규칙으로 분류한다. index.html JS와
+    // tools/generate-seo-pages.mjs 프리렌더가 동일 코드를 쓴다.
+    const SPEC_GROUPS = [
+      { name: '기본 정보', icon: '<circle cx="12" cy="12" r="10"/><line x1="12" x2="12" y1="16" y2="12"/><line x1="12" x2="12.01" y1="8" y2="8"/>' },
+      { name: '성능', icon: '<path d="m12 14 4-4"/><path d="M3.34 19a10 10 0 1 1 17.32 0"/>' },
+      { name: '전원·충전', icon: '<polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>' },
+      { name: '연결', icon: '<path d="M5 13a10 10 0 0 1 14 0"/><path d="M8.5 16.5a5 5 0 0 1 7 0"/><line x1="12" x2="12.01" y1="20" y2="20"/>' },
+      { name: '크기·설치', icon: '<path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.4 2.4 0 0 1 0-3.4l2.6-2.6a2.4 2.4 0 0 1 3.4 0Z"/><path d="m14.5 12.5 2-2"/><path d="m11.5 9.5 2-2"/><path d="m8.5 6.5 2-2"/><path d="m17.5 15.5 2-2"/>' },
+      { name: '부가기능', icon: '<path d="M12 3v3m0 12v3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1M3 12h3m12 0h3M5.6 18.4l2.1-2.1m8.6-8.6 2.1-2.1"/><circle cx="12" cy="12" r="3.2"/>' },
+    ];
+    function specGroupOf(s) {
+      if (s.group && SPEC_GROUPS.some(g => g.name === s.group)) return s.group;
+      const f = String(s.field_id || '').toLowerCase();
+      if (/battery|charge|charging|power|adapter|cable_included|kinetic|usb_|standby|energy|voltage|current|plug_type|socket|outlet|phases|neutral|emergency_power|backup_power|solar|powertrain|input_port/.test(f)) return '전원·충전';
+      if (/connect|hub_builtin|app_|remote|voice|bluetooth|^lte$|gps|uwb|network|binding|multiway|interconnect|linkage|sync|sharing|compatible|host_device|edge_|smartthings|car_to_home|home_to_car|cooktop_link|hood_link|streaming|hdmi|multiroom|stereo|receiver|rf_support|^ir_|code_database|supported|smart_tv|gaming_hub|health_sync|location|lost_mode|left_behind/.test(f)) return '연결';
+      if (/size|dimension|depth|width|height|thickness|weight|install|mount|attachment|cutout|door_thickness|pipe|duct|rail|wall_mount|indoor_outdoor|outdoor|form_factor|case_|cuff|bowl_shape|threshold|gap_|strip_length|body_size|body_height|material|panel_material|top_material|nozzle_material|inner_pot|bowl_material/.test(f)) return '크기·설치';
+      if (/accuracy|range|capacity|brightness|resolution|refresh|frame|contrast|color_|noise|suction|airflow|cadr|coverage|distance|angle|speed|torque|pressure|flow|temp_|humidity|co2|pm25|measured|measurement|sensing|sensor|detection|sensitivity|rating|grade|certification|validation|warranty|_life|runtime|volume|output|channels|frequency|response|input_lag|throw_ratio|screen|display_size|cooling|heating|dehumidify|humidify|filtration|filter_|spin|drying_time|warmup|cooldown|reading|update_interval|sampling|mard|bia|electrode|segmental|visceral|spo2|heart|hrv|respiratory|skin_temp|health_sensors|_count|max_|min_|levels|zones|zone_|gang|burner|blade|bolt/.test(f)) return '성능';
+      if (/^ai_|auto_|_mode|mode$|function|feature|alert|recognition|tracking|care|sleep|pet|steam|steril|hygiene|clean|wash|dry|deodor|fresh|schedule|timer|preset|scene|macro|button|chime|siren|light|led|strobe|custom|label|panel_custom|privacy|security|safety|lock|unlock|fingerprint|temporary|digital_key|mechanical|override|shutter|damper|bypass|anti_|freeze|overheat|overload|tamper|fall|snore|apnea|afib|irregular|morning|pregnancy|away|patrol|obstacle|mapping|navigation|mobility|oscillation|tilt|pan_|keystone|focus|upscaling|dolby|hdr|vrr|backlight|dimming|flicker|entertainment|subscription|rental|consumable|self_|manual/.test(f)) return '부가기능';
+      return '기본 정보';
+    }
+    function specGroupSectionHtml(specs, esc, rowHtml) {
+      const byGroup = new Map(SPEC_GROUPS.map(g => [g.name, []]));
+      (specs || []).forEach(s => byGroup.get(specGroupOf(s)).push(s));
+      const groups = SPEC_GROUPS.filter(g => byGroup.get(g.name).length);
+      if (!groups.length) return '';
+      if (groups.length === 1) // 그룹이 하나뿐이면 토글 없이 그대로 (무겁지 않음)
+        return '<dl class="divide-y divide-slate-100 rounded-3xl border border-slate-200 bg-white dark:divide-slate-800 dark:border-slate-700 dark:bg-slate-900">'
+          + byGroup.get(groups[0].name).map(rowHtml).join('') + '</dl>';
+      const buttons = groups.map((g, i) =>
+        '<button type="button" class="sg-toggle" data-sg-toggle="' + i + '" aria-expanded="' + (i === 0) + '" aria-controls="sg-panel-' + i
+        + '" title="' + esc(g.name) + '" aria-label="' + esc(g.name) + ' 스펙 펼치기">'
+        + '<svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + g.icon + '</svg>'
+        + '<span class="sg-toggle-label">' + esc(g.name) + '</span><span class="sg-toggle-count">' + byGroup.get(g.name).length + '</span></button>').join('');
+      const panels = groups.map((g, i) =>
+        '<div id="sg-panel-' + i + '" data-sg-panel="' + i + '"' + (i === 0 ? '' : ' hidden') + '>'
+        + '<dl class="divide-y divide-slate-100 rounded-3xl border border-slate-200 bg-white dark:divide-slate-800 dark:border-slate-700 dark:bg-slate-900">'
+        + byGroup.get(g.name).map(rowHtml).join('') + '</dl></div>').join('');
+      return '<div class="pc-toggle-row" role="group" aria-label="스펙 그룹 선택">' + buttons + '</div>'
+        + '<div class="pc-panels">' + panels + '</div>';
+    }
     // 프로토콜별 정보: 아이콘만 먼저 보이고, 아이콘을 누르면 그 프로토콜 카드가 펼쳐진다.
     // index.html JS와 tools/generate-seo-pages.mjs 프리렌더가 동일 코드를 쓴다.
     function protocolSectionHtml(cards, esc) {
@@ -318,8 +362,8 @@ function prerender(p) {
   const typeList = (p.device_type_ids || []).map(id => typeById[id]).filter(Boolean);
   const typeHtml = typeList.length ? `<div class="detail-type-list">` + typeList.map(t =>
     `<span class="detail-type"><img src="images/icons/deviceprofiles/${esc(t.icon)}.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='images/icons/deviceprofiles/${esc(t.icon)}.webp';this.onerror=()=>this.remove()">${esc(t.name)}</span>`).join('') + `</div>` : '';
-  const specRows = (entry.specs || []).filter(s => !SKIP_SPEC_FIELDS.has(s.field_id))
-    .map(s => row(s.name_ko || s.field_id, specValue(s))).join('');
+  const specRows = specGroupSectionHtml((entry.specs || []).filter(s => !SKIP_SPEC_FIELDS.has(s.field_id)),
+    esc, s => row(s.name_ko || s.field_id, specValue(s)));
   const protoData = {}; (entry.protocols || []).forEach(g => { protoData[g.protocol] = g.fields || []; });
   // 프로토콜 카드: protocol-profiles.json 전체 항목을 프로파일 순서로. index.html loadDetailSpecs와 같은 규칙.
   const protoCards = protocolSectionHtml(sortProtocols([...new Set([...(p.protocols || []), ...Object.keys(protoData)])]).map(name => {
@@ -364,7 +408,7 @@ function prerender(p) {
     + `</section></div>`
     + `<section class="mt-10"><h2 class="mb-4 text-xl font-bold text-slate-900 dark:text-white">제품 데이터</h2>`
     + `<dl class="divide-y divide-slate-100 rounded-3xl border border-slate-200 bg-white dark:divide-slate-800 dark:border-slate-700 dark:bg-slate-900">${fields}</dl></section>`
-    + ((specRows || typeHtml) ? `<section class="mt-10"><h2 class="mb-4 text-xl font-bold text-slate-900 dark:text-white">제품 스펙</h2>${typeHtml}` + (specRows ? `<dl class="divide-y divide-slate-100 rounded-3xl border border-slate-200 bg-white dark:divide-slate-800 dark:border-slate-700 dark:bg-slate-900">${specRows}</dl>` : '') + `</section>` : '')
+    + ((specRows || typeHtml) ? `<section class="mt-10"><h2 class="mb-4 text-xl font-bold text-slate-900 dark:text-white">제품 스펙</h2>${typeHtml}` + specRows + `</section>` : '')
     + (protoCards ? `<section class="mt-10"><h2 class="mb-4 text-xl font-bold text-slate-900 dark:text-white">프로토콜별 정보</h2>${protoCards}</section>` : '')
     + (chips ? `<section class="mt-10"><h2 class="mb-4 text-xl font-bold text-slate-900 dark:text-white">SmartThings에서 보이는 기능</h2>${chips}</section>` : '')
     + (reviews ? `<section class="mt-10"><h2 class="mb-4 text-xl font-bold text-slate-900 dark:text-white">커뮤니티 리뷰</h2><ul class="space-y-2">${reviews}</ul></section>` : '')

@@ -112,6 +112,8 @@ for (const r of protocolSpecs) {
   const m = protoFieldOrder.get(r.protocol);
   if (!m.has(r.field_id)) m.set(r.field_id, m.size);
 }
+const SPEC_GROUP_ORDER = ['기본 정보', '성능', '전원·충전', '연결', '크기·설치', '부가기능'];
+const catFieldOrder = new Map(categorySpecs.map((r, i) => [r.device_type + '::' + r.field_id, i]));
 const specsById = new Map(); const protoById = new Map(); const protoErrors = [];
 for (const r of productSpecs) {
   const product = productById.get(r.device_id);
@@ -129,7 +131,9 @@ for (const r of productSpecs) {
   const def = protocol ? protoDef.get(protocol + '::' + fieldId) : resolveDef(product, fieldId);
   const value = band && !String(r.value).startsWith(band) ? `${band}: ${r.value}` : r.value;
   const item = { field_id: fieldId, name_ko: RETAIL_LABEL[fieldId] || def?.field_name_ko || fieldId,
-    value, unit: def?.unit || '', confidence: r.confidence || 'medium' };
+    value, unit: def?.unit || '', confidence: r.confidence || 'medium',
+    // 제품 스펙 그룹(시트 Category Specs.group 열이 원본). 프로토콜 행은 카드가 따로라 제외.
+    ...(protocol ? {} : { group: def?.group || '기본 정보' }) };
   if (protocol) {
     if (!protoById.has(r.device_id)) protoById.set(r.device_id, new Map());
     const m = protoById.get(r.device_id);
@@ -165,7 +169,9 @@ for (const r of productCaps) {
 
 const out = {};
 for (const id of [...new Set([...specsById.keys(), ...protoById.keys(), ...capsById.keys()])].sort()) {
-  const specs = (specsById.get(id) || []).sort((a, b) => a.field_id.localeCompare(b.field_id));
+  const specs = (specsById.get(id) || []).sort((a, b) =>
+    SPEC_GROUP_ORDER.indexOf(a.group) - SPEC_GROUP_ORDER.indexOf(b.group)
+    || a.field_id.localeCompare(b.field_id));
   const pm = protoById.get(id) || new Map();
   const protocols = PROTO_ORDER.filter((p) => pm.has(p)).map((p) => ({
     protocol: p,
