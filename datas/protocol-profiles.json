@@ -756,6 +756,15 @@
      "na": ""
     },
     {
+     "field_id": "commissioning",
+     "name_ko": "커미셔닝 방식",
+     "unit": "-",
+     "value_type": "text",
+     "core": false,
+     "typical": "",
+     "na": ""
+    },
+    {
      "field_id": "multi_admin",
      "name_ko": "멀티 어드민",
      "unit": "",
@@ -1784,153 +1793,6 @@
      "value_type": "text",
      "core": true,
      "typical": "수 m, 시야선 필요",
-     "na": ""
-    }
-   ]
-  },
-  "NFC": {
-   "fields": [
-    {
-     "field_id": "frequency_band",
-     "name_ko": "주파수 대역",
-     "unit": "-",
-     "value_type": "text",
-     "core": true,
-     "typical": "13.56MHz",
-     "na": ""
-    },
-    {
-     "field_id": "typical_range_m",
-     "name_ko": "일반 도달 거리",
-     "unit": "m",
-     "value_type": "text",
-     "core": false,
-     "typical": "수 cm",
-     "na": ""
-    },
-    {
-     "field_id": "onboarding",
-     "name_ko": "온보딩 방식",
-     "unit": "-",
-     "value_type": "text",
-     "core": true,
-     "typical": "NFC 태그",
-     "na": ""
-    },
-    {
-     "field_id": "nfc_type",
-     "name_ko": "NFC 타입",
-     "unit": "-",
-     "value_type": "text",
-     "core": false,
-     "typical": "",
-     "na": ""
-    },
-    {
-     "field_id": "security",
-     "name_ko": "보안",
-     "unit": "-",
-     "value_type": "text",
-     "core": false,
-     "typical": "",
-     "na": ""
-    },
-    {
-     "field_id": "chipset_module",
-     "name_ko": "칩셋/모듈",
-     "unit": "-",
-     "value_type": "text",
-     "core": false,
-     "typical": "",
-     "na": ""
-    }
-   ]
-  },
-  "UWB": {
-   "fields": [
-    {
-     "field_id": "frequency_band",
-     "name_ko": "주파수 대역",
-     "unit": "-",
-     "value_type": "text",
-     "core": true,
-     "typical": "6-8.5GHz (제품별)",
-     "na": ""
-    },
-    {
-     "field_id": "typical_range_m",
-     "name_ko": "일반 도달 거리",
-     "unit": "m",
-     "value_type": "text",
-     "core": false,
-     "typical": "",
-     "na": ""
-    },
-    {
-     "field_id": "uwb_standard",
-     "name_ko": "UWB 표준",
-     "unit": "-",
-     "value_type": "text",
-     "core": false,
-     "typical": "",
-     "na": ""
-    },
-    {
-     "field_id": "security",
-     "name_ko": "보안",
-     "unit": "-",
-     "value_type": "text",
-     "core": false,
-     "typical": "",
-     "na": ""
-    },
-    {
-     "field_id": "chipset_module",
-     "name_ko": "칩셋/모듈",
-     "unit": "-",
-     "value_type": "text",
-     "core": false,
-     "typical": "",
-     "na": ""
-    }
-   ]
-  },
-  "Aliro": {
-   "fields": [
-    {
-     "field_id": "frequency_band",
-     "name_ko": "주파수 대역",
-     "unit": "-",
-     "value_type": "text",
-     "core": true,
-     "typical": "BLE/NFC/UWB (제품별)",
-     "na": ""
-    },
-    {
-     "field_id": "onboarding",
-     "name_ko": "온보딩 방식",
-     "unit": "-",
-     "value_type": "text",
-     "core": true,
-     "typical": "디지털 키",
-     "na": ""
-    },
-    {
-     "field_id": "security",
-     "name_ko": "보안",
-     "unit": "-",
-     "value_type": "text",
-     "core": false,
-     "typical": "CSA Aliro",
-     "na": ""
-    },
-    {
-     "field_id": "certification",
-     "name_ko": "인증",
-     "unit": "-",
-     "value_type": "text",
-     "core": false,
-     "typical": "",
      "na": ""
     }
    ]

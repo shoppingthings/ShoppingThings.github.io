@@ -128,3 +128,9 @@
 - 프로토콜별 차이(식별자 종류, 메시/허브, 보안 등)는 공통 골격 안 지정 위치에만 들어간다. index.html JS와 tools/generate-seo-pages.mjs 프리렌더는 동일 protocolCardHtml을 쓴다.
 - **Matter 단독 표기 금지:** Matter는 Matter over Wi-Fi / Matter over Thread로 나눠 표기한다. 허브·컨트롤러(양쪽 전송계층 지원)는 둘 다, Wi-Fi 기기·브리지는 over Wi-Fi, 이미 구분된 제품의 단독 Matter 행은 제거, 네이티브 Matter가 아닌 제품(Tapo T315 등 허브 경유)은 Matter 제거. 근거 없는 제품만 "Matter (전송계층 미확정)"으로 명시한다. 시트 Products/Product Protocols가 원본, 렌더러 `PC_MATTER_TRANSPORT` 맵은 devices.json 재Export 전까지 표시 보정.
 - **버전별 기능 차이도 쓴다:** Matter 1.4+ ICD(Intermittently Connected Devices)처럼 버전에서 갈리는 기능은 `icd_support` 필드로 표시한다(일반값 "Matter 1.4+ (제품별)", 제품 수집값 있으면 교체). 온보딩 방식(QR/NFC/설정 코드)은 `onboarding` 핵심 행. NFC/UWB는 프로토콜 카드로 표시하고(스테이션 NFC, SmartTag2 UWB), Aliro(CSA 디지털 키)는 제품이 없어도 프로파일을 예약해 둔다.
+
+## 2027-01-01 카테고리 스펙 실사용 필드 확대 (R29)
+- **카테고리 프로파일은 성능 수치만이 아니라 실사용 필드를 포함한다:** 설치(배관·배선·설치 방식·필요 공간), 유지관리(필터 세척·교체 방식·주기), 소모품(리유저블/교체형 여부·교체비), 안전(인증·자동 재가동 안전), 정전 복구. 65타입 신규 필드 344건 추가(Category Specs 1,030→1,374, 그룹 분포 부가기능 90·크기·설치 78·전원·충전 78·성능 35·기본 정보 33·연결 30, group 열 필수).
+- **정전 보상 `power_on_behavior`(정전 복구 동작)는 코드·배선 전원 제품 공통 필드**다. 기존 lighting/smart_plug에 더해 25타입에 정의 추가, 배터리 전용 기기에는 넣지 않는다. 같은 의미 필드는 하나로 통일한다(`reusable_filter`→`reusable_filter_type`, `power_outage_recovery`→`power_on_behavior`).
+- **값은 공식 근거(매뉴얼·공식 스펙·구매가이드)가 있을 때만 채우고, 근거 없으면 미공개로 남긴다.** 추측·형제 모델 이식 금지, "모델별 상이"는 그대로 표기. 예시 값 29건 반영: 연속배수 4(기존 TRUE/FALSE를 호스 규격 포함 문구로 갱신), 리유저블 필터 방식 8, UV 필터 재생 5, 정전 복구 12(기존 이전상태 7건 갱신+신규 5). Product Specs protocol 열은 비움(카테고리 스펙).
+- **커버리지:** 신규 정의 344건 중 값 채워진 슬롯 16/3,295(제품×필드, 기존 mount_type 1 포함). 나머지 값 수집이 다음 배치이며 타입별 공식 근거 수집부터 한다.
