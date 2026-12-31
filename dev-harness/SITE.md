@@ -176,6 +176,6 @@ npm run check         # 정적 파일 구조만
 ## 11. 2026-12-31 SEO·프로토콜·capability 구조
 
 - 상세페이지 대표 URL은 `device/<id>.html`이며 내부링크·canonical·og·JSON-LD가 모두 이를 가리킨다. 정적 페이지는 `tools/generate-seo-pages.mjs`가 index.html 셸에 제품 본문을 프리렌더해 생성하고, sitemap.xml은 홈+device 페이지 전체를 lastmod와 함께 담는다(`?view=catalog` 같은 쿼리 URL 제외).
-- 프로토콜별 정보는 상세페이지 "프로토콜별 정보" 섹션에 프로토콜마다 카드 1개로 표시한다. 정의는 `datas/protocol-profiles.json`(12종 180필드: 식별자·버전·주파수/채널·안테나 형식/게인/수·송신출력·도달거리·메시 역할·허브 필요·로컬/클라우드·보안·칩셋·인증·배터리 영향), 제품별 값은 `datas/specs.json`의 protocols 그룹이며 시트 Product Specs의 `protocol` 열이 원본이다. 전체 항목 표시, 없으면 미공개, 일반값은 "(일반)", Matter 안테나는 해당 없음.
+- 프로토콜별 정보는 상세페이지 "프로토콜별 정보" 섹션에 프로토콜마다 카드 1개로 표시한다. 정의는 `datas/protocol-profiles.json`(12종 185필드: 식별자·버전·주파수/채널·안테나 형식/게인/수·송신출력·도달거리·메시 역할·허브 필요·로컬/클라우드·보안·칩셋·인증·배터리 영향), 제품별 값은 `datas/specs.json`의 protocols 그룹이며 시트 Product Specs의 `protocol` 열이 원본이다. 전체 항목 표시, 없으면 미공개(점선 칩), 일반값은 "(일반)", Matter 안테나는 해당 없음. 2026-12-31 재디자인으로 헤더 로고(크게, 흰 타일)+버전 배지(수집된 *_version/wifi_standard), 주파수 스펙트럼 칩, 송신출력·게인·도달거리 바를 히어로로 올리고 핵심 행만 펼친다. Protocol Specs 185필드(zigbee/matter/thread 버전 필드 추가)와 Product Specs 버전·Wi-Fi 표준 49행/34제품이 시트 원본이며, `tools/generate-specs.mjs` 재생성으로 specs.json/protocol-profiles.json에 반영한다(typical/core/na 보존). 용어는 허브/라우터(중계)/말단 기기로 통일하고 코디네이터·엔드디바이스 표기는 쓰지 않는다. 시트 서식 폴리싱(헤더·고정 행·필터·상태 색상) 완료 상태도 이 구조의 일부다.
 - capability는 시트 Product Capabilities가 원본이고 우선순위는 실측 > Edge fingerprint > WWST > type_profile 상속(예상 표시)이다. 2026-12-31 기준 실측 22제품, fingerprint 54제품, 상속 잔존 423제품.
 - 안테나·무선 값은 FCC 시험보고서 등 1차 출처로 수집하며 FCC ID 자체는 표시하지 않는다. 대표 25종 수집 완료, 나머지는 배치로 계속 채운다.

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "source": "protocol-specs-v2.tsv (180 fields) + protocol-defaults-draft.json typical values",
+ "source": "Protocol Specs 시트 정의 + typical 일반값/core/na 표시",
  "note": "typical은 프로토콜 일반값이며 제품 실측이 아니다. na는 해당 없음/전송계층 참조.",
  "protocols": {
   "Zigbee": {
@@ -107,6 +107,15 @@
     {
      "field_id": "protocol_version",
      "name_ko": "프로토콜 버전",
+     "unit": "-",
+     "value_type": "text",
+     "core": false,
+     "typical": "",
+     "na": ""
+    },
+    {
+     "field_id": "zigbee_version",
+     "name_ko": "Zigbee 버전",
      "unit": "-",
      "value_type": "text",
      "core": false,
@@ -464,6 +473,15 @@
      "na": ""
     },
     {
+     "field_id": "matter_version",
+     "name_ko": "Matter 버전",
+     "unit": "-",
+     "value_type": "text",
+     "core": false,
+     "typical": "",
+     "na": ""
+    },
+    {
      "field_id": "chipset_module",
      "name_ko": "칩셋/모듈",
      "unit": "-",
@@ -657,6 +675,24 @@
      "na": ""
     },
     {
+     "field_id": "matter_version",
+     "name_ko": "Matter 버전",
+     "unit": "-",
+     "value_type": "text",
+     "core": false,
+     "typical": "",
+     "na": ""
+    },
+    {
+     "field_id": "thread_version",
+     "name_ko": "Thread 버전",
+     "unit": "-",
+     "value_type": "text",
+     "core": false,
+     "typical": "",
+     "na": ""
+    },
+    {
      "field_id": "chipset_module",
      "name_ko": "칩셋/모듈",
      "unit": "-",
@@ -825,6 +861,15 @@
     {
      "field_id": "protocol_version",
      "name_ko": "프로토콜 버전",
+     "unit": "-",
+     "value_type": "text",
+     "core": false,
+     "typical": "",
+     "na": ""
+    },
+    {
+     "field_id": "matter_version",
+     "name_ko": "Matter 버전",
      "unit": "-",
      "value_type": "text",
      "core": false,

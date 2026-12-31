@@ -3,7 +3,8 @@
 // 주소창을 ?iotdevice= 로 바꾸지 않는다(구 링크는 index.html이 호환 처리).
 // 본문은 noscript가 아니라 실제 body에 제품 고유 내용을 정적으로 넣어 크롤러가 JS 없이 읽게 한다.
 // JS가 로드되면 상세 렌더링이 이 프리렌더 본문을 같은 화면으로 교체한다.
-// 2026-12-31: 프로토콜 카드는 protocol-profiles.json 전체 항목 표시(미공개·일반값 표기),
+// 2026-12-31: 프로토콜 카드는 protocol-profiles.json 전체 항목 표시(미공개·일반값 표기)에
+// 로고·주파수 스펙트럼·출력/게인/도달거리 바·버전 배지 재디자인을 입혔다(index.html과 동일 코드).
 // capability는 실측>fingerprint>WWST>상속 우선순위의 specs.json을 그대로 프리렌더한다.
 // specs.json만 바뀐 푸시는 워크플로 트리거에 걸리지 않으므로 이 파일 변경으로 재생성을 트리거한다.
 import { readFileSync, writeFileSync, mkdirSync, rmSync, existsSync } from 'fs';
@@ -37,9 +38,243 @@ const specValue = s => {
   return v + (s.unit && s.unit !== '-' && !v.includes(s.unit) ? ' ' + s.unit : '');
 };
 const row = (k, v) => v ? `<div class="flex flex-col gap-1 px-5 py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"><dt class="shrink-0 text-sm font-bold text-slate-400">${esc(k)}</dt><dd class="text-sm font-semibold text-slate-800 dark:text-slate-100 sm:text-right">${esc(v)}</dd></div>` : '';
-const unknownRow = k => `<div class="flex flex-col gap-1 px-5 py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"><dt class="shrink-0 text-sm font-bold text-slate-400">${esc(k)}</dt><dd class="text-sm font-semibold text-slate-400 sm:text-right">미공개</dd></div>`;
 const withUnit = (v, unit) => { const t = String(specValue({ value: v, unit: '' })); if (!unit || unit === '-' || t.includes(unit)) return t; if ((unit === 'm' || unit === '개') && !/^[\d.]/.test(t)) return t; return t + ' ' + unit; };
 
+
+// 프로토콜 로고 자산 (index.html PROTOCOL_ICON_FILES와 동일하게 유지)
+const PROTOCOL_ICON_FILES = {
+  'wi-fi': 'icon_wifi.svg', 'wifi': 'icon_wifi.svg',
+  'z-wave': 'icon_z-wave.svg', 'zwave': 'icon_z-wave.svg',
+  'thread': 'icon_thread.svg', 'zigbee': 'icon_zigbee.svg',
+  'matter': 'icon_matter.svg', 'bluetooth': 'icon_bluetooth.svg',
+  'lan': 'icon_lan.svg', 'hca': 'icon_hca.png',
+  'galaxy find network': 'icon_galaxyfindnetwork.svg'
+};
+function protocolCardIcons(name) {
+  const lower = String(name).trim().toLowerCase();
+  const names = lower === 'matter over thread' ? ['Matter', 'Thread']
+    : (lower === 'matter over wi-fi' || lower === 'matter over wifi') ? ['Matter', 'Wi-Fi'] : [name];
+  return names.map(n => {
+    const l = String(n).trim().toLowerCase();
+    const key = (l.includes('hca') || l.includes('home connectivity')) ? 'hca' : l;
+    const file = PROTOCOL_ICON_FILES[key];
+    return file ? { src: 'images/icons/protocols/' + file, alt: n } : null; // base href="../" 기준
+  }).filter(Boolean);
+}
+
+    // ---- 프로토콜 카드 (index.html JS와 tools/generate-seo-pages.mjs 프리렌더가 동일 코드 사용) ----
+    // 로고는 원본 비율 그대로(object-fit:contain, 높이만 고정) 흰 타일 위에 올린다.
+    // 버전 필드(protocol_version, *_version)에 값이 있으면 헤더 배지로 올리고 본문 행에서는 뺀다.
+    const PC_HERO_FIELDS = ['frequency_band', 'tx_power_dbm', 'antenna_gain_dbi', 'typical_range_m', 'ir_range'];
+    const pcIsUnknown = v => /^(미공개|정보 없음|unknown|n\/a|-)$/i.test(String(v ?? '').trim());
+    const pcIsVersionField = id => id === 'protocol_version' || id === 'wifi_standard' || /_version$/.test(id || '');
+    const pcSplitTop = s => { // 괄호 밖 ';'만 구간 구분자로 본다 (예: "5GHz: 2.2 (U-NII-3 max; U-NII-1 2.0)")
+      const out = []; let depth = 0, cur = '';
+      for (const ch of String(s)) {
+        if (ch === '(') depth++; else if (ch === ')') depth = Math.max(0, depth - 1);
+        if (ch === ';' && depth === 0) { out.push(cur); cur = ''; } else cur += ch;
+      }
+      if (cur.trim()) out.push(cur);
+      return out.map(x => x.trim()).filter(Boolean);
+    };
+    // "2.4GHz: 18.00 (max tune-up)" -> {label:'2.4GHz', num:18, note:'max tune-up'}
+    const pcParseSegments = value => pcSplitTop(value).map(seg => {
+      let label = '', rest = seg;
+      const m = seg.match(/^([^:()]{1,24}?)\s*:\s*(.+)$/);
+      if (m && /ghz|mhz|band|대역/i.test(m[1])) { label = m[1].trim(); rest = m[2].trim(); }
+      const numM = rest.match(/([≤<]?\s*-?\d+(?:\.\d+)?)/);
+      const noteM = rest.match(/\(([^)]*)\)/);
+      return { label, num: numM ? parseFloat(numM[1].replace(/[≤<\s]/g, '')) : NaN,
+               le: /[≤<]/.test(numM ? numM[1] : ''), note: noteM ? noteM[1].trim() : '' };
+    }).filter(s => Number.isFinite(s.num));
+    const pcPct = (v, min, max) => Math.max(0, Math.min(100, (v - min) / (max - min) * 100));
+    const pcFmtNum = v => (Math.round(v * 100) / 100).toString();
+    function pcBarHtml(segments, unit, min, max, esc) {
+      const zero = min < 0 ? '<span class="pc-bar-zero" style="left:' + pcPct(0, min, max).toFixed(1) + '%"></span>' : '';
+      if (segments.length === 1 && !segments[0].label) {
+        const s = segments[0];
+        return '<div class="pc-bar" role="img" aria-label="' + esc((s.le ? '최대 ' : '') + pcFmtNum(s.num) + ' ' + unit) + '">'
+          + '<span class="pc-bar-fill" style="width:' + pcPct(s.num, min, max).toFixed(1) + '%"></span>' + zero + '</div>'
+          + (s.note ? '<p class="pc-note">' + esc(s.note) + '</p>' : '');
+      }
+      return segments.map(s => '<div class="pc-seg"><span class="pc-seg-label">' + esc(s.label || unit) + '</span>'
+        + '<span class="pc-bar pc-bar-seg"><span class="pc-bar-fill" style="width:' + pcPct(s.num, min, max).toFixed(1) + '%"></span>' + zero + '</span>'
+        + '<span class="pc-seg-value">' + (s.le ? '≤' : '') + pcFmtNum(s.num) + '<small> ' + esc(unit) + '</small></span></div>'
+        + (s.note ? '<p class="pc-note pc-note-seg">' + esc(s.note) + '</p>' : '')).join('');
+    }
+    function pcMetricHtml(label, valueHtml, bodyHtml, scaleHtml, esc) {
+      return '<div class="pc-metric"><div class="pc-metric-head"><span class="pc-metric-label">' + esc(label) + '</span>'
+        + (valueHtml ? '<span class="pc-metric-value">' + valueHtml + '</span>' : '') + '</div>' + bodyHtml
+        + (scaleHtml ? '<div class="pc-scale">' + scaleHtml + '</div>' : '') + '</div>';
+    }
+    function pcFrequencyHtml(field, esc) {
+      const raw = String(field.value ?? '').trim();
+      const ranges = [], singles = [];
+      // "5180-5240 / 5745-5825 MHz"처럼 MHz가 뒤에만 붙어도 범위로 본다. 채널 "11-26"은 300 미만이라 제외.
+      for (const m of raw.matchAll(/(\d+(?:\.\d+)?)\s*[-–~]\s*(\d+(?:\.\d+)?)(\s*MHz)?/gi))
+        if (parseFloat(m[1]) >= 300) ranges.push([parseFloat(m[1]), parseFloat(m[2])]);
+      const rest = raw.replace(/(\d+(?:\.\d+)?)\s*[-–~]\s*(\d+(?:\.\d+)?)(\s*MHz)?/gi,
+        (m, a) => parseFloat(a) >= 300 ? ' ' : m);
+      for (const m of rest.matchAll(/(\d+(?:\.\d+)?)\s*MHz/gi)) singles.push(parseFloat(m[1]));
+      const ghz = [...new Set([...raw.matchAll(/(\d+(?:\.\d+)?)\s*(?:\/\s*(\d+(?:\.\d+)?)\s*)?GHz/gi)]
+        .flatMap(m => [m[1], m[2]].filter(Boolean).map(Number)))];
+      const chips = [];
+      const seen = new Set();
+      for (const [a, b] of ranges) { const t = pcFmtNum(a) + '–' + pcFmtNum(b) + ' MHz'; if (!seen.has(t)) { seen.add(t); chips.push(t); } }
+      for (const v of singles) { const t = pcFmtNum(v) + ' MHz'; if (!seen.has(t)) { seen.add(t); chips.push(t); } }
+      if (!chips.length) for (const g of ghz) chips.push(pcFmtNum(g) + ' GHz');
+      // 스펙트럼: 로그 스케일 0.8–7.2GHz. MHz 범위가 없으면 공칭 대역(연한 색)으로만 표시한다.
+      const NOMINAL = { '0.9': [902, 928], '2.4': [2400, 2483.5], '5': [5150, 5850], '6': [5925, 7125] };
+      let segs = ranges.map(([a, b]) => ({ a, b, nominal: false }))
+        .concat(singles.map(v => ({ a: v, b: v, nominal: false })));
+      if (!segs.length) segs = ghz.filter(g => NOMINAL[String(g)]).map(g => ({ a: NOMINAL[String(g)][0], b: NOMINAL[String(g)][1], nominal: true }));
+      const logPct = mhz => pcPct(Math.log(mhz), Math.log(800), Math.log(7200));
+      let spectrum = '';
+      if (segs.length) {
+        const segHtml = segs.map(s => {
+          const left = logPct(s.a), width = Math.max(0, logPct(s.b) - left);
+          return '<span class="pc-spec-seg' + (s.nominal ? ' is-nominal' : '') + '" style="left:' + left.toFixed(1) + '%;width:' + width.toFixed(1) + '%"></span>';
+        }).join('');
+        const ticks = [[900, '0.9'], [2400, '2.4'], [5000, '5 GHz']]
+          .map(([v, t]) => '<span style="left:' + logPct(v).toFixed(1) + '%">' + t + '</span>').join('');
+        spectrum = '<div class="pc-spec" role="img" aria-label="주파수 대역 ' + esc(chips.join(', ')) + '">' + segHtml + '</div>'
+          + '<div class="pc-spec-ticks">' + ticks + '</div>';
+      }
+      const noteM = raw.match(/\(([^)]*)\)/);
+      const note = noteM && chips.length && !/mhz|ghz/i.test(noteM[1]) ? noteM[1].trim() : '';
+      const body = chips.length
+        ? '<div class="pc-chips">' + chips.map(c => '<span class="pc-chip">' + esc(c) + '</span>').join('') + '</div>' + spectrum
+          + (note ? '<p class="pc-note">' + esc(note) + '</p>' : '')
+        : '<p class="pc-plain-value">' + esc(raw) + '</p>';
+      return pcMetricHtml(field.name_ko || '주파수 대역', '', body, '', esc);
+    }
+    function pcRangeHtml(field, esc) {
+      const raw = String(field.value ?? '').trim();
+      const nums = [...raw.matchAll(/(\d+(?:\.\d+)?)\s*(?:[-–~]\s*(\d+(?:\.\d+)?)\s*)?m\b/gi)]
+        .flatMap(m => [m[1], m[2]].filter(Boolean).map(Number));
+      const bare = nums.length ? nums : (/^\d+(?:\.\d+)?$/.test(raw) ? [parseFloat(raw)] : []);
+      if (!bare.length) return pcMetricHtml(field.name_ko || '도달 거리', '', '<p class="pc-plain-value">' + esc(raw) + '</p>', '', esc);
+      const max = Math.max(...bare);
+      const display = /^\d+(?:\.\d+)?$/.test(raw) ? pcFmtNum(max) + '<small> m</small>' : esc(raw);
+      const body = '<div class="pc-bar" role="img" aria-label="도달 거리 ' + esc(raw) + '">'
+        + '<span class="pc-bar-fill" style="width:' + pcPct(max, 0, 150).toFixed(1) + '%"></span></div>';
+      return pcMetricHtml(field.name_ko || '도달 거리', display, body,
+        '<span>0</span><span>50</span><span>100</span><span>150 m</span>', esc);
+    }
+    function pcVersionBadge(name, fields) {
+      const parts = [];
+      for (const f of fields.filter(f => pcIsVersionField(f.field_id) && f.state === 'collected')) {
+        let v = String(f.value ?? '').trim().replace(/\s*\([^)]*\)\s*$/, '').trim();
+        if (!v || pcIsUnknown(v) || /^(true|false)$/i.test(v)) continue;
+        const base = String(name).split(' over ')[0];
+        if (!new RegExp('^' + base.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'i').test(v)) v = base + ' ' + v;
+        parts.push(v);
+      }
+      return [...new Set(parts)].join(' · ');
+    }
+    // SmartThings 용어로 표시한다: 코디네이터→허브, 메시 역할은 허브/라우터(중계)/말단 기기.
+    // 데이터 원본 표기가 달라도 화면은 허브/라우터(중계)/말단 기기로 통일된다.
+    function pcNormalizeTerms(protocolName, field) {
+      let v = String(field.value ?? '');
+      const isZigbee = /zigbee/i.test(String(protocolName));
+      if (field.field_id === 'mesh_role' || field.field_id === 'thread_role') {
+        if (/해당없음|전송계층/.test(v)) return v;
+        const roles = [];
+        if (/코디네이터|coordinator/i.test(v)) roles.push('허브');
+        if (/(^|[^더])라우터|(?<!border )router/i.test(v)) roles.push('라우터 (중계)');
+        if (/엔드\s?디바이스|end\s?device|말단/i.test(v)) roles.push('말단 기기');
+        if (roles.length) {
+          const qual = v.match(/\(([^)]*)\)/);
+          const keep = qual && !/코디네이터|엔드|중계/.test(qual[1]) ? ' (' + qual[1].trim() + ')' : '';
+          return roles.join(' / ') + keep;
+        }
+      }
+      v = v.replace(/코디네이터/g, '허브').replace(/coordinator/gi, '허브');
+      v = v.replace(/sleepy end device/gi, '절전 말단 기기')
+           .replace(/엔드\s?디바이스/g, '말단 기기').replace(/end device/gi, '말단 기기');
+      return v;
+    }
+    function protocolCardHtml(name, fields, esc, icons, headingLevel, confirmed, target) {
+      const list = (Array.isArray(fields) ? fields : [])
+        .map(f => ({ ...f, value: pcNormalizeTerms(name, f) }));
+      const byId = id => list.find(f => f.field_id === id && f.state === 'collected');
+      const version = pcVersionBadge(name, list);
+      const logoHtml = icons && icons.length
+        ? '<span class="pc-logo' + (icons.length > 1 ? ' is-multi' : '') + '">'
+          + icons.map(i => '<img src="' + esc(i.src) + '" alt="' + esc(i.alt) + ' 로고" loading="lazy" onerror="this.remove()">').join('') + '</span>'
+        : '';
+      const h = headingLevel === 3 ? 'h3' : 'h4';
+      const head = '<div class="pc-head">' + logoHtml
+        + '<' + h + ' class="pc-name">' + esc(name) + '</' + h + '>'
+        + (version ? '<span class="pc-ver" title="프로토콜 버전">' + esc(version) + '</span>' : '')
+        + (target ? '<span class="pc-count" title="확인된 항목 수">확인 ' + confirmed + '/' + target + '</span>' : '') + '</div>';
+      // 핵심 수치 히어로
+      const hero = [];
+      const freq = byId('frequency_band');
+      if (freq && !pcIsUnknown(freq.value)) hero.push(pcFrequencyHtml(freq, esc));
+      const tx = byId('tx_power_dbm');
+      if (tx && !pcIsUnknown(tx.value)) {
+        const segs = pcParseSegments(tx.value);
+        if (segs.length) {
+          const single = segs.length === 1 && !segs[0].label;
+          hero.push(pcMetricHtml(tx.name_ko || '송신 출력',
+            single ? (segs[0].le ? '≤' : '') + pcFmtNum(segs[0].num) + '<small> dBm</small>' : '',
+            pcBarHtml(segs, 'dBm', -10, 25, esc),
+            '<span>-10</span><span>0</span><span>10</span><span>20</span><span>25 dBm</span>', esc));
+        }
+      }
+      const gain = byId('antenna_gain_dbi');
+      const antennaType = byId('antenna_type');
+      if (gain && !pcIsUnknown(gain.value)) {
+        const segs = pcParseSegments(gain.value);
+        if (segs.length) {
+          const single = segs.length === 1 && !segs[0].label;
+          const typeNote = antennaType && !pcIsUnknown(antennaType.value)
+            ? '<p class="pc-note">안테나 ' + esc(String(antennaType.value).trim()) + '</p>' : '';
+          hero.push(pcMetricHtml(gain.name_ko || '안테나 게인',
+            single ? (segs[0].le ? '≤' : '') + pcFmtNum(segs[0].num) + '<small> dBi</small>' : '',
+            pcBarHtml(segs, 'dBi', -2, 6, esc) + typeNote,
+            '<span>-2</span><span>0</span><span>2</span><span>4</span><span>6 dBi</span>', esc));
+        }
+      }
+      const range = byId('typical_range_m') || byId('ir_range');
+      if (range && !pcIsUnknown(range.value)) hero.push(pcRangeHtml(range, esc));
+      // 나머지 전체 항목 행: 프로파일 전체를 유지한다(수집값 > 해당 없음 > 일반값 > 미공개).
+      // 히어로·버전 배지로 올린 수집값만 행에서 빼고, 핵심 행은 펼치고 나머지는 접는다.
+      const heroRendered = new Set();
+      if (freq && !pcIsUnknown(freq.value)) heroRendered.add('frequency_band');
+      if (tx && !pcIsUnknown(tx.value) && pcParseSegments(tx.value).length) heroRendered.add('tx_power_dbm');
+      if (gain && !pcIsUnknown(gain.value) && pcParseSegments(gain.value).length) { heroRendered.add('antenna_gain_dbi'); heroRendered.add('antenna_type'); }
+      if (range && !pcIsUnknown(range.value)) heroRendered.add(range.field_id);
+      const rowHtml = f => {
+        const v = String(f.value ?? '').trim();
+        let dd;
+        if (f.state === 'unknown' || pcIsUnknown(v)) dd = '<span class="pc-unknown">미공개</span>';
+        else if (/^true$/i.test(v)) dd = '<span class="pc-bool is-yes">지원</span>';
+        else if (/^false$/i.test(v)) dd = '<span class="pc-bool">미지원</span>';
+        else {
+          const unit = f.unit && f.unit !== '-' && !v.includes(f.unit)
+            && !((f.unit === 'm' || f.unit === '개') && !/^[\d.]/.test(v)) ? ' ' + f.unit : '';
+          dd = esc(v + unit + (f.state === 'typical' ? ' (일반)' : ''));
+        }
+        return '<div class="pc-row"><dt>' + esc(f.name_ko || f.field_id) + '</dt><dd'
+          + (f.state === 'na' ? ' class="is-na"' : '') + '>' + dd + '</dd></div>';
+      };
+      const visible = list.filter(f => !heroRendered.has(f.field_id)
+        && !(pcIsVersionField(f.field_id) && f.state === 'collected'));
+      const coreRows = visible.filter(f => f.core), restRows = visible.filter(f => !f.core);
+      let body = '';
+      if (hero.length) body += '<div class="pc-hero">' + hero.join('') + '</div>';
+      const mainRows = coreRows.length ? coreRows : visible;
+      if (mainRows.length) body += '<dl class="pc-rows">' + mainRows.map(rowHtml).join('') + '</dl>';
+      if (coreRows.length && restRows.length)
+        body += '<details class="pc-more"><summary>나머지 ' + restRows.length + '개 항목 펼치기</summary>'
+          + '<dl class="pc-rows">' + restRows.map(rowHtml).join('') + '</dl></details>';
+      if (!hero.length && !visible.length)
+        body = '<div class="pc-empty"><p class="pc-empty-title">상세 정보 미공개</p>'
+          + '<p class="pc-empty-sub">공개된 프로토콜 사양이 아직 없어요.</p></div>';
+      return '<article class="pc-card">' + head + body + '</article>';
+    }
 function prerender(p) {
   const img = (p.images || [])[0];
   const colors = (p.colors || []).map(c => [c.name, c.model_code].filter(Boolean).join(' ')).filter(Boolean).join(', ');
@@ -63,21 +298,18 @@ function prerender(p) {
     (protoData[name] || []).forEach(f => { const v = String(f.value ?? '').trim(); if (!v) return;
       if (!collected[f.field_id]) collected[f.field_id] = { ...f, values: [v] };
       else if (!collected[f.field_id].values.includes(v)) collected[f.field_id].values.push(v); });
-    const allRows = profile.map(f => {
+    const fields = profile.map(f => {
       const c = collected[f.field_id];
-      if (c) return { core: !!f.core, html: row(f.name_ko, withUnit(c.values.join('; '), f.unit)) };
-      if (f.na) return { core: !!f.core, html: row(f.name_ko, f.na) };
-      if (f.typical) return { core: !!f.core, html: row(f.name_ko, withUnit(f.typical, f.unit) + ' (일반)') };
-      return { core: !!f.core, html: unknownRow(f.name_ko) };
+      if (c) return { field_id: f.field_id, name_ko: f.name_ko, value: c.values.join('; '), unit: f.unit, core: !!f.core, state: 'collected' };
+      if (f.na) return { field_id: f.field_id, name_ko: f.name_ko, value: f.na, unit: '', core: !!f.core, state: 'na' };
+      if (f.typical) return { field_id: f.field_id, name_ko: f.name_ko, value: f.typical, unit: f.unit, core: !!f.core, state: 'typical' };
+      return { field_id: f.field_id, name_ko: f.name_ko, value: '미공개', unit: '', core: !!f.core, state: 'unknown' };
     });
     Object.values(collected).filter(c => !profile.some(f => f.field_id === c.field_id))
-      .forEach(c => allRows.push({ core: true, html: row(c.name_ko || c.field_id, withUnit(c.values.join('; '), c.unit)) }));
-    const coreRows = allRows.filter(r => r.core), restRows = allRows.filter(r => !r.core);
+      .forEach(c => fields.push({ field_id: c.field_id, name_ko: c.name_ko || c.field_id, value: c.values.join('; '), unit: c.unit, core: true, state: 'collected' }));
     const target = profile.filter(f => !f.na).length;
     const confirmed = profile.filter(f => !f.na && collected[f.field_id]).length;
-    const body = (coreRows.length ? coreRows : allRows).map(r => r.html).join('')
-      + (coreRows.length && restRows.length ? `<details><summary class="cursor-pointer px-5 py-3.5 text-sm font-bold text-brand">나머지 ${restRows.length}개 항목 펼치기</summary><dl class="divide-y divide-slate-100 border-t border-slate-100 dark:divide-slate-800 dark:border-slate-800">${restRows.map(r => r.html).join('')}</dl></details>` : '');
-    return `<article class="overflow-hidden rounded-3xl border border-slate-200 bg-white dark:border-slate-700 dark:bg-slate-900"><h3 class="flex items-center justify-between gap-3 border-b border-slate-100 px-5 py-3.5 text-sm font-black text-brand dark:border-slate-800"><span>${esc(name)}</span><span class="shrink-0 rounded-full bg-brand/10 px-2.5 py-1 text-xs font-bold text-brand">확인 ${confirmed}/${target}</span></h3><dl class="divide-y divide-slate-100 dark:divide-slate-800">${body || '<p class="px-5 py-3.5 text-sm font-semibold text-slate-400">상세 정보 미공개</p>'}</dl></article>`;
+    return protocolCardHtml(name, fields, esc, protocolCardIcons(name), 3, confirmed, target);
   }).join('');
   const chips = (entry.capabilities || []).map(c =>
     `<span class="inline-flex items-center gap-1.5 rounded-full bg-brand/10 px-3 py-1.5 text-xs font-bold text-brand">${esc(c.name || c.id)}</span>`).join('');
