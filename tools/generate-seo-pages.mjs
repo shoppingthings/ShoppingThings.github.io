@@ -1,3 +1,4 @@
+// Product heading titles use Samsung Sharp Sans (.font-name in index.html shell).
 // 제품별 정적 상세페이지(device/<id>.html)와 sitemap.xml 생성.
 // 대표 URL은 device/<id>.html 하나로 통일한다. 내부링크·canonical·og·JSON-LD가 모두 이 URL을 가리키고,
 // 주소창을 ?iotdevice= 로 바꾸지 않는다(구 링크는 index.html이 호환 처리).
