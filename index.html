@@ -1570,7 +1570,7 @@
     })();
     
     function getCatalogProductForName(name) { return CATALOG_DEVICES.find(product => product.model_name === name) || null; }
-    function catalogProductUrl(product) { return product ? '?iotdevice=' + encodeURIComponent(product.device_id) : ''; }
+    function catalogProductUrl(product) { return product ? 'device/' + encodeURIComponent(product.device_id) + '.html' : ''; }
     function renderSmartHomeDeviceWidget(name, count, clickable = false) {
       const profileName=getProfileName(name), filename=DEVICE_ICON_MAP[profileName]||'other';
       const img='images/icons/deviceprofiles/'+filename+'.png', webp='images/icons/deviceprofiles/'+filename+'.webp';
@@ -2309,13 +2309,13 @@
       const requestedView = routeParams.get('view');
       if (requestedView === 'catalog' || requestedView === 'help' || requestedView === 'checklist') switchView(requestedView);
       if ((requestedView === 'help' || !requestedView) && window.location.hash) scrollToHelpAnchor();
-      const productRouteId = (routeParams.get('iotdevice') || routeParams.get('device'));
+      const productRouteId = (routeParams.get('iotdevice') || routeParams.get('device') || (window.location.pathname.match(/\/device\/([^/]+)\.html$/)||[])[1] || null);
       if (productRouteId) {
         const product = getCatalogItems().find(item => item.productId === productRouteId);
         if (product) renderCatalogProductDetail(product);
         else { switchView('catalog'); document.getElementById('catalog-empty').textContent = '요청한 기기를 찾을 수 없습니다.'; document.getElementById('catalog-empty').classList.remove('hidden'); }
       }
-      window.addEventListener('popstate', () => { const params=new URLSearchParams(location.search); const id=params.get('iotdevice')||params.get('device'); const product=id&&getCatalogItems().find(item=>item.productId===id); if(product)renderCatalogProductDetail(product); else switchView(params.get('view')||'checklist'); if(window.location.hash) scrollToHelpAnchor(); });
+      window.addEventListener('popstate', () => { const params=new URLSearchParams(location.search); const id=params.get('iotdevice')||params.get('device')||(location.pathname.match(/\/device\/([^/]+)\.html$/)||[])[1]; const product=id&&getCatalogItems().find(item=>item.productId===id); if(product)renderCatalogProductDetail(product); else switchView(params.get('view')||'checklist'); if(window.location.hash) scrollToHelpAnchor(); });
       const pendingDeviceId = routeParams.get('addDevice');
       if (pendingDeviceId) {
         switchView('catalog');
@@ -2369,7 +2369,7 @@
       helpView.classList.toggle('hidden', viewName !== 'help');
       if (detailView) detailView.classList.add('hidden');
       if (menuToggle) menuToggle.classList.remove('!hidden');
-      if (!window.__preserveProductRoute) history.replaceState({}, '', location.pathname + '?view=' + encodeURIComponent(viewName) + location.hash);
+      if (!window.__preserveProductRoute) history.replaceState({}, '', (location.pathname.startsWith('/device/') ? '/' : location.pathname) + '?view=' + encodeURIComponent(viewName) + location.hash);
       if (footerSection) footerSection.classList.toggle('hidden', viewName === 'catalog');
       const isChecklist = viewName === 'checklist';
       if (!isChecklist) {
@@ -2712,7 +2712,7 @@
       window.__preserveProductRoute=true;
       switchView('catalog');
       window.__preserveProductRoute=false;
-      history.replaceState({}, '', location.pathname + '?iotdevice=' + encodeURIComponent(item.productId) + location.hash);
+      (()=>{const dp='/device/'+encodeURIComponent(item.productId)+'.html';if(location.pathname!==dp){if(!document.querySelector('base')){const b=document.createElement('base');b.href='/';document.head.prepend(b);}history.replaceState({},'',dp+location.hash);}})();
       const menuToggle=document.getElementById('btn-sidebar-toggle');
       if(menuToggle)menuToggle.classList.add('!hidden');
       const catalogView=document.getElementById('view-catalog'), detailView=document.getElementById('view-product-detail');
@@ -2721,7 +2721,7 @@
       const product=CATALOG_DEVICES.find(row=>row.device_id===item.productId);
       if(!product){catalogView.classList.remove('hidden');detailView.classList.add('hidden');return;}
       document.title=product.model_name+' | ShoppingThings';
-      (()=>{const url='https://shoppingthings.github.io/?iotdevice='+encodeURIComponent(product.device_id);const desc=[product.brand,product.model_name,product.model_code,(product.protocols||[]).join('·')].filter(Boolean).join(' ')+' — SmartThings 호환성, 색상·모델코드, 커뮤니티 리뷰를 ShoppingThings에서 확인하세요.';const set=(sel,attr,val)=>{const el=document.querySelector(sel);if(el)el.setAttribute(attr,val);};set('link[rel="canonical"]','href',url);set('meta[name="description"]','content',desc);set('meta[property="og:title"]','content',product.model_name+' | ShoppingThings');set('meta[property="og:description"]','content',desc);set('meta[property="og:url"]','content',url);set('meta[property="og:type"]','content','product');const img=(product.images||[])[0];if(img)set('meta[property="og:image"]','content','https://shoppingthings.github.io/'+img.split('/').map(encodeURIComponent).join('/'));let ld=document.getElementById('product-jsonld');if(!ld){ld=document.createElement('script');ld.type='application/ld+json';ld.id='product-jsonld';document.head.appendChild(ld);}ld.textContent=JSON.stringify({'@context':'https://schema.org','@type':'Product',name:product.model_name,brand:product.brand?{'@type':'Brand',name:product.brand}:undefined,model:product.model_code||undefined,url,description:desc,image:img?'https://shoppingthings.github.io/'+img.split('/').map(encodeURIComponent).join('/'):undefined});})();
+      (()=>{const url='https://shoppingthings.github.io/device/'+encodeURIComponent(product.device_id)+'.html';const desc=[product.brand,product.model_name,product.model_code,(product.protocols||[]).join('·')].filter(Boolean).join(' ')+' — SmartThings 호환성, 색상·모델코드, 커뮤니티 리뷰를 ShoppingThings에서 확인하세요.';const set=(sel,attr,val)=>{const el=document.querySelector(sel);if(el)el.setAttribute(attr,val);};set('link[rel="canonical"]','href',url);set('meta[name="description"]','content',desc);set('meta[property="og:title"]','content',product.model_name+' | ShoppingThings');set('meta[property="og:description"]','content',desc);set('meta[property="og:url"]','content',url);set('meta[property="og:type"]','content','product');set('meta[name="twitter:title"]','content',product.model_name+' | ShoppingThings');set('meta[name="twitter:description"]','content',desc);const img=(product.images||[])[0];if(img){const iu='https://shoppingthings.github.io/'+img.split('/').map(encodeURIComponent).join('/');set('meta[property="og:image"]','content',iu);set('meta[name="twitter:image"]','content',iu);}let ld=document.getElementById('product-jsonld');if(!ld){ld=document.createElement('script');ld.type='application/ld+json';ld.id='product-jsonld';document.head.appendChild(ld);}ld.textContent=JSON.stringify({'@context':'https://schema.org','@type':'Product',name:product.model_name,brand:product.brand?{'@type':'Brand',name:product.brand}:undefined,model:product.model_code||undefined,url,description:desc,image:img?'https://shoppingthings.github.io/'+img.split('/').map(encodeURIComponent).join('/'):undefined});})();
       const images=Array.isArray(product.images)&&product.images.length?product.images:['images/icons/deviceprofiles/'+item.icon+'.png'];
       const colors=Array.isArray(product.colors)?product.colors:[];
       const badges=[];
@@ -2795,7 +2795,7 @@
       if(colors.length)colorArea.innerHTML=colors.map((color,i)=>'<button type="button" data-detail-color="'+i+'" aria-label="'+escapeHtml(color.name||'컬러')+'" aria-pressed="'+(i===0)+'" class="h-6 w-6 rounded-full border border-slate-300 shadow-sm dark:border-slate-600 '+(i===0?'ring-2 ring-brand ring-offset-2 dark:ring-offset-slate-900':'')+'" style="background-color:'+(/^#[0-9a-f]{6}$/i.test(color.hex||'')?color.hex:'#d1d5db')+'"></button>').join('');
       document.getElementById('detail-model-code').textContent=codeFor(colors[0]);colorArea.onclick=e=>{const b=e.target.closest('[data-detail-color]');if(!b)return;const selected=Number(b.dataset.detailColor);document.getElementById('detail-model-code').textContent=codeFor(colors[selected]);if(colors[selected]?.image){main.src=colors[selected].image;}else if(images.length===colors.length)showImage(selected);colorArea.querySelectorAll('[data-detail-color]').forEach((dot,i)=>{dot.setAttribute('aria-pressed',String(i===selected));dot.classList.toggle('ring-2',i===selected);dot.classList.toggle('ring-brand',i===selected);dot.classList.toggle('ring-offset-2',i===selected);dot.classList.toggle('dark:ring-offset-slate-900',i===selected);});};
       document.getElementById('detail-add-home').onclick=()=>openCatalogRoomPicker(item);
-      detailView.querySelector('[data-back-catalog]').onclick=()=>{history.replaceState({},'',location.pathname+'?view=catalog'+location.hash);switchView('catalog');};
+      detailView.querySelector('[data-back-catalog]').onclick=()=>{history.replaceState({},'',(location.pathname.startsWith('/device/')?'/':location.pathname)+'?view=catalog'+location.hash);switchView('catalog');};
     }
 
     function renderDeviceCatalog() {
@@ -2866,7 +2866,7 @@
         const selectedColorIndex = Math.max(0, Math.min(CATALOG_COLOR_SELECTION.get(item.id) || 0, Math.max(0, item.colors.length - 1)));
         const selectedColor = item.colors[selectedColorIndex];
         const displayModelCode = selectedColor?.modelCode || (item.modelCode || '').split('/')[0].trim() || '정보 없음';
-        return `<article data-product-url="?iotdevice=${encodeURIComponent(item.productId)}" tabindex="0" class="group flex h-full cursor-pointer flex-col overflow-hidden rounded-3xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all focus:outline-none focus:ring-2 focus:ring-brand/40">
+        return `<article data-product-url="device/${encodeURIComponent(item.productId)}.html" tabindex="0" class="group flex h-full cursor-pointer flex-col overflow-hidden rounded-3xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all focus:outline-none focus:ring-2 focus:ring-brand/40">
           ${(item.requiresHub === true || item.protocols.length) ? `<div class="flex items-center gap-2 px-4 pt-4">${item.requiresHub === true ? '<span class="shrink-0 text-sm font-extrabold text-slate-500 dark:text-slate-300">허브 필요</span>' : ''}<div class="ml-auto min-w-0">${protocolIconsBlock(item.protocols, true)}</div></div>` : ''}
           <div class="catalog-image-frame group/image relative w-full aspect-square overflow-hidden bg-transparent p-6 flex items-center justify-center">
             <img data-catalog-image src="${escapeHtml(imageUrls[currentImagePage])}" alt="${escapeHtml(item.name)}" loading="lazy" class="max-w-full max-h-full w-full h-full object-contain drop-shadow-md group-hover:scale-105 transition-transform duration-300" onerror="if(this.dataset.fallback){this.onerror=null;this.src='images/icons/deviceprofiles/other.png'}else{this.dataset.fallback='1';this.src='images/icons/deviceprofiles/${item.icon}.png'}">
@@ -2878,7 +2878,7 @@
           </div>
           <div class="flex flex-1 flex-col p-4">
             <button type="button" data-catalog-brand="${escapeHtml(item.brand || '정보 없음')}" class="inline-flex w-fit max-w-full items-center gap-0.5 text-left text-sm md:text-[15px] font-bold text-brand hover:underline"><span class="truncate">${escapeHtml(item.brand || '브랜드 정보 없음')}</span>${getIcon('ChevronRight', 16, 'shrink-0')}</button>
-            <h3 class="font-name mt-1.5 min-h-[3.5rem] text-lg md:text-xl leading-snug text-slate-900 dark:text-white"><a class="hover:text-brand" href="?iotdevice=${encodeURIComponent(item.productId)}">${escapeHtml(item.name)}</a></h3>
+            <h3 class="font-name mt-1.5 min-h-[3.5rem] text-lg md:text-xl leading-snug text-slate-900 dark:text-white"><a class="hover:text-brand" href="device/${encodeURIComponent(item.productId)}.html">${escapeHtml(item.name)}</a></h3>
             <p data-catalog-model-code class="mt-1 text-sm font-semibold text-slate-400">${escapeHtml(displayModelCode)}</p>
             ${item.colors.length ? `<div class="mt-3 flex min-h-7 items-center justify-start gap-2" role="group" aria-label="컬러 선택">${item.colors.map((color, colorIndex) => `<button type="button" data-catalog-color-index="${colorIndex}" data-device-key="${escapeHtml(item.id)}" aria-pressed="${colorIndex === selectedColorIndex}" class="inline-flex h-5 w-5 rounded-full border shadow-sm transition-transform hover:scale-110 ${colorIndex === selectedColorIndex ? 'border-brand ring-2 ring-brand/40 ring-offset-1 dark:ring-offset-slate-900' : 'border-slate-300 dark:border-slate-600'}" style="background-color:${/^#[0-9a-f]{6}$/i.test(color.hex) ? color.hex : '#d1d5db'}" title="${escapeHtml(color.name)}" aria-label="${escapeHtml(color.name)} 선택"></button>`).join('')}</div>` : ''}
             <dl class="mt-4 space-y-3 border-t border-slate-100 dark:border-slate-800 pt-4 text-left">
