@@ -452,6 +452,107 @@
     .protocol-icons .protocol-chip { border-radius: 9999px; background: rgba(255,255,255,.9); padding: 2px 9px; font-size: 12px; font-weight: 700; color: #475569; }
     .dark .protocol-icons .protocol-chip { background: rgba(30,41,59,.9); color: #cbd5e1; }
 
+    /* ---- 프로토콜 카드 (상세페이지 "프로토콜별 정보") ---- */
+    .pc-card { overflow: hidden; border-radius: 1.875rem; border: 1px solid #e2e8f0; background: #fff; }
+    .dark .pc-card { border-color: #334155; background: #0f172a; }
+    .pc-head { display: flex; align-items: center; gap: 14px; padding: 16px 20px;
+      background: linear-gradient(120deg, rgba(0,141,247,.12), rgba(0,141,247,0) 62%);
+      border-bottom: 1px solid #eef2f7; }
+    .dark .pc-head { border-bottom-color: #1e293b; }
+    /* 로고 타일: 다크모드에서도 공식 로고 색이 그대로 보이게 항상 흰 배경, 비율 왜곡 금지 */
+    .pc-logo { display: inline-flex; align-items: center; gap: 12px; flex-shrink: 0;
+      background: #fff; border: 1px solid #e8eef5; border-radius: 16px; padding: 8px 14px; min-height: 56px; }
+    .pc-logo img { display: block; height: 38px; width: auto; max-width: 150px; object-fit: contain; }
+    .pc-logo.is-multi img { height: 30px; max-width: 96px; }
+    .pc-name { font-size: 17px; font-weight: 800; letter-spacing: -.01em; color: #0f172a; line-height: 1.3; }
+    .dark .pc-name { color: #fff; }
+    .pc-ver { margin-left: auto; flex-shrink: 0; white-space: nowrap; border-radius: 9999px;
+      background: #008DF7; color: #fff; font-size: 13px; font-weight: 800; padding: 5px 12px;
+      box-shadow: 0 4px 12px rgba(0,141,247,.35); }
+    .pc-hero { display: grid; gap: 16px; padding: 18px 20px 4px; }
+    .pc-metric-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+    .pc-metric-label { font-size: 13px; font-weight: 800; color: #94a3b8; }
+    .pc-metric-value { font-size: 21px; font-weight: 800; letter-spacing: -.02em; color: #0f172a; font-variant-numeric: tabular-nums; }
+    .dark .pc-metric-value { color: #fff; }
+    .pc-metric-value small, .pc-seg-value small { font-size: 13px; font-weight: 800; color: #008DF7; }
+    .pc-plain-value { margin-top: 4px; font-size: 15px; font-weight: 700; color: #334155; word-break: keep-all; }
+    .dark .pc-plain-value { color: #e2e8f0; }
+    .pc-bar { position: relative; height: 8px; margin-top: 8px; border-radius: 9999px; background: #e8eef5; }
+    .dark .pc-bar { background: #1e293b; }
+    .pc-bar-fill { position: absolute; inset: 0 auto 0 0; min-width: 8px; border-radius: 9999px;
+      background: linear-gradient(90deg, #68AEFF, #008DF7); }
+    .pc-bar-zero { position: absolute; top: -3px; bottom: -3px; width: 2px; border-radius: 2px; background: #b6c2d2; }
+    .dark .pc-bar-zero { background: #475569; }
+    .pc-scale { display: flex; justify-content: space-between; margin-top: 5px;
+      font-size: 11px; font-weight: 600; color: #b6c2d2; font-variant-numeric: tabular-nums; }
+    .dark .pc-scale { color: #64748b; }
+    .pc-note { margin-top: 5px; font-size: 12px; font-weight: 600; color: #94a3b8; word-break: keep-all; }
+    .pc-seg { display: grid; grid-template-columns: 54px 1fr auto; align-items: center; gap: 10px; margin-top: 8px; }
+    .pc-seg-label { font-size: 12.5px; font-weight: 800; color: #64748b; white-space: nowrap; }
+    .dark .pc-seg-label { color: #94a3b8; }
+    .pc-bar-seg { margin-top: 0; }
+    .pc-seg-value { font-size: 16px; font-weight: 800; color: #0f172a; font-variant-numeric: tabular-nums; }
+    .dark .pc-seg-value { color: #fff; }
+    .pc-note-seg { margin-left: 64px; }
+    .pc-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+    .pc-chip { border-radius: 9999px; background: rgba(0,141,247,.10); color: #006BEA;
+      font-size: 13.5px; font-weight: 800; padding: 5px 11px; font-variant-numeric: tabular-nums; }
+    .dark .pc-chip { background: rgba(0,141,247,.20); color: #68AEFF; }
+    .pc-spec { position: relative; height: 20px; margin-top: 10px; }
+    .pc-spec::before { content: ''; position: absolute; left: 0; right: 0; top: 50%; height: 6px;
+      transform: translateY(-50%); border-radius: 9999px; background: #e8eef5; }
+    .dark .pc-spec::before { background: #1e293b; }
+    .pc-spec-seg { position: absolute; top: 50%; height: 12px; min-width: 10px; transform: translateY(-50%);
+      border-radius: 9999px; background: linear-gradient(90deg, #68AEFF, #008DF7);
+      box-shadow: 0 2px 8px rgba(0,141,247,.35); }
+    .pc-spec-seg.is-nominal { opacity: .45; box-shadow: none; }
+    .pc-spec-ticks { position: relative; height: 16px; font-size: 11px; font-weight: 600; color: #b6c2d2; }
+    .dark .pc-spec-ticks { color: #64748b; }
+    .pc-spec-ticks span { position: absolute; transform: translateX(-50%); white-space: nowrap; }
+    .pc-rows { padding: 8px 20px 14px; }
+    .pc-row { display: flex; align-items: baseline; justify-content: space-between; gap: 16px;
+      padding: 9px 0; border-top: 1px solid #f1f5f9; }
+    .dark .pc-row { border-top-color: #1e293b; }
+    .pc-row:first-child { border-top: 0; }
+    .pc-row dt { flex-shrink: 0; font-size: 14px; font-weight: 700; color: #94a3b8; }
+    .pc-row dd { min-width: 0; text-align: right; font-size: 14.5px; font-weight: 600; color: #334155; word-break: break-word; }
+    .dark .pc-row dd { color: #e2e8f0; }
+    .pc-bool { display: inline-block; border-radius: 9999px; background: #f1f5f9; color: #94a3b8;
+      font-size: 12.5px; font-weight: 800; padding: 3px 10px; }
+    .dark .pc-bool { background: #1e293b; }
+    .pc-bool.is-yes { background: rgba(0,141,247,.12); color: #006BEA; }
+    .dark .pc-bool.is-yes { color: #68AEFF; }
+    .pc-unknown { display: inline-block; border: 1.5px dashed #cbd5e1; border-radius: 9999px;
+      color: #94a3b8; font-size: 12.5px; font-weight: 800; padding: 2px 10px; }
+    .dark .pc-unknown { border-color: #475569; }
+    .pc-empty { margin: 16px 20px 20px; border: 1.5px dashed #d7e0ea; border-radius: 18px;
+      padding: 20px 16px; text-align: center; }
+    .dark .pc-empty { border-color: #334155; }
+    .pc-empty-title { font-size: 15px; font-weight: 800; color: #64748b; }
+    .pc-empty-sub { margin-top: 4px; font-size: 13px; font-weight: 600; color: #94a3b8; }
+    @media (max-width: 480px) {
+      .pc-head { gap: 10px; padding: 14px 16px; }
+      .pc-logo { padding: 6px 10px; min-height: 48px; border-radius: 14px; }
+      .pc-logo img { height: 32px; max-width: 112px; }
+      .pc-logo.is-multi img { height: 26px; max-width: 76px; }
+      .pc-name { font-size: 15.5px; }
+      .pc-ver { font-size: 12px; padding: 4px 10px; }
+      .pc-hero { padding: 16px 16px 2px; gap: 14px; }
+      .pc-rows { padding: 6px 16px 12px; }
+      .pc-empty { margin: 14px 16px 16px; }
+    }
+
+    .pc-count { flex-shrink: 0; white-space: nowrap; border-radius: 9999px; background: rgba(0,141,247,.10);
+      color: #006BEA; font-size: 12px; font-weight: 800; padding: 4px 10px; }
+    .dark .pc-count { background: rgba(0,141,247,.20); color: #68AEFF; }
+    .pc-ver + .pc-count { margin-left: 0; }
+    .pc-head .pc-count { margin-left: auto; }
+    .pc-head .pc-ver { margin-left: auto; }
+    .pc-head .pc-ver ~ .pc-count { margin-left: 0; }
+    .pc-more summary { cursor: pointer; padding: 10px 20px 14px; font-size: 13.5px; font-weight: 800; color: #008DF7; }
+    .pc-row dd.is-na { color: #94a3b8; font-weight: 600; }
+
+
     /* AI 생성 느낌의 연결 요약: 단어가 크고 흐리게 시작해 제자리로 줄어들며 선명해진다. */
     .ai-summary {
       background: linear-gradient(100deg, #003A99 0%, #0066CC 28%, #2E96FF 38%, #CFEAFF 46%, #EAF6FF 50%, #CFEAFF 54%, #2E96FF 62%, #0066CC 72%, #003A99 100%);
@@ -680,7 +781,7 @@
         <div id="catalog-empty" class="hidden rounded-3xl border border-dashed border-slate-300 dark:border-slate-700 p-10 text-center text-slate-500 dark:text-slate-400">조건에 맞는 기기가 없습니다.</div>
       </div>
 
-      <div id="view-product-detail" class="w-full pb-28 md:pb-12 animate-fadeIn"><article id="seo-prerender"><p class="mb-5"><a href="../?view=catalog" class="inline-flex items-center gap-2 rounded-full px-3 py-2 text-sm font-bold text-slate-500 hover:bg-white hover:shadow dark:text-slate-300 dark:hover:bg-slate-800">← 기기 목록</a></p><div class="grid gap-8 lg:grid-cols-2"><section class="flex min-w-0 flex-col gap-3" aria-label="제품 이미지"><div class="relative w-full overflow-hidden rounded-3xl border border-slate-200 bg-white p-4 dark:border-slate-700 dark:bg-slate-900"><img class="aspect-square w-full object-contain" src="images/devices/sihas_wcm_300/sihas_wcm_300.jpg" alt="시하스 노출형 4구 스마트 콘센트 WCM-300 (Zigbee)"></div></section><section class="flex flex-col justify-center"><p class="text-sm font-bold text-brand">SiHAS</p><h1 class="mt-2 text-3xl tracking-tight text-slate-900 dark:text-white md:text-4xl">시하스 노출형 4구 스마트 콘센트 WCM-300 (Zigbee)</h1><p class="mt-4 text-lg font-bold text-slate-500 dark:text-slate-300">WCM-300</p><p class="mt-4 text-sm leading-relaxed text-slate-500 dark:text-slate-400">SiHAS 시하스 노출형 4구 스마트 콘센트 WCM-300 (Zigbee) (WCM-300)의 SmartThings 호환성, 지원 프로토콜(Zigbee), 색상·모델코드와 커뮤니티 리뷰를 확인하세요.</p></section></div><section class="mt-10"><h2 class="mb-4 text-xl font-black text-slate-900 dark:text-white">제품 데이터</h2><dl class="divide-y divide-slate-100 rounded-3xl border border-slate-200 bg-white dark:divide-slate-800 dark:border-slate-700 dark:bg-slate-900"><div class="flex flex-col gap-1 px-5 py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"><dt class="shrink-0 text-sm font-bold text-slate-400">브랜드</dt><dd class="text-sm font-semibold text-slate-800 dark:text-slate-100 sm:text-right">SiHAS</dd></div><div class="flex flex-col gap-1 px-5 py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"><dt class="shrink-0 text-sm font-bold text-slate-400">모델명</dt><dd class="text-sm font-semibold text-slate-800 dark:text-slate-100 sm:text-right">시하스 노출형 4구 스마트 콘센트 WCM-300 (Zigbee)</dd></div><div class="flex flex-col gap-1 px-5 py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"><dt class="shrink-0 text-sm font-bold text-slate-400">모델코드</dt><dd class="text-sm font-semibold text-slate-800 dark:text-slate-100 sm:text-right">WCM-300</dd></div><div class="flex flex-col gap-1 px-5 py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"><dt class="shrink-0 text-sm font-bold text-slate-400">카테고리</dt><dd class="text-sm font-semibold text-slate-800 dark:text-slate-100 sm:text-right">센서/기타</dd></div><div class="flex flex-col gap-1 px-5 py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"><dt class="shrink-0 text-sm font-bold text-slate-400">지원 프로토콜</dt><dd class="text-sm font-semibold text-slate-800 dark:text-slate-100 sm:text-right">Zigbee</dd></div><div class="flex flex-col gap-1 px-5 py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"><dt class="shrink-0 text-sm font-bold text-slate-400">SmartThings</dt><dd class="text-sm font-semibold text-slate-800 dark:text-slate-100 sm:text-right">커뮤니티 Edge 드라이버 지원</dd></div><div class="flex flex-col gap-1 px-5 py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"><dt class="shrink-0 text-sm font-bold text-slate-400">연결 방식</dt><dd class="text-sm font-semibold text-slate-800 dark:text-slate-100 sm:text-right">Hub Connected Device</dd></div><div class="flex flex-col gap-1 px-5 py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"><dt class="shrink-0 text-sm font-bold text-slate-400">허브 필요</dt><dd class="text-sm font-semibold text-slate-800 dark:text-slate-100 sm:text-right">필요</dd></div></dl></section><section class="mt-10"><h2 class="mb-4 text-xl font-black text-slate-900 dark:text-white">제품 스펙</h2><dl class="divide-y divide-slate-100 rounded-3xl border border-slate-200 bg-white dark:divide-slate-800 dark:border-slate-700 dark:bg-slate-900"><div class="flex flex-col gap-1 px-5 py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"><dt class="shrink-0 text-sm font-bold text-slate-400">형태</dt><dd class="text-sm font-semibold text-slate-800 dark:text-slate-100 sm:text-right">매립형</dd></div><div class="flex flex-col gap-1 px-5 py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"><dt class="shrink-0 text-sm font-bold text-slate-400">콘센트 수</dt><dd class="text-sm font-semibold text-slate-800 dark:text-slate-100 sm:text-right">4 개</dd></div><div class="flex flex-col gap-1 px-5 py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"><dt class="shrink-0 text-sm font-bold text-slate-400">플러그 규격</dt><dd class="text-sm font-semibold text-slate-800 dark:text-slate-100 sm:text-right">한국형</dd></div><div class="flex flex-col gap-1 px-5 py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"><dt class="shrink-0 text-sm font-bold text-slate-400">전력 측정</dt><dd class="text-sm font-semibold text-slate-800 dark:text-slate-100 sm:text-right">지원</dd></div><div class="flex flex-col gap-1 px-5 py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"><dt class="shrink-0 text-sm font-bold text-slate-400">예약/타이머</dt><dd class="text-sm font-semibold text-slate-800 dark:text-slate-100 sm:text-right">지원</dd></div></dl></section><section class="mt-10"><h2 class="mb-4 text-xl font-black text-slate-900 dark:text-white">프로토콜별 정보</h2><div class="grid gap-4 md:grid-cols-2"><article class="overflow-hidden rounded-3xl border border-slate-200 bg-white dark:border-slate-700 dark:bg-slate-900"><h3 class="flex items-center justify-between gap-3 border-b border-slate-100 px-5 py-3.5 text-sm font-black text-brand dark:border-slate-800"><span>Zigbee</span><span class="shrink-0 rounded-full bg-brand/10 px-2.5 py-1 text-xs font-bold text-brand">확인 0/20</span></h3><dl class="divide-y divide-slate-100 dark:divide-slate-800"><div class="flex flex-col gap-1 px-5 py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"><dt class="shrink-0 text-sm font-bold text-slate-400">안테나 형식</dt><dd class="text-sm font-semibold text-slate-400 sm:text-right">미공개</dd></div><div class="flex flex-col gap-1 px-5 py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"><dt class="shrink-0 text-sm font-bold text-slate-400">안테나 게인</dt><dd class="text-sm font-semibold text-slate-400 sm:text-right">미공개</dd></div><div class="flex flex-col gap-1 px-5 py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"><dt class="shrink-0 text-sm font-bold text-slate-400">송신 출력</dt><dd class="text-sm font-semibold text-slate-400 sm:text-right">미공개</dd></div><div class="flex flex-col gap-1 px-5 py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"><dt class="shrink-0 text-sm font-bold text-slate-400">주파수 대역</dt><dd class="text-sm font-semibold text-slate-800 dark:text-slate-100 sm:text-right">2.4GHz (802.15.4) (일반)</dd></div><div class="flex flex-col gap-1 px-5 py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"><dt class="shrink-0 text-sm font-bold text-slate-400">허브 필요 여부</dt><dd class="text-sm font-semibold text-slate-800 dark:text-slate-100 sm:text-right">필요 (코디네이터) (일반)</dd></div><div class="flex flex-col gap-1 px-5 py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"><dt class="shrink-0 text-sm font-bold text-slate-400">제어 경로</dt><dd class="text-sm font-semibold text-slate-800 dark:text-slate-100 sm:text-right">로컬 (일반)</dd></div><details><summary class="cursor-pointer px-5 py-3.5 text-sm font-bold text-brand">나머지 14개 항목 펼치기</summary><dl class="divide-y divide-slate-100 border-t border-slate-100 dark:divide-slate-800 dark:border-slate-800"><div class="flex flex-col gap-1 px-5 py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"><dt class="shrink-0 text-sm font-bold text-slate-400">안테나 수</dt><dd class="text-sm font-semibold text-slate-400 sm:text-right">미공개</dd></div><div class="flex flex-col gap-1 px-5 py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"><dt class="shrink-0 text-sm font-bold text-slate-400">채널</dt><dd class="text-sm font-semibold text-slate-800 dark:text-slate-100 sm:text-right">11-26 (일반)</dd></div><div class="flex flex-col gap-1 px-5 py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"><dt class="shrink-0 text-sm font-bold text-slate-400">일반 도달 거리</dt><dd class="text-sm font-semibold text-slate-800 dark:text-slate-100 sm:text-right">실내 약 10-30m (메시 확장) (일반)</dd></div><div class="flex flex-col gap-1 px-5 py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"><dt class="shrink-0 text-sm font-bold text-slate-400">메시 역할</dt><dd class="text-sm font-semibold text-slate-800 dark:text-slate-100 sm:text-right">라우터/엔드디바이스 (제품별) (일반)</dd></div><div class="flex flex-col gap-1 px-5 py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"><dt class="shrink-0 text-sm font-bold text-slate-400">보안</dt><dd class="text-sm font-semibold text-slate-800 dark:text-slate-100 sm:text-right">AES-128 CCM, Install Code/Trust Center (일반)</dd></div><div class="flex flex-col gap-1 px-5 py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"><dt class="shrink-0 text-sm font-bold text-slate-400">프로토콜 버전</dt><dd class="text-sm font-semibold text-slate-400 sm:text-right">미공개</dd></div><div class="flex flex-col gap-1 px-5 py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"><dt class="shrink-0 text-sm font-bold text-slate-400">칩셋/모듈</dt><dd class="text-sm font-semibold text-slate-400 sm:text-right">미공개</dd></div><div class="flex flex-col gap-1 px-5 py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"><dt class="shrink-0 text-sm font-bold text-slate-400">인증</dt><dd class="text-sm font-semibold text-slate-400 sm:text-right">미공개</dd></div><div class="flex flex-col gap-1 px-5 py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"><dt class="shrink-0 text-sm font-bold text-slate-400">배터리 영향</dt><dd class="text-sm font-semibold text-slate-800 dark:text-slate-100 sm:text-right">매우 낮음 (엔드디바이스 기준) (일반)</dd></div><div class="flex flex-col gap-1 px-5 py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"><dt class="shrink-0 text-sm font-bold text-slate-400">Zigbee Manufacturer Name</dt><dd class="text-sm font-semibold text-slate-400 sm:text-right">미공개</dd></div><div class="flex flex-col gap-1 px-5 py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"><dt class="shrink-0 text-sm font-bold text-slate-400">Zigbee Model ID</dt><dd class="text-sm font-semibold text-slate-400 sm:text-right">미공개</dd></div><div class="flex flex-col gap-1 px-5 py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"><dt class="shrink-0 text-sm font-bold text-slate-400">Zigbee Manufacturer ID</dt><dd class="text-sm font-semibold text-slate-400 sm:text-right">미공개</dd></div><div class="flex flex-col gap-1 px-5 py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"><dt class="shrink-0 text-sm font-bold text-slate-400">Zigbee 기기 타입</dt><dd class="text-sm font-semibold text-slate-400 sm:text-right">미공개</dd></div><div class="flex flex-col gap-1 px-5 py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"><dt class="shrink-0 text-sm font-bold text-slate-400">지원 클러스터</dt><dd class="text-sm font-semibold text-slate-400 sm:text-right">미공개</dd></div></dl></details></dl></article></div></section><section class="mt-10"><h2 class="mb-4 text-xl font-black text-slate-900 dark:text-white">SmartThings에서 보이는 기능</h2><div class="flex flex-wrap gap-2"><span class="inline-flex items-center gap-1.5 rounded-full bg-brand/10 px-3 py-1.5 text-xs font-bold text-brand">펌웨어 업데이트</span><span class="inline-flex items-center gap-1.5 rounded-full bg-brand/10 px-3 py-1.5 text-xs font-bold text-brand">전력 측정</span><span class="inline-flex items-center gap-1.5 rounded-full bg-brand/10 px-3 py-1.5 text-xs font-bold text-brand">새로고침</span><span class="inline-flex items-center gap-1.5 rounded-full bg-brand/10 px-3 py-1.5 text-xs font-bold text-brand">전원</span></div></section><nav class="mt-10" aria-label="관련 제품"><h2 class="mb-4 text-xl font-black text-slate-900 dark:text-white">관련 제품</h2><ul class="space-y-2"><li><a class="text-sm font-semibold text-slate-700 hover:text-brand dark:text-slate-200" href="device/lamax_smart_power_strip_rpg760.html">라맥스 스마트멀티탭 RPG-760</a></li><li><a class="text-sm font-semibold text-slate-700 hover:text-brand dark:text-slate-200" href="device/powermanager_smart_plug_signature.html">파워매니저 IoT 스마트플러그 시그니처</a></li><li><a class="text-sm font-semibold text-slate-700 hover:text-brand dark:text-slate-200" href="device/powermanager_smart_plug_zb.html">파워매니저 IoT 스마트 플러그</a></li><li><a class="text-sm font-semibold text-slate-700 hover:text-brand dark:text-slate-200" href="device/powermanager_outlet_zb.html">파워매니저 IoT 스마트 매립 콘센트</a></li><li><a class="text-sm font-semibold text-slate-700 hover:text-brand dark:text-slate-200" href="device/thingsone_wifi_smart_plug.html">ThingsOne Wi-Fi 스마트 플러그</a></li><li><a class="text-sm font-semibold text-slate-700 hover:text-brand dark:text-slate-200" href="device/aqara_smart_plug.html">Aqara 스마트 플러그</a></li><li><a class="text-sm font-semibold text-slate-700 hover:text-brand dark:text-slate-200" href="device/sihas_ccm_300_wz10_zigbee.html">시하스 스마트 플러그 시즌2 CCM-300-WZ10 (Zigbee)</a></li><li><a class="text-sm font-semibold text-slate-700 hover:text-brand dark:text-slate-200" href="device/sihas_ccm_300_w.html">스마트플러그 CCM-300-W</a></li></ul></nav></article></div>
+      <div id="view-product-detail" class="w-full pb-28 md:pb-12 animate-fadeIn"><article id="seo-prerender"><p class="mb-5"><a href="../?view=catalog" class="inline-flex items-center gap-2 rounded-full px-3 py-2 text-sm font-bold text-slate-500 hover:bg-white hover:shadow dark:text-slate-300 dark:hover:bg-slate-800">← 기기 목록</a></p><div class="grid gap-8 lg:grid-cols-2"><section class="flex min-w-0 flex-col gap-3" aria-label="제품 이미지"><div class="relative w-full overflow-hidden rounded-3xl border border-slate-200 bg-white p-4 dark:border-slate-700 dark:bg-slate-900"><img class="aspect-square w-full object-contain" src="images/devices/sihas_wcm_300/sihas_wcm_300.jpg" alt="시하스 노출형 4구 스마트 콘센트 WCM-300 (Zigbee)"></div></section><section class="flex flex-col justify-center"><p class="text-sm font-bold text-brand">SiHAS</p><h1 class="mt-2 text-3xl tracking-tight text-slate-900 dark:text-white md:text-4xl">시하스 노출형 4구 스마트 콘센트 WCM-300 (Zigbee)</h1><p class="mt-4 text-lg font-bold text-slate-500 dark:text-slate-300">WCM-300</p><p class="mt-4 text-sm leading-relaxed text-slate-500 dark:text-slate-400">SiHAS 시하스 노출형 4구 스마트 콘센트 WCM-300 (Zigbee) (WCM-300)의 SmartThings 호환성, 지원 프로토콜(Zigbee), 색상·모델코드와 커뮤니티 리뷰를 확인하세요.</p></section></div><section class="mt-10"><h2 class="mb-4 text-xl font-black text-slate-900 dark:text-white">제품 데이터</h2><dl class="divide-y divide-slate-100 rounded-3xl border border-slate-200 bg-white dark:divide-slate-800 dark:border-slate-700 dark:bg-slate-900"><div class="flex flex-col gap-1 px-5 py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"><dt class="shrink-0 text-sm font-bold text-slate-400">브랜드</dt><dd class="text-sm font-semibold text-slate-800 dark:text-slate-100 sm:text-right">SiHAS</dd></div><div class="flex flex-col gap-1 px-5 py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"><dt class="shrink-0 text-sm font-bold text-slate-400">모델명</dt><dd class="text-sm font-semibold text-slate-800 dark:text-slate-100 sm:text-right">시하스 노출형 4구 스마트 콘센트 WCM-300 (Zigbee)</dd></div><div class="flex flex-col gap-1 px-5 py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"><dt class="shrink-0 text-sm font-bold text-slate-400">모델코드</dt><dd class="text-sm font-semibold text-slate-800 dark:text-slate-100 sm:text-right">WCM-300</dd></div><div class="flex flex-col gap-1 px-5 py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"><dt class="shrink-0 text-sm font-bold text-slate-400">카테고리</dt><dd class="text-sm font-semibold text-slate-800 dark:text-slate-100 sm:text-right">센서/기타</dd></div><div class="flex flex-col gap-1 px-5 py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"><dt class="shrink-0 text-sm font-bold text-slate-400">지원 프로토콜</dt><dd class="text-sm font-semibold text-slate-800 dark:text-slate-100 sm:text-right">Zigbee</dd></div><div class="flex flex-col gap-1 px-5 py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"><dt class="shrink-0 text-sm font-bold text-slate-400">SmartThings</dt><dd class="text-sm font-semibold text-slate-800 dark:text-slate-100 sm:text-right">커뮤니티 Edge 드라이버 지원</dd></div><div class="flex flex-col gap-1 px-5 py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"><dt class="shrink-0 text-sm font-bold text-slate-400">연결 방식</dt><dd class="text-sm font-semibold text-slate-800 dark:text-slate-100 sm:text-right">Hub Connected Device</dd></div><div class="flex flex-col gap-1 px-5 py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"><dt class="shrink-0 text-sm font-bold text-slate-400">허브 필요</dt><dd class="text-sm font-semibold text-slate-800 dark:text-slate-100 sm:text-right">필요</dd></div></dl></section><section class="mt-10"><h2 class="mb-4 text-xl font-black text-slate-900 dark:text-white">제품 스펙</h2><dl class="divide-y divide-slate-100 rounded-3xl border border-slate-200 bg-white dark:divide-slate-800 dark:border-slate-700 dark:bg-slate-900"><div class="flex flex-col gap-1 px-5 py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"><dt class="shrink-0 text-sm font-bold text-slate-400">형태</dt><dd class="text-sm font-semibold text-slate-800 dark:text-slate-100 sm:text-right">매립형</dd></div><div class="flex flex-col gap-1 px-5 py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"><dt class="shrink-0 text-sm font-bold text-slate-400">콘센트 수</dt><dd class="text-sm font-semibold text-slate-800 dark:text-slate-100 sm:text-right">4 개</dd></div><div class="flex flex-col gap-1 px-5 py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"><dt class="shrink-0 text-sm font-bold text-slate-400">플러그 규격</dt><dd class="text-sm font-semibold text-slate-800 dark:text-slate-100 sm:text-right">한국형</dd></div><div class="flex flex-col gap-1 px-5 py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"><dt class="shrink-0 text-sm font-bold text-slate-400">전력 측정</dt><dd class="text-sm font-semibold text-slate-800 dark:text-slate-100 sm:text-right">지원</dd></div><div class="flex flex-col gap-1 px-5 py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"><dt class="shrink-0 text-sm font-bold text-slate-400">예약/타이머</dt><dd class="text-sm font-semibold text-slate-800 dark:text-slate-100 sm:text-right">지원</dd></div></dl></section><section class="mt-10"><h2 class="mb-4 text-xl font-black text-slate-900 dark:text-white">프로토콜별 정보</h2><div class="grid gap-4 md:grid-cols-2"><article class="pc-card"><div class="pc-head"><span class="pc-logo"><img src="images/icons/protocols/icon_zigbee.svg" alt="Zigbee 로고" loading="lazy" onerror="this.remove()"></span><h3 class="pc-name">Zigbee</h3><span class="pc-count" title="확인된 항목 수">확인 0/21</span></div><dl class="pc-rows"><div class="pc-row"><dt>안테나 형식</dt><dd><span class="pc-unknown">미공개</span></dd></div><div class="pc-row"><dt>안테나 게인</dt><dd><span class="pc-unknown">미공개</span></dd></div><div class="pc-row"><dt>송신 출력</dt><dd><span class="pc-unknown">미공개</span></dd></div><div class="pc-row"><dt>주파수 대역</dt><dd>2.4GHz (802.15.4) (일반)</dd></div><div class="pc-row"><dt>허브 필요 여부</dt><dd>필요 (허브) (일반)</dd></div><div class="pc-row"><dt>제어 경로</dt><dd>로컬 (일반)</dd></div></dl><details class="pc-more"><summary>나머지 15개 항목 펼치기</summary><dl class="pc-rows"><div class="pc-row"><dt>안테나 수</dt><dd><span class="pc-unknown">미공개</span></dd></div><div class="pc-row"><dt>채널</dt><dd>11-26 (일반)</dd></div><div class="pc-row"><dt>일반 도달 거리</dt><dd>실내 약 10-30m (메시 확장) (일반)</dd></div><div class="pc-row"><dt>메시 역할</dt><dd>라우터 (중계) / 말단 기기 (일반)</dd></div><div class="pc-row"><dt>보안</dt><dd>AES-128 CCM, Install Code/Trust Center (일반)</dd></div><div class="pc-row"><dt>프로토콜 버전</dt><dd><span class="pc-unknown">미공개</span></dd></div><div class="pc-row"><dt>Zigbee 버전</dt><dd><span class="pc-unknown">미공개</span></dd></div><div class="pc-row"><dt>칩셋/모듈</dt><dd><span class="pc-unknown">미공개</span></dd></div><div class="pc-row"><dt>인증</dt><dd><span class="pc-unknown">미공개</span></dd></div><div class="pc-row"><dt>배터리 영향</dt><dd>매우 낮음 (말단 기기 기준) (일반)</dd></div><div class="pc-row"><dt>Zigbee Manufacturer Name</dt><dd><span class="pc-unknown">미공개</span></dd></div><div class="pc-row"><dt>Zigbee Model ID</dt><dd><span class="pc-unknown">미공개</span></dd></div><div class="pc-row"><dt>Zigbee Manufacturer ID</dt><dd><span class="pc-unknown">미공개</span></dd></div><div class="pc-row"><dt>Zigbee 기기 타입</dt><dd><span class="pc-unknown">미공개</span></dd></div><div class="pc-row"><dt>지원 클러스터</dt><dd><span class="pc-unknown">미공개</span></dd></div></dl></details></article></div></section><section class="mt-10"><h2 class="mb-4 text-xl font-black text-slate-900 dark:text-white">SmartThings에서 보이는 기능</h2><div class="flex flex-wrap gap-2"><span class="inline-flex items-center gap-1.5 rounded-full bg-brand/10 px-3 py-1.5 text-xs font-bold text-brand">펌웨어 업데이트</span><span class="inline-flex items-center gap-1.5 rounded-full bg-brand/10 px-3 py-1.5 text-xs font-bold text-brand">전력 측정</span><span class="inline-flex items-center gap-1.5 rounded-full bg-brand/10 px-3 py-1.5 text-xs font-bold text-brand">새로고침</span><span class="inline-flex items-center gap-1.5 rounded-full bg-brand/10 px-3 py-1.5 text-xs font-bold text-brand">전원</span></div></section><nav class="mt-10" aria-label="관련 제품"><h2 class="mb-4 text-xl font-black text-slate-900 dark:text-white">관련 제품</h2><ul class="space-y-2"><li><a class="text-sm font-semibold text-slate-700 hover:text-brand dark:text-slate-200" href="device/lamax_smart_power_strip_rpg760.html">라맥스 스마트멀티탭 RPG-760</a></li><li><a class="text-sm font-semibold text-slate-700 hover:text-brand dark:text-slate-200" href="device/powermanager_smart_plug_signature.html">파워매니저 IoT 스마트플러그 시그니처</a></li><li><a class="text-sm font-semibold text-slate-700 hover:text-brand dark:text-slate-200" href="device/powermanager_smart_plug_zb.html">파워매니저 IoT 스마트 플러그</a></li><li><a class="text-sm font-semibold text-slate-700 hover:text-brand dark:text-slate-200" href="device/powermanager_outlet_zb.html">파워매니저 IoT 스마트 매립 콘센트</a></li><li><a class="text-sm font-semibold text-slate-700 hover:text-brand dark:text-slate-200" href="device/thingsone_wifi_smart_plug.html">ThingsOne Wi-Fi 스마트 플러그</a></li><li><a class="text-sm font-semibold text-slate-700 hover:text-brand dark:text-slate-200" href="device/aqara_smart_plug.html">Aqara 스마트 플러그</a></li><li><a class="text-sm font-semibold text-slate-700 hover:text-brand dark:text-slate-200" href="device/sihas_ccm_300_wz10_zigbee.html">시하스 스마트 플러그 시즌2 CCM-300-WZ10 (Zigbee)</a></li><li><a class="text-sm font-semibold text-slate-700 hover:text-brand dark:text-slate-200" href="device/sihas_ccm_300_w.html">스마트플러그 CCM-300-W</a></li></ul></nav></article></div>
 
       <!-- View: Help (One-Page Structure) -->
       <div id="view-help" class="hidden w-full pb-12 space-y-12 animate-fadeIn">
@@ -2686,6 +2787,230 @@
     }
 
 
+    // ---- 프로토콜 카드 (index.html JS와 tools/generate-seo-pages.mjs 프리렌더가 동일 코드 사용) ----
+    // 로고는 원본 비율 그대로(object-fit:contain, 높이만 고정) 흰 타일 위에 올린다.
+    // 버전 필드(protocol_version, *_version)에 값이 있으면 헤더 배지로 올리고 본문 행에서는 뺀다.
+    const PC_HERO_FIELDS = ['frequency_band', 'tx_power_dbm', 'antenna_gain_dbi', 'typical_range_m', 'ir_range'];
+    const pcIsUnknown = v => /^(미공개|정보 없음|unknown|n\/a|-)$/i.test(String(v ?? '').trim());
+    const pcIsVersionField = id => id === 'protocol_version' || id === 'wifi_standard' || /_version$/.test(id || '');
+    const pcSplitTop = s => { // 괄호 밖 ';'만 구간 구분자로 본다 (예: "5GHz: 2.2 (U-NII-3 max; U-NII-1 2.0)")
+      const out = []; let depth = 0, cur = '';
+      for (const ch of String(s)) {
+        if (ch === '(') depth++; else if (ch === ')') depth = Math.max(0, depth - 1);
+        if (ch === ';' && depth === 0) { out.push(cur); cur = ''; } else cur += ch;
+      }
+      if (cur.trim()) out.push(cur);
+      return out.map(x => x.trim()).filter(Boolean);
+    };
+    // "2.4GHz: 18.00 (max tune-up)" -> {label:'2.4GHz', num:18, note:'max tune-up'}
+    const pcParseSegments = value => pcSplitTop(value).map(seg => {
+      let label = '', rest = seg;
+      const m = seg.match(/^([^:()]{1,24}?)\s*:\s*(.+)$/);
+      if (m && /ghz|mhz|band|대역/i.test(m[1])) { label = m[1].trim(); rest = m[2].trim(); }
+      const numM = rest.match(/([≤<]?\s*-?\d+(?:\.\d+)?)/);
+      const noteM = rest.match(/\(([^)]*)\)/);
+      return { label, num: numM ? parseFloat(numM[1].replace(/[≤<\s]/g, '')) : NaN,
+               le: /[≤<]/.test(numM ? numM[1] : ''), note: noteM ? noteM[1].trim() : '' };
+    }).filter(s => Number.isFinite(s.num));
+    const pcPct = (v, min, max) => Math.max(0, Math.min(100, (v - min) / (max - min) * 100));
+    const pcFmtNum = v => (Math.round(v * 100) / 100).toString();
+    function pcBarHtml(segments, unit, min, max, esc) {
+      const zero = min < 0 ? '<span class="pc-bar-zero" style="left:' + pcPct(0, min, max).toFixed(1) + '%"></span>' : '';
+      if (segments.length === 1 && !segments[0].label) {
+        const s = segments[0];
+        return '<div class="pc-bar" role="img" aria-label="' + esc((s.le ? '최대 ' : '') + pcFmtNum(s.num) + ' ' + unit) + '">'
+          + '<span class="pc-bar-fill" style="width:' + pcPct(s.num, min, max).toFixed(1) + '%"></span>' + zero + '</div>'
+          + (s.note ? '<p class="pc-note">' + esc(s.note) + '</p>' : '');
+      }
+      return segments.map(s => '<div class="pc-seg"><span class="pc-seg-label">' + esc(s.label || unit) + '</span>'
+        + '<span class="pc-bar pc-bar-seg"><span class="pc-bar-fill" style="width:' + pcPct(s.num, min, max).toFixed(1) + '%"></span>' + zero + '</span>'
+        + '<span class="pc-seg-value">' + (s.le ? '≤' : '') + pcFmtNum(s.num) + '<small> ' + esc(unit) + '</small></span></div>'
+        + (s.note ? '<p class="pc-note pc-note-seg">' + esc(s.note) + '</p>' : '')).join('');
+    }
+    function pcMetricHtml(label, valueHtml, bodyHtml, scaleHtml, esc) {
+      return '<div class="pc-metric"><div class="pc-metric-head"><span class="pc-metric-label">' + esc(label) + '</span>'
+        + (valueHtml ? '<span class="pc-metric-value">' + valueHtml + '</span>' : '') + '</div>' + bodyHtml
+        + (scaleHtml ? '<div class="pc-scale">' + scaleHtml + '</div>' : '') + '</div>';
+    }
+    function pcFrequencyHtml(field, esc) {
+      const raw = String(field.value ?? '').trim();
+      const ranges = [], singles = [];
+      // "5180-5240 / 5745-5825 MHz"처럼 MHz가 뒤에만 붙어도 범위로 본다. 채널 "11-26"은 300 미만이라 제외.
+      for (const m of raw.matchAll(/(\d+(?:\.\d+)?)\s*[-–~]\s*(\d+(?:\.\d+)?)(\s*MHz)?/gi))
+        if (parseFloat(m[1]) >= 300) ranges.push([parseFloat(m[1]), parseFloat(m[2])]);
+      const rest = raw.replace(/(\d+(?:\.\d+)?)\s*[-–~]\s*(\d+(?:\.\d+)?)(\s*MHz)?/gi,
+        (m, a) => parseFloat(a) >= 300 ? ' ' : m);
+      for (const m of rest.matchAll(/(\d+(?:\.\d+)?)\s*MHz/gi)) singles.push(parseFloat(m[1]));
+      const ghz = [...new Set([...raw.matchAll(/(\d+(?:\.\d+)?)\s*(?:\/\s*(\d+(?:\.\d+)?)\s*)?GHz/gi)]
+        .flatMap(m => [m[1], m[2]].filter(Boolean).map(Number)))];
+      const chips = [];
+      const seen = new Set();
+      for (const [a, b] of ranges) { const t = pcFmtNum(a) + '–' + pcFmtNum(b) + ' MHz'; if (!seen.has(t)) { seen.add(t); chips.push(t); } }
+      for (const v of singles) { const t = pcFmtNum(v) + ' MHz'; if (!seen.has(t)) { seen.add(t); chips.push(t); } }
+      if (!chips.length) for (const g of ghz) chips.push(pcFmtNum(g) + ' GHz');
+      // 스펙트럼: 로그 스케일 0.8–7.2GHz. MHz 범위가 없으면 공칭 대역(연한 색)으로만 표시한다.
+      const NOMINAL = { '0.9': [902, 928], '2.4': [2400, 2483.5], '5': [5150, 5850], '6': [5925, 7125] };
+      let segs = ranges.map(([a, b]) => ({ a, b, nominal: false }))
+        .concat(singles.map(v => ({ a: v, b: v, nominal: false })));
+      if (!segs.length) segs = ghz.filter(g => NOMINAL[String(g)]).map(g => ({ a: NOMINAL[String(g)][0], b: NOMINAL[String(g)][1], nominal: true }));
+      const logPct = mhz => pcPct(Math.log(mhz), Math.log(800), Math.log(7200));
+      let spectrum = '';
+      if (segs.length) {
+        const segHtml = segs.map(s => {
+          const left = logPct(s.a), width = Math.max(0, logPct(s.b) - left);
+          return '<span class="pc-spec-seg' + (s.nominal ? ' is-nominal' : '') + '" style="left:' + left.toFixed(1) + '%;width:' + width.toFixed(1) + '%"></span>';
+        }).join('');
+        const ticks = [[900, '0.9'], [2400, '2.4'], [5000, '5 GHz']]
+          .map(([v, t]) => '<span style="left:' + logPct(v).toFixed(1) + '%">' + t + '</span>').join('');
+        spectrum = '<div class="pc-spec" role="img" aria-label="주파수 대역 ' + esc(chips.join(', ')) + '">' + segHtml + '</div>'
+          + '<div class="pc-spec-ticks">' + ticks + '</div>';
+      }
+      const noteM = raw.match(/\(([^)]*)\)/);
+      const note = noteM && chips.length && !/mhz|ghz/i.test(noteM[1]) ? noteM[1].trim() : '';
+      const body = chips.length
+        ? '<div class="pc-chips">' + chips.map(c => '<span class="pc-chip">' + esc(c) + '</span>').join('') + '</div>' + spectrum
+          + (note ? '<p class="pc-note">' + esc(note) + '</p>' : '')
+        : '<p class="pc-plain-value">' + esc(raw) + '</p>';
+      return pcMetricHtml(field.name_ko || '주파수 대역', '', body, '', esc);
+    }
+    function pcRangeHtml(field, esc) {
+      const raw = String(field.value ?? '').trim();
+      const nums = [...raw.matchAll(/(\d+(?:\.\d+)?)\s*(?:[-–~]\s*(\d+(?:\.\d+)?)\s*)?m\b/gi)]
+        .flatMap(m => [m[1], m[2]].filter(Boolean).map(Number));
+      const bare = nums.length ? nums : (/^\d+(?:\.\d+)?$/.test(raw) ? [parseFloat(raw)] : []);
+      if (!bare.length) return pcMetricHtml(field.name_ko || '도달 거리', '', '<p class="pc-plain-value">' + esc(raw) + '</p>', '', esc);
+      const max = Math.max(...bare);
+      const display = /^\d+(?:\.\d+)?$/.test(raw) ? pcFmtNum(max) + '<small> m</small>' : esc(raw);
+      const body = '<div class="pc-bar" role="img" aria-label="도달 거리 ' + esc(raw) + '">'
+        + '<span class="pc-bar-fill" style="width:' + pcPct(max, 0, 150).toFixed(1) + '%"></span></div>';
+      return pcMetricHtml(field.name_ko || '도달 거리', display, body,
+        '<span>0</span><span>50</span><span>100</span><span>150 m</span>', esc);
+    }
+    function pcVersionBadge(name, fields) {
+      const parts = [];
+      for (const f of fields.filter(f => pcIsVersionField(f.field_id) && f.state === 'collected')) {
+        let v = String(f.value ?? '').trim().replace(/\s*\([^)]*\)\s*$/, '').trim();
+        if (!v || pcIsUnknown(v) || /^(true|false)$/i.test(v)) continue;
+        const base = String(name).split(' over ')[0];
+        if (!new RegExp('^' + base.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'i').test(v)) v = base + ' ' + v;
+        parts.push(v);
+      }
+      return [...new Set(parts)].join(' · ');
+    }
+    // SmartThings 용어로 표시한다: 코디네이터→허브, 메시 역할은 허브/라우터(중계)/말단 기기.
+    // 데이터 원본 표기가 달라도 화면은 허브/라우터(중계)/말단 기기로 통일된다.
+    function pcNormalizeTerms(protocolName, field) {
+      let v = String(field.value ?? '');
+      const isZigbee = /zigbee/i.test(String(protocolName));
+      if (field.field_id === 'mesh_role' || field.field_id === 'thread_role') {
+        if (/해당없음|전송계층/.test(v)) return v;
+        const roles = [];
+        if (/코디네이터|coordinator/i.test(v)) roles.push('허브');
+        if (/(^|[^더])라우터|(?<!border )router/i.test(v)) roles.push('라우터 (중계)');
+        if (/엔드\s?디바이스|end\s?device|말단/i.test(v)) roles.push('말단 기기');
+        if (roles.length) {
+          const qual = v.match(/\(([^)]*)\)/);
+          const keep = qual && !/코디네이터|엔드|중계/.test(qual[1]) ? ' (' + qual[1].trim() + ')' : '';
+          return roles.join(' / ') + keep;
+        }
+      }
+      v = v.replace(/코디네이터/g, '허브').replace(/coordinator/gi, '허브');
+      v = v.replace(/sleepy end device/gi, '절전 말단 기기')
+           .replace(/엔드\s?디바이스/g, '말단 기기').replace(/end device/gi, '말단 기기');
+      return v;
+    }
+    function protocolCardHtml(name, fields, esc, icons, headingLevel, confirmed, target) {
+      const list = (Array.isArray(fields) ? fields : [])
+        .map(f => ({ ...f, value: pcNormalizeTerms(name, f) }));
+      const byId = id => list.find(f => f.field_id === id && f.state === 'collected');
+      const version = pcVersionBadge(name, list);
+      const logoHtml = icons && icons.length
+        ? '<span class="pc-logo' + (icons.length > 1 ? ' is-multi' : '') + '">'
+          + icons.map(i => '<img src="' + esc(i.src) + '" alt="' + esc(i.alt) + ' 로고" loading="lazy" onerror="this.remove()">').join('') + '</span>'
+        : '';
+      const h = headingLevel === 3 ? 'h3' : 'h4';
+      const head = '<div class="pc-head">' + logoHtml
+        + '<' + h + ' class="pc-name">' + esc(name) + '</' + h + '>'
+        + (version ? '<span class="pc-ver" title="프로토콜 버전">' + esc(version) + '</span>' : '')
+        + (target ? '<span class="pc-count" title="확인된 항목 수">확인 ' + confirmed + '/' + target + '</span>' : '') + '</div>';
+      // 핵심 수치 히어로
+      const hero = [];
+      const freq = byId('frequency_band');
+      if (freq && !pcIsUnknown(freq.value)) hero.push(pcFrequencyHtml(freq, esc));
+      const tx = byId('tx_power_dbm');
+      if (tx && !pcIsUnknown(tx.value)) {
+        const segs = pcParseSegments(tx.value);
+        if (segs.length) {
+          const single = segs.length === 1 && !segs[0].label;
+          hero.push(pcMetricHtml(tx.name_ko || '송신 출력',
+            single ? (segs[0].le ? '≤' : '') + pcFmtNum(segs[0].num) + '<small> dBm</small>' : '',
+            pcBarHtml(segs, 'dBm', -10, 25, esc),
+            '<span>-10</span><span>0</span><span>10</span><span>20</span><span>25 dBm</span>', esc));
+        }
+      }
+      const gain = byId('antenna_gain_dbi');
+      const antennaType = byId('antenna_type');
+      if (gain && !pcIsUnknown(gain.value)) {
+        const segs = pcParseSegments(gain.value);
+        if (segs.length) {
+          const single = segs.length === 1 && !segs[0].label;
+          const typeNote = antennaType && !pcIsUnknown(antennaType.value)
+            ? '<p class="pc-note">안테나 ' + esc(String(antennaType.value).trim()) + '</p>' : '';
+          hero.push(pcMetricHtml(gain.name_ko || '안테나 게인',
+            single ? (segs[0].le ? '≤' : '') + pcFmtNum(segs[0].num) + '<small> dBi</small>' : '',
+            pcBarHtml(segs, 'dBi', -2, 6, esc) + typeNote,
+            '<span>-2</span><span>0</span><span>2</span><span>4</span><span>6 dBi</span>', esc));
+        }
+      }
+      const range = byId('typical_range_m') || byId('ir_range');
+      if (range && !pcIsUnknown(range.value)) hero.push(pcRangeHtml(range, esc));
+      // 나머지 전체 항목 행: 프로파일 전체를 유지한다(수집값 > 해당 없음 > 일반값 > 미공개).
+      // 히어로·버전 배지로 올린 수집값만 행에서 빼고, 핵심 행은 펼치고 나머지는 접는다.
+      const heroRendered = new Set();
+      if (freq && !pcIsUnknown(freq.value)) heroRendered.add('frequency_band');
+      if (tx && !pcIsUnknown(tx.value) && pcParseSegments(tx.value).length) heroRendered.add('tx_power_dbm');
+      if (gain && !pcIsUnknown(gain.value) && pcParseSegments(gain.value).length) { heroRendered.add('antenna_gain_dbi'); heroRendered.add('antenna_type'); }
+      if (range && !pcIsUnknown(range.value)) heroRendered.add(range.field_id);
+      const rowHtml = f => {
+        const v = String(f.value ?? '').trim();
+        let dd;
+        if (f.state === 'unknown' || pcIsUnknown(v)) dd = '<span class="pc-unknown">미공개</span>';
+        else if (/^true$/i.test(v)) dd = '<span class="pc-bool is-yes">지원</span>';
+        else if (/^false$/i.test(v)) dd = '<span class="pc-bool">미지원</span>';
+        else {
+          const unit = f.unit && f.unit !== '-' && !v.includes(f.unit)
+            && !((f.unit === 'm' || f.unit === '개') && !/^[\d.]/.test(v)) ? ' ' + f.unit : '';
+          dd = esc(v + unit + (f.state === 'typical' ? ' (일반)' : ''));
+        }
+        return '<div class="pc-row"><dt>' + esc(f.name_ko || f.field_id) + '</dt><dd'
+          + (f.state === 'na' ? ' class="is-na"' : '') + '>' + dd + '</dd></div>';
+      };
+      const visible = list.filter(f => !heroRendered.has(f.field_id)
+        && !(pcIsVersionField(f.field_id) && f.state === 'collected'));
+      const coreRows = visible.filter(f => f.core), restRows = visible.filter(f => !f.core);
+      let body = '';
+      if (hero.length) body += '<div class="pc-hero">' + hero.join('') + '</div>';
+      const mainRows = coreRows.length ? coreRows : visible;
+      if (mainRows.length) body += '<dl class="pc-rows">' + mainRows.map(rowHtml).join('') + '</dl>';
+      if (coreRows.length && restRows.length)
+        body += '<details class="pc-more"><summary>나머지 ' + restRows.length + '개 항목 펼치기</summary>'
+          + '<dl class="pc-rows">' + restRows.map(rowHtml).join('') + '</dl></details>';
+      if (!hero.length && !visible.length)
+        body = '<div class="pc-empty"><p class="pc-empty-title">상세 정보 미공개</p>'
+          + '<p class="pc-empty-sub">공개된 프로토콜 사양이 아직 없어요.</p></div>';
+      return '<article class="pc-card">' + head + body + '</article>';
+    }
+    function protocolCardIcons(name) {
+      const lower = String(name).trim().toLowerCase();
+      const names = lower === 'matter over thread' ? ['Matter', 'Thread']
+        : (lower === 'matter over wi-fi' || lower === 'matter over wifi') ? ['Matter', 'Wi-Fi'] : [name];
+      return names.map(n => {
+        const cached = PROTOCOL_ICON_CACHE.get(n);
+        const src = cached === false ? null : (cached || protocolIconCandidates(n)[0]);
+        return src ? { src, alt: n } : null;
+      }).filter(Boolean);
+    }
+
     let __specsCache=null, __protoProfilesCache=null;
     // 프로토콜 카드: datas/protocol-profiles.json의 전체 항목을 프로파일 순서로 표시한다.
     // 수집값 > 일반값(typical, "(일반)" 표기) > 미공개. na 필드는 해당 없음/전송계층 참조.
@@ -2711,22 +3036,18 @@
           (protoData[name]||[]).forEach(f=>{ const v=String(f.value??'').trim(); if(!v) return;
             if(!collected[f.field_id]) collected[f.field_id]={...f,values:[v]};
             else if(!collected[f.field_id].values.includes(v)) collected[f.field_id].values.push(v); });
-          const allRows=profile.map(f=>{
+          const fields=profile.map(f=>{
             const c=collected[f.field_id];
-            if(c) return {core:!!f.core,html:specRows([{name_ko:f.name_ko,value:c.values.join('; '),unit:f.unit}])};
-            if(f.na) return {core:!!f.core,html:specRows([{name_ko:f.name_ko,value:f.na,unit:''}])};
-            if(f.typical) return {core:!!f.core,html:specRows([{name_ko:f.name_ko,value:withUnit(f.typical,f.unit)+' (일반)',unit:''}])};
-            return {core:!!f.core,html:'<div class="flex flex-col gap-1 px-5 py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"><dt class="shrink-0 text-sm font-bold text-slate-400">'+escapeHtml(f.name_ko)+'</dt><dd class="text-sm font-semibold text-slate-400 sm:text-right">미공개</dd></div>'};
+            if(c) return {field_id:f.field_id,name_ko:f.name_ko,value:c.values.join('; '),unit:f.unit,core:!!f.core,state:'collected'};
+            if(f.na) return {field_id:f.field_id,name_ko:f.name_ko,value:f.na,unit:'',core:!!f.core,state:'na'};
+            if(f.typical) return {field_id:f.field_id,name_ko:f.name_ko,value:f.typical,unit:f.unit,core:!!f.core,state:'typical'};
+            return {field_id:f.field_id,name_ko:f.name_ko,value:'미공개',unit:'',core:!!f.core,state:'unknown'};
           });
-          // 프로파일에 없는 수집 필드도 숨기지 않고 뒤에 붙인다.
           Object.values(collected).filter(c=>!profile.some(f=>f.field_id===c.field_id))
-            .forEach(c=>allRows.push({core:true,html:specRows([{name_ko:c.name_ko||c.field_id,value:c.values.join('; '),unit:c.unit}])}));
-          const coreRows=allRows.filter(r=>r.core), restRows=allRows.filter(r=>!r.core);
+            .forEach(c=>fields.push({field_id:c.field_id,name_ko:c.name_ko||c.field_id,value:c.values.join('; '),unit:c.unit,core:true,state:'collected'}));
           const target=profile.filter(f=>!f.na).length;
           const confirmed=profile.filter(f=>!f.na&&collected[f.field_id]).length;
-          const body=(coreRows.length?coreRows:allRows).map(r=>r.html).join('')
-            +(coreRows.length&&restRows.length?'<details><summary class="cursor-pointer px-5 py-3.5 text-sm font-bold text-brand">나머지 '+restRows.length+'개 항목 펼치기</summary><dl class="divide-y divide-slate-100 border-t border-slate-100 dark:divide-slate-800 dark:border-slate-800">'+restRows.map(r=>r.html).join('')+'</dl></details>':'');
-          return '<article class="overflow-hidden rounded-3xl border border-slate-200 bg-white dark:border-slate-700 dark:bg-slate-900"><h4 class="flex items-center justify-between gap-3 border-b border-slate-100 px-5 py-3.5 text-sm font-black text-brand dark:border-slate-800"><span>'+escapeHtml(name)+'</span><span class="shrink-0 rounded-full bg-brand/10 px-2.5 py-1 text-xs font-bold text-brand">확인 '+confirmed+'/'+target+'</span></h4><dl class="divide-y divide-slate-100 dark:divide-slate-800">'+(body||'<p class="px-5 py-3.5 text-sm font-semibold text-slate-400">상세 정보 미공개</p>')+'</dl></article>';
+          return protocolCardHtml(name, fields, escapeHtml, protocolCardIcons(name), 4, confirmed, target);
         }).join('');
         const srcLabel={real_device:'실제 기기 실측',edge_fingerprint:'Edge 드라이버 fingerprint',type_profile:'기기 유형 프로파일 상속'};
         const chips=(d.capabilities||[]).map(c=>'<span class="inline-flex items-center gap-1.5 rounded-full bg-brand/10 px-3 py-1.5 text-xs font-bold text-brand" title="'+escapeHtml(c.id)+' \u00b7 '+escapeHtml(srcLabel[c.source]||c.source||'')+'">'+escapeHtml(c.name||c.id)+'</span>').join('');
