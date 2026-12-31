@@ -1,6 +1,6 @@
 {
  "schemaVersion": 3,
- "last_updated": "2026-12-31",
+ "last_updated": "2027-01-01",
  "device_types": [
   {
    "id": "dryer",
@@ -11958,7 +11958,7 @@
     "smart_plug"
    ],
    "brand": "SiHAS",
-   "model_name": "시하스 스마트 플러그 시즌2 CCM-300-WZ10",
+   "model_name": "시하스 스마트 플러그 시즌2 CCM-300-Z10",
    "category": "센서/기타",
    "country": "South Korea",
    "images": [
@@ -11970,7 +11970,7 @@
    "local_protocols": [
     "Zigbee"
    ],
-   "model_code": "CCM-300-WZ10",
+   "model_code": "CCM-300-Z10",
    "smartthings_support": {
     "status": "official_wwst",
     "connection_type": "Hub Connected Device",
@@ -12006,7 +12006,7 @@
     "smart_plug"
    ],
    "brand": "SiHAS",
-   "model_name": "시하스 노출형 4구 스마트 콘센트 WCM-300",
+   "model_name": "시하스 노출형 4구 스마트 콘센트 WCM-300-Z",
    "category": "센서/기타",
    "country": "South Korea",
    "images": [
@@ -12018,7 +12018,7 @@
    "local_protocols": [
     "Zigbee"
    ],
-   "model_code": "WCM-300",
+   "model_code": "WCM-300-Z",
    "smartthings_support": {
     "status": "community_edge_driver",
     "connection_type": "Hub Connected Device",
@@ -12219,7 +12219,7 @@
     "energy_monitoring"
    ],
    "brand": "SiHAS",
-   "model_name": "스마트 전력미터 PMM-300-W/Z 단상형",
+   "model_name": "스마트 전력미터 PMM-300-Z 단상형",
    "category": "센서/기타",
    "country": "South Korea",
    "images": [
@@ -12231,7 +12231,7 @@
    "local_protocols": [
     "Zigbee"
    ],
-   "model_code": "PMM-300-W/Z",
+   "model_code": "PMM-300-Z",
    "smartthings_support": {
     "status": "official_wwst",
     "connection_type": "Hub Connected Device",
@@ -12292,7 +12292,7 @@
     "energy_monitoring"
    ],
    "brand": "SiHAS",
-   "model_name": "스마트 전력미터 PMM-300-W/Z 3상형",
+   "model_name": "스마트 전력미터 PMM-300-Z 3상형",
    "category": "센서/기타",
    "country": "South Korea",
    "images": [
@@ -12304,7 +12304,7 @@
    "local_protocols": [
     "Zigbee"
    ],
-   "model_code": "PMM-300-W/Z",
+   "model_code": "PMM-300-Z",
    "smartthings_support": {
     "status": "official_wwst",
     "connection_type": "Hub Connected Device",
@@ -12365,7 +12365,7 @@
     "switch_dimmer"
    ],
    "brand": "SiHAS",
-   "model_name": "시하스 스마트 일괄소등 스위치",
+   "model_name": "시하스 스마트 일괄소등 스위치 SBM-300-ZRC",
    "category": "조명/스위치",
    "country": "South Korea",
    "images": [
@@ -12377,7 +12377,7 @@
    "local_protocols": [
     "Zigbee"
    ],
-   "model_code": "SBM-300-RC",
+   "model_code": "SBM-300-ZRC",
    "smartthings_support": {
     "status": "official_wwst",
     "connection_type": "Hub Connected Device",
@@ -12412,7 +12412,7 @@
     "switch_dimmer"
    ],
    "brand": "SiHAS",
-   "model_name": "프리미엄 풀버튼 조명 스위치 SQM-300-W/Z",
+   "model_name": "프리미엄 풀버튼 조명 스위치 SQM-300-Z",
    "category": "조명/스위치",
    "country": "South Korea",
    "images": [
@@ -12424,7 +12424,7 @@
    "local_protocols": [
     "Zigbee"
    ],
-   "model_code": "SQM-300-W/Z",
+   "model_code": "SQM-300-Z",
    "smartthings_support": {
     "status": "official_wwst",
     "connection_type": "Hub Connected Device",
@@ -12496,7 +12496,7 @@
     "switch_dimmer"
    ],
    "brand": "SiHAS",
-   "model_name": "스마트 버튼형 조명 스위치 SBM-300-WR/ZR (대용량)",
+   "model_name": "스마트 버튼형 조명 스위치 SBM-300-ZR (대용량)",
    "category": "조명/스위치",
    "country": "South Korea",
    "images": [
@@ -12508,7 +12508,7 @@
    "local_protocols": [
     "Zigbee"
    ],
-   "model_code": "SBM-300-WR/ZR",
+   "model_code": "SBM-300-ZR",
    "smartthings_support": {
     "status": "official_wwst",
     "connection_type": "Hub Connected Device",
@@ -12543,7 +12543,7 @@
     "switch_dimmer"
    ],
    "brand": "SiHAS",
-   "model_name": "스마트 버튼형 조명 스위치 SBM-300-W/Z",
+   "model_name": "스마트 버튼형 조명 스위치 SBM-300-Z",
    "category": "조명/스위치",
    "country": "South Korea",
    "images": [
@@ -12555,7 +12555,7 @@
    "local_protocols": [
     "Zigbee"
    ],
-   "model_code": "SBM-300-W/Z",
+   "model_code": "SBM-300-Z",
    "smartthings_support": {
     "status": "official_wwst",
     "connection_type": "Hub Connected Device",
@@ -13137,7 +13137,7 @@
     "boiler"
    ],
    "brand": "SiHAS",
-   "model_name": "스마트 전기 난방 조절기 TCM-300",
+   "model_name": "스마트 전기 난방 조절기 TCM-300-Z",
    "category": "센서/기타",
    "country": "South Korea",
    "images": [
@@ -13149,7 +13149,7 @@
    "local_protocols": [
     "Zigbee"
    ],
-   "model_code": "TCM-300",
+   "model_code": "TCM-300-Z",
    "smartthings_support": {
     "status": "community_edge_driver",
     "connection_type": "Hub Connected Device",
@@ -13592,7 +13592,7 @@
     "presence_sensor"
    ],
    "brand": "SiHAS",
-   "model_name": "시하스 재실 센서 HPM-300-WZ",
+   "model_name": "시하스 재실 센서 HPM-300-Z",
    "category": "센서/기타",
    "country": "South Korea",
    "images": [
@@ -13604,7 +13604,7 @@
    "local_protocols": [
     "Zigbee"
    ],
-   "model_code": "HPM-300-WZ",
+   "model_code": "HPM-300-Z",
    "smartthings_support": {
     "status": "community_edge_driver",
     "connection_type": "Hub Connected Device",
@@ -39782,7 +39782,7 @@
     "smart_plug"
    ],
    "brand": "SiHAS",
-   "model_name": "시하스 스마트 플러그 시즌2 CCM-300-WZ10",
+   "model_name": "시하스 스마트 플러그 시즌2 CCM-300-W10",
    "category": "센서/기타",
    "country": "South Korea",
    "images": [
@@ -39794,7 +39794,7 @@
    "cloud_protocols": [
     "Wi-Fi"
    ],
-   "model_code": "CCM-300-WZ10",
+   "model_code": "CCM-300-W10",
    "smartthings_support": {
     "status": "community_edge_driver",
     "connection_type": "Cloud Connected Device",
@@ -39828,7 +39828,7 @@
     "smart_plug"
    ],
    "brand": "SiHAS",
-   "model_name": "시하스 노출형 4구 스마트 콘센트 WCM-300",
+   "model_name": "시하스 노출형 4구 스마트 콘센트 WCM-300-W",
    "category": "센서/기타",
    "country": "South Korea",
    "images": [
@@ -39840,7 +39840,7 @@
    "cloud_protocols": [
     "Wi-Fi"
    ],
-   "model_code": "WCM-300",
+   "model_code": "WCM-300-W",
    "smartthings_support": {
     "status": "community_edge_driver",
     "connection_type": "Cloud Connected Device",
@@ -39874,7 +39874,7 @@
     "energy_monitoring"
    ],
    "brand": "SiHAS",
-   "model_name": "스마트 전력미터 PMM-300-W/Z 단상형",
+   "model_name": "스마트 전력미터 PMM-300-W 단상형",
    "category": "센서/기타",
    "country": "South Korea",
    "images": [
@@ -39886,7 +39886,7 @@
    "cloud_protocols": [
     "Wi-Fi"
    ],
-   "model_code": "PMM-300-W/Z",
+   "model_code": "PMM-300-W",
    "smartthings_support": {
     "status": "official_wwst",
     "connection_type": "Cloud Connected Device",
@@ -39920,7 +39920,7 @@
     "energy_monitoring"
    ],
    "brand": "SiHAS",
-   "model_name": "스마트 전력미터 PMM-300-W/Z 3상형",
+   "model_name": "스마트 전력미터 PMM-300-W 3상형",
    "category": "센서/기타",
    "country": "South Korea",
    "images": [
@@ -39932,7 +39932,7 @@
    "cloud_protocols": [
     "Wi-Fi"
    ],
-   "model_code": "PMM-300-W/Z",
+   "model_code": "PMM-300-W",
    "smartthings_support": {
     "status": "official_wwst",
     "connection_type": "Cloud Connected Device",
@@ -39966,7 +39966,7 @@
     "switch_dimmer"
    ],
    "brand": "SiHAS",
-   "model_name": "시하스 스마트 일괄소등 스위치",
+   "model_name": "시하스 스마트 일괄소등 스위치 SBM-300-WRC",
    "category": "조명/스위치",
    "country": "South Korea",
    "images": [
@@ -39978,7 +39978,7 @@
    "cloud_protocols": [
     "Wi-Fi"
    ],
-   "model_code": "SBM-300-RC",
+   "model_code": "SBM-300-WRC",
    "smartthings_support": {
     "status": "community_edge_driver",
     "connection_type": "Cloud Connected Device",
@@ -40011,7 +40011,7 @@
     "switch_dimmer"
    ],
    "brand": "SiHAS",
-   "model_name": "프리미엄 풀버튼 조명 스위치 SQM-300-W/Z",
+   "model_name": "프리미엄 풀버튼 조명 스위치 SQM-300-W",
    "category": "조명/스위치",
    "country": "South Korea",
    "images": [
@@ -40023,7 +40023,7 @@
    "cloud_protocols": [
     "Wi-Fi"
    ],
-   "model_code": "SQM-300-W/Z",
+   "model_code": "SQM-300-W",
    "smartthings_support": {
     "status": "community_edge_driver",
     "connection_type": "Cloud Connected Device",
@@ -40056,7 +40056,7 @@
     "switch_dimmer"
    ],
    "brand": "SiHAS",
-   "model_name": "스마트 버튼형 조명 스위치 SBM-300-WR/ZR (대용량)",
+   "model_name": "스마트 버튼형 조명 스위치 SBM-300-WR (대용량)",
    "category": "조명/스위치",
    "country": "South Korea",
    "images": [
@@ -40068,7 +40068,7 @@
    "cloud_protocols": [
     "Wi-Fi"
    ],
-   "model_code": "SBM-300-WR/ZR",
+   "model_code": "SBM-300-WR",
    "smartthings_support": {
     "status": "community_edge_driver",
     "connection_type": "Cloud Connected Device",
@@ -40101,7 +40101,7 @@
     "switch_dimmer"
    ],
    "brand": "SiHAS",
-   "model_name": "스마트 버튼형 조명 스위치 SBM-300-W/Z",
+   "model_name": "스마트 버튼형 조명 스위치 SBM-300-W",
    "category": "조명/스위치",
    "country": "South Korea",
    "images": [
@@ -40113,7 +40113,7 @@
    "cloud_protocols": [
     "Wi-Fi"
    ],
-   "model_code": "SBM-300-W/Z",
+   "model_code": "SBM-300-W",
    "smartthings_support": {
     "status": "community_edge_driver",
     "connection_type": "Cloud Connected Device",
@@ -40146,7 +40146,7 @@
     "boiler"
    ],
    "brand": "SiHAS",
-   "model_name": "스마트 전기 난방 조절기 TCM-300",
+   "model_name": "스마트 전기 난방 조절기 TCM-300-W",
    "category": "센서/기타",
    "country": "South Korea",
    "images": [
@@ -40158,7 +40158,7 @@
    "cloud_protocols": [
     "Wi-Fi"
    ],
-   "model_code": "TCM-300",
+   "model_code": "TCM-300-W",
    "smartthings_support": {
     "status": "community_edge_driver",
     "connection_type": "Cloud Connected Device",
@@ -40194,7 +40194,7 @@
     "presence_sensor"
    ],
    "brand": "SiHAS",
-   "model_name": "시하스 재실 센서 HPM-300-WZ",
+   "model_name": "시하스 재실 센서 HPM-300-W",
    "category": "센서/기타",
    "country": "South Korea",
    "images": [
@@ -40206,7 +40206,7 @@
    "cloud_protocols": [
     "Wi-Fi"
    ],
-   "model_code": "HPM-300-WZ",
+   "model_code": "HPM-300-W",
    "smartthings_support": {
     "status": "community_edge_driver",
     "connection_type": "Cloud Connected Device",
