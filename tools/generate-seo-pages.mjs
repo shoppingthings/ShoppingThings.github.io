@@ -8,6 +8,7 @@
 // capability는 실측>fingerprint>WWST>상속 우선순위의 specs.json을 그대로 프리렌더한다.
 // specs.json만 바뀐 푸시는 워크플로 트리거에 걸리지 않으므로 이 파일 변경으로 재생성을 트리거한다.
 // 2027-01-01: 프로토콜 아이콘 버튼 박스 128x64 통일, 연결 요약 그라데이션 복원(index.html CSS).
+// 2027-01-01 디자인 원래 모습 복원 + 폰트 Pretendard 교체 (프리렌더 재생성 트리거)
 // 2026-12-31 Edge fingerprint 전수 매칭 반영: Zigbee manufacturer/model ID 70제품, capability 69제품 wholesale 교체(specs.json 재생성).
 import { readFileSync, writeFileSync, mkdirSync, rmSync, existsSync } from 'fs';
 
@@ -43,7 +44,7 @@ const specValue = s => {
   if (/^(true|false)$/i.test(v)) return /^true$/i.test(v) ? '지원' : '미지원';
   return v + (s.unit && s.unit !== '-' && !v.includes(s.unit) ? ' ' + s.unit : '');
 };
-const row = (k, v) => v ? `<div class="flex flex-col gap-1 px-5 py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"><dt class="shrink-0 text-base font-bold text-slate-600 dark:text-slate-300">${esc(k)}</dt><dd class="text-base font-semibold text-slate-800 dark:text-slate-100 sm:text-right">${esc(v)}</dd></div>` : '';
+const row = (k, v) => v ? `<div class="flex flex-col gap-1 px-5 py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"><dt class="shrink-0 text-base font-bold text-slate-400">${esc(k)}</dt><dd class="text-base font-semibold text-slate-800 dark:text-slate-100 sm:text-right">${esc(v)}</dd></div>` : '';
 const withUnit = (v, unit) => { const t = String(specValue({ value: v, unit: '' })); if (!unit || unit === '-' || t.includes(unit)) return t; if ((unit === 'm' || unit === '개') && !/^[\d.]/.test(t)) return t; return t + ' ' + unit; };
 
 
@@ -340,8 +341,8 @@ function prerender(p) {
     return { name, icons: protocolCardIcons(name), html: protocolCardHtml(name, fields, esc, protocolCardIcons(name), 3, confirmed, target) };
   }), esc);
   const chips = (entry.capabilities || []).length
-    ? `<ul class="grid gap-x-6 gap-y-1.5 sm:grid-cols-2 lg:grid-cols-3">` + (entry.capabilities || []).map(c =>
-      `<li class="text-base font-medium text-slate-700 dark:text-slate-200">${esc(c.name || c.id)}</li>`).join('') + `</ul>` : '';
+    ? `<div class="flex flex-wrap gap-2">` + (entry.capabilities || []).map(c =>
+      `<span class="inline-flex items-center gap-1.5 rounded-full bg-brand/10 px-3 py-1.5 text-base font-bold text-brand">${esc(c.name || c.id)}</span>`).join('') + `</div>` : '';
   const reviews = (p.community_reviews || []).slice(0, 12).map(r =>
     `<li><a class="text-base font-semibold text-slate-700 hover:text-brand-dark dark:text-slate-200" href="${esc(r.url)}">${esc(r.title)}</a></li>`).join('');
   const related = data.devices
@@ -350,23 +351,23 @@ function prerender(p) {
     .slice(0, 8)
     .map(q => `<li><a class="text-base font-semibold text-slate-700 hover:text-brand-dark dark:text-slate-200" href="device/${esc(q.device_id)}.html">${esc(q.model_name)}</a></li>`).join('');
   return `<article id="seo-prerender">`
-    + `<p class="mb-5"><a href="../?view=catalog" class="inline-flex items-center gap-2 rounded-full px-3 py-2 text-base font-bold text-slate-600 hover:bg-white dark:text-slate-300 dark:hover:bg-slate-800">← 기기 목록</a></p>`
+    + `<p class="mb-5"><a href="../?view=catalog" class="inline-flex items-center gap-2 rounded-full px-3 py-2 text-base font-bold text-slate-500 hover:bg-white hover:shadow dark:text-slate-300 dark:hover:bg-slate-800">← 기기 목록</a></p>`
     + `<div class="grid gap-8 lg:grid-cols-2">`
     + `<section class="flex min-w-0 flex-col gap-3" aria-label="제품 이미지"><div class="relative w-full overflow-hidden rounded-3xl border border-slate-200 bg-white p-4 dark:border-slate-700 dark:bg-slate-900">`
     + (img ? `<img class="aspect-square w-full object-contain" src="${esc(img.split('/').map(encodeURIComponent).join('/'))}" alt="${esc(p.model_name)}">` : '')
     + `</div></section>`
-    + `<section class="flex flex-col justify-center"><p class="text-base font-bold text-brand-dark dark:text-brand-light">${esc(p.brand || '')}</p>`
-    + `<h1 class="mt-2 text-3xl tracking-tight text-slate-900 dark:text-white md:text-4xl">${esc(p.model_name)}</h1>`
+    + `<section class="flex flex-col justify-center"><p class="text-base font-bold text-brand">${esc(p.brand || '')}</p>`
+    + `<h1 class="font-name mt-2 text-3xl tracking-[-0.02em] text-slate-900 dark:text-white md:text-4xl">${esc(p.model_name)}</h1>`
     + (p.model_code ? `<p class="mt-4 text-lg font-bold text-slate-500 dark:text-slate-300">${esc(p.model_code)}</p>` : '')
     + `<p class="mt-4 text-base leading-relaxed text-slate-600 dark:text-slate-300">${esc(p.brand || '')} ${esc(p.model_name)}${p.model_code ? ' (' + esc(p.model_code) + ')' : ''}의 SmartThings 호환성, 지원 프로토콜(${sortProtocols(p.protocols || []).map(esc).join(', ')}), 색상·모델코드와 커뮤니티 리뷰를 확인하세요.</p>`
     + `</section></div>`
-    + `<section class="mt-10"><h2 class="mb-4 text-xl font-black text-slate-900 dark:text-white">제품 데이터</h2>`
+    + `<section class="mt-10"><h2 class="mb-4 text-xl font-bold text-slate-900 dark:text-white">제품 데이터</h2>`
     + `<dl class="divide-y divide-slate-100 rounded-3xl border border-slate-200 bg-white dark:divide-slate-800 dark:border-slate-700 dark:bg-slate-900">${fields}</dl></section>`
-    + ((specRows || typeHtml) ? `<section class="mt-10"><h2 class="mb-4 text-xl font-black text-slate-900 dark:text-white">제품 스펙</h2>${typeHtml}` + (specRows ? `<dl class="divide-y divide-slate-100 rounded-3xl border border-slate-200 bg-white dark:divide-slate-800 dark:border-slate-700 dark:bg-slate-900">${specRows}</dl>` : '') + `</section>` : '')
-    + (protoCards ? `<section class="mt-10"><h2 class="mb-4 text-xl font-black text-slate-900 dark:text-white">프로토콜별 정보</h2>${protoCards}</section>` : '')
-    + (chips ? `<section class="mt-10"><h2 class="mb-4 text-xl font-black text-slate-900 dark:text-white">SmartThings에서 보이는 기능</h2>${chips}</section>` : '')
-    + (reviews ? `<section class="mt-10"><h2 class="mb-4 text-xl font-black text-slate-900 dark:text-white">커뮤니티 리뷰</h2><ul class="space-y-2">${reviews}</ul></section>` : '')
-    + (related ? `<nav class="mt-10" aria-label="관련 제품"><h2 class="mb-4 text-xl font-black text-slate-900 dark:text-white">관련 제품</h2><ul class="space-y-2">${related}</ul></nav>` : '')
+    + ((specRows || typeHtml) ? `<section class="mt-10"><h2 class="mb-4 text-xl font-bold text-slate-900 dark:text-white">제품 스펙</h2>${typeHtml}` + (specRows ? `<dl class="divide-y divide-slate-100 rounded-3xl border border-slate-200 bg-white dark:divide-slate-800 dark:border-slate-700 dark:bg-slate-900">${specRows}</dl>` : '') + `</section>` : '')
+    + (protoCards ? `<section class="mt-10"><h2 class="mb-4 text-xl font-bold text-slate-900 dark:text-white">프로토콜별 정보</h2>${protoCards}</section>` : '')
+    + (chips ? `<section class="mt-10"><h2 class="mb-4 text-xl font-bold text-slate-900 dark:text-white">SmartThings에서 보이는 기능</h2>${chips}</section>` : '')
+    + (reviews ? `<section class="mt-10"><h2 class="mb-4 text-xl font-bold text-slate-900 dark:text-white">커뮤니티 리뷰</h2><ul class="space-y-2">${reviews}</ul></section>` : '')
+    + (related ? `<nav class="mt-10" aria-label="관련 제품"><h2 class="mb-4 text-xl font-bold text-slate-900 dark:text-white">관련 제품</h2><ul class="space-y-2">${related}</ul></nav>` : '')
     + `</article>`;
 }
 
