@@ -84,3 +84,10 @@
 - **시트 쓰기 계정 주의:** 카탈로그 시트 소유자는 dothesmartthings@gmail.com, Sheets 커넥터 연결 계정은 irungjangs@rusheight.com이라 편집 권한 부여 후에만 쓰기가 된다(2026-12-31 해결). 쓰기 403이면 계정 불일치부터 확인한다.
 - **워크플로 트리거 한계:** `.github/workflows/seo-pages.yml` 트리거 경로는 `datas/devices.json`, `tools/generate-seo-pages.mjs`뿐이다(GitHub App에 workflows 권한 없어 확장 불가, 403). index.html/specs.json/protocol-profiles.json만 바꾸면 정적 페이지 재생성이 안 돌므로, 그 경우 생성 스크립트나 devices.json에 의미 있는 변경을 함께 푸시해 재생성을 트리거한다.
 - **모든 작업은 시트 Work Log & Direction에 기록한다.** 무엇을 어떤 방향으로 했는지 같은 세션에 적는다.
+
+## 2026-12-31 Edge fingerprint 전수 인덱싱·Zigbee 매칭
+
+- **근거:** 공식 `SmartThingsCommunity/SmartThingsEdgeDrivers`의 fingerprints.yml 60파일 2,558건(zigbeeManufacturer 910, matter 1,029, zwave 455) + profiles 931파일 파싱. 매칭은 기존 model_id·model_code 정확 일치와 브랜드+모델명 대조만 쓰고 형제 모델 추측은 제외했다(예: SONOFF ZBMINI≠ZBMINIL2). 시트 field_id는 접두사 없는 `manufacturer_name`/`model_id` + protocol=Zigbee.
+- **커버리지:** Zigbee 240제품 중 manufacturer+model 둘 다 보유 31→80, 하나라도 보유 87→113. high 매칭 70제품(신규 model_id 31, 신규 manufacturer 44, 기존값과 diff 8은 fingerprint 값으로 교체, 예: Aqara→LUMI, SONOFF→eWeLink). 숫자 manufacturer code(16bit)는 fingerprint에 없어 CSA 별도 출처가 필요하므로 지어내지 않고 비워 둔다.
+- **capability:** 매칭 70 중 real_device 보유 1제품(aqara_knob_h1_wireless) 제외, 69제품 wholesale 교체(실변경 17, 나머지 52는 기존 집합과 동일해 근거만 fingerprint로 갱신). 시트 Product Capabilities edge_fingerprint 255→357행, type_profile 2,413→2,351행, real_device 238행/22제품 무변경.
+- **미매칭 170:** 변형 특정 불가 97(Hue EAN만 보유, SiHAS 구수 변형, Tuya _TZ 코드 공식 repo 부재 등), 공식 fingerprint 없음 38, 비엔드포인트 18, 기존 model_id가 공식 fingerprint에 없음 17. 이들을 추측으로 채우지 않는다.

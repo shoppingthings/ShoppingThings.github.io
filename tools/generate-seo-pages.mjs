@@ -7,6 +7,7 @@
 // 로고·주파수 스펙트럼·출력/게인/도달거리 바·버전 배지 재디자인을 입혔다(index.html과 동일 코드).
 // capability는 실측>fingerprint>WWST>상속 우선순위의 specs.json을 그대로 프리렌더한다.
 // specs.json만 바뀐 푸시는 워크플로 트리거에 걸리지 않으므로 이 파일 변경으로 재생성을 트리거한다.
+// 2026-12-31 Edge fingerprint 전수 매칭 반영: Zigbee manufacturer/model ID 70제품, capability 69제품 wholesale 교체(specs.json 재생성).
 import { readFileSync, writeFileSync, mkdirSync, rmSync, existsSync } from 'fs';
 
 const ORIGIN = 'https://shoppingthings.github.io';

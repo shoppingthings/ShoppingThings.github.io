@@ -634,7 +634,27 @@
  },
  "aqara_bathroom_heater_h1": {
   "specs": [],
-  "protocols": [],
+  "protocols": [
+   {
+    "protocol": "Zigbee",
+    "fields": [
+     {
+      "field_id": "manufacturer_name",
+      "name_ko": "Zigbee Manufacturer Name",
+      "value": "Aqara",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "model_id",
+      "name_ko": "Zigbee Model ID",
+      "value": "lumi.bhf_light.acn001",
+      "unit": "-",
+      "confidence": "high"
+     }
+    ]
+   }
+  ],
   "capabilities": [
    {
     "id": "colorTemperature",
@@ -1913,6 +1933,13 @@
     "protocol": "Zigbee",
     "fields": [
      {
+      "field_id": "manufacturer_name",
+      "name_ko": "Zigbee Manufacturer Name",
+      "value": "LUMI",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
       "field_id": "model_id",
       "name_ko": "Zigbee Model ID",
       "value": "lumi.remote.cagl02",
@@ -2035,43 +2062,74 @@
      {
       "field_id": "manufacturer_name",
       "name_ko": "Zigbee Manufacturer Name",
-      "value": "Aqara",
+      "value": "LUMI",
       "unit": "-",
-      "confidence": "medium"
+      "confidence": "high"
+     },
+     {
+      "field_id": "model_id",
+      "name_ko": "Zigbee Model ID",
+      "value": "lumi.curtain.agl001",
+      "unit": "-",
+      "confidence": "high"
      }
     ]
    }
   ],
   "capabilities": [
    {
+    "id": "battery",
+    "name": "배터리",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
     "id": "firmwareUpdate",
     "name": "펌웨어 업데이트",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "statelessWindowShadeLevelStep",
+    "name": "Stateless Window Shade Level Step",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "stse.chargingState",
+    "name": "stse.chargingState",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "stse.hookLockState",
+    "name": "stse.hookLockState",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "stse.initializedStateWithGuide",
+    "name": "stse.initializedStateWithGuide",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "windowShade",
     "name": "블라인드/커튼",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "windowShadeLevel",
     "name": "블라인드 위치",
-    "source": "type_profile",
-    "confidence": "medium"
-   },
-   {
-    "id": "windowShadePreset",
-    "name": "Window Shade Preset",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -2389,9 +2447,9 @@
      {
       "field_id": "manufacturer_name",
       "name_ko": "Zigbee Manufacturer Name",
-      "value": "Aqara",
+      "value": "LUMI",
       "unit": "-",
-      "confidence": "medium"
+      "confidence": "high"
      },
      {
       "field_id": "model_id",
@@ -2749,11 +2807,18 @@
       "confidence": "high"
      },
      {
+      "field_id": "manufacturer_name",
+      "name_ko": "Zigbee Manufacturer Name",
+      "value": "LUMI",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
       "field_id": "model_id",
       "name_ko": "Zigbee Model ID",
       "value": "lumi.magnet.agl02",
       "unit": "-",
-      "confidence": "medium"
+      "confidence": "high"
      }
     ]
    }
@@ -3005,43 +3070,75 @@
     "confidence": "high"
    }
   ],
-  "protocols": [],
+  "protocols": [
+   {
+    "protocol": "Zigbee",
+    "fields": [
+     {
+      "field_id": "manufacturer_name",
+      "name_ko": "Zigbee Manufacturer Name",
+      "value": "Lumi",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "model_id",
+      "name_ko": "Zigbee Model ID",
+      "value": "aqara.lock.akr011",
+      "unit": "-",
+      "confidence": "high"
+     }
+    ]
+   }
+  ],
   "capabilities": [
    {
     "id": "battery",
     "name": "배터리",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "batteryLevel",
+    "name": "배터리 잔량",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "firmwareUpdate",
     "name": "펌웨어 업데이트",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "lock",
     "name": "도어락",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
-    "id": "lockCodes",
-    "name": "Lock Codes",
-    "source": "type_profile",
-    "confidence": "medium"
+    "id": "lockAlarm",
+    "name": "Lock Alarm",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
-    "id": "refresh",
-    "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
+    "id": "remoteControlStatus",
+    "name": "Remote Control Status",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
-    "id": "tamperAlert",
-    "name": "탬퍼 알림",
-    "source": "type_profile",
-    "confidence": "medium"
+    "id": "stse.antiLockStatus",
+    "name": "stse.antiLockStatus",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "stse.lockCredentialInfo",
+    "name": "stse.lockCredentialInfo",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -3104,43 +3201,75 @@
     "confidence": "high"
    }
   ],
-  "protocols": [],
+  "protocols": [
+   {
+    "protocol": "Zigbee",
+    "fields": [
+     {
+      "field_id": "manufacturer_name",
+      "name_ko": "Zigbee Manufacturer Name",
+      "value": "Lumi;lumi",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "model_id",
+      "name_ko": "Zigbee Model ID",
+      "value": "aqara.lock.akr001",
+      "unit": "-",
+      "confidence": "high"
+     }
+    ]
+   }
+  ],
   "capabilities": [
    {
     "id": "battery",
     "name": "배터리",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "batteryLevel",
+    "name": "배터리 잔량",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "firmwareUpdate",
     "name": "펌웨어 업데이트",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "lock",
     "name": "도어락",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
-    "id": "lockCodes",
-    "name": "Lock Codes",
-    "source": "type_profile",
-    "confidence": "medium"
+    "id": "lockAlarm",
+    "name": "Lock Alarm",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
-    "id": "refresh",
-    "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
+    "id": "remoteControlStatus",
+    "name": "Remote Control Status",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
-    "id": "tamperAlert",
-    "name": "탬퍼 알림",
-    "source": "type_profile",
-    "confidence": "medium"
+    "id": "stse.antiLockStatus",
+    "name": "stse.antiLockStatus",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "stse.lockCredentialInfo",
+    "name": "stse.lockCredentialInfo",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -3224,25 +3353,63 @@
     "confidence": "medium"
    }
   ],
-  "protocols": [],
+  "protocols": [
+   {
+    "protocol": "Zigbee",
+    "fields": [
+     {
+      "field_id": "manufacturer_name",
+      "name_ko": "Zigbee Manufacturer Name",
+      "value": "Aqara",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "model_id",
+      "name_ko": "Zigbee Model ID",
+      "value": "lumi.switch.acn047",
+      "unit": "-",
+      "confidence": "high"
+     }
+    ]
+   }
+  ],
   "capabilities": [
    {
-    "id": "firmwareUpdate",
-    "name": "펌웨어 업데이트",
-    "source": "type_profile",
-    "confidence": "medium"
+    "id": "button",
+    "name": "버튼",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "energyMeter",
+    "name": "에너지 측정",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "mode",
+    "name": "Mode",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "powerMeter",
+    "name": "전력 측정",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switch",
     "name": "전원",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -3312,7 +3479,14 @@
      {
       "field_id": "manufacturer_name",
       "name_ko": "Zigbee Manufacturer Name",
-      "value": "Aqara",
+      "value": "aqara",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "model_id",
+      "name_ko": "Zigbee Model ID",
+      "value": "lumi.motion.ac01",
       "unit": "-",
       "confidence": "high"
      }
@@ -3321,46 +3495,22 @@
   ],
   "capabilities": [
    {
-    "id": "battery",
-    "name": "배터리",
-    "source": "type_profile",
-    "confidence": "medium"
-   },
-   {
     "id": "firmwareUpdate",
     "name": "펌웨어 업데이트",
-    "source": "type_profile",
-    "confidence": "medium"
-   },
-   {
-    "id": "illuminanceMeasurement",
-    "name": "조도 측정",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "presenceSensor",
     "name": "존재 감지",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
-    "id": "refresh",
-    "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
-   },
-   {
-    "id": "relativeHumidityMeasurement",
-    "name": "습도 측정",
-    "source": "type_profile",
-    "confidence": "medium"
-   },
-   {
-    "id": "temperatureMeasurement",
-    "name": "온도 측정",
-    "source": "type_profile",
-    "confidence": "medium"
+    "id": "stse.movementSensor",
+    "name": "stse.movementSensor",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -3981,6 +4131,20 @@
       "value": "2405-2475 MHz (FCC grant)",
       "unit": "-",
       "confidence": "high"
+     },
+     {
+      "field_id": "manufacturer_name",
+      "name_ko": "Zigbee Manufacturer Name",
+      "value": "LUMI",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "model_id",
+      "name_ko": "Zigbee Model ID",
+      "value": "lumi.motion.agl04",
+      "unit": "-",
+      "confidence": "high"
      }
     ]
    }
@@ -4432,6 +4596,13 @@
     "protocol": "Zigbee",
     "fields": [
      {
+      "field_id": "manufacturer_name",
+      "name_ko": "Zigbee Manufacturer Name",
+      "value": "LUMI",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
       "field_id": "model_id",
       "name_ko": "Zigbee Model ID",
       "value": "lumi.remote.rkba01",
@@ -4560,6 +4731,13 @@
    {
     "protocol": "Zigbee",
     "fields": [
+     {
+      "field_id": "manufacturer_name",
+      "name_ko": "Zigbee Manufacturer Name",
+      "value": "LUMI",
+      "unit": "-",
+      "confidence": "high"
+     },
      {
       "field_id": "model_id",
       "name_ko": "Zigbee Model ID",
@@ -4931,6 +5109,13 @@
       "confidence": "high"
      },
      {
+      "field_id": "manufacturer_name",
+      "name_ko": "Zigbee Manufacturer Name",
+      "value": "LUMI",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
       "field_id": "model_id",
       "name_ko": "Zigbee Model ID",
       "value": "lumi.motion.agl04",
@@ -4940,7 +5125,44 @@
     ]
    }
   ],
-  "capabilities": []
+  "capabilities": [
+   {
+    "id": "battery",
+    "name": "배터리",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "firmwareUpdate",
+    "name": "펌웨어 업데이트",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "motionSensor",
+    "name": "모션 감지",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "stse.detectionFrequency",
+    "name": "stse.detectionFrequency",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "stse.sensitivityAdjustment",
+    "name": "stse.sensitivityAdjustment",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   }
+  ]
  },
  "aqara_roller_shade_t1s": {
   "specs": [
@@ -4994,9 +5216,16 @@
      {
       "field_id": "manufacturer_name",
       "name_ko": "Zigbee Manufacturer Name",
-      "value": "Aqara",
+      "value": "LUMI",
       "unit": "-",
-      "confidence": "medium"
+      "confidence": "high"
+     },
+     {
+      "field_id": "model_id",
+      "name_ko": "Zigbee Model ID",
+      "value": "lumi.curtain.vagl02",
+      "unit": "-",
+      "confidence": "high"
      }
     ]
    }
@@ -5005,32 +5234,44 @@
    {
     "id": "firmwareUpdate",
     "name": "펌웨어 업데이트",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "statelessWindowShadeLevelStep",
+    "name": "Stateless Window Shade Level Step",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "stse.initializedStateWithGuide",
+    "name": "stse.initializedStateWithGuide",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "stse.shadeRotateState",
+    "name": "stse.shadeRotateState",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "windowShade",
     "name": "블라인드/커튼",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "windowShadeLevel",
     "name": "블라인드 위치",
-    "source": "type_profile",
-    "confidence": "medium"
-   },
-   {
-    "id": "windowShadePreset",
-    "name": "Window Shade Preset",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -5196,6 +5437,13 @@
       "confidence": "medium"
      },
      {
+      "field_id": "manufacturer_name",
+      "name_ko": "Zigbee Manufacturer Name",
+      "value": "LUMI",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
       "field_id": "model_id",
       "name_ko": "Zigbee Model ID",
       "value": "lumi.plug.maeu01",
@@ -5324,7 +5572,7 @@
      {
       "field_id": "manufacturer_name",
       "name_ko": "Zigbee Manufacturer Name",
-      "value": "Aqara",
+      "value": "LUMI",
       "unit": "-",
       "confidence": "high"
      },
@@ -5333,41 +5581,47 @@
       "name_ko": "Zigbee Model ID",
       "value": "lumi.sensor_smoke.acn03",
       "unit": "-",
-      "confidence": "medium"
+      "confidence": "high"
      }
     ]
    }
   ],
   "capabilities": [
    {
-    "id": "batteryLevel",
-    "name": "배터리 잔량",
-    "source": "type_profile",
-    "confidence": "medium"
+    "id": "audioMute",
+    "name": "음소거",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "battery",
+    "name": "배터리",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "firmwareUpdate",
     "name": "펌웨어 업데이트",
-    "source": "type_profile",
-    "confidence": "medium"
-   },
-   {
-    "id": "hardwareFault",
-    "name": "하드웨어 오류",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "smokeDetector",
     "name": "연기 감지",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "stse.selfCheck",
+    "name": "stse.selfCheck",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -5437,7 +5691,7 @@
      {
       "field_id": "manufacturer_name",
       "name_ko": "Zigbee Manufacturer Name",
-      "value": "Aqara",
+      "value": "LUMI",
       "unit": "-",
       "confidence": "high"
      },
@@ -5446,7 +5700,7 @@
       "name_ko": "Zigbee Model ID",
       "value": "lumi.sensor_smoke.acn03",
       "unit": "-",
-      "confidence": "medium"
+      "confidence": "high"
      }
     ]
    }
@@ -5551,14 +5805,14 @@
       "name_ko": "Zigbee Manufacturer Name",
       "value": "LUMI",
       "unit": "-",
-      "confidence": "medium"
+      "confidence": "high"
      },
      {
       "field_id": "model_id",
       "name_ko": "Zigbee Model ID",
       "value": "lumi.switch.l1aeu1",
       "unit": "-",
-      "confidence": "medium"
+      "confidence": "high"
      }
     ]
    }
@@ -5679,14 +5933,14 @@
       "name_ko": "Zigbee Manufacturer Name",
       "value": "LUMI",
       "unit": "-",
-      "confidence": "medium"
+      "confidence": "high"
      },
      {
       "field_id": "model_id",
       "name_ko": "Zigbee Model ID",
       "value": "lumi.sensor_ht.agl02",
       "unit": "-",
-      "confidence": "medium"
+      "confidence": "high"
      }
     ]
    }
@@ -5908,11 +6162,18 @@
       "confidence": "high"
      },
      {
+      "field_id": "manufacturer_name",
+      "name_ko": "Zigbee Manufacturer Name",
+      "value": "LUMI",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
       "field_id": "model_id",
       "name_ko": "Zigbee Model ID",
       "value": "lumi.flood.agl02",
       "unit": "-",
-      "confidence": "medium"
+      "confidence": "high"
      }
     ]
    }
@@ -5983,6 +6244,13 @@
       "field_id": "zigbee_version",
       "name_ko": "Zigbee 버전",
       "value": "3.0",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "manufacturer_name",
+      "name_ko": "Zigbee Manufacturer Name",
+      "value": "LUMI",
       "unit": "-",
       "confidence": "high"
      },
@@ -6063,14 +6331,14 @@
       "name_ko": "Zigbee Manufacturer Name",
       "value": "LUMI",
       "unit": "-",
-      "confidence": "medium"
+      "confidence": "high"
      },
      {
       "field_id": "model_id",
       "name_ko": "Zigbee Model ID",
       "value": "lumi.remote.b28ac1",
       "unit": "-",
-      "confidence": "medium"
+      "confidence": "high"
      }
     ]
    }
@@ -7116,19 +7384,57 @@
  },
  "dawon_zigbee_signal_interlock": {
   "specs": [],
-  "protocols": [],
+  "protocols": [
+   {
+    "protocol": "Zigbee",
+    "fields": [
+     {
+      "field_id": "manufacturer_name",
+      "name_ko": "Zigbee Manufacturer Name",
+      "value": "DAWON_DNS",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "model_id",
+      "name_ko": "Zigbee Model ID",
+      "value": "SS-B100-ZB",
+      "unit": "-",
+      "confidence": "high"
+     }
+    ]
+   }
+  ],
   "capabilities": [
+   {
+    "id": "battery",
+    "name": "배터리",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
    {
     "id": "contactSensor",
     "name": "문열림 감지",
-    "source": "wwst_news",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "firmwareUpdate",
+    "name": "펌웨어 업데이트",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "wwst_news",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "temperatureMeasurement",
+    "name": "온도 측정",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -7792,7 +8098,27 @@
  },
  "firstled_dynamic_lite_series": {
   "specs": [],
-  "protocols": [],
+  "protocols": [
+   {
+    "protocol": "Zigbee",
+    "fields": [
+     {
+      "field_id": "manufacturer_name",
+      "name_ko": "Zigbee Manufacturer Name",
+      "value": "FIRSTLED",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "model_id",
+      "name_ko": "Zigbee Model ID",
+      "value": "DL1S1BAC;DL2S2BAC;DL3S3BAC;DL4S4BAC",
+      "unit": "-",
+      "confidence": "high"
+     }
+    ]
+   }
+  ],
   "capabilities": [
    {
     "id": "firmwareUpdate",
@@ -7816,7 +8142,27 @@
  },
  "firstled_guanzhi_series": {
   "specs": [],
-  "protocols": [],
+  "protocols": [
+   {
+    "protocol": "Zigbee",
+    "fields": [
+     {
+      "field_id": "manufacturer_name",
+      "name_ko": "Zigbee Manufacturer Name",
+      "value": "FIRSTLED",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "model_id",
+      "name_ko": "Zigbee Model ID",
+      "value": "G1S1BAC;G2S2BAC;G3S3BAC",
+      "unit": "-",
+      "confidence": "high"
+     }
+    ]
+   }
+  ],
   "capabilities": [
    {
     "id": "firmwareUpdate",
@@ -7840,7 +8186,27 @@
  },
  "firstled_matrix_series": {
   "specs": [],
-  "protocols": [],
+  "protocols": [
+   {
+    "protocol": "Zigbee",
+    "fields": [
+     {
+      "field_id": "manufacturer_name",
+      "name_ko": "Zigbee Manufacturer Name",
+      "value": "FIRSTLED",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "model_id",
+      "name_ko": "Zigbee Model ID",
+      "value": "MX1S2BAC;MX2S2BAC;MX3S2BAC;MX4S2BAC",
+      "unit": "-",
+      "confidence": "high"
+     }
+    ]
+   }
+  ],
   "capabilities": [
    {
     "id": "firmwareUpdate",
@@ -7864,7 +8230,27 @@
  },
  "firstled_punk_series": {
   "specs": [],
-  "protocols": [],
+  "protocols": [
+   {
+    "protocol": "Zigbee",
+    "fields": [
+     {
+      "field_id": "manufacturer_name",
+      "name_ko": "Zigbee Manufacturer Name",
+      "value": "FIRSTLED",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "model_id",
+      "name_ko": "Zigbee Model ID",
+      "value": "P1S1BAC;P2S2BAC;P3S3BAC",
+      "unit": "-",
+      "confidence": "high"
+     }
+    ]
+   }
+  ],
   "capabilities": [
    {
     "id": "firmwareUpdate",
@@ -17820,8 +18206,71 @@
     "confidence": "high"
    }
   ],
-  "protocols": [],
-  "capabilities": []
+  "protocols": [
+   {
+    "protocol": "Zigbee",
+    "fields": [
+     {
+      "field_id": "manufacturer_name",
+      "name_ko": "Zigbee Manufacturer Name",
+      "value": "IKEA of Sweden",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "model_id",
+      "name_ko": "Zigbee Model ID",
+      "value": "FYRTUR block-out roller blind",
+      "unit": "-",
+      "confidence": "high"
+     }
+    ]
+   }
+  ],
+  "capabilities": [
+   {
+    "id": "battery",
+    "name": "배터리",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "firmwareUpdate",
+    "name": "펌웨어 업데이트",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "refresh",
+    "name": "새로고침",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "statelessWindowShadeLevelStep",
+    "name": "Stateless Window Shade Level Step",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "windowShade",
+    "name": "블라인드/커튼",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "windowShadeLevel",
+    "name": "블라인드 위치",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "windowShadePreset",
+    "name": "Window Shade Preset",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   }
+  ]
  },
  "ikea_grillplats_plug_e2491": {
   "specs": [
@@ -19279,9 +19728,16 @@
     "protocol": "Zigbee",
     "fields": [
      {
+      "field_id": "manufacturer_name",
+      "name_ko": "Zigbee Manufacturer Name",
+      "value": "IKEA of Sweden",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
       "field_id": "model_id",
       "name_ko": "Zigbee Model ID",
-      "value": "TRADFRI bulb E27 WW 806lm;TRADFRI bulb E26 WW 806lm",
+      "value": "TRADFRI bulb E27 WW 806lm",
       "unit": "-",
       "confidence": "high"
      }
@@ -22865,31 +23321,57 @@
  },
  "ledvance_plug_compact_eu_em_t": {
   "specs": [],
-  "protocols": [],
+  "protocols": [
+   {
+    "protocol": "Zigbee",
+    "fields": [
+     {
+      "field_id": "manufacturer_name",
+      "name_ko": "Zigbee Manufacturer Name",
+      "value": "LEDVANCE",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "model_id",
+      "name_ko": "Zigbee Model ID",
+      "value": "PLUG COMPACT EU EM T",
+      "unit": "-",
+      "confidence": "high"
+     }
+    ]
+   }
+  ],
   "capabilities": [
    {
     "id": "energyMeter",
     "name": "에너지 측정",
-    "source": "wwst_news",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "firmwareUpdate",
+    "name": "펌웨어 업데이트",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "powerMeter",
     "name": "전력 측정",
-    "source": "wwst_news",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "wwst_news",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switch",
     "name": "전원",
-    "source": "wwst_news",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -23046,31 +23528,57 @@
     "confidence": "medium"
    }
   ],
-  "protocols": [],
+  "protocols": [
+   {
+    "protocol": "Zigbee",
+    "fields": [
+     {
+      "field_id": "manufacturer_name",
+      "name_ko": "Zigbee Manufacturer Name",
+      "value": "LEDVANCE",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "model_id",
+      "name_ko": "Zigbee Model ID",
+      "value": "PLUG COMPACT EU EM T",
+      "unit": "-",
+      "confidence": "high"
+     }
+    ]
+   }
+  ],
   "capabilities": [
+   {
+    "id": "energyMeter",
+    "name": "에너지 측정",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
    {
     "id": "firmwareUpdate",
     "name": "펌웨어 업데이트",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "powerMeter",
     "name": "전력 측정",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switch",
     "name": "전원",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -23128,35 +23636,48 @@
       "name_ko": "Zigbee Manufacturer Name",
       "value": "LEDVANCE",
       "unit": "-",
-      "confidence": "medium"
+      "confidence": "high"
+     },
+     {
+      "field_id": "model_id",
+      "name_ko": "Zigbee Model ID",
+      "value": "PLUG EU EM T",
+      "unit": "-",
+      "confidence": "high"
      }
     ]
    }
   ],
   "capabilities": [
    {
+    "id": "energyMeter",
+    "name": "에너지 측정",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
     "id": "firmwareUpdate",
     "name": "펌웨어 업데이트",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "powerMeter",
     "name": "전력 측정",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switch",
     "name": "전원",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -26163,33 +26684,46 @@
     "protocol": "Zigbee",
     "fields": [
      {
+      "field_id": "manufacturer_name",
+      "name_ko": "Zigbee Manufacturer Name",
+      "value": "_TZ3000_ja5osu5g",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
       "field_id": "model_id",
       "name_ko": "Zigbee Model ID",
       "value": "TS004F",
       "unit": "-",
-      "confidence": "medium"
+      "confidence": "high"
      }
     ]
    }
   ],
   "capabilities": [
    {
+    "id": "battery",
+    "name": "배터리",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
     "id": "button",
     "name": "버튼",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "firmwareUpdate",
     "name": "펌웨어 업데이트",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -26678,6 +27212,13 @@
     "protocol": "Zigbee",
     "fields": [
      {
+      "field_id": "manufacturer_name",
+      "name_ko": "Zigbee Manufacturer Name",
+      "value": "MultIR",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
       "field_id": "model_id",
       "name_ko": "Zigbee Model ID",
       "value": "MIR-SO100",
@@ -26817,7 +27358,27 @@
  },
  "multiir_iclever_air_quality_pmt1006s": {
   "specs": [],
-  "protocols": [],
+  "protocols": [
+   {
+    "protocol": "Zigbee",
+    "fields": [
+     {
+      "field_id": "manufacturer_name",
+      "name_ko": "Zigbee Manufacturer Name",
+      "value": "MultiIR",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "model_id",
+      "name_ko": "Zigbee Model ID",
+      "value": "PMT1006S-SGM-ZTN",
+      "unit": "-",
+      "confidence": "high"
+     }
+    ]
+   }
+  ],
   "capabilities": [
    {
     "id": "airQualityHealthConcern",
@@ -26974,11 +27535,18 @@
     "protocol": "Zigbee",
     "fields": [
      {
+      "field_id": "manufacturer_name",
+      "name_ko": "Zigbee Manufacturer Name",
+      "value": "MultIR",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
       "field_id": "model_id",
       "name_ko": "Zigbee Model ID",
       "value": "MIR-WA100",
       "unit": "-",
-      "confidence": "medium"
+      "confidence": "high"
      }
     ]
    }
@@ -27070,7 +27638,27 @@
     "confidence": "medium"
    }
   ],
-  "protocols": [],
+  "protocols": [
+   {
+    "protocol": "Zigbee",
+    "fields": [
+     {
+      "field_id": "manufacturer_name",
+      "name_ko": "Zigbee Manufacturer Name",
+      "value": "MultIR",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "model_id",
+      "name_ko": "Zigbee Model ID",
+      "value": "MIR-IR100",
+      "unit": "-",
+      "confidence": "high"
+     }
+    ]
+   }
+  ],
   "capabilities": [
    {
     "id": "battery",
@@ -27282,11 +27870,18 @@
     "protocol": "Zigbee",
     "fields": [
      {
+      "field_id": "manufacturer_name",
+      "name_ko": "Zigbee Manufacturer Name",
+      "value": "MultIR",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
       "field_id": "model_id",
       "name_ko": "Zigbee Model ID",
       "value": "MIR-SM200",
       "unit": "-",
-      "confidence": "medium"
+      "confidence": "high"
      }
     ]
    }
@@ -27296,25 +27891,25 @@
     "id": "battery",
     "name": "배터리",
     "source": "edge_fingerprint",
-    "confidence": "medium"
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
     "source": "edge_fingerprint",
-    "confidence": "medium"
+    "confidence": "high"
    },
    {
     "id": "smokeDetector",
     "name": "연기 감지",
     "source": "edge_fingerprint",
-    "confidence": "medium"
+    "confidence": "high"
    },
    {
     "id": "tamperAlert",
     "name": "탬퍼 알림",
     "source": "edge_fingerprint",
-    "confidence": "medium"
+    "confidence": "high"
    }
   ]
  },
@@ -30494,19 +31089,19 @@
     "id": "firmwareUpdate",
     "name": "펌웨어 업데이트",
     "source": "edge_fingerprint",
-    "confidence": "medium"
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
     "source": "edge_fingerprint",
-    "confidence": "medium"
+    "confidence": "high"
    },
    {
     "id": "switch",
     "name": "전원",
     "source": "edge_fingerprint",
-    "confidence": "medium"
+    "confidence": "high"
    }
   ]
  },
@@ -30592,14 +31187,14 @@
       "name_ko": "Zigbee Manufacturer Name",
       "value": "DAWON_DNS",
       "unit": "-",
-      "confidence": "medium"
+      "confidence": "high"
      },
      {
       "field_id": "model_id",
       "name_ko": "Zigbee Model ID",
       "value": "PM-S350-ZB",
       "unit": "-",
-      "confidence": "medium"
+      "confidence": "high"
      }
     ]
    }
@@ -30609,19 +31204,19 @@
     "id": "firmwareUpdate",
     "name": "펌웨어 업데이트",
     "source": "edge_fingerprint",
-    "confidence": "medium"
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
     "source": "edge_fingerprint",
-    "confidence": "medium"
+    "confidence": "high"
    },
    {
     "id": "switch",
     "name": "전원",
     "source": "edge_fingerprint",
-    "confidence": "medium"
+    "confidence": "high"
    }
   ]
  },
@@ -30757,7 +31352,27 @@
     "confidence": "medium"
    }
   ],
-  "protocols": [],
+  "protocols": [
+   {
+    "protocol": "Zigbee",
+    "fields": [
+     {
+      "field_id": "manufacturer_name",
+      "name_ko": "Zigbee Manufacturer Name",
+      "value": "DAWON_DNS",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "model_id",
+      "name_ko": "Zigbee Model ID",
+      "value": "PM-C150-ZB",
+      "unit": "-",
+      "confidence": "high"
+     }
+    ]
+   }
+  ],
   "capabilities": [
    {
     "id": "energyMeter",
@@ -30976,37 +31591,37 @@
     "id": "energyMeter",
     "name": "에너지 측정",
     "source": "edge_fingerprint",
-    "confidence": "medium"
+    "confidence": "high"
    },
    {
     "id": "firmwareUpdate",
     "name": "펌웨어 업데이트",
     "source": "edge_fingerprint",
-    "confidence": "medium"
+    "confidence": "high"
    },
    {
     "id": "powerConsumptionReport",
     "name": "Power Consumption Report",
     "source": "edge_fingerprint",
-    "confidence": "medium"
+    "confidence": "high"
    },
    {
     "id": "powerMeter",
     "name": "전력 측정",
     "source": "edge_fingerprint",
-    "confidence": "medium"
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
     "source": "edge_fingerprint",
-    "confidence": "medium"
+    "confidence": "high"
    },
    {
     "id": "switch",
     "name": "전원",
     "source": "edge_fingerprint",
-    "confidence": "medium"
+    "confidence": "high"
    }
   ]
  },
@@ -31301,43 +31916,63 @@
     "confidence": "medium"
    }
   ],
-  "protocols": [],
+  "protocols": [
+   {
+    "protocol": "Zigbee",
+    "fields": [
+     {
+      "field_id": "manufacturer_name",
+      "name_ko": "Zigbee Manufacturer Name",
+      "value": "Resideo Korea",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "model_id",
+      "name_ko": "Zigbee Model ID",
+      "value": "DT300ST-M000",
+      "unit": "-",
+      "confidence": "high"
+     }
+    ]
+   }
+  ],
   "capabilities": [
    {
     "id": "firmwareUpdate",
     "name": "펌웨어 업데이트",
-    "source": "type_profile",
-    "confidence": "medium"
-   },
-   {
-    "id": "mode",
-    "name": "Mode",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "temperatureMeasurement",
     "name": "온도 측정",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "thermostatHeatingSetpoint",
     "name": "난방 설정 온도",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "thermostatMode",
     "name": "Thermostat Mode",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "thermostatOperatingState",
+    "name": "Thermostat Operating State",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -44512,6 +45147,13 @@
     "protocol": "Zigbee",
     "fields": [
      {
+      "field_id": "manufacturer_name",
+      "name_ko": "Zigbee Manufacturer Name",
+      "value": "ShinaSystem",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
       "field_id": "model_id",
       "name_ko": "Zigbee Model ID",
       "value": "MSM-300Z",
@@ -45761,11 +46403,18 @@
     "protocol": "Zigbee",
     "fields": [
      {
+      "field_id": "manufacturer_name",
+      "name_ko": "Zigbee Manufacturer Name",
+      "value": "ShinaSystem",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
       "field_id": "model_id",
       "name_ko": "Zigbee Model ID",
       "value": "SQM300ZC4",
       "unit": "-",
-      "confidence": "medium"
+      "confidence": "high"
      }
     ]
    }
@@ -45775,25 +46424,25 @@
     "id": "battery",
     "name": "배터리",
     "source": "edge_fingerprint",
-    "confidence": "medium"
+    "confidence": "high"
    },
    {
     "id": "button",
     "name": "버튼",
     "source": "edge_fingerprint",
-    "confidence": "medium"
+    "confidence": "high"
    },
    {
     "id": "firmwareUpdate",
     "name": "펌웨어 업데이트",
     "source": "edge_fingerprint",
-    "confidence": "medium"
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
     "source": "edge_fingerprint",
-    "confidence": "medium"
+    "confidence": "high"
    }
   ]
  },
@@ -46763,14 +47412,14 @@
       "name_ko": "Zigbee Manufacturer Name",
       "value": "Samjin",
       "unit": "-",
-      "confidence": "medium"
+      "confidence": "high"
      },
      {
       "field_id": "model_id",
       "name_ko": "Zigbee Model ID",
       "value": "button",
       "unit": "-",
-      "confidence": "medium"
+      "confidence": "high"
      }
     ]
    }
@@ -46780,31 +47429,31 @@
     "id": "battery",
     "name": "배터리",
     "source": "edge_fingerprint",
-    "confidence": "medium"
+    "confidence": "high"
    },
    {
     "id": "button",
     "name": "버튼",
     "source": "edge_fingerprint",
-    "confidence": "medium"
+    "confidence": "high"
    },
    {
     "id": "firmwareUpdate",
     "name": "펌웨어 업데이트",
     "source": "edge_fingerprint",
-    "confidence": "medium"
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
     "source": "edge_fingerprint",
-    "confidence": "medium"
+    "confidence": "high"
    },
    {
     "id": "temperatureMeasurement",
     "name": "온도 측정",
     "source": "edge_fingerprint",
-    "confidence": "medium"
+    "confidence": "high"
    }
   ]
  },
@@ -47773,37 +48422,57 @@
     "confidence": "medium"
    }
   ],
-  "protocols": [],
+  "protocols": [
+   {
+    "protocol": "Zigbee",
+    "fields": [
+     {
+      "field_id": "manufacturer_name",
+      "name_ko": "Zigbee Manufacturer Name",
+      "value": "Samjin",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "model_id",
+      "name_ko": "Zigbee Model ID",
+      "value": "motion",
+      "unit": "-",
+      "confidence": "high"
+     }
+    ]
+   }
+  ],
   "capabilities": [
    {
     "id": "battery",
     "name": "배터리",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
-    "id": "illuminanceMeasurement",
-    "name": "조도 측정",
-    "source": "type_profile",
-    "confidence": "medium"
+    "id": "firmwareUpdate",
+    "name": "펌웨어 업데이트",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "motionSensor",
     "name": "모션 감지",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "temperatureMeasurement",
     "name": "온도 측정",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -47882,29 +48551,60 @@
       "name_ko": "Zigbee Manufacturer Name",
       "value": "Samjin",
       "unit": "-",
-      "confidence": "medium"
+      "confidence": "high"
+     },
+     {
+      "field_id": "model_id",
+      "name_ko": "Zigbee Model ID",
+      "value": "multi",
+      "unit": "-",
+      "confidence": "high"
      }
     ]
    }
   ],
   "capabilities": [
    {
+    "id": "accelerationSensor",
+    "name": "진동/가속 감지",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
     "id": "battery",
     "name": "배터리",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "contactSensor",
     "name": "문열림 감지",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "firmwareUpdate",
+    "name": "펌웨어 업데이트",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "temperatureMeasurement",
+    "name": "온도 측정",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "threeAxis",
+    "name": "3축 감지",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -48724,6 +49424,13 @@
     "protocol": "Zigbee",
     "fields": [
      {
+      "field_id": "manufacturer_name",
+      "name_ko": "Zigbee Manufacturer Name",
+      "value": "eWeLink",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
       "field_id": "model_id",
       "name_ko": "Zigbee Model ID",
       "value": "SNZB-01P",
@@ -48966,11 +49673,18 @@
     "protocol": "Zigbee",
     "fields": [
      {
+      "field_id": "manufacturer_name",
+      "name_ko": "Zigbee Manufacturer Name",
+      "value": "SONOFF",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
       "field_id": "model_id",
       "name_ko": "Zigbee Model ID",
       "value": "SNZB-02B",
       "unit": "-",
-      "confidence": "medium"
+      "confidence": "high"
      }
     ]
    }
@@ -49127,6 +49841,13 @@
    {
     "protocol": "Zigbee",
     "fields": [
+     {
+      "field_id": "manufacturer_name",
+      "name_ko": "Zigbee Manufacturer Name",
+      "value": "SONOFF",
+      "unit": "-",
+      "confidence": "high"
+     },
      {
       "field_id": "model_id",
       "name_ko": "Zigbee Model ID",
@@ -49413,7 +50134,7 @@
       "name_ko": "Zigbee Manufacturer Name",
       "value": "eWeLink",
       "unit": "-",
-      "confidence": "medium"
+      "confidence": "high"
      },
      {
       "field_id": "model_id",
@@ -49460,7 +50181,27 @@
  },
  "sonoff_snzb02ul": {
   "specs": [],
-  "protocols": [],
+  "protocols": [
+   {
+    "protocol": "Zigbee",
+    "fields": [
+     {
+      "field_id": "manufacturer_name",
+      "name_ko": "Zigbee Manufacturer Name",
+      "value": "SONOFF",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "model_id",
+      "name_ko": "Zigbee Model ID",
+      "value": "SNZB-02UL",
+      "unit": "-",
+      "confidence": "high"
+     }
+    ]
+   }
+  ],
   "capabilities": [
    {
     "id": "battery",
@@ -49701,7 +50442,27 @@
     "confidence": "medium"
    }
   ],
-  "protocols": [],
+  "protocols": [
+   {
+    "protocol": "Zigbee",
+    "fields": [
+     {
+      "field_id": "manufacturer_name",
+      "name_ko": "Zigbee Manufacturer Name",
+      "value": "eWeLink",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "model_id",
+      "name_ko": "Zigbee Model ID",
+      "value": "SNZB-03P",
+      "unit": "-",
+      "confidence": "high"
+     }
+    ]
+   }
+  ],
   "capabilities": [
    {
     "id": "firmwareUpdate",
@@ -49918,16 +50679,16 @@
      {
       "field_id": "manufacturer_name",
       "name_ko": "Zigbee Manufacturer Name",
-      "value": "SONOFF",
+      "value": "eWeLink",
       "unit": "-",
-      "confidence": "medium"
+      "confidence": "high"
      },
      {
       "field_id": "model_id",
       "name_ko": "Zigbee Model ID",
       "value": "SNZB-04P",
       "unit": "-",
-      "confidence": "medium"
+      "confidence": "high"
      }
     ]
    }
@@ -50048,14 +50809,14 @@
       "name_ko": "Zigbee Manufacturer Name",
       "value": "SONOFF",
       "unit": "-",
-      "confidence": "medium"
+      "confidence": "high"
      },
      {
       "field_id": "model_id",
       "name_ko": "Zigbee Model ID",
       "value": "SNZB-04PR2",
       "unit": "-",
-      "confidence": "medium"
+      "confidence": "high"
      }
     ]
    }
@@ -52037,7 +52798,27 @@
  },
  "totem_gelubu_s93": {
   "specs": [],
-  "protocols": [],
+  "protocols": [
+   {
+    "protocol": "Zigbee",
+    "fields": [
+     {
+      "field_id": "manufacturer_name",
+      "name_ko": "Zigbee Manufacturer Name",
+      "value": "GELUBU",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "model_id",
+      "name_ko": "Zigbee Model ID",
+      "value": "S93",
+      "unit": "-",
+      "confidence": "high"
+     }
+    ]
+   }
+  ],
   "capabilities": [
    {
     "id": "battery",
@@ -54319,7 +55100,27 @@
  },
  "vividstorm_smart_screen_120h": {
   "specs": [],
-  "protocols": [],
+  "protocols": [
+   {
+    "protocol": "Zigbee",
+    "fields": [
+     {
+      "field_id": "manufacturer_name",
+      "name_ko": "Zigbee Manufacturer Name",
+      "value": "VIVIDSTORM",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "model_id",
+      "name_ko": "Zigbee Model ID",
+      "value": "VWSDSTUST120H",
+      "unit": "-",
+      "confidence": "high"
+     }
+    ]
+   }
+  ],
   "capabilities": [
    {
     "id": "firmwareUpdate",
@@ -55202,7 +56003,27 @@
  },
  "zemismart_sdm01_1z1": {
   "specs": [],
-  "protocols": [],
+  "protocols": [
+   {
+    "protocol": "Zigbee",
+    "fields": [
+     {
+      "field_id": "manufacturer_name",
+      "name_ko": "Zigbee Manufacturer Name",
+      "value": "Zemismart",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "model_id",
+      "name_ko": "Zigbee Model ID",
+      "value": "SDM01-1Z1",
+      "unit": "-",
+      "confidence": "high"
+     }
+    ]
+   }
+  ],
   "capabilities": [
    {
     "id": "currentMeasurement",
@@ -55244,7 +56065,27 @@
  },
  "zemismart_sdm01_3z1": {
   "specs": [],
-  "protocols": [],
+  "protocols": [
+   {
+    "protocol": "Zigbee",
+    "fields": [
+     {
+      "field_id": "manufacturer_name",
+      "name_ko": "Zigbee Manufacturer Name",
+      "value": "Zemismart",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "model_id",
+      "name_ko": "Zigbee Model ID",
+      "value": "SDM01-3Z1",
+      "unit": "-",
+      "confidence": "high"
+     }
+    ]
+   }
+  ],
   "capabilities": [
    {
     "id": "currentMeasurement",
@@ -55286,7 +56127,27 @@
  },
  "zemismart_sdm02_2z1": {
   "specs": [],
-  "protocols": [],
+  "protocols": [
+   {
+    "protocol": "Zigbee",
+    "fields": [
+     {
+      "field_id": "manufacturer_name",
+      "name_ko": "Zigbee Manufacturer Name",
+      "value": "Zemismart",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "model_id",
+      "name_ko": "Zigbee Model ID",
+      "value": "SDM02-2Z1",
+      "unit": "-",
+      "confidence": "high"
+     }
+    ]
+   }
+  ],
   "capabilities": [
    {
     "id": "currentMeasurement",
@@ -55468,7 +56329,27 @@
  },
  "zemismart_spm02_3z3": {
   "specs": [],
-  "protocols": [],
+  "protocols": [
+   {
+    "protocol": "Zigbee",
+    "fields": [
+     {
+      "field_id": "manufacturer_name",
+      "name_ko": "Zigbee Manufacturer Name",
+      "value": "Zemismart",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "model_id",
+      "name_ko": "Zigbee Model ID",
+      "value": "SPM02-3Z3",
+      "unit": "-",
+      "confidence": "high"
+     }
+    ]
+   }
+  ],
   "capabilities": [
    {
     "id": "currentMeasurement",
