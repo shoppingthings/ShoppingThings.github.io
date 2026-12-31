@@ -24,7 +24,7 @@ try { protoProfiles = JSON.parse(readFileSync('datas/protocol-profiles.json', 'u
 
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
-const PROTOCOL_SORT_ORDER = ['Zigbee', 'Z-Wave', 'Wi-Fi', 'Matter', 'Thread', 'Bluetooth', 'LAN', 'Galaxy Find Network', 'HCA', 'IR'];
+const PROTOCOL_SORT_ORDER = ['Zigbee', 'Z-Wave', 'Wi-Fi', 'Matter', 'Thread', 'Bluetooth', 'LAN', 'Galaxy Find Network', 'HCA', 'IR', 'NFC', 'UWB', 'Aliro'];
 const protocolRank = name => { let v = String(name || '').toLowerCase(); if (v.includes('hca') || v.includes('home connectivity')) v = 'hca';
   const i = PROTOCOL_SORT_ORDER.findIndex(l => v === l.toLowerCase() || v.startsWith(l.toLowerCase())); return i < 0 ? PROTOCOL_SORT_ORDER.length : i; };
 const sortProtocols = list => [...list].sort((a, b) => protocolRank(a) - protocolRank(b) || String(a).localeCompare(String(b), 'ko'));
@@ -106,7 +106,7 @@ function protocolCardIcons(name) {
     // 5) 값 표기 통일: 수집값 그대로, 일반값 "(일반)", 없으면 "미공개" 점선 칩, na는 해당 없음 문구.
     const PC_CORE_ORDER = ['manufacturer_name','model_id','manufacturer_id','vendor_id','product_id',
       'product_type_id','company_id','region_frequency','hub_required','control_path','mesh_role',
-      'thread_role','border_router','multi_admin','bridge','controller','antenna_type'];
+      'thread_role','border_router','multi_admin','icd_support','onboarding','bridge','controller','antenna_type'];
     const PC_REST_ORDER = ['security','channel','antenna_count','chipset_module','certification',
       'battery_impact','device_type','clusters','command_classes','services','appearance'];
     const pcTier = (order, id) => { const i = order.indexOf(id); return i < 0 ? 99 : i; };

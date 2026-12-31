@@ -127,3 +127,4 @@
 - **자명한 프로토콜 상식은 쓰지 않는다.** "Zigbee와 동일 802.15.4 라디오" 같은 설명은 보는 사람이 이미 아는 내용이라 넣지 않는다. 값 자체(주파수 수치 등)만 쓰고, 프로토콜 교과서 설명 행/괄호 설명을 만들지 않는다.
 - 프로토콜별 차이(식별자 종류, 메시/허브, 보안 등)는 공통 골격 안 지정 위치에만 들어간다. index.html JS와 tools/generate-seo-pages.mjs 프리렌더는 동일 protocolCardHtml을 쓴다.
 - **Matter 단독 표기 금지:** Matter는 Matter over Wi-Fi / Matter over Thread로 나눠 표기한다. 허브·컨트롤러(양쪽 전송계층 지원)는 둘 다, Wi-Fi 기기·브리지는 over Wi-Fi, 이미 구분된 제품의 단독 Matter 행은 제거, 네이티브 Matter가 아닌 제품(Tapo T315 등 허브 경유)은 Matter 제거. 근거 없는 제품만 "Matter (전송계층 미확정)"으로 명시한다. 시트 Products/Product Protocols가 원본, 렌더러 `PC_MATTER_TRANSPORT` 맵은 devices.json 재Export 전까지 표시 보정.
+- **버전별 기능 차이도 쓴다:** Matter 1.4+ ICD(Intermittently Connected Devices)처럼 버전에서 갈리는 기능은 `icd_support` 필드로 표시한다(일반값 "Matter 1.4+ (제품별)", 제품 수집값 있으면 교체). 온보딩 방식(QR/NFC/설정 코드)은 `onboarding` 핵심 행. NFC/UWB는 프로토콜 카드로 표시하고(스테이션 NFC, SmartTag2 UWB), Aliro(CSA 디지털 키)는 제품이 없어도 프로파일을 예약해 둔다.
