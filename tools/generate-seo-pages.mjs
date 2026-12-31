@@ -1,3 +1,4 @@
+// 2027-01-01 계정 실기기 capability/스펙 채우기: 버튼 스펙 2->17, INSPELNING/KB카드 실측 교체 (프리렌더 재생성 트리거)
 // Product heading titles use Samsung Sharp Sans (.font-name in index.html shell).
 // 2027-01-01 용어 정정: 삼성 충전 표준/Wi-Fi 표준 (표준/규격 구분, R27) 프리렌더 재생성 트리거.
 // 제품별 정적 상세페이지(device/<id>.html)와 sitemap.xml 생성.

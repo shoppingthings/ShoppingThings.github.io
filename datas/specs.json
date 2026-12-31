@@ -5149,12 +5149,36 @@
     "group": "성능"
    },
    {
+    "field_id": "battery_level_report",
+    "name_ko": "배터리 잔량 보고",
+    "value": "TRUE",
+    "unit": "",
+    "confidence": "high",
+    "group": "전원·충전"
+   },
+   {
     "field_id": "battery_type",
     "name_ko": "배터리 타입",
     "value": "CR2032",
     "unit": "",
     "confidence": "medium",
     "group": "전원·충전"
+   },
+   {
+    "field_id": "edge_profile",
+    "name_ko": "Edge 드라이버 프로파일",
+    "value": "zigbee-dimmer-cct-button",
+    "unit": "",
+    "confidence": "high",
+    "group": "연결"
+   },
+   {
+    "field_id": "dimming_control",
+    "name_ko": "조광 제어",
+    "value": "TRUE",
+    "unit": "",
+    "confidence": "high",
+    "group": "부가기능"
    }
   ],
   "protocols": [
@@ -20846,7 +20870,7 @@
    {
     "field_id": "action_types",
     "name_ko": "동작 종류",
-    "value": "단일;더블;길게;회전",
+    "value": "단일;더블;길게;회전;스와이프",
     "unit": "",
     "confidence": "high",
     "group": "기본 정보"
@@ -21649,6 +21673,14 @@
     "group": "전원·충전"
    },
    {
+    "field_id": "edge_profile",
+    "name_ko": "Edge 드라이버 프로파일",
+    "value": "switch-dimmer-power-energy",
+    "unit": "",
+    "confidence": "high",
+    "group": "연결"
+   },
+   {
     "field_id": "form_factor",
     "name_ko": "형태",
     "value": "플러그형",
@@ -21660,28 +21692,40 @@
   "protocols": [],
   "capabilities": [
    {
+    "id": "energyMeter",
+    "name": "에너지 측정",
+    "source": "real_device",
+    "confidence": "high"
+   },
+   {
     "id": "firmwareUpdate",
     "name": "펌웨어 업데이트",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "real_device",
+    "confidence": "high"
+   },
+   {
+    "id": "powerConsumptionReport",
+    "name": "Power Consumption Report",
+    "source": "real_device",
+    "confidence": "high"
    },
    {
     "id": "powerMeter",
     "name": "전력 측정",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "real_device",
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "real_device",
+    "confidence": "high"
    },
    {
     "id": "switch",
     "name": "전원",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "real_device",
+    "confidence": "high"
    }
   ]
  },
@@ -22535,9 +22579,9 @@
    {
     "field_id": "action_types",
     "name_ko": "동작 종류",
-    "value": "단일;길게",
+    "value": "단일;더블;길게",
     "unit": "",
-    "confidence": "medium",
+    "confidence": "high",
     "group": "기본 정보"
    },
    {
@@ -23058,9 +23102,25 @@
  "ikea_tradfri_color_bulb": {
   "specs": [
    {
+    "field_id": "color_support",
+    "name_ko": "컬러 지원",
+    "value": "RGBW",
+    "unit": "",
+    "confidence": "medium",
+    "group": "성능"
+   },
+   {
     "field_id": "ai_adaptive_lighting",
     "name_ko": "AI 적응형 조명",
     "value": "FALSE",
+    "unit": "",
+    "confidence": "medium",
+    "group": "부가기능"
+   },
+   {
+    "field_id": "dimming",
+    "name_ko": "조광 가능",
+    "value": "TRUE",
     "unit": "",
     "confidence": "medium",
     "group": "부가기능"
@@ -24816,22 +24876,70 @@
   "protocols": [],
   "capabilities": [
    {
+    "id": "alarm",
+    "name": "사이렌",
+    "source": "real_device",
+    "confidence": "high"
+   },
+   {
+    "id": "audioVolume",
+    "name": "음량",
+    "source": "real_device",
+    "confidence": "high"
+   },
+   {
     "id": "battery",
     "name": "배터리",
-    "source": "type_profile",
-    "confidence": "low"
+    "source": "real_device",
+    "confidence": "high"
    },
    {
-    "id": "presenceSensor",
-    "name": "존재 감지",
-    "source": "type_profile",
-    "confidence": "low"
+    "id": "geofence",
+    "name": "Geofence",
+    "source": "real_device",
+    "confidence": "high"
    },
    {
-    "id": "tone",
-    "name": "알림음",
-    "source": "type_profile",
-    "confidence": "low"
+    "id": "geolocation",
+    "name": "위치",
+    "source": "real_device",
+    "confidence": "high"
+   },
+   {
+    "id": "tag.e2eEncryption",
+    "name": "tag.e2eEncryption",
+    "source": "real_device",
+    "confidence": "high"
+   },
+   {
+    "id": "tag.factoryReset",
+    "name": "tag.factoryReset",
+    "source": "real_device",
+    "confidence": "high"
+   },
+   {
+    "id": "tag.searchingStatus",
+    "name": "tag.searchingStatus",
+    "source": "real_device",
+    "confidence": "high"
+   },
+   {
+    "id": "tag.tagButton",
+    "name": "tag.tagButton",
+    "source": "real_device",
+    "confidence": "high"
+   },
+   {
+    "id": "tag.tagStatus",
+    "name": "tag.tagStatus",
+    "source": "real_device",
+    "confidence": "high"
+   },
+   {
+    "id": "tag.updatedInfo",
+    "name": "tag.updatedInfo",
+    "source": "real_device",
+    "confidence": "high"
    }
   ]
  },
@@ -30483,8 +30591,69 @@
   ]
  },
  "moes_ers_10tzbvk_aa": {
-  "specs": [],
-  "protocols": [],
+  "specs": [
+   {
+    "field_id": "action_types",
+    "name_ko": "동작 종류",
+    "value": "단일;더블;길게;회전",
+    "unit": "",
+    "confidence": "high",
+    "group": "기본 정보"
+   },
+   {
+    "field_id": "button_count",
+    "name_ko": "버튼 수",
+    "value": "1",
+    "unit": "개",
+    "confidence": "high",
+    "group": "성능"
+   },
+   {
+    "field_id": "battery_level_report",
+    "name_ko": "배터리 잔량 보고",
+    "value": "TRUE",
+    "unit": "",
+    "confidence": "high",
+    "group": "전원·충전"
+   },
+   {
+    "field_id": "edge_profile",
+    "name_ko": "Edge 드라이버 프로파일",
+    "value": "button-battery",
+    "unit": "",
+    "confidence": "high",
+    "group": "연결"
+   },
+   {
+    "field_id": "dimming_control",
+    "name_ko": "조광 제어",
+    "value": "TRUE",
+    "unit": "",
+    "confidence": "high",
+    "group": "부가기능"
+   }
+  ],
+  "protocols": [
+   {
+    "protocol": "Zigbee",
+    "fields": [
+     {
+      "field_id": "manufacturer_name",
+      "name_ko": "Zigbee Manufacturer Name",
+      "value": "_TZ3000_4fjiwweb",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "model_id",
+      "name_ko": "Zigbee Model ID",
+      "value": "TS004F",
+      "unit": "-",
+      "confidence": "high"
+     }
+    ]
+   }
+  ],
   "capabilities": [
    {
     "id": "battery",
@@ -53087,6 +53256,46 @@
     "group": "성능"
    },
    {
+    "field_id": "operating_temp_range",
+    "name_ko": "작동 온도 범위",
+    "value": "0~40",
+    "unit": "℃",
+    "confidence": "medium",
+    "group": "성능"
+   },
+   {
+    "field_id": "temperature_sensor",
+    "name_ko": "온도 센서 내장",
+    "value": "TRUE",
+    "unit": "",
+    "confidence": "high",
+    "group": "성능"
+   },
+   {
+    "field_id": "battery_level_report",
+    "name_ko": "배터리 잔량 보고",
+    "value": "TRUE",
+    "unit": "",
+    "confidence": "high",
+    "group": "전원·충전"
+   },
+   {
+    "field_id": "battery_life",
+    "name_ko": "배터리 수명",
+    "value": "12",
+    "unit": "개월",
+    "confidence": "medium",
+    "group": "전원·충전"
+   },
+   {
+    "field_id": "battery_replaceable",
+    "name_ko": "배터리 교체 가능",
+    "value": "TRUE",
+    "unit": "",
+    "confidence": "medium",
+    "group": "전원·충전"
+   },
+   {
     "field_id": "battery_type",
     "name_ko": "배터리 타입",
     "value": "CR2450",
@@ -53095,11 +53304,59 @@
     "group": "전원·충전"
    },
    {
-    "field_id": "mount_type",
-    "name_ko": "설치 방식",
-    "value": "접착",
+    "field_id": "kinetic_power",
+    "name_ko": "무전원(키네틱)",
+    "value": "FALSE",
     "unit": "",
     "confidence": "medium",
+    "group": "전원·충전"
+   },
+   {
+    "field_id": "direct_binding",
+    "name_ko": "직접 바인딩",
+    "value": "FALSE",
+    "unit": "",
+    "confidence": "medium",
+    "group": "연결"
+   },
+   {
+    "field_id": "edge_components",
+    "name_ko": "Edge 컴포넌트",
+    "value": "main",
+    "unit": "",
+    "confidence": "high",
+    "group": "연결"
+   },
+   {
+    "field_id": "edge_profile",
+    "name_ko": "Edge 드라이버 프로파일",
+    "value": "one-button-temp-battery",
+    "unit": "",
+    "confidence": "high",
+    "group": "연결"
+   },
+   {
+    "field_id": "body_size",
+    "name_ko": "본체 크기",
+    "value": "41x41x15mm",
+    "unit": "",
+    "confidence": "high",
+    "group": "크기·설치"
+   },
+   {
+    "field_id": "mount_type",
+    "name_ko": "설치 방식",
+    "value": "접착;자석",
+    "unit": "",
+    "confidence": "high",
+    "group": "크기·설치"
+   },
+   {
+    "field_id": "weight",
+    "name_ko": "무게",
+    "value": "23",
+    "unit": "g",
+    "confidence": "high",
     "group": "크기·설치"
    }
   ],
@@ -53107,6 +53364,13 @@
    {
     "protocol": "Zigbee",
     "fields": [
+     {
+      "field_id": "zigbee_version",
+      "name_ko": "Zigbee 버전",
+      "value": "3.0",
+      "unit": "-",
+      "confidence": "medium"
+     },
      {
       "field_id": "manufacturer_name",
       "name_ko": "Zigbee Manufacturer Name",
@@ -58066,7 +58330,23 @@
     "name_ko": "동작 종류",
     "value": "단일;더블;길게",
     "unit": "",
+    "confidence": "high",
+    "group": "기본 정보"
+   },
+   {
+    "field_id": "retail_manufacturer",
+    "name_ko": "판매 제조사",
+    "value": "ThingsOne",
+    "unit": "",
     "confidence": "medium",
+    "group": "기본 정보"
+   },
+   {
+    "field_id": "retail_model_code",
+    "name_ko": "판매 모델코드",
+    "value": "IOT-BTP03",
+    "unit": "",
+    "confidence": "high",
     "group": "기본 정보"
    },
    {
@@ -58074,11 +58354,142 @@
     "name_ko": "버튼 수",
     "value": "1",
     "unit": "개",
+    "confidence": "high",
+    "group": "성능"
+   },
+   {
+    "field_id": "operating_temp_range",
+    "name_ko": "작동 온도 범위",
+    "value": "0~40",
+    "unit": "℃",
     "confidence": "medium",
     "group": "성능"
+   },
+   {
+    "field_id": "temperature_sensor",
+    "name_ko": "온도 센서 내장",
+    "value": "TRUE",
+    "unit": "",
+    "confidence": "high",
+    "group": "성능"
+   },
+   {
+    "field_id": "battery_level_report",
+    "name_ko": "배터리 잔량 보고",
+    "value": "TRUE",
+    "unit": "",
+    "confidence": "high",
+    "group": "전원·충전"
+   },
+   {
+    "field_id": "battery_life",
+    "name_ko": "배터리 수명",
+    "value": "12",
+    "unit": "개월",
+    "confidence": "medium",
+    "group": "전원·충전"
+   },
+   {
+    "field_id": "battery_replaceable",
+    "name_ko": "배터리 교체 가능",
+    "value": "TRUE",
+    "unit": "",
+    "confidence": "medium",
+    "group": "전원·충전"
+   },
+   {
+    "field_id": "battery_type",
+    "name_ko": "배터리 타입",
+    "value": "CR2450",
+    "unit": "",
+    "confidence": "medium",
+    "group": "전원·충전"
+   },
+   {
+    "field_id": "kinetic_power",
+    "name_ko": "무전원(키네틱)",
+    "value": "FALSE",
+    "unit": "",
+    "confidence": "medium",
+    "group": "전원·충전"
+   },
+   {
+    "field_id": "direct_binding",
+    "name_ko": "직접 바인딩",
+    "value": "FALSE",
+    "unit": "",
+    "confidence": "medium",
+    "group": "연결"
+   },
+   {
+    "field_id": "edge_components",
+    "name_ko": "Edge 컴포넌트",
+    "value": "main",
+    "unit": "",
+    "confidence": "high",
+    "group": "연결"
+   },
+   {
+    "field_id": "edge_profile",
+    "name_ko": "Edge 드라이버 프로파일",
+    "value": "one-button-temp-battery",
+    "unit": "",
+    "confidence": "high",
+    "group": "연결"
+   },
+   {
+    "field_id": "body_size",
+    "name_ko": "본체 크기",
+    "value": "41x41x15mm",
+    "unit": "",
+    "confidence": "high",
+    "group": "크기·설치"
+   },
+   {
+    "field_id": "mount_type",
+    "name_ko": "설치 방식",
+    "value": "접착;자석",
+    "unit": "",
+    "confidence": "high",
+    "group": "크기·설치"
+   },
+   {
+    "field_id": "weight",
+    "name_ko": "무게",
+    "value": "23",
+    "unit": "g",
+    "confidence": "high",
+    "group": "크기·설치"
    }
   ],
-  "protocols": [],
+  "protocols": [
+   {
+    "protocol": "Zigbee",
+    "fields": [
+     {
+      "field_id": "zigbee_version",
+      "name_ko": "Zigbee 버전",
+      "value": "3.0",
+      "unit": "-",
+      "confidence": "medium"
+     },
+     {
+      "field_id": "manufacturer_name",
+      "name_ko": "Zigbee Manufacturer Name",
+      "value": "Samjin",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "model_id",
+      "name_ko": "Zigbee Model ID",
+      "value": "button",
+      "unit": "-",
+      "confidence": "high"
+     }
+    ]
+   }
+  ],
   "capabilities": [
    {
     "id": "battery",
