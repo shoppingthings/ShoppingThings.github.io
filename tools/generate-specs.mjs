@@ -75,20 +75,36 @@ if (existsSync('datas/specs.json')) {
 }
 for (const r of stCaps) if (r.capability_id && r.name && !capName.has(r.capability_id)) capName.set(r.capability_id, r.name);
 
-const specsById = new Map();
+// Product Specs.protocol 열이 있으면 프로토콜별 카드로 묶는다(멀티프로토콜은 카드 여러 개).
+// protocol 열이 없는 구 행 중 식별자 필드는 접두사로 프로토콜을 추정한다. fcc_id는 근거용이라 출력하지 않는다.
+const FIELD_PROTOCOL = {
+  zigbee_manufacturer_name: ['Zigbee', 'manufacturer_name'], zigbee_model_id: ['Zigbee', 'model_id'],
+  matter_vendor_id: ['Matter', 'vendor_id'], matter_product_id: ['Matter', 'product_id'],
+  matter_bridge: ['Matter', 'bridge'], matter_controller: ['Matter', 'controller'],
+  thread_border_router: ['Thread', 'border_router'], bluetooth_company: ['Bluetooth', 'company_id'],
+  zwave_manufacturer_id: ['Z-Wave', 'manufacturer_id'],
+};
+const RETAIL_LABEL = { retail_manufacturer: '판매 제조사', retail_model_code: '판매 모델코드' };
+const specsById = new Map(); const protoById = new Map();
 for (const r of productSpecs) {
   const product = productById.get(r.device_id);
-  if (!product || !r.field_id) continue;
-  const def = resolveDef(product, r.field_id);
-  if (!specsById.has(r.device_id)) specsById.set(r.device_id, []);
-  specsById.get(r.device_id).push({
-    field_id: r.field_id,
-    name_ko: def?.field_name_ko || r.field_id,
-    value: r.value,
-    unit: def?.unit || '',
-    confidence: r.confidence || 'medium',
-  });
+  if (!product || !r.field_id || r.field_id === 'fcc_id') continue;
+  let protocol = (r.protocol || '').trim(); let fieldId = r.field_id;
+  if (!protocol && FIELD_PROTOCOL[fieldId]) [protocol, fieldId] = FIELD_PROTOCOL[fieldId];
+  const def = protocol ? protoDef.get(protocol + '::' + fieldId) : resolveDef(product, fieldId);
+  const item = { field_id: fieldId, name_ko: RETAIL_LABEL[fieldId] || def?.field_name_ko || fieldId,
+    value: r.value, unit: def?.unit || '', confidence: r.confidence || 'medium' };
+  if (protocol) {
+    if (!protoById.has(r.device_id)) protoById.set(r.device_id, new Map());
+    const m = protoById.get(r.device_id);
+    if (!m.has(protocol)) m.set(protocol, []);
+    m.get(protocol).push(item);
+  } else {
+    if (!specsById.has(r.device_id)) specsById.set(r.device_id, []);
+    specsById.get(r.device_id).push(item);
+  }
 }
+const PROTO_ORDER = ['Zigbee','Thread','Matter','Matter over Thread','Matter over Wi-Fi','Wi-Fi','Bluetooth','Z-Wave','LAN','IR','Galaxy Find Network','HCA'];
 
 const capsById = new Map();
 for (const r of productCaps) {
@@ -106,10 +122,14 @@ for (const r of productCaps) {
 }
 
 const out = {};
-for (const id of [...new Set([...specsById.keys(), ...capsById.keys()])].sort()) {
+for (const id of [...new Set([...specsById.keys(), ...protoById.keys(), ...capsById.keys()])].sort()) {
   const specs = (specsById.get(id) || []).sort((a, b) => a.field_id.localeCompare(b.field_id));
+  const pm = protoById.get(id) || new Map();
+  const protocols = PROTO_ORDER.filter((p) => pm.has(p)).map((p) => ({
+    protocol: p, fields: pm.get(p).sort((a, b) => a.field_id.localeCompare(b.field_id)),
+  }));
   const capabilities = [...(capsById.get(id)?.values() || [])].sort((a, b) => a.id.localeCompare(b.id));
-  if (specs.length || capabilities.length) out[id] = { specs, capabilities };
+  if (specs.length || protocols.length || capabilities.length) out[id] = { specs, protocols, capabilities };
 }
 
 writeFileSync('datas/specs.json', JSON.stringify(out, null, 1) + '\n');

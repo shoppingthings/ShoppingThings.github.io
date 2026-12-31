@@ -26,6 +26,7 @@ if (redirect !== null) writeFileSync(redirectPath, redirect);
 // 프리렌더에서 제외할 필드: FCC ID는 노출하지 않고, manufacturer_name/model_id는
 // 프로토콜 식별자 자리에 브랜드·공장명이 섞인 감사 결과가 있어 정정 전까지 정적 본문에 싣지 않는다.
 const SKIP_SPEC_FIELDS = new Set(['fcc_id', 'manufacturer_name', 'model_id']);
+const RADIO = new Set(['Zigbee','Thread','Matter','Matter over Thread','Matter over Wi-Fi','Wi-Fi','Bluetooth','Z-Wave','Galaxy Find Network']);
 const specValue = s => {
   const v = String(s.value ?? '');
   if (/^(true|false)$/i.test(v)) return /^true$/i.test(v) ? '지원' : '미지원';
@@ -48,6 +49,15 @@ function prerender(p) {
   const entry = specs[p.device_id] || {};
   const specRows = (entry.specs || []).filter(s => !SKIP_SPEC_FIELDS.has(s.field_id))
     .map(s => row(s.name_ko || s.field_id, specValue(s))).join('');
+  const protoData = {}; (entry.protocols || []).forEach(g => { protoData[g.protocol] = g.fields || []; });
+  const protoCards = [...new Set([...(p.protocols || []), ...Object.keys(protoData)])].map(name => {
+    const fields = [...(protoData[name] || [])];
+    if (RADIO.has(name) && !fields.some(f => f.field_id.startsWith('antenna')))
+      fields.push({ field_id: 'antenna_type', name_ko: '안테나', value: '미공개', unit: '' });
+    const body = fields.length ? fields.map(f => row(f.name_ko || f.field_id, specValue(f))).join('')
+      : '<p class="px-5 py-3.5 text-sm font-semibold text-slate-400">상세 정보 미공개</p>';
+    return `<article class="overflow-hidden rounded-3xl border border-slate-200 bg-white dark:border-slate-700 dark:bg-slate-900"><h3 class="border-b border-slate-100 px-5 py-3.5 text-sm font-black text-brand dark:border-slate-800">${esc(name)}</h3><dl class="divide-y divide-slate-100 dark:divide-slate-800">${body}</dl></article>`;
+  }).join('');
   const chips = (entry.capabilities || []).map(c =>
     `<span class="inline-flex items-center gap-1.5 rounded-full bg-brand/10 px-3 py-1.5 text-xs font-bold text-brand">${esc(c.name || c.id)}</span>`).join('');
   const reviews = (p.community_reviews || []).slice(0, 12).map(r =>
@@ -71,6 +81,7 @@ function prerender(p) {
     + `<section class="mt-10"><h2 class="mb-4 text-xl font-black text-slate-900 dark:text-white">제품 데이터</h2>`
     + `<dl class="divide-y divide-slate-100 rounded-3xl border border-slate-200 bg-white dark:divide-slate-800 dark:border-slate-700 dark:bg-slate-900">${fields}</dl></section>`
     + (specRows ? `<section class="mt-10"><h2 class="mb-4 text-xl font-black text-slate-900 dark:text-white">제품 스펙</h2><dl class="divide-y divide-slate-100 rounded-3xl border border-slate-200 bg-white dark:divide-slate-800 dark:border-slate-700 dark:bg-slate-900">${specRows}</dl></section>` : '')
+    + (protoCards ? `<section class="mt-10"><h2 class="mb-4 text-xl font-black text-slate-900 dark:text-white">프로토콜별 정보</h2><div class="grid gap-4 md:grid-cols-2">${protoCards}</div></section>` : '')
     + (chips ? `<section class="mt-10"><h2 class="mb-4 text-xl font-black text-slate-900 dark:text-white">SmartThings에서 보이는 기능</h2><div class="flex flex-wrap gap-2">${chips}</div></section>` : '')
     + (reviews ? `<section class="mt-10"><h2 class="mb-4 text-xl font-black text-slate-900 dark:text-white">커뮤니티 리뷰</h2><ul class="space-y-2">${reviews}</ul></section>` : '')
     + (related ? `<nav class="mt-10" aria-label="관련 제품"><h2 class="mb-4 text-xl font-black text-slate-900 dark:text-white">관련 제품</h2><ul class="space-y-2">${related}</ul></nav>` : '')
