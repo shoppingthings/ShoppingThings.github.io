@@ -996,7 +996,7 @@
     let DEFAULT_PRESETS = [];
     let CATALOG_DEVICES = [];
     let CATALOG_LAST_UPDATED = '';
-    const PROTOCOL_SORT_ORDER = ['Zigbee', 'Z-Wave', 'LAN', 'HCA', 'Galaxy Find Network', 'Wi-Fi', 'Matter', 'Thread', 'Bluetooth'];
+    const PROTOCOL_SORT_ORDER = ['Zigbee', 'Z-Wave', 'Wi-Fi', 'Matter', 'Thread', 'Bluetooth', 'LAN', 'Galaxy Find Network', 'HCA', 'IR']; // Zigbee>Z-Wave>Wi-Fi>Matter>Thread>기타 (Matter over Wi-Fi/Thread는 Matter 순위)
     function protocolRank(name) {
       let value = String(name || '').toLowerCase();
       if (value.includes('hca') || value.includes('home connectivity')) value = 'hca';
@@ -2987,7 +2987,8 @@
       };
       const visible = list.filter(f => !heroRendered.has(f.field_id)
         && !(pcIsVersionField(f.field_id) && f.state === 'collected'));
-      const coreRows = visible.filter(f => f.core), restRows = visible.filter(f => !f.core);
+      const PC_ID_FIELDS = ['manufacturer_name', 'model_id', 'manufacturer_id', 'vendor_id', 'product_id', 'product_type_id', 'company_id'];
+      const coreRows = visible.filter(f => f.core).sort((a, b) => (PC_ID_FIELDS.indexOf(a.field_id) < 0 ? 99 : PC_ID_FIELDS.indexOf(a.field_id)) - (PC_ID_FIELDS.indexOf(b.field_id) < 0 ? 99 : PC_ID_FIELDS.indexOf(b.field_id))), restRows = visible.filter(f => !f.core);
       let body = '';
       if (hero.length) body += '<div class="pc-hero">' + hero.join('') + '</div>';
       const mainRows = coreRows.length ? coreRows : visible;
@@ -3029,7 +3030,7 @@
         const specRows=list=>list.map(x=>'<div class="flex flex-col gap-1 px-5 py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"><dt class="shrink-0 text-sm font-bold text-slate-400">'+escapeHtml(x.name_ko)+'</dt><dd class="text-sm font-semibold text-slate-800 dark:text-slate-100 sm:text-right">'+escapeHtml(withUnit(x.value,x.unit))+'</dd></div>').join('');
         const rows=specRows(visibleSpecs);
         const protoData={}; (d.protocols||[]).forEach(g=>{protoData[g.protocol]=g.fields||[];});
-        const protoNames=[...new Set([...declared,...Object.keys(protoData)])];
+        const protoNames=sortProtocols([...new Set([...declared,...Object.keys(protoData)])]);
         const protoCards=protoNames.map(name=>{
           const profile=(__protoProfilesCache[name]||{}).fields||[];
           const collected={};
@@ -3049,7 +3050,7 @@
           const confirmed=profile.filter(f=>!f.na&&collected[f.field_id]).length;
           return protocolCardHtml(name, fields, escapeHtml, protocolCardIcons(name), 4, confirmed, target);
         }).join('');
-        const srcLabel={real_device:'실제 기기 실측',edge_fingerprint:'Edge 드라이버 fingerprint',type_profile:'기기 유형 프로파일 상속'};
+        const srcLabel={real_device:'실제 기기 실측',edge_fingerprint:'Edge 드라이버 fingerprint',type_profile:'기기 유형 프로파일 상속',wwst_news:'WWST 공식 발표',wwst_partner_page:'WWST 파트너 페이지'};
         const chips=(d.capabilities||[]).map(c=>'<span class="inline-flex items-center gap-1.5 rounded-full bg-brand/10 px-3 py-1.5 text-xs font-bold text-brand" title="'+escapeHtml(c.id)+' \u00b7 '+escapeHtml(srcLabel[c.source]||c.source||'')+'">'+escapeHtml(c.name||c.id)+'</span>').join('');
         const inherited=(d.capabilities||[]).some(c=>c.source==='type_profile');
         el.innerHTML='<h2 class="mb-4 text-xl font-black text-slate-900 dark:text-white">제품 스펙</h2>'
