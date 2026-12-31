@@ -275,9 +275,16 @@
  "aeotec_smart_home_hub": {
   "specs": [
    {
-    "field_id": "ai_automation",
-    "name_ko": "AI 자동화 추천",
+    "field_id": "adapter_included",
+    "name_ko": "어댑터 포함",
     "value": "TRUE",
+    "unit": "",
+    "confidence": "medium"
+   },
+   {
+    "field_id": "adapter_spec",
+    "name_ko": "AC/DC 어댑터 규격",
+    "value": "5V⎓2A",
     "unit": "",
     "confidence": "medium"
    },
@@ -296,6 +303,13 @@
     "confidence": "high"
    },
    {
+    "field_id": "input_voltage_current",
+    "name_ko": "입력 전압/전류",
+    "value": "5V⎓2A",
+    "unit": "",
+    "confidence": "medium"
+   },
+   {
     "field_id": "ir_control",
     "name_ko": "IR 제어 내장",
     "value": "FALSE",
@@ -303,16 +317,9 @@
     "confidence": "medium"
    },
    {
-    "field_id": "local_execution",
-    "name_ko": "로컬 실행",
-    "value": "TRUE",
-    "unit": "",
-    "confidence": "high"
-   },
-   {
-    "field_id": "multi_admin",
-    "name_ko": "멀티 어드민",
-    "value": "TRUE",
+    "field_id": "power_input_port",
+    "name_ko": "전원 입력 포트",
+    "value": "DC잭",
     "unit": "",
     "confidence": "medium"
    },
@@ -324,18 +331,18 @@
     "confidence": "high"
    },
    {
-    "field_id": "protocols",
-    "name_ko": "지원 프로토콜",
-    "value": "Zigbee;Z-Wave;Thread;Matter",
-    "unit": "",
-    "confidence": "high"
-   },
-   {
     "field_id": "retail_model_code",
     "name_ko": "판매 모델코드",
     "value": "GP-AEOHUBV3",
     "unit": "",
     "confidence": "high"
+   },
+   {
+    "field_id": "usb_output",
+    "name_ko": "USB 충전 출력",
+    "value": "USB-A 5V⎓2A",
+    "unit": "",
+    "confidence": "medium"
    }
   ],
   "protocols": [
@@ -366,31 +373,19 @@
     ]
    },
    {
-    "protocol": "Thread",
+    "protocol": "Z-Wave",
     "fields": [
      {
-      "field_id": "border_router",
-      "name_ko": "Thread 보더라우터",
-      "value": "TRUE",
-      "unit": "-",
-      "confidence": "medium"
-     }
-    ]
-   },
-   {
-    "protocol": "Matter",
-    "fields": [
-     {
-      "field_id": "bridge",
-      "name_ko": "Matter 브리지",
-      "value": "FALSE",
-      "unit": "-",
-      "confidence": "medium"
+      "field_id": "tx_power_dbm",
+      "name_ko": "송신 출력",
+      "value": "6.28 (manual max output)",
+      "unit": "dBm",
+      "confidence": "high"
      },
      {
-      "field_id": "controller",
-      "name_ko": "Matter 컨트롤러",
-      "value": "TRUE",
+      "field_id": "frequency_band",
+      "name_ko": "주파수 대역",
+      "value": "EU 868.4 / US 908.4 / AU 921.4 MHz (지역 모델별)",
       "unit": "-",
       "confidence": "high"
      }
@@ -423,6 +418,44 @@
     ]
    },
    {
+    "protocol": "Matter",
+    "fields": [
+     {
+      "field_id": "bridge",
+      "name_ko": "Matter 브리지",
+      "value": "FALSE",
+      "unit": "-",
+      "confidence": "medium"
+     },
+     {
+      "field_id": "controller",
+      "name_ko": "Matter 컨트롤러",
+      "value": "TRUE",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "multi_admin",
+      "name_ko": "멀티 어드민",
+      "value": "TRUE",
+      "unit": "",
+      "confidence": "medium"
+     }
+    ]
+   },
+   {
+    "protocol": "Thread",
+    "fields": [
+     {
+      "field_id": "border_router",
+      "name_ko": "Thread 보더라우터",
+      "value": "TRUE",
+      "unit": "-",
+      "confidence": "medium"
+     }
+    ]
+   },
+   {
     "protocol": "Bluetooth",
     "fields": [
      {
@@ -436,25 +469,6 @@
       "field_id": "frequency_band",
       "name_ko": "주파수 대역",
       "value": "2402-2480 MHz",
-      "unit": "-",
-      "confidence": "high"
-     }
-    ]
-   },
-   {
-    "protocol": "Z-Wave",
-    "fields": [
-     {
-      "field_id": "tx_power_dbm",
-      "name_ko": "송신 출력",
-      "value": "6.28 (manual max output)",
-      "unit": "dBm",
-      "confidence": "high"
-     },
-     {
-      "field_id": "frequency_band",
-      "name_ko": "주파수 대역",
-      "value": "EU 868.4 / US 908.4 / AU 921.4 MHz (지역 모델별)",
       "unit": "-",
       "confidence": "high"
      }
@@ -940,9 +954,23 @@
  "aqara_camera_g3": {
   "specs": [
    {
+    "field_id": "adapter_included",
+    "name_ko": "어댑터 포함",
+    "value": "TRUE",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
     "field_id": "ai_detection",
     "name_ko": "AI 감지 종류",
     "value": "사람;반려동물;얼굴",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "cable_included",
+    "name_ko": "케이블 포함",
+    "value": "TRUE",
     "unit": "",
     "confidence": "high"
    },
@@ -968,9 +996,9 @@
     "confidence": "high"
    },
    {
-    "field_id": "local_execution",
-    "name_ko": "local_execution",
-    "value": "TRUE",
+    "field_id": "input_voltage_current",
+    "name_ko": "입력 전압/전류",
+    "value": "5V⎓2A",
     "unit": "",
     "confidence": "high"
    },
@@ -996,18 +1024,18 @@
     "confidence": "high"
    },
    {
+    "field_id": "power_input_port",
+    "name_ko": "전원 입력 포트",
+    "value": "USB-C",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
     "field_id": "power_source",
     "name_ko": "전원",
     "value": "USB",
     "unit": "",
     "confidence": "high"
-   },
-   {
-    "field_id": "protocols",
-    "name_ko": "protocols",
-    "value": "Zigbee;Matter",
-    "unit": "",
-    "confidence": "medium"
    },
    {
     "field_id": "resolution",
@@ -1059,12 +1087,12 @@
     ]
    },
    {
-    "protocol": "Thread",
+    "protocol": "Wi-Fi",
     "fields": [
      {
-      "field_id": "border_router",
-      "name_ko": "Thread 보더라우터",
-      "value": "FALSE",
+      "field_id": "wifi_standard",
+      "name_ko": "Wi-Fi 규격",
+      "value": "Wi-Fi 5 (802.11b/g/n/a/ac)",
       "unit": "-",
       "confidence": "high"
      }
@@ -1083,12 +1111,12 @@
     ]
    },
    {
-    "protocol": "Wi-Fi",
+    "protocol": "Thread",
     "fields": [
      {
-      "field_id": "wifi_standard",
-      "name_ko": "Wi-Fi 규격",
-      "value": "Wi-Fi 5 (802.11b/g/n/a/ac)",
+      "field_id": "border_router",
+      "name_ko": "Thread 보더라우터",
+      "value": "FALSE",
       "unit": "-",
       "confidence": "high"
      }
@@ -1227,6 +1255,13 @@
  "aqara_camera_hub_g350": {
   "specs": [
    {
+    "field_id": "adapter_included",
+    "name_ko": "어댑터 포함",
+    "value": "FALSE",
+    "unit": "",
+    "confidence": "medium"
+   },
+   {
     "field_id": "ai_detection",
     "name_ko": "AI 감지 종류",
     "value": "사람;반려동물;얼굴",
@@ -1237,6 +1272,13 @@
     "field_id": "ai_motion_sensor",
     "name_ko": "AI 모션센서",
     "value": "FALSE",
+    "unit": "",
+    "confidence": "medium"
+   },
+   {
+    "field_id": "cable_included",
+    "name_ko": "케이블 포함",
+    "value": "TRUE",
     "unit": "",
     "confidence": "medium"
    },
@@ -1276,16 +1318,9 @@
     "confidence": "high"
    },
    {
-    "field_id": "local_control",
-    "name_ko": "로컬 제어",
-    "value": "TRUE",
-    "unit": "",
-    "confidence": "medium"
-   },
-   {
-    "field_id": "local_execution",
-    "name_ko": "local_execution",
-    "value": "TRUE",
+    "field_id": "input_voltage_current",
+    "name_ko": "입력 전압/전류",
+    "value": "5V⎓2A",
     "unit": "",
     "confidence": "medium"
    },
@@ -1311,16 +1346,16 @@
     "confidence": "high"
    },
    {
+    "field_id": "power_input_port",
+    "name_ko": "전원 입력 포트",
+    "value": "USB-C",
+    "unit": "",
+    "confidence": "medium"
+   },
+   {
     "field_id": "power_source",
     "name_ko": "전원",
     "value": "USB",
-    "unit": "",
-    "confidence": "high"
-   },
-   {
-    "field_id": "protocols",
-    "name_ko": "protocols",
-    "value": "Zigbee;Thread;Matter;Bluetooth",
     "unit": "",
     "confidence": "high"
    },
@@ -1369,18 +1404,6 @@
   ],
   "protocols": [
    {
-    "protocol": "Thread",
-    "fields": [
-     {
-      "field_id": "border_router",
-      "name_ko": "Thread 보더라우터",
-      "value": "TRUE",
-      "unit": "-",
-      "confidence": "medium"
-     }
-    ]
-   },
-   {
     "protocol": "Matter",
     "fields": [
      {
@@ -1389,6 +1412,18 @@
       "value": "TRUE",
       "unit": "-",
       "confidence": "high"
+     }
+    ]
+   },
+   {
+    "protocol": "Thread",
+    "fields": [
+     {
+      "field_id": "border_router",
+      "name_ko": "Thread 보더라우터",
+      "value": "TRUE",
+      "unit": "-",
+      "confidence": "medium"
      }
     ]
    }
@@ -2988,26 +3023,115 @@
   ]
  },
  "aqara_doorlock_j200": {
-  "specs": [],
-  "protocols": [],
+  "specs": [
+   {
+    "field_id": "edge_preferences",
+    "name_ko": "Edge 설정 항목",
+    "value": "SmartLock",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "edge_profile",
+    "name_ko": "Edge 드라이버 프로파일",
+    "value": "lock-modular",
+    "unit": "",
+    "confidence": "high"
+   }
+  ],
+  "protocols": [
+   {
+    "protocol": "Matter over Thread",
+    "fields": [
+     {
+      "field_id": "vendor_id",
+      "name_ko": "Matter Vendor ID (VID)",
+      "value": "0x115F",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "product_id",
+      "name_ko": "Matter Product ID (PID)",
+      "value": "0x280D",
+      "unit": "-",
+      "confidence": "high"
+     }
+    ]
+   }
+  ],
   "capabilities": [
    {
     "id": "battery",
     "name": "배터리",
-    "source": "wwst_news",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "batteryLevel",
+    "name": "배터리 잔량",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "firmwareUpdate",
+    "name": "펌웨어 업데이트",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "lock",
     "name": "도어락",
-    "source": "wwst_news",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "lockAlarm",
+    "name": "Lock Alarm",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "lockAliro",
+    "name": "Lock Aliro",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "lockCredentials",
+    "name": "Lock Credentials",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "lockSchedules",
+    "name": "Lock Schedules",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "lockUsers",
+    "name": "Lock Users",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "main",
+    "name": "main",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "wwst_news",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "remoteControlStatus",
+    "name": "Remote Control Status",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -3458,13 +3582,6 @@
     "confidence": "high"
    },
    {
-    "field_id": "water_resistance",
-    "name_ko": "방수 등급",
-    "value": "없음",
-    "unit": "",
-    "confidence": "medium"
-   },
-   {
     "field_id": "zone_detection",
     "name_ko": "구역 감지",
     "value": "TRUE",
@@ -3745,6 +3862,20 @@
     "confidence": "high"
    },
    {
+    "field_id": "edge_preferences",
+    "name_ko": "Edge 설정 항목",
+    "value": "PresenceSensor",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "edge_profile",
+    "name_ko": "Edge 드라이버 프로파일",
+    "value": "presence-illuminance-temperature-humidity-battery",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
     "field_id": "fall_detection",
     "name_ko": "낙상 감지",
     "value": "FALSE",
@@ -3794,13 +3925,6 @@
     "confidence": "high"
    },
    {
-    "field_id": "water_resistance",
-    "name_ko": "방수 등급",
-    "value": "없음",
-    "unit": "",
-    "confidence": "medium"
-   },
-   {
     "field_id": "zone_count",
     "name_ko": "구역 수",
     "value": "1",
@@ -3827,50 +3951,75 @@
       "confidence": "high"
      }
     ]
+   },
+   {
+    "protocol": "Matter over Thread",
+    "fields": [
+     {
+      "field_id": "vendor_id",
+      "name_ko": "Matter Vendor ID (VID)",
+      "value": "0x115F",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "product_id",
+      "name_ko": "Matter Product ID (PID)",
+      "value": "0x2005",
+      "unit": "-",
+      "confidence": "high"
+     }
+    ]
    }
   ],
   "capabilities": [
    {
     "id": "battery",
     "name": "배터리",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "firmwareUpdate",
     "name": "펌웨어 업데이트",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "illuminanceMeasurement",
     "name": "조도 측정",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "main",
+    "name": "main",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "presenceSensor",
     "name": "존재 감지",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "relativeHumidityMeasurement",
     "name": "습도 측정",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "temperatureMeasurement",
     "name": "온도 측정",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -3895,6 +4044,20 @@
     "name_ko": "측정 거리",
     "value": "10",
     "unit": "m",
+    "confidence": "high"
+   },
+   {
+    "field_id": "edge_preferences",
+    "name_ko": "Edge 설정 항목",
+    "value": "PresenceSensor",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "edge_profile",
+    "name_ko": "Edge 드라이버 프로파일",
+    "value": "aqara-fp400",
+    "unit": "",
     "confidence": "high"
    },
    {
@@ -3994,50 +4157,105 @@
       "confidence": "high"
      }
     ]
+   },
+   {
+    "protocol": "Matter over Thread",
+    "fields": [
+     {
+      "field_id": "vendor_id",
+      "name_ko": "Matter Vendor ID (VID)",
+      "value": "0x115F",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "product_id",
+      "name_ko": "Matter Product ID (PID)",
+      "value": "0x2009",
+      "unit": "-",
+      "confidence": "high"
+     }
+    ]
    }
   ],
   "capabilities": [
    {
-    "id": "battery",
-    "name": "배터리",
-    "source": "type_profile",
-    "confidence": "medium"
-   },
-   {
     "id": "firmwareUpdate",
     "name": "펌웨어 업데이트",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "illuminanceMeasurement",
     "name": "조도 측정",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "main",
+    "name": "main",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "presenceSensor",
     "name": "존재 감지",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
-    "id": "relativeHumidityMeasurement",
-    "name": "습도 측정",
-    "source": "type_profile",
-    "confidence": "medium"
+    "id": "sensor1",
+    "name": "sensor1",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
-    "id": "temperatureMeasurement",
-    "name": "온도 측정",
-    "source": "type_profile",
-    "confidence": "medium"
+    "id": "sensor2",
+    "name": "sensor2",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "sensor3",
+    "name": "sensor3",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "sensor4",
+    "name": "sensor4",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "sensor5",
+    "name": "sensor5",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "sensor6",
+    "name": "sensor6",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "sensor7",
+    "name": "sensor7",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "sensor8",
+    "name": "sensor8",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -4212,15 +4430,15 @@
     "confidence": "medium"
    },
    {
-    "field_id": "ir_learning",
-    "name_ko": "IR 학습",
-    "value": "TRUE",
+    "field_id": "input_voltage_current",
+    "name_ko": "입력 전압/전류",
+    "value": "5V⎓1A (5V⎓2A 공급 허용)",
     "unit": "",
     "confidence": "medium"
    },
    {
-    "field_id": "local_control",
-    "name_ko": "로컬 제어",
+    "field_id": "ir_learning",
+    "name_ko": "IR 학습",
     "value": "TRUE",
     "unit": "",
     "confidence": "medium"
@@ -4240,16 +4458,16 @@
     "confidence": "high"
    },
    {
+    "field_id": "power_input_port",
+    "name_ko": "전원 입력 포트",
+    "value": "마이크로5핀",
+    "unit": "",
+    "confidence": "medium"
+   },
+   {
     "field_id": "power_source",
     "name_ko": "전원",
     "value": "USB",
-    "unit": "",
-    "confidence": "high"
-   },
-   {
-    "field_id": "supported_protocol",
-    "name_ko": "지원 프로토콜",
-    "value": "Zigbee;IR",
     "unit": "",
     "confidence": "high"
    }
@@ -4268,14 +4486,14 @@
     ]
    },
    {
-    "protocol": "Thread",
+    "protocol": "Wi-Fi",
     "fields": [
      {
-      "field_id": "border_router",
-      "name_ko": "Thread 보더라우터",
-      "value": "FALSE",
+      "field_id": "wifi_standard",
+      "name_ko": "Wi-Fi 규격",
+      "value": "Wi-Fi 4 (802.11b/g/n)",
       "unit": "-",
-      "confidence": "medium"
+      "confidence": "high"
      }
     ]
    },
@@ -4292,14 +4510,14 @@
     ]
    },
    {
-    "protocol": "Wi-Fi",
+    "protocol": "Thread",
     "fields": [
      {
-      "field_id": "wifi_standard",
-      "name_ko": "Wi-Fi 규격",
-      "value": "Wi-Fi 4 (802.11b/g/n)",
+      "field_id": "border_router",
+      "name_ko": "Thread 보더라우터",
+      "value": "FALSE",
       "unit": "-",
-      "confidence": "high"
+      "confidence": "medium"
      }
     ]
    }
@@ -4322,11 +4540,25 @@
  "aqara_hub_m3": {
   "specs": [
    {
+    "field_id": "adapter_included",
+    "name_ko": "어댑터 포함",
+    "value": "FALSE",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
     "field_id": "ai_motion_sensor",
     "name_ko": "AI 모션센서",
     "value": "FALSE",
     "unit": "",
     "confidence": "medium"
+   },
+   {
+    "field_id": "cable_included",
+    "name_ko": "케이블 포함",
+    "value": "TRUE",
+    "unit": "",
+    "confidence": "high"
    },
    {
     "field_id": "connection",
@@ -4343,15 +4575,15 @@
     "confidence": "medium"
    },
    {
-    "field_id": "ir_learning",
-    "name_ko": "IR 학습",
-    "value": "TRUE",
+    "field_id": "input_voltage_current",
+    "name_ko": "입력 전압/전류",
+    "value": "USB-C 5V⎓2A / PoE 48V⎓0.27A",
     "unit": "",
-    "confidence": "medium"
+    "confidence": "high"
    },
    {
-    "field_id": "local_control",
-    "name_ko": "로컬 제어",
+    "field_id": "ir_learning",
+    "name_ko": "IR 학습",
     "value": "TRUE",
     "unit": "",
     "confidence": "medium"
@@ -4371,16 +4603,16 @@
     "confidence": "high"
    },
    {
-    "field_id": "power_source",
-    "name_ko": "전원",
-    "value": "PoE",
+    "field_id": "power_input_port",
+    "name_ko": "전원 입력 포트",
+    "value": "USB-C;PoE",
     "unit": "",
     "confidence": "high"
    },
    {
-    "field_id": "supported_protocol",
-    "name_ko": "지원 프로토콜",
-    "value": "Zigbee;Thread;Matter;IR",
+    "field_id": "power_source",
+    "name_ko": "전원",
+    "value": "PoE",
     "unit": "",
     "confidence": "high"
    }
@@ -4427,58 +4659,6 @@
     ]
    },
    {
-    "protocol": "Thread",
-    "fields": [
-     {
-      "field_id": "antenna_type",
-      "name_ko": "안테나 형식",
-      "value": "내장 PIFA",
-      "unit": "-",
-      "confidence": "high"
-     },
-     {
-      "field_id": "antenna_gain_dbi",
-      "name_ko": "안테나 게인",
-      "value": "0.5",
-      "unit": "dBi",
-      "confidence": "high"
-     },
-     {
-      "field_id": "tx_power_dbm",
-      "name_ko": "송신 출력",
-      "value": "7.00 (max tune-up)",
-      "unit": "dBm",
-      "confidence": "high"
-     },
-     {
-      "field_id": "frequency_band",
-      "name_ko": "주파수 대역",
-      "value": "2405-2475 MHz",
-      "unit": "-",
-      "confidence": "high"
-     },
-     {
-      "field_id": "border_router",
-      "name_ko": "Thread 보더라우터",
-      "value": "TRUE",
-      "unit": "-",
-      "confidence": "medium"
-     }
-    ]
-   },
-   {
-    "protocol": "Matter",
-    "fields": [
-     {
-      "field_id": "bridge",
-      "name_ko": "Matter 브리지",
-      "value": "TRUE",
-      "unit": "-",
-      "confidence": "high"
-     }
-    ]
-   },
-   {
     "protocol": "Wi-Fi",
     "fields": [
      {
@@ -4515,6 +4695,58 @@
       "value": "Wi-Fi 5 (802.11a/b/g/n/ac)",
       "unit": "-",
       "confidence": "high"
+     }
+    ]
+   },
+   {
+    "protocol": "Matter",
+    "fields": [
+     {
+      "field_id": "bridge",
+      "name_ko": "Matter 브리지",
+      "value": "TRUE",
+      "unit": "-",
+      "confidence": "high"
+     }
+    ]
+   },
+   {
+    "protocol": "Thread",
+    "fields": [
+     {
+      "field_id": "antenna_type",
+      "name_ko": "안테나 형식",
+      "value": "내장 PIFA",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "antenna_gain_dbi",
+      "name_ko": "안테나 게인",
+      "value": "0.5",
+      "unit": "dBi",
+      "confidence": "high"
+     },
+     {
+      "field_id": "tx_power_dbm",
+      "name_ko": "송신 출력",
+      "value": "7.00 (max tune-up)",
+      "unit": "dBm",
+      "confidence": "high"
+     },
+     {
+      "field_id": "frequency_band",
+      "name_ko": "주파수 대역",
+      "value": "2405-2475 MHz",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "border_router",
+      "name_ko": "Thread 보더라우터",
+      "value": "TRUE",
+      "unit": "-",
+      "confidence": "medium"
      }
     ]
    },
@@ -4779,6 +5011,20 @@
     "confidence": "medium"
    },
    {
+    "field_id": "edge_preferences",
+    "name_ko": "Edge 설정 항목",
+    "value": "RemoteController",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "edge_profile",
+    "name_ko": "Edge 드라이버 프로파일",
+    "value": "2-button",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
     "field_id": "gang_count",
     "name_ko": "구수",
     "value": "1",
@@ -4868,26 +5114,57 @@
       "confidence": "high"
      }
     ]
+   },
+   {
+    "protocol": "Matter over Thread",
+    "fields": [
+     {
+      "field_id": "vendor_id",
+      "name_ko": "Matter Vendor ID (VID)",
+      "value": "0x115F",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "product_id",
+      "name_ko": "Matter Product ID (PID)",
+      "value": "0x1008",
+      "unit": "-",
+      "confidence": "high"
+     }
+    ]
    }
   ],
   "capabilities": [
    {
+    "id": "button",
+    "name": "버튼",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "button2",
+    "name": "button2",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
     "id": "firmwareUpdate",
     "name": "펌웨어 업데이트",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "main",
+    "name": "main",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
-   },
-   {
-    "id": "switch",
-    "name": "전원",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -4899,6 +5176,20 @@
     "value": "FALSE",
     "unit": "",
     "confidence": "medium"
+   },
+   {
+    "field_id": "edge_preferences",
+    "name_ko": "Edge 설정 항목",
+    "value": "RemoteController",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "edge_profile",
+    "name_ko": "Edge 드라이버 프로파일",
+    "value": "4-button",
+    "unit": "",
+    "confidence": "high"
    },
    {
     "field_id": "gang_count",
@@ -4971,25 +5262,69 @@
     "confidence": "medium"
    }
   ],
-  "protocols": [],
+  "protocols": [
+   {
+    "protocol": "Matter over Thread",
+    "fields": [
+     {
+      "field_id": "vendor_id",
+      "name_ko": "Matter Vendor ID (VID)",
+      "value": "0x115F",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "product_id",
+      "name_ko": "Matter Product ID (PID)",
+      "value": "0x1009",
+      "unit": "-",
+      "confidence": "high"
+     }
+    ]
+   }
+  ],
   "capabilities": [
+   {
+    "id": "button",
+    "name": "버튼",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "button2",
+    "name": "button2",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "button3",
+    "name": "button3",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "button4",
+    "name": "button4",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
    {
     "id": "firmwareUpdate",
     "name": "펌웨어 업데이트",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "main",
+    "name": "main",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
-   },
-   {
-    "id": "switch",
-    "name": "전원",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -5297,6 +5632,13 @@
     "value": "충전식",
     "unit": "",
     "confidence": "high"
+   },
+   {
+    "field_id": "power_input_port",
+    "name_ko": "전원 입력 포트",
+    "value": "USB-C",
+    "unit": "",
+    "confidence": "medium"
    },
    {
     "field_id": "retail_manufacturer",
@@ -7516,6 +7858,13 @@
       "confidence": "high"
      },
      {
+      "field_id": "product_type_id",
+      "name_ko": "Z-Wave Product Type ID",
+      "value": "0x42",
+      "unit": "-",
+      "confidence": "medium"
+     },
+     {
       "field_id": "zwave_version",
       "name_ko": "Z-Wave 세대",
       "value": "500 시리즈 (ZM5101 플랫폼)",
@@ -7673,26 +8022,79 @@
   ]
  },
  "dreame_navo_e10": {
-  "specs": [],
-  "protocols": [],
+  "specs": [
+   {
+    "field_id": "edge_preferences",
+    "name_ko": "Edge 설정 항목",
+    "value": "SmartLock",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "edge_profile",
+    "name_ko": "Edge 드라이버 프로파일",
+    "value": "lock",
+    "unit": "",
+    "confidence": "high"
+   }
+  ],
+  "protocols": [
+   {
+    "protocol": "Matter over Thread",
+    "fields": [
+     {
+      "field_id": "vendor_id",
+      "name_ko": "Matter Vendor ID (VID)",
+      "value": "0x152C",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "product_id",
+      "name_ko": "Matter Product ID (PID)",
+      "value": "0x9501",
+      "unit": "-",
+      "confidence": "high"
+     }
+    ]
+   }
+  ],
   "capabilities": [
    {
-    "id": "battery",
-    "name": "배터리",
-    "source": "wwst_news",
-    "confidence": "medium"
+    "id": "firmwareUpdate",
+    "name": "펌웨어 업데이트",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "lock",
     "name": "도어락",
-    "source": "wwst_news",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "lockAlarm",
+    "name": "Lock Alarm",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "main",
+    "name": "main",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "wwst_news",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "remoteControlStatus",
+    "name": "Remote Control Status",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -10744,7 +11146,7 @@
    {
     "field_id": "actuator_type",
     "name_ko": "구동기 방식",
-    "value": "없음",
+    "value": "해당없음",
     "unit": "",
     "confidence": "medium"
    },
@@ -10876,6 +11278,20 @@
     "confidence": "medium"
    },
    {
+    "field_id": "edge_preferences",
+    "name_ko": "Edge 설정 항목",
+    "value": "Light",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "edge_profile",
+    "name_ko": "Edge 드라이버 프로파일",
+    "value": "light-color-level",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
     "field_id": "form_factor",
     "name_ko": "형태",
     "value": "스트립",
@@ -10885,60 +11301,86 @@
    {
     "field_id": "socket",
     "name_ko": "소켓 규격",
-    "value": "없음",
+    "value": "일체형",
     "unit": "",
     "confidence": "medium"
    }
   ],
-  "protocols": [],
+  "protocols": [
+   {
+    "protocol": "Matter over Wi-Fi",
+    "fields": [
+     {
+      "field_id": "vendor_id",
+      "name_ko": "Matter Vendor ID (VID)",
+      "value": "0x1387",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "product_id",
+      "name_ko": "Matter Product ID (PID)",
+      "value": "0x6250",
+      "unit": "-",
+      "confidence": "high"
+     }
+    ]
+   }
+  ],
   "capabilities": [
    {
     "id": "colorControl",
     "name": "색상",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "colorTemperature",
     "name": "색온도",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "firmwareUpdate",
     "name": "펌웨어 업데이트",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "main",
+    "name": "main",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "statelessColorTemperatureStep",
     "name": "Stateless Color Temperature Step",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "statelessSwitchLevelStep",
     "name": "Stateless Switch Level Step",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switch",
     "name": "전원",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switchLevel",
     "name": "레벨 조절",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -11001,6 +11443,20 @@
     "confidence": "medium"
    },
    {
+    "field_id": "edge_preferences",
+    "name_ko": "Edge 설정 항목",
+    "value": "Light",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "edge_profile",
+    "name_ko": "Edge 드라이버 프로파일",
+    "value": "light-color-level",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
     "field_id": "install_type",
     "name_ko": "설치 방식",
     "value": "직부",
@@ -11043,31 +11499,81 @@
     "confidence": "medium"
    }
   ],
-  "protocols": [],
+  "protocols": [
+   {
+    "protocol": "Matter over Wi-Fi",
+    "fields": [
+     {
+      "field_id": "vendor_id",
+      "name_ko": "Matter Vendor ID (VID)",
+      "value": "0x1387",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "product_id",
+      "name_ko": "Matter Product ID (PID)",
+      "value": "0x60A6",
+      "unit": "-",
+      "confidence": "high"
+     }
+    ]
+   }
+  ],
   "capabilities": [
+   {
+    "id": "colorControl",
+    "name": "색상",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "colorTemperature",
+    "name": "색온도",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "firmwareUpdate",
+    "name": "펌웨어 업데이트",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "main",
+    "name": "main",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "statelessColorTemperatureStep",
+    "name": "Stateless Color Temperature Step",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "statelessSwitchLevelStep",
     "name": "Stateless Switch Level Step",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switch",
     "name": "전원",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switchLevel",
     "name": "레벨 조절",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -11186,74 +11692,186 @@
   ]
  },
  "haojai_switch_hjmt_3b3s1d": {
-  "specs": [],
-  "protocols": [],
-  "capabilities": [
+  "specs": [
    {
-    "id": "battery",
-    "name": "배터리",
-    "source": "wwst_news",
-    "confidence": "medium"
+    "field_id": "edge_preferences",
+    "name_ko": "Edge 설정 항목",
+    "value": "RemoteController",
+    "unit": "",
+    "confidence": "high"
    },
+   {
+    "field_id": "edge_profile",
+    "name_ko": "Edge 드라이버 프로파일",
+    "value": "3-button-motion",
+    "unit": "",
+    "confidence": "high"
+   }
+  ],
+  "protocols": [
+   {
+    "protocol": "Matter over Thread",
+    "fields": [
+     {
+      "field_id": "vendor_id",
+      "name_ko": "Matter Vendor ID (VID)",
+      "value": "0x159A",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "product_id",
+      "name_ko": "Matter Product ID (PID)",
+      "value": "0x1011",
+      "unit": "-",
+      "confidence": "high"
+     }
+    ]
+   }
+  ],
+  "capabilities": [
    {
     "id": "button",
     "name": "버튼",
-    "source": "wwst_news",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "button2",
+    "name": "button2",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "button3",
+    "name": "button3",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "firmwareUpdate",
+    "name": "펌웨어 업데이트",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "main",
+    "name": "main",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "motionSensor",
+    "name": "모션 감지",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "wwst_news",
-    "confidence": "medium"
-   },
-   {
-    "id": "switch",
-    "name": "전원",
-    "source": "wwst_news",
-    "confidence": "medium"
-   },
-   {
-    "id": "switchLevel",
-    "name": "레벨 조절",
-    "source": "wwst_news",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
  "haojai_switch_hjmt_6b3s1d": {
-  "specs": [],
-  "protocols": [],
-  "capabilities": [
+  "specs": [
    {
-    "id": "battery",
-    "name": "배터리",
-    "source": "wwst_news",
-    "confidence": "medium"
+    "field_id": "edge_preferences",
+    "name_ko": "Edge 설정 항목",
+    "value": "RemoteController",
+    "unit": "",
+    "confidence": "high"
    },
+   {
+    "field_id": "edge_profile",
+    "name_ko": "Edge 드라이버 프로파일",
+    "value": "6-button-motion",
+    "unit": "",
+    "confidence": "high"
+   }
+  ],
+  "protocols": [
+   {
+    "protocol": "Matter over Thread",
+    "fields": [
+     {
+      "field_id": "vendor_id",
+      "name_ko": "Matter Vendor ID (VID)",
+      "value": "0x159A",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "product_id",
+      "name_ko": "Matter Product ID (PID)",
+      "value": "0x1002",
+      "unit": "-",
+      "confidence": "high"
+     }
+    ]
+   }
+  ],
+  "capabilities": [
    {
     "id": "button",
     "name": "버튼",
-    "source": "wwst_news",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "button2",
+    "name": "button2",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "button3",
+    "name": "button3",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "button4",
+    "name": "button4",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "button5",
+    "name": "button5",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "button6",
+    "name": "button6",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "firmwareUpdate",
+    "name": "펌웨어 업데이트",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "main",
+    "name": "main",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "motionSensor",
+    "name": "모션 감지",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "wwst_news",
-    "confidence": "medium"
-   },
-   {
-    "id": "switch",
-    "name": "전원",
-    "source": "wwst_news",
-    "confidence": "medium"
-   },
-   {
-    "id": "switchLevel",
-    "name": "레벨 조절",
-    "source": "wwst_news",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -11873,6 +12491,20 @@
  "hue_bridge": {
   "specs": [
    {
+    "field_id": "adapter_included",
+    "name_ko": "어댑터 포함",
+    "value": "TRUE",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "adapter_spec",
+    "name_ko": "AC/DC 어댑터 규격",
+    "value": "5V⎓0.6A",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
     "field_id": "ai_motion_sensor",
     "name_ko": "AI 모션센서",
     "value": "FALSE",
@@ -11887,6 +12519,20 @@
     "confidence": "high"
    },
    {
+    "field_id": "edge_preferences",
+    "name_ko": "Edge 설정 항목",
+    "value": "Bridges",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "edge_profile",
+    "name_ko": "Edge 드라이버 프로파일",
+    "value": "hue-bridge",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
     "field_id": "entertainment_sync",
     "name_ko": "엔터테인먼트 동기화",
     "value": "TRUE",
@@ -11894,16 +12540,16 @@
     "confidence": "medium"
    },
    {
+    "field_id": "input_voltage_current",
+    "name_ko": "입력 전압/전류",
+    "value": "5V⎓0.6A",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
     "field_id": "ir_learning",
     "name_ko": "IR 학습",
     "value": "FALSE",
-    "unit": "",
-    "confidence": "medium"
-   },
-   {
-    "field_id": "local_control",
-    "name_ko": "로컬 제어",
-    "value": "TRUE",
     "unit": "",
     "confidence": "medium"
    },
@@ -11922,16 +12568,16 @@
     "confidence": "high"
    },
    {
-    "field_id": "power_source",
-    "name_ko": "전원",
-    "value": "어댑터",
+    "field_id": "power_input_port",
+    "name_ko": "전원 입력 포트",
+    "value": "DC잭",
     "unit": "",
     "confidence": "high"
    },
    {
-    "field_id": "supported_protocol",
-    "name_ko": "지원 프로토콜",
-    "value": "Zigbee",
+    "field_id": "power_source",
+    "name_ko": "전원",
+    "value": "어댑터",
     "unit": "",
     "confidence": "high"
    }
@@ -11992,16 +12638,16 @@
   ],
   "capabilities": [
    {
-    "id": "firmwareUpdate",
-    "name": "펌웨어 업데이트",
-    "source": "type_profile",
-    "confidence": "medium"
+    "id": "main",
+    "name": "main",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -12050,6 +12696,20 @@
     "confidence": "medium"
    },
    {
+    "field_id": "edge_preferences",
+    "name_ko": "Edge 설정 항목",
+    "value": "Light",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "edge_profile",
+    "name_ko": "Edge 드라이버 프로파일",
+    "value": "white-and-color-ambiance",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
     "field_id": "form_factor",
     "name_ko": "형태",
     "value": "전구",
@@ -12076,50 +12736,56 @@
    {
     "id": "colorControl",
     "name": "색상",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "colorTemperature",
     "name": "색온도",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
-    "id": "firmwareUpdate",
-    "name": "펌웨어 업데이트",
-    "source": "type_profile",
-    "confidence": "medium"
+    "id": "main",
+    "name": "main",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "samsungim.hueSyncMode",
+    "name": "samsungim.hueSyncMode",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "statelessColorTemperatureStep",
     "name": "Stateless Color Temperature Step",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "statelessSwitchLevelStep",
     "name": "Stateless Switch Level Step",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switch",
     "name": "전원",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switchLevel",
     "name": "레벨 조절",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -12168,6 +12834,20 @@
     "confidence": "medium"
    },
    {
+    "field_id": "edge_preferences",
+    "name_ko": "Edge 설정 항목",
+    "value": "Light",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "edge_profile",
+    "name_ko": "Edge 드라이버 프로파일",
+    "value": "white-and-color-ambiance",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
     "field_id": "form_factor",
     "name_ko": "형태",
     "value": "전구",
@@ -12208,50 +12888,56 @@
    {
     "id": "colorControl",
     "name": "색상",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "colorTemperature",
     "name": "색온도",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
-    "id": "firmwareUpdate",
-    "name": "펌웨어 업데이트",
-    "source": "type_profile",
-    "confidence": "medium"
+    "id": "main",
+    "name": "main",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "samsungim.hueSyncMode",
+    "name": "samsungim.hueSyncMode",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "statelessColorTemperatureStep",
     "name": "Stateless Color Temperature Step",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "statelessSwitchLevelStep",
     "name": "Stateless Switch Level Step",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switch",
     "name": "전원",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switchLevel",
     "name": "레벨 조절",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -12300,6 +12986,20 @@
     "confidence": "medium"
    },
    {
+    "field_id": "edge_preferences",
+    "name_ko": "Edge 설정 항목",
+    "value": "Light",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "edge_profile",
+    "name_ko": "Edge 드라이버 프로파일",
+    "value": "white-and-color-ambiance",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
     "field_id": "form_factor",
     "name_ko": "형태",
     "value": "전구",
@@ -12340,50 +13040,56 @@
    {
     "id": "colorControl",
     "name": "색상",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "colorTemperature",
     "name": "색온도",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
-    "id": "firmwareUpdate",
-    "name": "펌웨어 업데이트",
-    "source": "type_profile",
-    "confidence": "medium"
+    "id": "main",
+    "name": "main",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "samsungim.hueSyncMode",
+    "name": "samsungim.hueSyncMode",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "statelessColorTemperatureStep",
     "name": "Stateless Color Temperature Step",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "statelessSwitchLevelStep",
     "name": "Stateless Switch Level Step",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switch",
     "name": "전원",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switchLevel",
     "name": "레벨 조절",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -12428,6 +13134,20 @@
     "field_id": "dimming",
     "name_ko": "조광",
     "value": "TRUE",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "edge_preferences",
+    "name_ko": "Edge 설정 항목",
+    "value": "Light",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "edge_profile",
+    "name_ko": "Edge 드라이버 프로파일",
+    "value": "white-and-color-ambiance",
     "unit": "",
     "confidence": "high"
    },
@@ -12490,28 +13210,58 @@
   ],
   "capabilities": [
    {
+    "id": "colorControl",
+    "name": "색상",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "colorTemperature",
+    "name": "색온도",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "main",
+    "name": "main",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
     "id": "refresh",
     "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "samsungim.hueSyncMode",
+    "name": "samsungim.hueSyncMode",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "statelessColorTemperatureStep",
+    "name": "Stateless Color Temperature Step",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "statelessSwitchLevelStep",
     "name": "Stateless Switch Level Step",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switch",
     "name": "전원",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switchLevel",
     "name": "레벨 조절",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -12556,6 +13306,20 @@
     "field_id": "dimming",
     "name_ko": "조광",
     "value": "TRUE",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "edge_preferences",
+    "name_ko": "Edge 설정 항목",
+    "value": "Light",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "edge_profile",
+    "name_ko": "Edge 드라이버 프로파일",
+    "value": "white-and-color-ambiance",
     "unit": "",
     "confidence": "high"
    },
@@ -12618,28 +13382,58 @@
   ],
   "capabilities": [
    {
+    "id": "colorControl",
+    "name": "색상",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "colorTemperature",
+    "name": "색온도",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "main",
+    "name": "main",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
     "id": "refresh",
     "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "samsungim.hueSyncMode",
+    "name": "samsungim.hueSyncMode",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "statelessColorTemperatureStep",
+    "name": "Stateless Color Temperature Step",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "statelessSwitchLevelStep",
     "name": "Stateless Switch Level Step",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switch",
     "name": "전원",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switchLevel",
     "name": "레벨 조절",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -12651,6 +13445,20 @@
     "value": "TRUE",
     "unit": "",
     "confidence": "medium"
+   },
+   {
+    "field_id": "edge_preferences",
+    "name_ko": "Edge 설정 항목",
+    "value": "RemoteController",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "edge_profile",
+    "name_ko": "Edge 드라이버 프로파일",
+    "value": "4-button-remote",
+    "unit": "",
+    "confidence": "high"
    },
    {
     "field_id": "install_type",
@@ -12753,22 +13561,46 @@
   ],
   "capabilities": [
    {
-    "id": "firmwareUpdate",
-    "name": "펌웨어 업데이트",
-    "source": "type_profile",
-    "confidence": "medium"
+    "id": "battery",
+    "name": "배터리",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "button",
+    "name": "버튼",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "button2",
+    "name": "button2",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "button3",
+    "name": "button3",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "button4",
+    "name": "button4",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "main",
+    "name": "main",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
-   },
-   {
-    "id": "switch",
-    "name": "전원",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -12813,6 +13645,20 @@
     "field_id": "dimming",
     "name_ko": "조광",
     "value": "TRUE",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "edge_preferences",
+    "name_ko": "Edge 설정 항목",
+    "value": "Light",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "edge_profile",
+    "name_ko": "Edge 드라이버 프로파일",
+    "value": "white-ambiance",
     "unit": "",
     "confidence": "high"
    },
@@ -12869,28 +13715,52 @@
   "protocols": [],
   "capabilities": [
    {
+    "id": "colorTemperature",
+    "name": "색온도",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "main",
+    "name": "main",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
     "id": "refresh",
     "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "samsungim.hueSyncMode",
+    "name": "samsungim.hueSyncMode",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "statelessColorTemperatureStep",
+    "name": "Stateless Color Temperature Step",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "statelessSwitchLevelStep",
     "name": "Stateless Switch Level Step",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switch",
     "name": "전원",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switchLevel",
     "name": "레벨 조절",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -12925,6 +13795,20 @@
     "confidence": "medium"
    },
    {
+    "field_id": "edge_preferences",
+    "name_ko": "Edge 설정 항목",
+    "value": "Light",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "edge_profile",
+    "name_ko": "Edge 드라이버 프로파일",
+    "value": "white-and-color-ambiance",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
     "field_id": "form_factor",
     "name_ko": "형태",
     "value": "스트립",
@@ -12955,7 +13839,7 @@
    {
     "field_id": "socket",
     "name_ko": "소켓 규격",
-    "value": "없음",
+    "value": "일체형",
     "unit": "",
     "confidence": "medium"
    },
@@ -12972,50 +13856,56 @@
    {
     "id": "colorControl",
     "name": "색상",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "colorTemperature",
     "name": "색온도",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
-    "id": "firmwareUpdate",
-    "name": "펌웨어 업데이트",
-    "source": "type_profile",
-    "confidence": "medium"
+    "id": "main",
+    "name": "main",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "samsungim.hueSyncMode",
+    "name": "samsungim.hueSyncMode",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "statelessColorTemperatureStep",
     "name": "Stateless Color Temperature Step",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "statelessSwitchLevelStep",
     "name": "Stateless Switch Level Step",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switch",
     "name": "전원",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switchLevel",
     "name": "레벨 조절",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -13064,6 +13954,20 @@
     "confidence": "high"
    },
    {
+    "field_id": "edge_preferences",
+    "name_ko": "Edge 설정 항목",
+    "value": "Light",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "edge_profile",
+    "name_ko": "Edge 드라이버 프로파일",
+    "value": "white-and-color-ambiance",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
     "field_id": "form_factor",
     "name_ko": "형태",
     "value": "스탠드",
@@ -13097,50 +14001,56 @@
    {
     "id": "colorControl",
     "name": "색상",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "colorTemperature",
     "name": "색온도",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
-    "id": "firmwareUpdate",
-    "name": "펌웨어 업데이트",
-    "source": "type_profile",
-    "confidence": "medium"
+    "id": "main",
+    "name": "main",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "samsungim.hueSyncMode",
+    "name": "samsungim.hueSyncMode",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "statelessColorTemperatureStep",
     "name": "Stateless Color Temperature Step",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "statelessSwitchLevelStep",
     "name": "Stateless Switch Level Step",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switch",
     "name": "전원",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switchLevel",
     "name": "레벨 조절",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -13189,6 +14099,20 @@
     "confidence": "medium"
    },
    {
+    "field_id": "edge_preferences",
+    "name_ko": "Edge 설정 항목",
+    "value": "Light",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "edge_profile",
+    "name_ko": "Edge 드라이버 프로파일",
+    "value": "white-and-color-ambiance",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
     "field_id": "form_factor",
     "name_ko": "형태",
     "value": "스탠드",
@@ -13219,7 +14143,7 @@
    {
     "field_id": "socket",
     "name_ko": "소켓 규격",
-    "value": "없음",
+    "value": "일체형",
     "unit": "",
     "confidence": "medium"
    }
@@ -13229,50 +14153,56 @@
    {
     "id": "colorControl",
     "name": "색상",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "colorTemperature",
     "name": "색온도",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
-    "id": "firmwareUpdate",
-    "name": "펌웨어 업데이트",
-    "source": "type_profile",
-    "confidence": "medium"
+    "id": "main",
+    "name": "main",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "samsungim.hueSyncMode",
+    "name": "samsungim.hueSyncMode",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "statelessColorTemperatureStep",
     "name": "Stateless Color Temperature Step",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "statelessSwitchLevelStep",
     "name": "Stateless Switch Level Step",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switch",
     "name": "전원",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switchLevel",
     "name": "레벨 조절",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -13321,6 +14251,20 @@
     "confidence": "high"
    },
    {
+    "field_id": "edge_preferences",
+    "name_ko": "Edge 설정 항목",
+    "value": "Light",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "edge_profile",
+    "name_ko": "Edge 드라이버 프로파일",
+    "value": "white-and-color-ambiance",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
     "field_id": "form_factor",
     "name_ko": "형태",
     "value": "스트립",
@@ -13351,7 +14295,7 @@
    {
     "field_id": "socket",
     "name_ko": "소켓 규격",
-    "value": "없음",
+    "value": "일체형",
     "unit": "",
     "confidence": "high"
    },
@@ -13368,50 +14312,56 @@
    {
     "id": "colorControl",
     "name": "색상",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "colorTemperature",
     "name": "색온도",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
-    "id": "firmwareUpdate",
-    "name": "펌웨어 업데이트",
-    "source": "type_profile",
-    "confidence": "medium"
+    "id": "main",
+    "name": "main",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "samsungim.hueSyncMode",
+    "name": "samsungim.hueSyncMode",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "statelessColorTemperatureStep",
     "name": "Stateless Color Temperature Step",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "statelessSwitchLevelStep",
     "name": "Stateless Switch Level Step",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switch",
     "name": "전원",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switchLevel",
     "name": "레벨 조절",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -13460,6 +14410,20 @@
     "confidence": "high"
    },
    {
+    "field_id": "edge_preferences",
+    "name_ko": "Edge 설정 항목",
+    "value": "Light",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "edge_profile",
+    "name_ko": "Edge 드라이버 프로파일",
+    "value": "white-and-color-ambiance",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
     "field_id": "form_factor",
     "name_ko": "형태",
     "value": "스트립",
@@ -13490,7 +14454,7 @@
    {
     "field_id": "socket",
     "name_ko": "소켓 규격",
-    "value": "없음",
+    "value": "일체형",
     "unit": "",
     "confidence": "high"
    },
@@ -13507,50 +14471,56 @@
    {
     "id": "colorControl",
     "name": "색상",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "colorTemperature",
     "name": "색온도",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
-    "id": "firmwareUpdate",
-    "name": "펌웨어 업데이트",
-    "source": "type_profile",
-    "confidence": "medium"
+    "id": "main",
+    "name": "main",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "samsungim.hueSyncMode",
+    "name": "samsungim.hueSyncMode",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "statelessColorTemperatureStep",
     "name": "Stateless Color Temperature Step",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "statelessSwitchLevelStep",
     "name": "Stateless Switch Level Step",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switch",
     "name": "전원",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switchLevel",
     "name": "레벨 조절",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -13599,6 +14569,20 @@
     "confidence": "medium"
    },
    {
+    "field_id": "edge_preferences",
+    "name_ko": "Edge 설정 항목",
+    "value": "Light",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "edge_profile",
+    "name_ko": "Edge 드라이버 프로파일",
+    "value": "white-and-color-ambiance",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
     "field_id": "form_factor",
     "name_ko": "형태",
     "value": "스탠드",
@@ -13629,7 +14613,7 @@
    {
     "field_id": "socket",
     "name_ko": "소켓 규격",
-    "value": "없음",
+    "value": "일체형",
     "unit": "",
     "confidence": "medium"
    }
@@ -13639,50 +14623,56 @@
    {
     "id": "colorControl",
     "name": "색상",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "colorTemperature",
     "name": "색온도",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
-    "id": "firmwareUpdate",
-    "name": "펌웨어 업데이트",
-    "source": "type_profile",
-    "confidence": "medium"
+    "id": "main",
+    "name": "main",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "samsungim.hueSyncMode",
+    "name": "samsungim.hueSyncMode",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "statelessColorTemperatureStep",
     "name": "Stateless Color Temperature Step",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "statelessSwitchLevelStep",
     "name": "Stateless Switch Level Step",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switch",
     "name": "전원",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switchLevel",
     "name": "레벨 조절",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -13731,6 +14721,20 @@
     "confidence": "high"
    },
    {
+    "field_id": "edge_preferences",
+    "name_ko": "Edge 설정 항목",
+    "value": "Light",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "edge_profile",
+    "name_ko": "Edge 드라이버 프로파일",
+    "value": "white-and-color-ambiance",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
     "field_id": "form_factor",
     "name_ko": "형태",
     "value": "스탠드",
@@ -13761,7 +14765,7 @@
    {
     "field_id": "socket",
     "name_ko": "소켓 규격",
-    "value": "없음",
+    "value": "일체형",
     "unit": "",
     "confidence": "high"
    }
@@ -13771,50 +14775,56 @@
    {
     "id": "colorControl",
     "name": "색상",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "colorTemperature",
     "name": "색온도",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
-    "id": "firmwareUpdate",
-    "name": "펌웨어 업데이트",
-    "source": "type_profile",
-    "confidence": "medium"
+    "id": "main",
+    "name": "main",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "samsungim.hueSyncMode",
+    "name": "samsungim.hueSyncMode",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "statelessColorTemperatureStep",
     "name": "Stateless Color Temperature Step",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "statelessSwitchLevelStep",
     "name": "Stateless Switch Level Step",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switch",
     "name": "전원",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switchLevel",
     "name": "레벨 조절",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -13863,6 +14873,20 @@
     "confidence": "high"
    },
    {
+    "field_id": "edge_preferences",
+    "name_ko": "Edge 설정 항목",
+    "value": "Light",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "edge_profile",
+    "name_ko": "Edge 드라이버 프로파일",
+    "value": "white-and-color-ambiance",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
     "field_id": "form_factor",
     "name_ko": "형태",
     "value": "스탠드",
@@ -13893,7 +14917,7 @@
    {
     "field_id": "socket",
     "name_ko": "소켓 규격",
-    "value": "없음",
+    "value": "일체형",
     "unit": "",
     "confidence": "high"
    }
@@ -13903,50 +14927,56 @@
    {
     "id": "colorControl",
     "name": "색상",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "colorTemperature",
     "name": "색온도",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
-    "id": "firmwareUpdate",
-    "name": "펌웨어 업데이트",
-    "source": "type_profile",
-    "confidence": "medium"
+    "id": "main",
+    "name": "main",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "samsungim.hueSyncMode",
+    "name": "samsungim.hueSyncMode",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "statelessColorTemperatureStep",
     "name": "Stateless Color Temperature Step",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "statelessSwitchLevelStep",
     "name": "Stateless Switch Level Step",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switch",
     "name": "전원",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switchLevel",
     "name": "레벨 조절",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -13991,6 +15021,20 @@
     "field_id": "dimming",
     "name_ko": "조광",
     "value": "TRUE",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "edge_preferences",
+    "name_ko": "Edge 설정 항목",
+    "value": "Light",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "edge_profile",
+    "name_ko": "Edge 드라이버 프로파일",
+    "value": "white-and-color-ambiance",
     "unit": "",
     "confidence": "high"
    },
@@ -14047,28 +15091,58 @@
   "protocols": [],
   "capabilities": [
    {
+    "id": "colorControl",
+    "name": "색상",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "colorTemperature",
+    "name": "색온도",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "main",
+    "name": "main",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
     "id": "refresh",
     "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "samsungim.hueSyncMode",
+    "name": "samsungim.hueSyncMode",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "statelessColorTemperatureStep",
+    "name": "Stateless Color Temperature Step",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "statelessSwitchLevelStep",
     "name": "Stateless Switch Level Step",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switch",
     "name": "전원",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switchLevel",
     "name": "레벨 조절",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -14117,6 +15191,20 @@
     "confidence": "high"
    },
    {
+    "field_id": "edge_preferences",
+    "name_ko": "Edge 설정 항목",
+    "value": "Light",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "edge_profile",
+    "name_ko": "Edge 드라이버 프로파일",
+    "value": "white-and-color-ambiance",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
     "field_id": "form_factor",
     "name_ko": "형태",
     "value": "전구",
@@ -14150,50 +15238,56 @@
    {
     "id": "colorControl",
     "name": "색상",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "colorTemperature",
     "name": "색온도",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
-    "id": "firmwareUpdate",
-    "name": "펌웨어 업데이트",
-    "source": "type_profile",
-    "confidence": "medium"
+    "id": "main",
+    "name": "main",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "samsungim.hueSyncMode",
+    "name": "samsungim.hueSyncMode",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "statelessColorTemperatureStep",
     "name": "Stateless Color Temperature Step",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "statelessSwitchLevelStep",
     "name": "Stateless Switch Level Step",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switch",
     "name": "전원",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switchLevel",
     "name": "레벨 조절",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -14242,6 +15336,20 @@
     "confidence": "high"
    },
    {
+    "field_id": "edge_preferences",
+    "name_ko": "Edge 설정 항목",
+    "value": "Light",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "edge_profile",
+    "name_ko": "Edge 드라이버 프로파일",
+    "value": "white-and-color-ambiance",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
     "field_id": "form_factor",
     "name_ko": "형태",
     "value": "전구",
@@ -14275,50 +15383,56 @@
    {
     "id": "colorControl",
     "name": "색상",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "colorTemperature",
     "name": "색온도",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
-    "id": "firmwareUpdate",
-    "name": "펌웨어 업데이트",
-    "source": "type_profile",
-    "confidence": "medium"
+    "id": "main",
+    "name": "main",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "samsungim.hueSyncMode",
+    "name": "samsungim.hueSyncMode",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "statelessColorTemperatureStep",
     "name": "Stateless Color Temperature Step",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "statelessSwitchLevelStep",
     "name": "Stateless Switch Level Step",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switch",
     "name": "전원",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switchLevel",
     "name": "레벨 조절",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -14367,6 +15481,20 @@
     "confidence": "high"
    },
    {
+    "field_id": "edge_preferences",
+    "name_ko": "Edge 설정 항목",
+    "value": "Light",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "edge_profile",
+    "name_ko": "Edge 드라이버 프로파일",
+    "value": "white-and-color-ambiance",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
     "field_id": "form_factor",
     "name_ko": "형태",
     "value": "전구",
@@ -14400,50 +15528,56 @@
    {
     "id": "colorControl",
     "name": "색상",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "colorTemperature",
     "name": "색온도",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
-    "id": "firmwareUpdate",
-    "name": "펌웨어 업데이트",
-    "source": "type_profile",
-    "confidence": "medium"
+    "id": "main",
+    "name": "main",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "samsungim.hueSyncMode",
+    "name": "samsungim.hueSyncMode",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "statelessColorTemperatureStep",
     "name": "Stateless Color Temperature Step",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "statelessSwitchLevelStep",
     "name": "Stateless Switch Level Step",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switch",
     "name": "전원",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switchLevel",
     "name": "레벨 조절",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -14467,6 +15601,20 @@
     "field_id": "battery_type",
     "name_ko": "배터리 타입",
     "value": "AAA",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "edge_preferences",
+    "name_ko": "Edge 설정 항목",
+    "value": "MotionSensor",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "edge_profile",
+    "name_ko": "Edge 드라이버 프로파일",
+    "value": "motion-sensor",
     "unit": "",
     "confidence": "high"
    },
@@ -14504,13 +15652,6 @@
     "value": "TRUE",
     "unit": "",
     "confidence": "high"
-   },
-   {
-    "field_id": "water_resistance",
-    "name_ko": "방수 등급",
-    "value": "없음",
-    "unit": "",
-    "confidence": "medium"
    }
   ],
   "protocols": [
@@ -14559,32 +15700,38 @@
    {
     "id": "battery",
     "name": "배터리",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "illuminanceMeasurement",
     "name": "조도 측정",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "main",
+    "name": "main",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "motionSensor",
     "name": "모션 감지",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "temperatureMeasurement",
     "name": "온도 측정",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -14633,6 +15780,20 @@
     "confidence": "high"
    },
    {
+    "field_id": "edge_preferences",
+    "name_ko": "Edge 설정 항목",
+    "value": "Light",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "edge_profile",
+    "name_ko": "Edge 드라이버 프로파일",
+    "value": "white-and-color-ambiance",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
     "field_id": "form_factor",
     "name_ko": "형태",
     "value": "light strip",
@@ -14663,7 +15824,7 @@
    {
     "field_id": "socket",
     "name_ko": "소켓 규격",
-    "value": "없음",
+    "value": "일체형",
     "unit": "",
     "confidence": "high"
    }
@@ -14686,50 +15847,56 @@
    {
     "id": "colorControl",
     "name": "색상",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "colorTemperature",
     "name": "색온도",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
-    "id": "firmwareUpdate",
-    "name": "펌웨어 업데이트",
-    "source": "type_profile",
-    "confidence": "medium"
+    "id": "main",
+    "name": "main",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "samsungim.hueSyncMode",
+    "name": "samsungim.hueSyncMode",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "statelessColorTemperatureStep",
     "name": "Stateless Color Temperature Step",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "statelessSwitchLevelStep",
     "name": "Stateless Switch Level Step",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switch",
     "name": "전원",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switchLevel",
     "name": "레벨 조절",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -14778,6 +15945,20 @@
     "confidence": "high"
    },
    {
+    "field_id": "edge_preferences",
+    "name_ko": "Edge 설정 항목",
+    "value": "Light",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "edge_profile",
+    "name_ko": "Edge 드라이버 프로파일",
+    "value": "white-and-color-ambiance",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
     "field_id": "form_factor",
     "name_ko": "형태",
     "value": "light strip",
@@ -14808,7 +15989,7 @@
    {
     "field_id": "socket",
     "name_ko": "소켓 규격",
-    "value": "없음",
+    "value": "일체형",
     "unit": "",
     "confidence": "high"
    }
@@ -14831,50 +16012,56 @@
    {
     "id": "colorControl",
     "name": "색상",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "colorTemperature",
     "name": "색온도",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
-    "id": "firmwareUpdate",
-    "name": "펌웨어 업데이트",
-    "source": "type_profile",
-    "confidence": "medium"
+    "id": "main",
+    "name": "main",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "samsungim.hueSyncMode",
+    "name": "samsungim.hueSyncMode",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "statelessColorTemperatureStep",
     "name": "Stateless Color Temperature Step",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "statelessSwitchLevelStep",
     "name": "Stateless Switch Level Step",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switch",
     "name": "전원",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switchLevel",
     "name": "레벨 조절",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -14916,6 +16103,20 @@
     "confidence": "high"
    },
    {
+    "field_id": "edge_preferences",
+    "name_ko": "Edge 설정 항목",
+    "value": "Light",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "edge_profile",
+    "name_ko": "Edge 드라이버 프로파일",
+    "value": "white-and-color-ambiance",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
     "field_id": "form_factor",
     "name_ko": "형태",
     "value": "light tube",
@@ -14939,7 +16140,7 @@
    {
     "field_id": "socket",
     "name_ko": "소켓 규격",
-    "value": "없음",
+    "value": "일체형",
     "unit": "",
     "confidence": "high"
    }
@@ -14962,50 +16163,56 @@
    {
     "id": "colorControl",
     "name": "색상",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "colorTemperature",
     "name": "색온도",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
-    "id": "firmwareUpdate",
-    "name": "펌웨어 업데이트",
-    "source": "type_profile",
-    "confidence": "medium"
+    "id": "main",
+    "name": "main",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "samsungim.hueSyncMode",
+    "name": "samsungim.hueSyncMode",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "statelessColorTemperatureStep",
     "name": "Stateless Color Temperature Step",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "statelessSwitchLevelStep",
     "name": "Stateless Switch Level Step",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switch",
     "name": "전원",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switchLevel",
     "name": "레벨 조절",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -15054,6 +16261,20 @@
     "confidence": "high"
    },
    {
+    "field_id": "edge_preferences",
+    "name_ko": "Edge 설정 항목",
+    "value": "Light",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "edge_profile",
+    "name_ko": "Edge 드라이버 프로파일",
+    "value": "white-and-color-ambiance",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
     "field_id": "form_factor",
     "name_ko": "형태",
     "value": "light strip",
@@ -15084,7 +16305,7 @@
    {
     "field_id": "socket",
     "name_ko": "소켓 규격",
-    "value": "없음",
+    "value": "일체형",
     "unit": "",
     "confidence": "high"
    }
@@ -15107,50 +16328,56 @@
    {
     "id": "colorControl",
     "name": "색상",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "colorTemperature",
     "name": "색온도",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
-    "id": "firmwareUpdate",
-    "name": "펌웨어 업데이트",
-    "source": "type_profile",
-    "confidence": "medium"
+    "id": "main",
+    "name": "main",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "samsungim.hueSyncMode",
+    "name": "samsungim.hueSyncMode",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "statelessColorTemperatureStep",
     "name": "Stateless Color Temperature Step",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "statelessSwitchLevelStep",
     "name": "Stateless Switch Level Step",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switch",
     "name": "전원",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switchLevel",
     "name": "레벨 조절",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -15199,6 +16426,20 @@
     "confidence": "high"
    },
    {
+    "field_id": "edge_preferences",
+    "name_ko": "Edge 설정 항목",
+    "value": "Light",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "edge_profile",
+    "name_ko": "Edge 드라이버 프로파일",
+    "value": "white-and-color-ambiance",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
     "field_id": "form_factor",
     "name_ko": "형태",
     "value": "light strip",
@@ -15229,7 +16470,7 @@
    {
     "field_id": "socket",
     "name_ko": "소켓 규격",
-    "value": "없음",
+    "value": "일체형",
     "unit": "",
     "confidence": "high"
    }
@@ -15252,55 +16493,75 @@
    {
     "id": "colorControl",
     "name": "색상",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "colorTemperature",
     "name": "색온도",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
-    "id": "firmwareUpdate",
-    "name": "펌웨어 업데이트",
-    "source": "type_profile",
-    "confidence": "medium"
+    "id": "main",
+    "name": "main",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "samsungim.hueSyncMode",
+    "name": "samsungim.hueSyncMode",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "statelessColorTemperatureStep",
     "name": "Stateless Color Temperature Step",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "statelessSwitchLevelStep",
     "name": "Stateless Switch Level Step",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switch",
     "name": "전원",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switchLevel",
     "name": "레벨 조절",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
  "hue_play_hdmi_sync_box": {
   "specs": [
+   {
+    "field_id": "adapter_included",
+    "name_ko": "어댑터 포함",
+    "value": "TRUE",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "adapter_spec",
+    "name_ko": "AC/DC 어댑터 규격",
+    "value": "24V",
+    "unit": "",
+    "confidence": "high"
+   },
    {
     "field_id": "ai_motion_sensor",
     "name_ko": "AI 모션센서",
@@ -15323,6 +16584,13 @@
     "confidence": "medium"
    },
    {
+    "field_id": "input_voltage_current",
+    "name_ko": "입력 전압/전류",
+    "value": "24V",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
     "field_id": "ir_learning",
     "name_ko": "IR 학습",
     "value": "FALSE",
@@ -15330,11 +16598,11 @@
     "confidence": "medium"
    },
    {
-    "field_id": "local_control",
-    "name_ko": "로컬 제어",
-    "value": "TRUE",
+    "field_id": "power_input_port",
+    "name_ko": "전원 입력 포트",
+    "value": "DC잭",
     "unit": "",
-    "confidence": "medium"
+    "confidence": "high"
    },
    {
     "field_id": "power_source",
@@ -15342,28 +16610,9 @@
     "value": "어댑터",
     "unit": "",
     "confidence": "high"
-   },
-   {
-    "field_id": "supported_protocol",
-    "name_ko": "지원 프로토콜",
-    "value": "Zigbee;IR",
-    "unit": "",
-    "confidence": "high"
    }
   ],
   "protocols": [
-   {
-    "protocol": "Thread",
-    "fields": [
-     {
-      "field_id": "border_router",
-      "name_ko": "Thread 보더라우터",
-      "value": "FALSE",
-      "unit": "-",
-      "confidence": "medium"
-     }
-    ]
-   },
    {
     "protocol": "Matter",
     "fields": [
@@ -15373,6 +16622,18 @@
       "value": "FALSE",
       "unit": "-",
       "confidence": "high"
+     }
+    ]
+   },
+   {
+    "protocol": "Thread",
+    "fields": [
+     {
+      "field_id": "border_router",
+      "name_ko": "Thread 보더라우터",
+      "value": "FALSE",
+      "unit": "-",
+      "confidence": "medium"
      }
     ]
    }
@@ -15430,6 +16691,20 @@
     "confidence": "high"
    },
    {
+    "field_id": "edge_preferences",
+    "name_ko": "Edge 설정 항목",
+    "value": "Light",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "edge_profile",
+    "name_ko": "Edge 드라이버 프로파일",
+    "value": "white-and-color-ambiance",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
     "field_id": "form_factor",
     "name_ko": "형태",
     "value": "light bar",
@@ -15460,7 +16735,7 @@
    {
     "field_id": "socket",
     "name_ko": "소켓 규격",
-    "value": "없음",
+    "value": "일체형",
     "unit": "",
     "confidence": "high"
    }
@@ -15483,50 +16758,56 @@
    {
     "id": "colorControl",
     "name": "색상",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "colorTemperature",
     "name": "색온도",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
-    "id": "firmwareUpdate",
-    "name": "펌웨어 업데이트",
-    "source": "type_profile",
-    "confidence": "medium"
+    "id": "main",
+    "name": "main",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "samsungim.hueSyncMode",
+    "name": "samsungim.hueSyncMode",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "statelessColorTemperatureStep",
     "name": "Stateless Color Temperature Step",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "statelessSwitchLevelStep",
     "name": "Stateless Switch Level Step",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switch",
     "name": "전원",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switchLevel",
     "name": "레벨 조절",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -15575,6 +16856,20 @@
     "confidence": "medium"
    },
    {
+    "field_id": "edge_preferences",
+    "name_ko": "Edge 설정 항목",
+    "value": "Light",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "edge_profile",
+    "name_ko": "Edge 드라이버 프로파일",
+    "value": "white-ambiance",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
     "field_id": "form_factor",
     "name_ko": "형태",
     "value": "전구",
@@ -15601,44 +16896,50 @@
    {
     "id": "colorTemperature",
     "name": "색온도",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
-    "id": "firmwareUpdate",
-    "name": "펌웨어 업데이트",
-    "source": "type_profile",
-    "confidence": "medium"
+    "id": "main",
+    "name": "main",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "samsungim.hueSyncMode",
+    "name": "samsungim.hueSyncMode",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "statelessColorTemperatureStep",
     "name": "Stateless Color Temperature Step",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "statelessSwitchLevelStep",
     "name": "Stateless Switch Level Step",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switch",
     "name": "전원",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switchLevel",
     "name": "레벨 조절",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -15687,6 +16988,20 @@
     "confidence": "high"
    },
    {
+    "field_id": "edge_preferences",
+    "name_ko": "Edge 설정 항목",
+    "value": "Light",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "edge_profile",
+    "name_ko": "Edge 드라이버 프로파일",
+    "value": "white-ambiance",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
     "field_id": "form_factor",
     "name_ko": "형태",
     "value": "전구",
@@ -15727,44 +17042,50 @@
    {
     "id": "colorTemperature",
     "name": "색온도",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
-    "id": "firmwareUpdate",
-    "name": "펌웨어 업데이트",
-    "source": "type_profile",
-    "confidence": "medium"
+    "id": "main",
+    "name": "main",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "samsungim.hueSyncMode",
+    "name": "samsungim.hueSyncMode",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "statelessColorTemperatureStep",
     "name": "Stateless Color Temperature Step",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "statelessSwitchLevelStep",
     "name": "Stateless Switch Level Step",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switch",
     "name": "전원",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switchLevel",
     "name": "레벨 조절",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -17543,6 +18864,20 @@
     "confidence": "medium"
    },
    {
+    "field_id": "edge_preferences",
+    "name_ko": "Edge 설정 항목",
+    "value": "AirQualityDetector",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "edge_profile",
+    "name_ko": "Edge 드라이버 프로파일",
+    "value": "aqs-modular-temp-humidity",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
     "field_id": "measured_items",
     "name_ko": "측정 항목",
     "value": "PM2.5;CO2;온습도",
@@ -17571,127 +18906,183 @@
     "confidence": "high"
    }
   ],
-  "protocols": [],
+  "protocols": [
+   {
+    "protocol": "Matter over Thread",
+    "fields": [
+     {
+      "field_id": "vendor_id",
+      "name_ko": "Matter Vendor ID (VID)",
+      "value": "0x117C",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "product_id",
+      "name_ko": "Matter Product ID (PID)",
+      "value": "0x3001",
+      "unit": "-",
+      "confidence": "high"
+     }
+    ]
+   }
+  ],
   "capabilities": [
    {
     "id": "airQualityHealthConcern",
     "name": "Air Quality Health Concern",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "carbonDioxideHealthConcern",
     "name": "Carbon Dioxide Health Concern",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "carbonDioxideMeasurement",
     "name": "CO2 측정",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "carbonMonoxideHealthConcern",
     "name": "Carbon Monoxide Health Concern",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "carbonMonoxideMeasurement",
     "name": "Carbon Monoxide Measurement",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "dustHealthConcern",
     "name": "Dust Health Concern",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "dustSensor",
     "name": "미세먼지",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "fineDustHealthConcern",
     "name": "Fine Dust Health Concern",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "fineDustSensor",
+    "name": "Fine Dust Sensor",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "firmwareUpdate",
     "name": "펌웨어 업데이트",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "formaldehydeHealthConcern",
     "name": "Formaldehyde Health Concern",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "formaldehydeMeasurement",
     "name": "포름알데히드 측정",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "main",
+    "name": "main",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "nitrogenDioxideHealthConcern",
+    "name": "Nitrogen Dioxide Health Concern",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "nitrogenDioxideMeasurement",
     "name": "Nitrogen Dioxide Measurement",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "ozoneHealthConcern",
+    "name": "Ozone Health Concern",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "ozoneMeasurement",
     "name": "Ozone Measurement",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "radonHealthConcern",
+    "name": "Radon Health Concern",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "radonMeasurement",
     "name": "라돈 측정",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "relativeHumidityMeasurement",
     "name": "습도 측정",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "temperatureMeasurement",
     "name": "온도 측정",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "tvocHealthConcern",
+    "name": "Tvoc Health Concern",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "tvocMeasurement",
     "name": "TVOC 측정",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "veryFineDustHealthConcern",
     "name": "Very Fine Dust Health Concern",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "veryFineDustSensor",
     "name": "극초미세먼지",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -17855,6 +19246,27 @@
     "confidence": "medium"
    },
    {
+    "field_id": "edge_components",
+    "name_ko": "Edge 컴포넌트",
+    "value": "main;button2",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "edge_preferences",
+    "name_ko": "Edge 설정 항목",
+    "value": "RemoteController",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "edge_profile",
+    "name_ko": "Edge 드라이버 프로파일",
+    "value": "ikea-2-button-battery",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
     "field_id": "kinetic_power",
     "name_ko": "무전원(키네틱)",
     "value": "FALSE",
@@ -17898,28 +19310,48 @@
       "value": "1.4 (CSA 인증 기준, FW 1.9.15)",
       "unit": "-",
       "confidence": "medium"
+     },
+     {
+      "field_id": "vendor_id",
+      "name_ko": "Matter Vendor ID (VID)",
+      "value": "0x117C",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "product_id",
+      "name_ko": "Matter Product ID (PID)",
+      "value": "0x8001",
+      "unit": "-",
+      "confidence": "high"
      }
     ]
    }
   ],
   "capabilities": [
    {
+    "id": "battery",
+    "name": "배터리",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
     "id": "button",
     "name": "버튼",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "firmwareUpdate",
     "name": "펌웨어 업데이트",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -17975,6 +19407,27 @@
     "confidence": "medium"
    },
    {
+    "field_id": "edge_components",
+    "name_ko": "Edge 컴포넌트",
+    "value": "main;group2;group3",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "edge_preferences",
+    "name_ko": "Edge 설정 항목",
+    "value": "Button",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "edge_profile",
+    "name_ko": "Edge 드라이버 프로파일",
+    "value": "ikea-scroll",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
     "field_id": "kinetic_power",
     "name_ko": "무전원(키네틱)",
     "value": "FALSE",
@@ -18025,6 +19478,20 @@
       "value": "1.4 (CSA 인증 기준)",
       "unit": "-",
       "confidence": "medium"
+     },
+     {
+      "field_id": "vendor_id",
+      "name_ko": "Matter Vendor ID (VID)",
+      "value": "0x117C",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "product_id",
+      "name_ko": "Matter Product ID (PID)",
+      "value": "0x8000",
+      "unit": "-",
+      "confidence": "high"
      }
     ]
    }
@@ -18071,9 +19538,23 @@
  "ikea_dirigera_hub": {
   "specs": [
    {
+    "field_id": "adapter_included",
+    "name_ko": "어댑터 포함",
+    "value": "TRUE",
+    "unit": "",
+    "confidence": "medium"
+   },
+   {
     "field_id": "ai_motion_sensor",
     "name_ko": "AI 모션센서",
     "value": "FALSE",
+    "unit": "",
+    "confidence": "medium"
+   },
+   {
+    "field_id": "cable_included",
+    "name_ko": "케이블 포함",
+    "value": "TRUE",
     "unit": "",
     "confidence": "medium"
    },
@@ -18092,6 +19573,13 @@
     "confidence": "medium"
    },
    {
+    "field_id": "input_voltage_current",
+    "name_ko": "입력 전압/전류",
+    "value": "5V⎓2A (지역별 5V⎓1A 구성 있음)",
+    "unit": "",
+    "confidence": "medium"
+   },
+   {
     "field_id": "ir_learning",
     "name_ko": "IR 학습",
     "value": "FALSE",
@@ -18099,9 +19587,9 @@
     "confidence": "medium"
    },
    {
-    "field_id": "local_control",
-    "name_ko": "로컬 제어",
-    "value": "TRUE",
+    "field_id": "power_input_port",
+    "name_ko": "전원 입력 포트",
+    "value": "USB-C",
     "unit": "",
     "confidence": "medium"
    },
@@ -18111,28 +19599,9 @@
     "value": "USB",
     "unit": "",
     "confidence": "high"
-   },
-   {
-    "field_id": "supported_protocol",
-    "name_ko": "지원 프로토콜",
-    "value": "Zigbee;Thread;Matter",
-    "unit": "",
-    "confidence": "high"
    }
   ],
   "protocols": [
-   {
-    "protocol": "Thread",
-    "fields": [
-     {
-      "field_id": "border_router",
-      "name_ko": "Thread 보더라우터",
-      "value": "TRUE",
-      "unit": "-",
-      "confidence": "medium"
-     }
-    ]
-   },
    {
     "protocol": "Matter",
     "fields": [
@@ -18142,6 +19611,18 @@
       "value": "TRUE",
       "unit": "-",
       "confidence": "high"
+     }
+    ]
+   },
+   {
+    "protocol": "Thread",
+    "fields": [
+     {
+      "field_id": "border_router",
+      "name_ko": "Thread 보더라우터",
+      "value": "TRUE",
+      "unit": "-",
+      "confidence": "medium"
      }
     ]
    }
@@ -18275,6 +19756,20 @@
  "ikea_grillplats_plug_e2491": {
   "specs": [
    {
+    "field_id": "edge_preferences",
+    "name_ko": "Edge 설정 항목",
+    "value": "SmartPlug",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "edge_profile",
+    "name_ko": "Edge 드라이버 프로파일",
+    "value": "plug-power-energy-powerConsumption",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
     "field_id": "form_factor",
     "name_ko": "형태",
     "value": "플러그형",
@@ -18331,31 +19826,69 @@
     "confidence": "medium"
    }
   ],
-  "protocols": [],
+  "protocols": [
+   {
+    "protocol": "Matter over Thread",
+    "fields": [
+     {
+      "field_id": "vendor_id",
+      "name_ko": "Matter Vendor ID (VID)",
+      "value": "0x4476",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "product_id",
+      "name_ko": "Matter Product ID (PID)",
+      "value": "0x4096",
+      "unit": "-",
+      "confidence": "high"
+     }
+    ]
+   }
+  ],
   "capabilities": [
+   {
+    "id": "energyMeter",
+    "name": "에너지 측정",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
    {
     "id": "firmwareUpdate",
     "name": "펌웨어 업데이트",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "main",
+    "name": "main",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "powerConsumptionReport",
+    "name": "Power Consumption Report",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "powerMeter",
     "name": "전력 측정",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switch",
     "name": "전원",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -18841,6 +20374,20 @@
     "confidence": "high"
    },
    {
+    "field_id": "edge_preferences",
+    "name_ko": "Edge 설정 항목",
+    "value": "LeakSensor",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "edge_profile",
+    "name_ko": "Edge 드라이버 프로파일",
+    "value": "leak-battery",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
     "field_id": "freeze_alert",
     "name_ko": "동파 알림",
     "value": "FALSE",
@@ -18869,25 +20416,57 @@
     "confidence": "high"
    }
   ],
-  "protocols": [],
+  "protocols": [
+   {
+    "protocol": "Matter over Thread",
+    "fields": [
+     {
+      "field_id": "vendor_id",
+      "name_ko": "Matter Vendor ID (VID)",
+      "value": "0x117C",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "product_id",
+      "name_ko": "Matter Product ID (PID)",
+      "value": "0x8006",
+      "unit": "-",
+      "confidence": "high"
+     }
+    ]
+   }
+  ],
   "capabilities": [
    {
     "id": "battery",
     "name": "배터리",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "firmwareUpdate",
+    "name": "펌웨어 업데이트",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "main",
+    "name": "main",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "waterSensor",
     "name": "누수 감지",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -19608,6 +21187,20 @@
  "ikea_tofsmygga_plug": {
   "specs": [
    {
+    "field_id": "edge_preferences",
+    "name_ko": "Edge 설정 항목",
+    "value": "SmartPlug",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "edge_profile",
+    "name_ko": "Edge 드라이버 프로파일",
+    "value": "plug-power-energy-powerConsumption",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
     "field_id": "form_factor",
     "name_ko": "형태",
     "value": "플러그형",
@@ -19643,31 +21236,69 @@
     "confidence": "high"
    }
   ],
-  "protocols": [],
+  "protocols": [
+   {
+    "protocol": "Matter over Thread",
+    "fields": [
+     {
+      "field_id": "vendor_id",
+      "name_ko": "Matter Vendor ID (VID)",
+      "value": "0x4476",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "product_id",
+      "name_ko": "Matter Product ID (PID)",
+      "value": "0x4097",
+      "unit": "-",
+      "confidence": "high"
+     }
+    ]
+   }
+  ],
   "capabilities": [
+   {
+    "id": "energyMeter",
+    "name": "에너지 측정",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
    {
     "id": "firmwareUpdate",
     "name": "펌웨어 업데이트",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "main",
+    "name": "main",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "powerConsumptionReport",
+    "name": "Power Consumption Report",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "powerMeter",
     "name": "전력 측정",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switch",
     "name": "전원",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -20671,6 +22302,20 @@
     "confidence": "medium"
    },
    {
+    "field_id": "edge_preferences",
+    "name_ko": "Edge 설정 항목",
+    "value": "Light",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "edge_profile",
+    "name_ko": "Edge 드라이버 프로파일",
+    "value": "light-color-level",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
     "field_id": "form_factor",
     "name_ko": "형태",
     "value": "스탠드",
@@ -20708,7 +22353,7 @@
    {
     "field_id": "socket",
     "name_ko": "소켓 규격",
-    "value": "없음",
+    "value": "일체형",
     "unit": "",
     "confidence": "medium"
    }
@@ -20725,56 +22370,81 @@
       "confidence": "high"
      }
     ]
+   },
+   {
+    "protocol": "Matter over Thread",
+    "fields": [
+     {
+      "field_id": "vendor_id",
+      "name_ko": "Matter Vendor ID (VID)",
+      "value": "0x117C",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "product_id",
+      "name_ko": "Matter Product ID (PID)",
+      "value": "0x9010",
+      "unit": "-",
+      "confidence": "high"
+     }
+    ]
    }
   ],
   "capabilities": [
    {
     "id": "colorControl",
     "name": "색상",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "colorTemperature",
     "name": "색온도",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "firmwareUpdate",
     "name": "펌웨어 업데이트",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "main",
+    "name": "main",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "statelessColorTemperatureStep",
     "name": "Stateless Color Temperature Step",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "statelessSwitchLevelStep",
     "name": "Stateless Switch Level Step",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switch",
     "name": "전원",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switchLevel",
     "name": "레벨 조절",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -25501,6 +27171,13 @@
  "meross_power_strip_mss425fc": {
   "specs": [
    {
+    "field_id": "charging_standard",
+    "name_ko": "충전 표준",
+    "value": "USB PD",
+    "unit": "",
+    "confidence": "medium"
+   },
+   {
     "field_id": "form_factor",
     "name_ko": "형태",
     "value": "멀티탭",
@@ -25512,6 +27189,13 @@
     "name_ko": "콘센트 수",
     "value": "4",
     "unit": "개",
+    "confidence": "medium"
+   },
+   {
+    "field_id": "usb_output",
+    "name_ko": "USB 충전 출력",
+    "value": "USB-C PD 20W · USB 합계 5V⎓4.0A",
+    "unit": "",
     "confidence": "medium"
    },
    {
@@ -25621,13 +27305,6 @@
     "value": "TRUE",
     "unit": "",
     "confidence": "high"
-   },
-   {
-    "field_id": "water_resistance",
-    "name_ko": "방수 등급",
-    "value": "없음",
-    "unit": "",
-    "confidence": "medium"
    },
    {
     "field_id": "zone_count",
@@ -25878,6 +27555,18 @@
   ],
   "protocols": [
    {
+    "protocol": "Wi-Fi",
+    "fields": [
+     {
+      "field_id": "wifi_standard",
+      "name_ko": "Wi-Fi 규격",
+      "value": "Wi-Fi 4 (802.11b/g/n)",
+      "unit": "-",
+      "confidence": "medium"
+     }
+    ]
+   },
+   {
     "protocol": "Matter",
     "fields": [
      {
@@ -25899,18 +27588,6 @@
       "unit": "-",
       "confidence": "medium"
      },
-     {
-      "field_id": "wifi_standard",
-      "name_ko": "Wi-Fi 규격",
-      "value": "Wi-Fi 4 (802.11b/g/n)",
-      "unit": "-",
-      "confidence": "medium"
-     }
-    ]
-   },
-   {
-    "protocol": "Wi-Fi",
-    "fields": [
      {
       "field_id": "wifi_standard",
       "name_ko": "Wi-Fi 규격",
@@ -26125,11 +27802,11 @@
   ],
   "protocols": [
    {
-    "protocol": "Thread",
+    "protocol": "Matter",
     "fields": [
      {
-      "field_id": "border_router",
-      "name_ko": "Thread 보더라우터",
+      "field_id": "bridge",
+      "name_ko": "Matter 브리지",
       "value": "FALSE",
       "unit": "-",
       "confidence": "medium"
@@ -26137,11 +27814,11 @@
     ]
    },
    {
-    "protocol": "Matter",
+    "protocol": "Thread",
     "fields": [
      {
-      "field_id": "bridge",
-      "name_ko": "Matter 브리지",
+      "field_id": "border_router",
+      "name_ko": "Thread 보더라우터",
       "value": "FALSE",
       "unit": "-",
       "confidence": "medium"
@@ -27629,13 +29306,6 @@
     "value": "PIR",
     "unit": "",
     "confidence": "high"
-   },
-   {
-    "field_id": "water_resistance",
-    "name_ko": "방수 등급",
-    "value": "없음",
-    "unit": "",
-    "confidence": "medium"
    }
   ],
   "protocols": [
@@ -27960,7 +29630,7 @@
    {
     "field_id": "socket",
     "name_ko": "소켓 규격",
-    "value": "없음",
+    "value": "일체형",
     "unit": "",
     "confidence": "medium"
    },
@@ -28071,7 +29741,7 @@
    {
     "field_id": "socket",
     "name_ko": "소켓 규격",
-    "value": "없음",
+    "value": "일체형",
     "unit": "",
     "confidence": "medium"
    },
@@ -28187,6 +29857,20 @@
     "confidence": "medium"
    },
    {
+    "field_id": "edge_preferences",
+    "name_ko": "Edge 설정 항목",
+    "value": "Light",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "edge_profile",
+    "name_ko": "Edge 드라이버 프로파일",
+    "value": "light-color-level",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
     "field_id": "form_factor",
     "name_ko": "형태",
     "value": "전구",
@@ -28201,55 +29885,81 @@
     "confidence": "high"
    }
   ],
-  "protocols": [],
+  "protocols": [
+   {
+    "protocol": "Matter over Thread",
+    "fields": [
+     {
+      "field_id": "vendor_id",
+      "name_ko": "Matter Vendor ID (VID)",
+      "value": "0x115A",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "product_id",
+      "name_ko": "Matter Product ID (PID)",
+      "value": "0x0043",
+      "unit": "-",
+      "confidence": "high"
+     }
+    ]
+   }
+  ],
   "capabilities": [
    {
     "id": "colorControl",
     "name": "색상",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "colorTemperature",
     "name": "색온도",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "firmwareUpdate",
     "name": "펌웨어 업데이트",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "main",
+    "name": "main",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "statelessColorTemperatureStep",
     "name": "Stateless Color Temperature Step",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "statelessSwitchLevelStep",
     "name": "Stateless Switch Level Step",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switch",
     "name": "전원",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switchLevel",
     "name": "레벨 조절",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -28305,6 +30015,20 @@
     "confidence": "medium"
    },
    {
+    "field_id": "edge_preferences",
+    "name_ko": "Edge 설정 항목",
+    "value": "Light",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "edge_profile",
+    "name_ko": "Edge 드라이버 프로파일",
+    "value": "light-color-level",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
     "field_id": "form_factor",
     "name_ko": "형태",
     "value": "전구",
@@ -28319,55 +30043,81 @@
     "confidence": "high"
    }
   ],
-  "protocols": [],
+  "protocols": [
+   {
+    "protocol": "Matter over Thread",
+    "fields": [
+     {
+      "field_id": "vendor_id",
+      "name_ko": "Matter Vendor ID (VID)",
+      "value": "0x115A",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "product_id",
+      "name_ko": "Matter Product ID (PID)",
+      "value": "0x0043",
+      "unit": "-",
+      "confidence": "high"
+     }
+    ]
+   }
+  ],
   "capabilities": [
    {
     "id": "colorControl",
     "name": "색상",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "colorTemperature",
     "name": "색온도",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "firmwareUpdate",
     "name": "펌웨어 업데이트",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "main",
+    "name": "main",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "statelessColorTemperatureStep",
     "name": "Stateless Color Temperature Step",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "statelessSwitchLevelStep",
     "name": "Stateless Switch Level Step",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switch",
     "name": "전원",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switchLevel",
     "name": "레벨 조절",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -29608,32 +31358,61 @@
   ]
  },
  "netatmo_thermostat_hub": {
-  "specs": [],
-  "protocols": [],
+  "specs": [
+   {
+    "field_id": "edge_preferences",
+    "name_ko": "Edge 설정 항목",
+    "value": "Bridges",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "edge_profile",
+    "name_ko": "Edge 드라이버 프로파일",
+    "value": "matter-bridge",
+    "unit": "",
+    "confidence": "high"
+   }
+  ],
+  "protocols": [
+   {
+    "protocol": "Matter over Wi-Fi",
+    "fields": [
+     {
+      "field_id": "vendor_id",
+      "name_ko": "Matter Vendor ID (VID)",
+      "value": "0x1021",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "product_id",
+      "name_ko": "Matter Product ID (PID)",
+      "value": "0x0008",
+      "unit": "-",
+      "confidence": "high"
+     }
+    ]
+   }
+  ],
   "capabilities": [
    {
-    "id": "bridge",
-    "name": "브릿지",
-    "source": "wwst_news",
-    "confidence": "medium"
+    "id": "firmwareUpdate",
+    "name": "펌웨어 업데이트",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "main",
+    "name": "main",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "wwst_news",
-    "confidence": "medium"
-   },
-   {
-    "id": "temperatureMeasurement",
-    "name": "온도 측정",
-    "source": "wwst_news",
-    "confidence": "medium"
-   },
-   {
-    "id": "thermostatMode",
-    "name": "Thermostat Mode",
-    "source": "wwst_news",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -29866,13 +31645,6 @@
     "confidence": "medium"
    },
    {
-    "field_id": "product_id",
-    "name_ko": "Matter Product ID (PID)",
-    "value": "0x0892",
-    "unit": "-",
-    "confidence": "medium"
-   },
-   {
     "field_id": "scene_control",
     "name_ko": "씬 버튼",
     "value": "TRUE",
@@ -29884,13 +31656,6 @@
     "name_ko": "스마트 전구 모드",
     "value": "FALSE",
     "unit": "",
-    "confidence": "medium"
-   },
-   {
-    "field_id": "vendor_id",
-    "name_ko": "Matter Vendor ID (VID)",
-    "value": "0x1189",
-    "unit": "-",
     "confidence": "medium"
    }
   ],
@@ -29938,6 +31703,20 @@
  },
  "osram_matter_wall_switch_2g": {
   "specs": [
+   {
+    "field_id": "edge_preferences",
+    "name_ko": "Edge 설정 항목",
+    "value": "Switch",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "edge_profile",
+    "name_ko": "Edge 드라이버 프로파일",
+    "value": "switch-binary",
+    "unit": "",
+    "confidence": "high"
+   },
    {
     "field_id": "gang_count",
     "name_ko": "구수",
@@ -30002,25 +31781,51 @@
     "confidence": "medium"
    }
   ],
-  "protocols": [],
+  "protocols": [
+   {
+    "protocol": "Matter over Wi-Fi",
+    "fields": [
+     {
+      "field_id": "vendor_id",
+      "name_ko": "Matter Vendor ID (VID)",
+      "value": "0x1189",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "product_id",
+      "name_ko": "Matter Product ID (PID)",
+      "value": "0x0891",
+      "unit": "-",
+      "confidence": "high"
+     }
+    ]
+   }
+  ],
   "capabilities": [
    {
     "id": "firmwareUpdate",
     "name": "펌웨어 업데이트",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "main",
+    "name": "main",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switch",
     "name": "전원",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -30283,6 +32088,20 @@
  "philips_hue_bridge_pro": {
   "specs": [
    {
+    "field_id": "adapter_included",
+    "name_ko": "어댑터 포함",
+    "value": "TRUE",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "adapter_spec",
+    "name_ko": "AC/DC 어댑터 규격",
+    "value": "5V⎓1A",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
     "field_id": "ai_motion_sensor",
     "name_ko": "AI 모션센서",
     "value": "TRUE",
@@ -30304,16 +32123,16 @@
     "confidence": "medium"
    },
    {
+    "field_id": "input_voltage_current",
+    "name_ko": "입력 전압/전류",
+    "value": "5V⎓1A",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
     "field_id": "ir_learning",
     "name_ko": "IR 학습",
     "value": "FALSE",
-    "unit": "",
-    "confidence": "medium"
-   },
-   {
-    "field_id": "local_control",
-    "name_ko": "로컬 제어",
-    "value": "TRUE",
     "unit": "",
     "confidence": "medium"
    },
@@ -30325,10 +32144,17 @@
     "confidence": "high"
    },
    {
-    "field_id": "max_devices",
-    "name_ko": "최대 기기 수",
-    "value": "150",
+    "field_id": "max_lights",
+    "name_ko": "최대 조명 수",
+    "value": "150+",
     "unit": "개",
+    "confidence": "high"
+   },
+   {
+    "field_id": "power_input_port",
+    "name_ko": "전원 입력 포트",
+    "value": "USB-C",
+    "unit": "",
     "confidence": "high"
    },
    {
@@ -30344,28 +32170,9 @@
     "value": "500",
     "unit": "개",
     "confidence": "high"
-   },
-   {
-    "field_id": "supported_protocol",
-    "name_ko": "지원 프로토콜",
-    "value": "Zigbee;Matter",
-    "unit": "",
-    "confidence": "high"
    }
   ],
   "protocols": [
-   {
-    "protocol": "Thread",
-    "fields": [
-     {
-      "field_id": "border_router",
-      "name_ko": "Thread 보더라우터",
-      "value": "FALSE",
-      "unit": "-",
-      "confidence": "medium"
-     }
-    ]
-   },
    {
     "protocol": "Matter",
     "fields": [
@@ -30375,6 +32182,18 @@
       "value": "TRUE",
       "unit": "-",
       "confidence": "high"
+     }
+    ]
+   },
+   {
+    "protocol": "Thread",
+    "fields": [
+     {
+      "field_id": "border_router",
+      "name_ko": "Thread 보더라우터",
+      "value": "FALSE",
+      "unit": "-",
+      "confidence": "medium"
      }
     ]
    }
@@ -30432,6 +32251,20 @@
     "confidence": "high"
    },
    {
+    "field_id": "edge_preferences",
+    "name_ko": "Edge 설정 항목",
+    "value": "Light",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "edge_profile",
+    "name_ko": "Edge 드라이버 프로파일",
+    "value": "white-and-color-ambiance",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
     "field_id": "form_factor",
     "name_ko": "형태",
     "value": "light bar",
@@ -30469,7 +32302,7 @@
    {
     "field_id": "socket",
     "name_ko": "소켓 규격",
-    "value": "없음",
+    "value": "일체형",
     "unit": "",
     "confidence": "high"
    }
@@ -30499,50 +32332,56 @@
    {
     "id": "colorControl",
     "name": "색상",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "colorTemperature",
     "name": "색온도",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
-    "id": "firmwareUpdate",
-    "name": "펌웨어 업데이트",
-    "source": "type_profile",
-    "confidence": "medium"
+    "id": "main",
+    "name": "main",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "samsungim.hueSyncMode",
+    "name": "samsungim.hueSyncMode",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "statelessColorTemperatureStep",
     "name": "Stateless Color Temperature Step",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "statelessSwitchLevelStep",
     "name": "Stateless Switch Level Step",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switch",
     "name": "전원",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "switchLevel",
     "name": "레벨 조절",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -31628,6 +33467,13 @@
  "qingping_air_monitor_lite": {
   "specs": [
    {
+    "field_id": "adapter_included",
+    "name_ko": "어댑터 포함",
+    "value": "FALSE",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
     "field_id": "ai_air_score",
     "name_ko": "AI 공기질 점수/예측",
     "value": "FALSE",
@@ -31656,6 +33502,13 @@
     "confidence": "high"
    },
    {
+    "field_id": "cable_included",
+    "name_ko": "케이블 포함",
+    "value": "TRUE",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
     "field_id": "co2_range",
     "name_ko": "CO2 측정 범위",
     "value": "400-9999",
@@ -31666,6 +33519,13 @@
     "field_id": "display",
     "name_ko": "디스플레이",
     "value": "TRUE",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "input_voltage_current",
+    "name_ko": "입력 전압/전류",
+    "value": "5V⎓1A",
     "unit": "",
     "confidence": "high"
    },
@@ -31681,6 +33541,13 @@
     "name_ko": "PM2.5 측정 범위",
     "value": "0-500",
     "unit": "µg/m³",
+    "confidence": "high"
+   },
+   {
+    "field_id": "power_input_port",
+    "name_ko": "전원 입력 포트",
+    "value": "USB-C",
+    "unit": "",
     "confidence": "high"
    },
    {
@@ -31841,7 +33708,7 @@
    {
     "field_id": "actuator_type",
     "name_ko": "구동기 방식",
-    "value": "없음",
+    "value": "해당없음",
     "unit": "",
     "confidence": "medium"
    },
@@ -31979,9 +33846,23 @@
  "rightsitu_s09_tuya_ir_remote": {
   "specs": [
    {
+    "field_id": "adapter_included",
+    "name_ko": "어댑터 포함",
+    "value": "FALSE",
+    "unit": "",
+    "confidence": "medium"
+   },
+   {
     "field_id": "ai_auto_control",
     "name_ko": "AI 자동 제어/상태 추정",
     "value": "FALSE",
+    "unit": "",
+    "confidence": "medium"
+   },
+   {
+    "field_id": "cable_included",
+    "name_ko": "케이블 포함",
+    "value": "TRUE",
     "unit": "",
     "confidence": "medium"
    },
@@ -31996,6 +33877,20 @@
     "field_id": "illuminance_sensor",
     "name_ko": "조도 센서 내장",
     "value": "FALSE",
+    "unit": "",
+    "confidence": "medium"
+   },
+   {
+    "field_id": "input_voltage_current",
+    "name_ko": "입력 전압/전류",
+    "value": "5V⎓1A",
+    "unit": "",
+    "confidence": "medium"
+   },
+   {
+    "field_id": "power_input_port",
+    "name_ko": "전원 입력 포트",
+    "value": "마이크로5핀",
     "unit": "",
     "confidence": "medium"
    },
@@ -37945,6 +39840,13 @@
     "confidence": "high"
    },
    {
+    "field_id": "charging_standard",
+    "name_ko": "충전 표준",
+    "value": "USB PD",
+    "unit": "",
+    "confidence": "medium"
+   },
+   {
     "field_id": "hdr_format",
     "name_ko": "HDR 등급",
     "value": "HDR10",
@@ -38008,11 +39910,11 @@
     "confidence": "high"
    },
    {
-    "field_id": "usb_c_pd",
-    "name_ko": "USB-C 충전 출력",
-    "value": "65",
-    "unit": "W",
-    "confidence": "high"
+    "field_id": "usb_output",
+    "name_ko": "USB 충전 출력",
+    "value": "USB-C PD 65W",
+    "unit": "",
+    "confidence": "medium"
    }
   ],
   "protocols": [],
@@ -38566,13 +40468,6 @@
  "samsung_neo_qled_kq75qnc95afxkr": {
   "specs": [
    {
-    "field_id": "ai_automation",
-    "name_ko": "AI 자동화 추천",
-    "value": "TRUE",
-    "unit": "",
-    "confidence": "medium"
-   },
-   {
     "field_id": "ai_sound",
     "name_ko": "AI 사운드",
     "value": "TRUE",
@@ -38636,20 +40531,6 @@
     "confidence": "medium"
    },
    {
-    "field_id": "local_execution",
-    "name_ko": "로컬 실행",
-    "value": "TRUE",
-    "unit": "",
-    "confidence": "medium"
-   },
-   {
-    "field_id": "multi_admin",
-    "name_ko": "멀티 어드민",
-    "value": "TRUE",
-    "unit": "",
-    "confidence": "medium"
-   },
-   {
     "field_id": "panel_type",
     "name_ko": "패널",
     "value": "Neo QLED",
@@ -38657,16 +40538,16 @@
     "confidence": "medium"
    },
    {
-    "field_id": "power_source",
-    "name_ko": "전원",
-    "value": "어댑터",
+    "field_id": "power_input_port",
+    "name_ko": "전원 입력 포트",
+    "value": "AC직결",
     "unit": "",
     "confidence": "medium"
    },
    {
-    "field_id": "protocols",
-    "name_ko": "지원 프로토콜",
-    "value": "Zigbee;Thread;Matter;Bluetooth",
+    "field_id": "power_source",
+    "name_ko": "전원",
+    "value": "어댑터",
     "unit": "",
     "confidence": "medium"
    },
@@ -38720,18 +40601,6 @@
     ]
    },
    {
-    "protocol": "Thread",
-    "fields": [
-     {
-      "field_id": "border_router",
-      "name_ko": "Thread 보더라우터",
-      "value": "TRUE",
-      "unit": "-",
-      "confidence": "medium"
-     }
-    ]
-   },
-   {
     "protocol": "Matter",
     "fields": [
      {
@@ -38744,6 +40613,25 @@
      {
       "field_id": "controller",
       "name_ko": "Matter 컨트롤러",
+      "value": "TRUE",
+      "unit": "-",
+      "confidence": "medium"
+     },
+     {
+      "field_id": "multi_admin",
+      "name_ko": "멀티 어드민",
+      "value": "TRUE",
+      "unit": "",
+      "confidence": "medium"
+     }
+    ]
+   },
+   {
+    "protocol": "Thread",
+    "fields": [
+     {
+      "field_id": "border_router",
+      "name_ko": "Thread 보더라우터",
       "value": "TRUE",
       "unit": "-",
       "confidence": "medium"
@@ -39767,6 +41655,13 @@
     "confidence": "high"
    },
    {
+    "field_id": "charging_standard",
+    "name_ko": "충전 표준",
+    "value": "USB PD",
+    "unit": "",
+    "confidence": "medium"
+   },
+   {
     "field_id": "hdr_format",
     "name_ko": "HDR 등급",
     "value": "HDR10",
@@ -39830,11 +41725,11 @@
     "confidence": "high"
    },
    {
-    "field_id": "usb_c_pd",
-    "name_ko": "USB-C 충전 출력",
-    "value": "65",
-    "unit": "W",
-    "confidence": "high"
+    "field_id": "usb_output",
+    "name_ko": "USB 충전 출력",
+    "value": "USB-C PD 65W",
+    "unit": "",
+    "confidence": "medium"
    }
   ],
   "protocols": [
@@ -39908,6 +41803,13 @@
     "confidence": "high"
    },
    {
+    "field_id": "charging_standard",
+    "name_ko": "충전 표준",
+    "value": "USB PD",
+    "unit": "",
+    "confidence": "medium"
+   },
+   {
     "field_id": "hdr_format",
     "name_ko": "HDR 등급",
     "value": "HDR10",
@@ -39971,11 +41873,11 @@
     "confidence": "high"
    },
    {
-    "field_id": "usb_c_pd",
-    "name_ko": "USB-C 충전 출력",
-    "value": "65",
-    "unit": "W",
-    "confidence": "high"
+    "field_id": "usb_output",
+    "name_ko": "USB 충전 출력",
+    "value": "USB-C PD 65W",
+    "unit": "",
+    "confidence": "medium"
    }
   ],
   "protocols": [],
@@ -40022,6 +41924,13 @@
     "value": "250",
     "unit": "nit",
     "confidence": "high"
+   },
+   {
+    "field_id": "charging_standard",
+    "name_ko": "충전 표준",
+    "value": "USB PD",
+    "unit": "",
+    "confidence": "medium"
    },
    {
     "field_id": "hdr_format",
@@ -40087,11 +41996,11 @@
     "confidence": "high"
    },
    {
-    "field_id": "usb_c_pd",
-    "name_ko": "USB-C 충전 출력",
-    "value": "90",
-    "unit": "W",
-    "confidence": "high"
+    "field_id": "usb_output",
+    "name_ko": "USB 충전 출력",
+    "value": "USB-C PD 90W",
+    "unit": "",
+    "confidence": "medium"
    }
   ],
   "protocols": [],
@@ -40118,13 +42027,6 @@
  },
  "samsung_soundbar_hw_q990c": {
   "specs": [
-   {
-    "field_id": "ai_automation",
-    "name_ko": "AI 자동화 추천",
-    "value": "TRUE",
-    "unit": "",
-    "confidence": "medium"
-   },
    {
     "field_id": "ai_sound",
     "name_ko": "AI 사운드",
@@ -40189,20 +42091,6 @@
     "confidence": "medium"
    },
    {
-    "field_id": "local_execution",
-    "name_ko": "로컬 실행",
-    "value": "TRUE",
-    "unit": "",
-    "confidence": "medium"
-   },
-   {
-    "field_id": "multi_admin",
-    "name_ko": "멀티 어드민",
-    "value": "TRUE",
-    "unit": "",
-    "confidence": "medium"
-   },
-   {
     "field_id": "output",
     "name_ko": "출력",
     "value": "656W",
@@ -40210,16 +42098,16 @@
     "confidence": "high"
    },
    {
-    "field_id": "power_source",
-    "name_ko": "전원",
-    "value": "어댑터",
+    "field_id": "power_input_port",
+    "name_ko": "전원 입력 포트",
+    "value": "AC직결",
     "unit": "",
     "confidence": "medium"
    },
    {
-    "field_id": "protocols",
-    "name_ko": "지원 프로토콜",
-    "value": "Zigbee;Thread;Matter;Bluetooth",
+    "field_id": "power_source",
+    "name_ko": "전원",
+    "value": "어댑터",
     "unit": "",
     "confidence": "medium"
    },
@@ -40275,18 +42163,6 @@
   ],
   "protocols": [
    {
-    "protocol": "Thread",
-    "fields": [
-     {
-      "field_id": "border_router",
-      "name_ko": "Thread 보더라우터",
-      "value": "TRUE",
-      "unit": "-",
-      "confidence": "medium"
-     }
-    ]
-   },
-   {
     "protocol": "Matter",
     "fields": [
      {
@@ -40299,6 +42175,25 @@
      {
       "field_id": "controller",
       "name_ko": "Matter 컨트롤러",
+      "value": "TRUE",
+      "unit": "-",
+      "confidence": "medium"
+     },
+     {
+      "field_id": "multi_admin",
+      "name_ko": "멀티 어드민",
+      "value": "TRUE",
+      "unit": "",
+      "confidence": "medium"
+     }
+    ]
+   },
+   {
+    "protocol": "Thread",
+    "fields": [
+     {
+      "field_id": "border_router",
+      "name_ko": "Thread 보더라우터",
       "value": "TRUE",
       "unit": "-",
       "confidence": "medium"
@@ -40390,13 +42285,6 @@
  "samsung_soundbar_hw_q990f": {
   "specs": [
    {
-    "field_id": "ai_automation",
-    "name_ko": "AI 자동화 추천",
-    "value": "TRUE",
-    "unit": "",
-    "confidence": "medium"
-   },
-   {
     "field_id": "ai_sound",
     "name_ko": "AI 사운드",
     "value": "TRUE",
@@ -40460,20 +42348,6 @@
     "confidence": "medium"
    },
    {
-    "field_id": "local_execution",
-    "name_ko": "로컬 실행",
-    "value": "TRUE",
-    "unit": "",
-    "confidence": "medium"
-   },
-   {
-    "field_id": "multi_admin",
-    "name_ko": "멀티 어드민",
-    "value": "TRUE",
-    "unit": "",
-    "confidence": "medium"
-   },
-   {
     "field_id": "output",
     "name_ko": "출력",
     "value": "756W",
@@ -40481,16 +42355,16 @@
     "confidence": "high"
    },
    {
-    "field_id": "power_source",
-    "name_ko": "전원",
-    "value": "어댑터",
+    "field_id": "power_input_port",
+    "name_ko": "전원 입력 포트",
+    "value": "AC직결",
     "unit": "",
     "confidence": "medium"
    },
    {
-    "field_id": "protocols",
-    "name_ko": "지원 프로토콜",
-    "value": "Zigbee;Thread;Matter;Bluetooth",
+    "field_id": "power_source",
+    "name_ko": "전원",
+    "value": "어댑터",
     "unit": "",
     "confidence": "medium"
    },
@@ -40546,12 +42420,12 @@
   ],
   "protocols": [
    {
-    "protocol": "Thread",
+    "protocol": "Wi-Fi",
     "fields": [
      {
-      "field_id": "border_router",
-      "name_ko": "Thread 보더라우터",
-      "value": "TRUE",
+      "field_id": "wifi_standard",
+      "name_ko": "Wi-Fi 규격",
+      "value": "Wi-Fi 5 (802.11ac)",
       "unit": "-",
       "confidence": "medium"
      }
@@ -40573,16 +42447,23 @@
       "value": "TRUE",
       "unit": "-",
       "confidence": "medium"
+     },
+     {
+      "field_id": "multi_admin",
+      "name_ko": "멀티 어드민",
+      "value": "TRUE",
+      "unit": "",
+      "confidence": "medium"
      }
     ]
    },
    {
-    "protocol": "Wi-Fi",
+    "protocol": "Thread",
     "fields": [
      {
-      "field_id": "wifi_standard",
-      "name_ko": "Wi-Fi 규격",
-      "value": "Wi-Fi 5 (802.11ac)",
+      "field_id": "border_router",
+      "name_ko": "Thread 보더라우터",
+      "value": "TRUE",
       "unit": "-",
       "confidence": "medium"
      }
@@ -42543,7 +44424,7 @@
    {
     "field_id": "actuator_type",
     "name_ko": "구동기 방식",
-    "value": "없음",
+    "value": "해당없음",
     "unit": "",
     "confidence": "medium"
    },
@@ -43001,13 +44882,6 @@
     "value": "CSM-300ZB_V2",
     "unit": "",
     "confidence": "high"
-   },
-   {
-    "field_id": "water_resistance",
-    "name_ko": "방수 등급",
-    "value": "없음",
-    "unit": "",
-    "confidence": "medium"
    }
   ],
   "protocols": [
@@ -43708,7 +45582,7 @@
    {
     "field_id": "actuator_type",
     "name_ko": "구동기 방식",
-    "value": "없음",
+    "value": "해당없음",
     "unit": "",
     "confidence": "medium"
    },
@@ -44006,13 +45880,6 @@
     "value": "TRUE",
     "unit": "",
     "confidence": "medium"
-   },
-   {
-    "field_id": "water_resistance",
-    "name_ko": "방수 등급",
-    "value": "없음",
-    "unit": "",
-    "confidence": "medium"
    }
   ],
   "protocols": [],
@@ -44104,13 +45971,6 @@
     "value": "TRUE",
     "unit": "",
     "confidence": "medium"
-   },
-   {
-    "field_id": "water_resistance",
-    "name_ko": "방수 등급",
-    "value": "없음",
-    "unit": "",
-    "confidence": "medium"
    }
   ],
   "protocols": [],
@@ -44164,7 +46024,7 @@
    {
     "field_id": "actuator_type",
     "name_ko": "구동기 방식",
-    "value": "없음",
+    "value": "해당없음",
     "unit": "",
     "confidence": "medium"
    },
@@ -44277,7 +46137,7 @@
    {
     "field_id": "actuator_type",
     "name_ko": "구동기 방식",
-    "value": "없음",
+    "value": "해당없음",
     "unit": "",
     "confidence": "medium"
    },
@@ -44383,7 +46243,7 @@
    {
     "field_id": "actuator_type",
     "name_ko": "구동기 방식",
-    "value": "없음",
+    "value": "해당없음",
     "unit": "",
     "confidence": "medium"
    },
@@ -44489,7 +46349,7 @@
    {
     "field_id": "actuator_type",
     "name_ko": "구동기 방식",
-    "value": "없음",
+    "value": "해당없음",
     "unit": "",
     "confidence": "medium"
    },
@@ -46539,7 +48399,7 @@
    {
     "field_id": "actuator_type",
     "name_ko": "구동기 방식",
-    "value": "없음",
+    "value": "해당없음",
     "unit": "",
     "confidence": "medium"
    },
@@ -46652,7 +48512,7 @@
    {
     "field_id": "actuator_type",
     "name_ko": "구동기 방식",
-    "value": "없음",
+    "value": "해당없음",
     "unit": "",
     "confidence": "medium"
    },
@@ -46751,7 +48611,7 @@
    {
     "field_id": "actuator_type",
     "name_ko": "구동기 방식",
-    "value": "없음",
+    "value": "해당없음",
     "unit": "",
     "confidence": "medium"
    },
@@ -47464,7 +49324,7 @@
     "name_ko": "케이블 포함",
     "value": "TRUE",
     "unit": "",
-    "confidence": "high"
+    "confidence": "medium"
    },
    {
     "field_id": "connection",
@@ -47481,9 +49341,9 @@
     "confidence": "high"
    },
    {
-    "field_id": "local_automation",
-    "name_ko": "로컬 자동화",
-    "value": "TRUE",
+    "field_id": "power_input_port",
+    "name_ko": "전원 입력 포트",
+    "value": "USB-A(동글)",
     "unit": "",
     "confidence": "medium"
    },
@@ -47493,20 +49353,6 @@
     "value": "USB",
     "unit": "",
     "confidence": "high"
-   },
-   {
-    "field_id": "supported_protocol",
-    "name_ko": "지원 프로토콜",
-    "value": "Zigbee",
-    "unit": "",
-    "confidence": "high"
-   },
-   {
-    "field_id": "usb_connector",
-    "name_ko": "USB 규격",
-    "value": "USB-A",
-    "unit": "",
-    "confidence": "medium"
    }
   ],
   "protocols": [
@@ -47558,6 +49404,30 @@
     ]
    },
    {
+    "protocol": "Z-Wave",
+    "fields": [
+     {
+      "field_id": "protocol_version",
+      "name_ko": "프로토콜 버전",
+      "value": "FALSE",
+      "unit": "-",
+      "confidence": "high"
+     }
+    ]
+   },
+   {
+    "protocol": "Matter",
+    "fields": [
+     {
+      "field_id": "controller",
+      "name_ko": "Matter 컨트롤러",
+      "value": "TRUE",
+      "unit": "-",
+      "confidence": "medium"
+     }
+    ]
+   },
+   {
     "protocol": "Thread",
     "fields": [
      {
@@ -47601,30 +49471,6 @@
       "value": "TRUE",
       "unit": "-",
       "confidence": "medium"
-     }
-    ]
-   },
-   {
-    "protocol": "Matter",
-    "fields": [
-     {
-      "field_id": "controller",
-      "name_ko": "Matter 컨트롤러",
-      "value": "TRUE",
-      "unit": "-",
-      "confidence": "medium"
-     }
-    ]
-   },
-   {
-    "protocol": "Z-Wave",
-    "fields": [
-     {
-      "field_id": "protocol_version",
-      "name_ko": "프로토콜 버전",
-      "value": "FALSE",
-      "unit": "-",
-      "confidence": "high"
      }
     ]
    }
@@ -47822,9 +49668,16 @@
  "smartthings_hub_v2": {
   "specs": [
    {
-    "field_id": "ai_automation",
-    "name_ko": "AI 자동화 추천",
+    "field_id": "adapter_included",
+    "name_ko": "어댑터 포함",
     "value": "TRUE",
+    "unit": "",
+    "confidence": "medium"
+   },
+   {
+    "field_id": "adapter_spec",
+    "name_ko": "AC/DC 어댑터 규격",
+    "value": "5V⎓2A",
     "unit": "",
     "confidence": "medium"
    },
@@ -47843,6 +49696,13 @@
     "confidence": "medium"
    },
    {
+    "field_id": "input_voltage_current",
+    "name_ko": "입력 전압/전류",
+    "value": "5V⎓2A",
+    "unit": "",
+    "confidence": "medium"
+   },
+   {
     "field_id": "ir_control",
     "name_ko": "IR 제어 내장",
     "value": "FALSE",
@@ -47850,16 +49710,9 @@
     "confidence": "medium"
    },
    {
-    "field_id": "local_execution",
-    "name_ko": "로컬 실행",
-    "value": "TRUE",
-    "unit": "",
-    "confidence": "high"
-   },
-   {
-    "field_id": "multi_admin",
-    "name_ko": "멀티 어드민",
-    "value": "TRUE",
+    "field_id": "power_input_port",
+    "name_ko": "전원 입력 포트",
+    "value": "DC잭",
     "unit": "",
     "confidence": "medium"
    },
@@ -47869,13 +49722,6 @@
     "value": "어댑터",
     "unit": "",
     "confidence": "high"
-   },
-   {
-    "field_id": "protocols",
-    "name_ko": "지원 프로토콜",
-    "value": "Zigbee;Z-Wave;Matter;Bluetooth",
-    "unit": "",
-    "confidence": "medium"
    },
    {
     "field_id": "retail_manufacturer",
@@ -47894,18 +49740,6 @@
   ],
   "protocols": [
    {
-    "protocol": "Thread",
-    "fields": [
-     {
-      "field_id": "border_router",
-      "name_ko": "Thread 보더라우터",
-      "value": "FALSE",
-      "unit": "-",
-      "confidence": "high"
-     }
-    ]
-   },
-   {
     "protocol": "Matter",
     "fields": [
      {
@@ -47919,6 +49753,25 @@
       "field_id": "controller",
       "name_ko": "Matter 컨트롤러",
       "value": "TRUE",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "multi_admin",
+      "name_ko": "멀티 어드민",
+      "value": "TRUE",
+      "unit": "",
+      "confidence": "medium"
+     }
+    ]
+   },
+   {
+    "protocol": "Thread",
+    "fields": [
+     {
+      "field_id": "border_router",
+      "name_ko": "Thread 보더라우터",
+      "value": "FALSE",
       "unit": "-",
       "confidence": "high"
      }
@@ -47979,9 +49832,16 @@
  "smartthings_hub_v3": {
   "specs": [
    {
-    "field_id": "ai_automation",
-    "name_ko": "AI 자동화 추천",
+    "field_id": "adapter_included",
+    "name_ko": "어댑터 포함",
     "value": "TRUE",
+    "unit": "",
+    "confidence": "medium"
+   },
+   {
+    "field_id": "adapter_spec",
+    "name_ko": "AC/DC 어댑터 규격",
+    "value": "5V⎓2A",
     "unit": "",
     "confidence": "medium"
    },
@@ -48000,6 +49860,13 @@
     "confidence": "high"
    },
    {
+    "field_id": "input_voltage_current",
+    "name_ko": "입력 전압/전류",
+    "value": "5V⎓2A",
+    "unit": "",
+    "confidence": "medium"
+   },
+   {
     "field_id": "ir_control",
     "name_ko": "IR 제어 내장",
     "value": "FALSE",
@@ -48007,16 +49874,9 @@
     "confidence": "medium"
    },
    {
-    "field_id": "local_execution",
-    "name_ko": "로컬 실행",
-    "value": "TRUE",
-    "unit": "",
-    "confidence": "high"
-   },
-   {
-    "field_id": "multi_admin",
-    "name_ko": "멀티 어드민",
-    "value": "TRUE",
+    "field_id": "power_input_port",
+    "name_ko": "전원 입력 포트",
+    "value": "DC잭",
     "unit": "",
     "confidence": "medium"
    },
@@ -48028,18 +49888,18 @@
     "confidence": "high"
    },
    {
-    "field_id": "protocols",
-    "name_ko": "지원 프로토콜",
-    "value": "Zigbee;Z-Wave;Thread;Matter",
-    "unit": "",
-    "confidence": "high"
-   },
-   {
     "field_id": "retail_model_code",
     "name_ko": "판매 모델코드",
     "value": "IM6001-V3P01",
     "unit": "",
     "confidence": "high"
+   },
+   {
+    "field_id": "usb_output",
+    "name_ko": "USB 충전 출력",
+    "value": "USB-A 5V⎓2A",
+    "unit": "",
+    "confidence": "medium"
    }
   ],
   "protocols": [
@@ -48077,33 +49937,28 @@
     ]
    },
    {
-    "protocol": "Thread",
+    "protocol": "Z-Wave",
     "fields": [
      {
-      "field_id": "border_router",
-      "name_ko": "Thread 보더라우터",
-      "value": "TRUE",
-      "unit": "-",
+      "field_id": "tx_power_dbm",
+      "name_ko": "송신 출력",
+      "value": "6.28 (manual max output)",
+      "unit": "dBm",
       "confidence": "medium"
-     }
-    ]
-   },
-   {
-    "protocol": "Matter",
-    "fields": [
+     },
      {
-      "field_id": "bridge",
-      "name_ko": "Matter 브리지",
-      "value": "FALSE",
+      "field_id": "frequency_band",
+      "name_ko": "주파수 대역",
+      "value": "868.400 / 868.420 / 869.850 MHz (EU 모델 기준)",
       "unit": "-",
       "confidence": "medium"
      },
      {
-      "field_id": "controller",
-      "name_ko": "Matter 컨트롤러",
-      "value": "TRUE",
+      "field_id": "zwave_version",
+      "name_ko": "Z-Wave 세대",
+      "value": "500 시리즈 (SD3503 플랫폼)",
       "unit": "-",
-      "confidence": "high"
+      "confidence": "medium"
      }
     ]
    },
@@ -48134,6 +49989,44 @@
     ]
    },
    {
+    "protocol": "Matter",
+    "fields": [
+     {
+      "field_id": "bridge",
+      "name_ko": "Matter 브리지",
+      "value": "FALSE",
+      "unit": "-",
+      "confidence": "medium"
+     },
+     {
+      "field_id": "controller",
+      "name_ko": "Matter 컨트롤러",
+      "value": "TRUE",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "multi_admin",
+      "name_ko": "멀티 어드민",
+      "value": "TRUE",
+      "unit": "",
+      "confidence": "medium"
+     }
+    ]
+   },
+   {
+    "protocol": "Thread",
+    "fields": [
+     {
+      "field_id": "border_router",
+      "name_ko": "Thread 보더라우터",
+      "value": "TRUE",
+      "unit": "-",
+      "confidence": "medium"
+     }
+    ]
+   },
+   {
     "protocol": "Bluetooth",
     "fields": [
      {
@@ -48147,32 +50040,6 @@
       "field_id": "frequency_band",
       "name_ko": "주파수 대역",
       "value": "2402-2480 MHz",
-      "unit": "-",
-      "confidence": "medium"
-     }
-    ]
-   },
-   {
-    "protocol": "Z-Wave",
-    "fields": [
-     {
-      "field_id": "tx_power_dbm",
-      "name_ko": "송신 출력",
-      "value": "6.28 (manual max output)",
-      "unit": "dBm",
-      "confidence": "medium"
-     },
-     {
-      "field_id": "frequency_band",
-      "name_ko": "주파수 대역",
-      "value": "868.400 / 868.420 / 869.850 MHz (EU 모델 기준)",
-      "unit": "-",
-      "confidence": "medium"
-     },
-     {
-      "field_id": "zwave_version",
-      "name_ko": "Z-Wave 세대",
-      "value": "500 시리즈 (SD3503 플랫폼)",
       "unit": "-",
       "confidence": "medium"
      }
@@ -48191,9 +50058,16 @@
  "smartthings_hub_v4": {
   "specs": [
    {
-    "field_id": "ai_automation",
-    "name_ko": "AI 자동화 추천",
+    "field_id": "adapter_included",
+    "name_ko": "어댑터 포함",
     "value": "TRUE",
+    "unit": "",
+    "confidence": "medium"
+   },
+   {
+    "field_id": "adapter_spec",
+    "name_ko": "AC/DC 어댑터 규격",
+    "value": "5V⎓2A",
     "unit": "",
     "confidence": "medium"
    },
@@ -48205,11 +50079,25 @@
     "confidence": "medium"
    },
    {
+    "field_id": "cable_included",
+    "name_ko": "케이블 포함",
+    "value": "TRUE",
+    "unit": "",
+    "confidence": "medium"
+   },
+   {
     "field_id": "connection",
     "name_ko": "연결 방식",
     "value": "유선LAN;Wi-Fi",
     "unit": "",
     "confidence": "high"
+   },
+   {
+    "field_id": "input_voltage_current",
+    "name_ko": "입력 전압/전류",
+    "value": "5V⎓2A",
+    "unit": "",
+    "confidence": "medium"
    },
    {
     "field_id": "ir_control",
@@ -48219,23 +50107,16 @@
     "confidence": "medium"
    },
    {
-    "field_id": "local_execution",
-    "name_ko": "로컬 실행",
-    "value": "TRUE",
-    "unit": "",
-    "confidence": "medium"
-   },
-   {
-    "field_id": "max_devices",
-    "name_ko": "최대 기기 수",
+    "field_id": "max_zigbee_devices",
+    "name_ko": "최대 Zigbee 기기 수",
     "value": "150",
     "unit": "개",
     "confidence": "medium"
    },
    {
-    "field_id": "multi_admin",
-    "name_ko": "멀티 어드민",
-    "value": "TRUE",
+    "field_id": "power_input_port",
+    "name_ko": "전원 입력 포트",
+    "value": "USB-C",
     "unit": "",
     "confidence": "medium"
    },
@@ -48243,13 +50124,6 @@
     "field_id": "power_source",
     "name_ko": "전원",
     "value": "USB",
-    "unit": "",
-    "confidence": "medium"
-   },
-   {
-    "field_id": "protocols",
-    "name_ko": "지원 프로토콜",
-    "value": "Zigbee;Thread;Matter;Bluetooth",
     "unit": "",
     "confidence": "medium"
    },
@@ -48275,18 +50149,6 @@
     ]
    },
    {
-    "protocol": "Thread",
-    "fields": [
-     {
-      "field_id": "border_router",
-      "name_ko": "Thread 보더라우터",
-      "value": "TRUE",
-      "unit": "-",
-      "confidence": "medium"
-     }
-    ]
-   },
-   {
     "protocol": "Matter",
     "fields": [
      {
@@ -48302,6 +50164,25 @@
       "value": "TRUE",
       "unit": "-",
       "confidence": "high"
+     },
+     {
+      "field_id": "multi_admin",
+      "name_ko": "멀티 어드민",
+      "value": "TRUE",
+      "unit": "",
+      "confidence": "medium"
+     }
+    ]
+   },
+   {
+    "protocol": "Thread",
+    "fields": [
+     {
+      "field_id": "border_router",
+      "name_ko": "Thread 보더라우터",
+      "value": "TRUE",
+      "unit": "-",
+      "confidence": "medium"
      }
     ]
    }
@@ -48411,13 +50292,6 @@
     "field_id": "pet_mode",
     "name_ko": "반려동물 모드",
     "value": "FALSE",
-    "unit": "",
-    "confidence": "medium"
-   },
-   {
-    "field_id": "water_resistance",
-    "name_ko": "방수 등급",
-    "value": "없음",
     "unit": "",
     "confidence": "medium"
    }
@@ -48611,11 +50485,11 @@
  "smartthings_station": {
   "specs": [
    {
-    "field_id": "ai_automation",
-    "name_ko": "AI 자동화 추천",
-    "value": "TRUE",
+    "field_id": "adapter_spec",
+    "name_ko": "AC/DC 어댑터 규격",
+    "value": "25W PD (9V⎓2.77A) 권장 · 구성품은 SKU별 상이",
     "unit": "",
-    "confidence": "medium"
+    "confidence": "high"
    },
    {
     "field_id": "ai_charging",
@@ -48632,6 +50506,20 @@
     "confidence": "medium"
    },
    {
+    "field_id": "cable_included",
+    "name_ko": "케이블 포함",
+    "value": "TRUE",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "charging_standard",
+    "name_ko": "충전 표준",
+    "value": "USB PD;Qi",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
     "field_id": "connection",
     "name_ko": "연결 방식",
     "value": "Wi-Fi",
@@ -48641,9 +50529,9 @@
    {
     "field_id": "cooling_type",
     "name_ko": "냉각 방식",
-    "value": "없음",
+    "value": "팬",
     "unit": "",
-    "confidence": "medium"
+    "confidence": "high"
    },
    {
     "field_id": "dimming_control",
@@ -48667,6 +50555,13 @@
     "confidence": "medium"
    },
    {
+    "field_id": "fan_cooling",
+    "name_ko": "냉각 팬",
+    "value": "TRUE",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
     "field_id": "form_factor",
     "name_ko": "형태",
     "value": "패드",
@@ -48674,11 +50569,11 @@
     "confidence": "medium"
    },
    {
-    "field_id": "input_port",
-    "name_ko": "입력 포트",
-    "value": "USB-C",
+    "field_id": "input_voltage_current",
+    "name_ko": "입력 전압/전류",
+    "value": "9V⎓2.77A (25W, 고속 무선충전 2.0 기준)",
     "unit": "",
-    "confidence": "medium"
+    "confidence": "high"
    },
    {
     "field_id": "ir_control",
@@ -48702,13 +50597,6 @@
     "confidence": "medium"
    },
    {
-    "field_id": "local_execution",
-    "name_ko": "로컬 실행",
-    "value": "TRUE",
-    "unit": "",
-    "confidence": "medium"
-   },
-   {
     "field_id": "magnetic_alignment",
     "name_ko": "자석 정렬",
     "value": "FALSE",
@@ -48716,11 +50604,11 @@
     "confidence": "medium"
    },
    {
-    "field_id": "multi_admin",
-    "name_ko": "멀티 어드민",
-    "value": "TRUE",
+    "field_id": "power_input_port",
+    "name_ko": "전원 입력 포트",
+    "value": "USB-C",
     "unit": "",
-    "confidence": "medium"
+    "confidence": "high"
    },
    {
     "field_id": "power_source",
@@ -48730,17 +50618,17 @@
     "confidence": "high"
    },
    {
-    "field_id": "protocols",
-    "name_ko": "지원 프로토콜",
-    "value": "Zigbee;Thread;Matter;Bluetooth",
-    "unit": "",
-    "confidence": "high"
-   },
-   {
     "field_id": "retail_model_code",
     "name_ko": "판매 모델코드",
     "value": "EP-P9500",
     "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "wireless_charge_power",
+    "name_ko": "무선충전 출력",
+    "value": "15",
+    "unit": "W",
     "confidence": "high"
    }
   ],
@@ -48773,58 +50661,6 @@
       "field_id": "manufacturer_name",
       "name_ko": "Zigbee Manufacturer Name",
       "value": "Samsung Electronics",
-      "unit": "-",
-      "confidence": "high"
-     }
-    ]
-   },
-   {
-    "protocol": "Thread",
-    "fields": [
-     {
-      "field_id": "antenna_type",
-      "name_ko": "안테나 형식",
-      "value": "내장",
-      "unit": "-",
-      "confidence": "medium"
-     },
-     {
-      "field_id": "tx_power_dbm",
-      "name_ko": "송신 출력",
-      "value": "18.98 (grant max conducted, 0.079 W 환산)",
-      "unit": "dBm",
-      "confidence": "medium"
-     },
-     {
-      "field_id": "frequency_band",
-      "name_ko": "주파수 대역",
-      "value": "2405-2480 MHz (Zigbee와 동일 802.15.4 라디오)",
-      "unit": "-",
-      "confidence": "medium"
-     },
-     {
-      "field_id": "border_router",
-      "name_ko": "Thread 보더라우터",
-      "value": "TRUE",
-      "unit": "-",
-      "confidence": "medium"
-     }
-    ]
-   },
-   {
-    "protocol": "Matter",
-    "fields": [
-     {
-      "field_id": "bridge",
-      "name_ko": "Matter 브리지",
-      "value": "FALSE",
-      "unit": "-",
-      "confidence": "medium"
-     },
-     {
-      "field_id": "controller",
-      "name_ko": "Matter 컨트롤러",
-      "value": "TRUE",
       "unit": "-",
       "confidence": "high"
      }
@@ -48865,6 +50701,65 @@
       "field_id": "wifi_standard",
       "name_ko": "Wi-Fi 규격",
       "value": "Wi-Fi 5 (802.11a/b/g/n/ac)",
+      "unit": "-",
+      "confidence": "medium"
+     }
+    ]
+   },
+   {
+    "protocol": "Matter",
+    "fields": [
+     {
+      "field_id": "bridge",
+      "name_ko": "Matter 브리지",
+      "value": "FALSE",
+      "unit": "-",
+      "confidence": "medium"
+     },
+     {
+      "field_id": "controller",
+      "name_ko": "Matter 컨트롤러",
+      "value": "TRUE",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "multi_admin",
+      "name_ko": "멀티 어드민",
+      "value": "TRUE",
+      "unit": "",
+      "confidence": "medium"
+     }
+    ]
+   },
+   {
+    "protocol": "Thread",
+    "fields": [
+     {
+      "field_id": "antenna_type",
+      "name_ko": "안테나 형식",
+      "value": "내장",
+      "unit": "-",
+      "confidence": "medium"
+     },
+     {
+      "field_id": "tx_power_dbm",
+      "name_ko": "송신 출력",
+      "value": "18.98 (grant max conducted, 0.079 W 환산)",
+      "unit": "dBm",
+      "confidence": "medium"
+     },
+     {
+      "field_id": "frequency_band",
+      "name_ko": "주파수 대역",
+      "value": "2405-2480 MHz (Zigbee와 동일 802.15.4 라디오)",
+      "unit": "-",
+      "confidence": "medium"
+     },
+     {
+      "field_id": "border_router",
+      "name_ko": "Thread 보더라우터",
+      "value": "TRUE",
       "unit": "-",
       "confidence": "medium"
      }
@@ -50292,13 +52187,6 @@
     "value": "FALSE",
     "unit": "",
     "confidence": "medium"
-   },
-   {
-    "field_id": "water_resistance",
-    "name_ko": "방수 등급",
-    "value": "없음",
-    "unit": "",
-    "confidence": "medium"
    }
   ],
   "protocols": [
@@ -50433,13 +52321,6 @@
     "value": "PIR",
     "unit": "",
     "confidence": "high"
-   },
-   {
-    "field_id": "water_resistance",
-    "name_ko": "방수 등급",
-    "value": "없음",
-    "unit": "",
-    "confidence": "medium"
    }
   ],
   "protocols": [
@@ -50905,13 +52786,6 @@
     "value": "TRUE",
     "unit": "",
     "confidence": "high"
-   },
-   {
-    "field_id": "water_resistance",
-    "name_ko": "방수 등급",
-    "value": "없음",
-    "unit": "",
-    "confidence": "medium"
    },
    {
     "field_id": "zone_count",
@@ -51420,11 +53294,32 @@
  "switchbot_hub2": {
   "specs": [
    {
+    "field_id": "adapter_included",
+    "name_ko": "어댑터 포함",
+    "value": "TRUE",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "adapter_spec",
+    "name_ko": "AC/DC 어댑터 규격",
+    "value": "5V⎓2A",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
     "field_id": "ai_motion_sensor",
     "name_ko": "AI 모션센서",
     "value": "FALSE",
     "unit": "",
     "confidence": "medium"
+   },
+   {
+    "field_id": "cable_included",
+    "name_ko": "케이블 포함",
+    "value": "TRUE",
+    "unit": "",
+    "confidence": "high"
    },
    {
     "field_id": "connection",
@@ -51441,6 +53336,13 @@
     "confidence": "medium"
    },
    {
+    "field_id": "input_voltage_current",
+    "name_ko": "입력 전압/전류",
+    "value": "5V⎓2A",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
     "field_id": "ir_learning",
     "name_ko": "IR 학습",
     "value": "TRUE",
@@ -51448,11 +53350,11 @@
     "confidence": "medium"
    },
    {
-    "field_id": "local_control",
-    "name_ko": "로컬 제어",
-    "value": "TRUE",
+    "field_id": "power_input_port",
+    "name_ko": "전원 입력 포트",
+    "value": "USB-C",
     "unit": "",
-    "confidence": "medium"
+    "confidence": "high"
    },
    {
     "field_id": "power_source",
@@ -51460,52 +53362,9 @@
     "value": "USB",
     "unit": "",
     "confidence": "high"
-   },
-   {
-    "field_id": "supported_protocol",
-    "name_ko": "지원 프로토콜",
-    "value": "Matter;IR",
-    "unit": "",
-    "confidence": "high"
    }
   ],
   "protocols": [
-   {
-    "protocol": "Thread",
-    "fields": [
-     {
-      "field_id": "border_router",
-      "name_ko": "Thread 보더라우터",
-      "value": "FALSE",
-      "unit": "-",
-      "confidence": "medium"
-     }
-    ]
-   },
-   {
-    "protocol": "Matter",
-    "fields": [
-     {
-      "field_id": "bridge",
-      "name_ko": "Matter 브리지",
-      "value": "TRUE",
-      "unit": "-",
-      "confidence": "high"
-     }
-    ]
-   },
-   {
-    "protocol": "Matter over Wi-Fi",
-    "fields": [
-     {
-      "field_id": "wifi_standard",
-      "name_ko": "Wi-Fi 규격",
-      "value": "Wi-Fi 4 (802.11b/g/n)",
-      "unit": "-",
-      "confidence": "high"
-     }
-    ]
-   },
    {
     "protocol": "Wi-Fi",
     "fields": [
@@ -51543,6 +53402,42 @@
       "value": "Wi-Fi 4 (802.11b/g/n)",
       "unit": "-",
       "confidence": "high"
+     }
+    ]
+   },
+   {
+    "protocol": "Matter",
+    "fields": [
+     {
+      "field_id": "bridge",
+      "name_ko": "Matter 브리지",
+      "value": "TRUE",
+      "unit": "-",
+      "confidence": "high"
+     }
+    ]
+   },
+   {
+    "protocol": "Matter over Wi-Fi",
+    "fields": [
+     {
+      "field_id": "wifi_standard",
+      "name_ko": "Wi-Fi 규격",
+      "value": "Wi-Fi 4 (802.11b/g/n)",
+      "unit": "-",
+      "confidence": "high"
+     }
+    ]
+   },
+   {
+    "protocol": "Thread",
+    "fields": [
+     {
+      "field_id": "border_router",
+      "name_ko": "Thread 보더라우터",
+      "value": "FALSE",
+      "unit": "-",
+      "confidence": "medium"
      }
     ]
    },
@@ -51649,7 +53544,7 @@
    {
     "field_id": "socket",
     "name_ko": "소켓 규격",
-    "value": "없음",
+    "value": "일체형",
     "unit": "",
     "confidence": "high"
    },
@@ -51714,32 +53609,103 @@
   ]
  },
  "taruie_ac_remote_te_acrt_jp": {
-  "specs": [],
-  "protocols": [],
+  "specs": [
+   {
+    "field_id": "edge_preferences",
+    "name_ko": "Edge 설정 항목",
+    "value": "Thermostat",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "edge_profile",
+    "name_ko": "Edge 드라이버 프로파일",
+    "value": "thermostat-humidity",
+    "unit": "",
+    "confidence": "high"
+   }
+  ],
+  "protocols": [
+   {
+    "protocol": "Matter over Thread",
+    "fields": [
+     {
+      "field_id": "vendor_id",
+      "name_ko": "Matter Vendor ID (VID)",
+      "value": "0x141F",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "product_id",
+      "name_ko": "Matter Product ID (PID)",
+      "value": "0x1005",
+      "unit": "-",
+      "confidence": "high"
+     }
+    ]
+   }
+  ],
   "capabilities": [
+   {
+    "id": "battery",
+    "name": "배터리",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "firmwareUpdate",
+    "name": "펌웨어 업데이트",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "main",
+    "name": "main",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "wwst_news",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "relativeHumidityMeasurement",
+    "name": "습도 측정",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "temperatureMeasurement",
     "name": "온도 측정",
-    "source": "wwst_news",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "thermostatCoolingSetpoint",
     "name": "냉방 설정 온도",
-    "source": "wwst_news",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "thermostatHeatingSetpoint",
+    "name": "난방 설정 온도",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "thermostatMode",
     "name": "Thermostat Mode",
-    "source": "wwst_news",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "thermostatOperatingState",
+    "name": "Thermostat Operating State",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -51875,13 +53841,6 @@
     "field_id": "retail_model_code",
     "name_ko": "판매 모델코드",
     "value": "IM6001-MTP01",
-    "unit": "",
-    "confidence": "medium"
-   },
-   {
-    "field_id": "water_resistance",
-    "name_ko": "방수 등급",
-    "value": "없음",
     "unit": "",
     "confidence": "medium"
    }
@@ -52119,9 +54078,16 @@
  "thingsone_smart_home_hub_v4": {
   "specs": [
    {
-    "field_id": "ai_automation",
-    "name_ko": "AI 자동화 추천",
+    "field_id": "adapter_included",
+    "name_ko": "어댑터 포함",
     "value": "TRUE",
+    "unit": "",
+    "confidence": "medium"
+   },
+   {
+    "field_id": "adapter_spec",
+    "name_ko": "AC/DC 어댑터 규격",
+    "value": "5V⎓2A",
     "unit": "",
     "confidence": "medium"
    },
@@ -52133,11 +54099,25 @@
     "confidence": "medium"
    },
    {
+    "field_id": "cable_included",
+    "name_ko": "케이블 포함",
+    "value": "TRUE",
+    "unit": "",
+    "confidence": "medium"
+   },
+   {
     "field_id": "connection",
     "name_ko": "연결 방식",
     "value": "유선LAN;Wi-Fi",
     "unit": "",
     "confidence": "high"
+   },
+   {
+    "field_id": "input_voltage_current",
+    "name_ko": "입력 전압/전류",
+    "value": "5V⎓2A",
+    "unit": "",
+    "confidence": "medium"
    },
    {
     "field_id": "ir_control",
@@ -52147,23 +54127,16 @@
     "confidence": "medium"
    },
    {
-    "field_id": "local_execution",
-    "name_ko": "로컬 실행",
-    "value": "TRUE",
-    "unit": "",
-    "confidence": "medium"
-   },
-   {
-    "field_id": "max_devices",
-    "name_ko": "최대 기기 수",
+    "field_id": "max_zigbee_devices",
+    "name_ko": "최대 Zigbee 기기 수",
     "value": "150",
     "unit": "개",
     "confidence": "medium"
    },
    {
-    "field_id": "multi_admin",
-    "name_ko": "멀티 어드민",
-    "value": "TRUE",
+    "field_id": "power_input_port",
+    "name_ko": "전원 입력 포트",
+    "value": "USB-C",
     "unit": "",
     "confidence": "medium"
    },
@@ -52171,13 +54144,6 @@
     "field_id": "power_source",
     "name_ko": "전원",
     "value": "USB",
-    "unit": "",
-    "confidence": "medium"
-   },
-   {
-    "field_id": "protocols",
-    "name_ko": "지원 프로토콜",
-    "value": "Zigbee;Thread;Matter;Bluetooth",
     "unit": "",
     "confidence": "medium"
    },
@@ -52231,6 +54197,65 @@
     ]
    },
    {
+    "protocol": "Wi-Fi",
+    "fields": [
+     {
+      "field_id": "antenna_type",
+      "name_ko": "안테나 형식",
+      "value": "2.4GHz: 내장 SMD; 5GHz: 내장 SMD",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "antenna_gain_dbi",
+      "name_ko": "안테나 게인",
+      "value": "2.4GHz: 3.77; 5GHz: 4.39 (U-NII-1; U-NII-3 3.73)",
+      "unit": "dBi",
+      "confidence": "high"
+     },
+     {
+      "field_id": "tx_power_dbm",
+      "name_ko": "송신 출력",
+      "value": "2.4GHz: 18.00 (max tune-up, 802.11b); 5GHz: 19.00 (max tune-up, 802.11a)",
+      "unit": "dBm",
+      "confidence": "high"
+     },
+     {
+      "field_id": "frequency_band",
+      "name_ko": "주파수 대역",
+      "value": "2.4GHz: 2412-2462 MHz (HT20), 2422-2452 MHz (HT40); 5GHz: 5180-5240 / 5745-5825 MHz",
+      "unit": "-",
+      "confidence": "high"
+     }
+    ]
+   },
+   {
+    "protocol": "Matter",
+    "fields": [
+     {
+      "field_id": "bridge",
+      "name_ko": "Matter 브리지",
+      "value": "FALSE",
+      "unit": "-",
+      "confidence": "medium"
+     },
+     {
+      "field_id": "controller",
+      "name_ko": "Matter 컨트롤러",
+      "value": "TRUE",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "multi_admin",
+      "name_ko": "멀티 어드민",
+      "value": "TRUE",
+      "unit": "",
+      "confidence": "medium"
+     }
+    ]
+   },
+   {
     "protocol": "Thread",
     "fields": [
      {
@@ -52267,58 +54292,6 @@
       "value": "TRUE",
       "unit": "-",
       "confidence": "medium"
-     }
-    ]
-   },
-   {
-    "protocol": "Matter",
-    "fields": [
-     {
-      "field_id": "bridge",
-      "name_ko": "Matter 브리지",
-      "value": "FALSE",
-      "unit": "-",
-      "confidence": "medium"
-     },
-     {
-      "field_id": "controller",
-      "name_ko": "Matter 컨트롤러",
-      "value": "TRUE",
-      "unit": "-",
-      "confidence": "high"
-     }
-    ]
-   },
-   {
-    "protocol": "Wi-Fi",
-    "fields": [
-     {
-      "field_id": "antenna_type",
-      "name_ko": "안테나 형식",
-      "value": "2.4GHz: 내장 SMD; 5GHz: 내장 SMD",
-      "unit": "-",
-      "confidence": "high"
-     },
-     {
-      "field_id": "antenna_gain_dbi",
-      "name_ko": "안테나 게인",
-      "value": "2.4GHz: 3.77; 5GHz: 4.39 (U-NII-1; U-NII-3 3.73)",
-      "unit": "dBi",
-      "confidence": "high"
-     },
-     {
-      "field_id": "tx_power_dbm",
-      "name_ko": "송신 출력",
-      "value": "2.4GHz: 18.00 (max tune-up, 802.11b); 5GHz: 19.00 (max tune-up, 802.11a)",
-      "unit": "dBm",
-      "confidence": "high"
-     },
-     {
-      "field_id": "frequency_band",
-      "name_ko": "주파수 대역",
-      "value": "2.4GHz: 2412-2462 MHz (HT20), 2422-2452 MHz (HT40); 5GHz: 5180-5240 / 5745-5825 MHz",
-      "unit": "-",
-      "confidence": "high"
      }
     ]
    },
@@ -53512,7 +55485,7 @@
   ],
   "protocols": [
    {
-    "protocol": "Matter over Wi-Fi",
+    "protocol": "Wi-Fi",
     "fields": [
      {
       "field_id": "wifi_standard",
@@ -53524,7 +55497,7 @@
     ]
    },
    {
-    "protocol": "Wi-Fi",
+    "protocol": "Matter over Wi-Fi",
     "fields": [
      {
       "field_id": "wifi_standard",
@@ -54090,13 +56063,6 @@
     "confidence": "medium"
    },
    {
-    "field_id": "water_resistance",
-    "name_ko": "방수 등급",
-    "value": "없음",
-    "unit": "",
-    "confidence": "medium"
-   },
-   {
     "field_id": "zone_count",
     "name_ko": "구역 수",
     "value": "1",
@@ -54205,13 +56171,6 @@
     "field_id": "static_detection",
     "name_ko": "정지 재실 감지",
     "value": "TRUE",
-    "unit": "",
-    "confidence": "medium"
-   },
-   {
-    "field_id": "water_resistance",
-    "name_ko": "방수 등급",
-    "value": "없음",
     "unit": "",
     "confidence": "medium"
    },
@@ -55237,7 +57196,7 @@
    {
     "field_id": "socket",
     "name_ko": "소켓 규격",
-    "value": "없음",
+    "value": "일체형",
     "unit": "",
     "confidence": "medium"
    }
@@ -55384,7 +57343,7 @@
    {
     "field_id": "socket",
     "name_ko": "소켓 규격",
-    "value": "없음",
+    "value": "일체형",
     "unit": "",
     "confidence": "medium"
    }
@@ -55932,6 +57891,20 @@
  "zemismart_m1_hub": {
   "specs": [
    {
+    "field_id": "adapter_included",
+    "name_ko": "어댑터 포함",
+    "value": "FALSE",
+    "unit": "",
+    "confidence": "medium"
+   },
+   {
+    "field_id": "cable_included",
+    "name_ko": "케이블 포함",
+    "value": "TRUE",
+    "unit": "",
+    "confidence": "medium"
+   },
+   {
     "field_id": "connection",
     "name_ko": "연결 방식",
     "value": "유선LAN",
@@ -55939,16 +57912,37 @@
     "confidence": "medium"
    },
    {
-    "field_id": "power_source",
-    "name_ko": "전원",
-    "value": "USB",
+    "field_id": "edge_preferences",
+    "name_ko": "Edge 설정 항목",
+    "value": "Bridges",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "edge_profile",
+    "name_ko": "Edge 드라이버 프로파일",
+    "value": "matter-bridge",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "input_voltage_current",
+    "name_ko": "입력 전압/전류",
+    "value": "5V⎓1A",
     "unit": "",
     "confidence": "medium"
    },
    {
-    "field_id": "supported_protocol",
-    "name_ko": "지원 프로토콜",
-    "value": "Zigbee;Thread;Matter",
+    "field_id": "power_input_port",
+    "name_ko": "전원 입력 포트",
+    "value": "USB-C",
+    "unit": "",
+    "confidence": "medium"
+   },
+   {
+    "field_id": "power_source",
+    "name_ko": "전원",
+    "value": "USB",
     "unit": "",
     "confidence": "medium"
    }
@@ -55977,6 +57971,20 @@
       "confidence": "medium"
      },
      {
+      "field_id": "vendor_id",
+      "name_ko": "Matter Vendor ID (VID)",
+      "value": "0x139C",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "product_id",
+      "name_ko": "Matter Product ID (PID)",
+      "value": "0x0387",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
       "field_id": "bridge",
       "name_ko": "Matter 브리지",
       "value": "TRUE",
@@ -55990,14 +57998,20 @@
    {
     "id": "firmwareUpdate",
     "name": "펌웨어 업데이트",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "main",
+    "name": "main",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "type_profile",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  },
@@ -56489,38 +58503,139 @@
   ]
  },
  "zemismart_zmcir01_ir_thermostat": {
-  "specs": [],
-  "protocols": [],
+  "specs": [
+   {
+    "field_id": "edge_preferences",
+    "name_ko": "Edge 설정 항목",
+    "value": "Thermostat",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "edge_profile",
+    "name_ko": "Edge 드라이버 프로파일",
+    "value": "thermostat-modular",
+    "unit": "",
+    "confidence": "high"
+   }
+  ],
+  "protocols": [
+   {
+    "protocol": "Matter over Wi-Fi",
+    "fields": [
+     {
+      "field_id": "vendor_id",
+      "name_ko": "Matter Vendor ID (VID)",
+      "value": "0x139C",
+      "unit": "-",
+      "confidence": "high"
+     },
+     {
+      "field_id": "product_id",
+      "name_ko": "Matter Product ID (PID)",
+      "value": "0xCA01",
+      "unit": "-",
+      "confidence": "high"
+     }
+    ]
+   }
+  ],
   "capabilities": [
+   {
+    "id": "battery",
+    "name": "배터리",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "batteryLevel",
+    "name": "배터리 잔량",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "fanMode",
+    "name": "팬 모드",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "fanOscillationMode",
+    "name": "Fan Oscillation Mode",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "fanSpeedPercent",
+    "name": "Fan Speed Percent",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "firmwareUpdate",
+    "name": "펌웨어 업데이트",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "main",
+    "name": "main",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
    {
     "id": "refresh",
     "name": "새로고침",
-    "source": "wwst_news",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "relativeHumidityMeasurement",
+    "name": "습도 측정",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "temperatureMeasurement",
     "name": "온도 측정",
-    "source": "wwst_news",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "thermostatCoolingSetpoint",
     "name": "냉방 설정 온도",
-    "source": "wwst_news",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "thermostatFanMode",
+    "name": "Thermostat Fan Mode",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "thermostatHeatingSetpoint",
     "name": "난방 설정 온도",
-    "source": "wwst_news",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
    },
    {
     "id": "thermostatMode",
     "name": "Thermostat Mode",
-    "source": "wwst_news",
-    "confidence": "medium"
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "thermostatOperatingState",
+    "name": "Thermostat Operating State",
+    "source": "edge_fingerprint",
+    "confidence": "high"
+   },
+   {
+    "id": "windMode",
+    "name": "바람 모드",
+    "source": "edge_fingerprint",
+    "confidence": "high"
    }
   ]
  }

@@ -154,7 +154,7 @@
      "name_ko": "Zigbee Manufacturer Name",
      "unit": "-",
      "value_type": "text",
-     "core": false,
+     "core": true,
      "typical": "",
      "na": ""
     },
@@ -163,7 +163,7 @@
      "name_ko": "Zigbee Model ID",
      "unit": "-",
      "value_type": "text",
-     "core": false,
+     "core": true,
      "typical": "",
      "na": ""
     },
@@ -172,7 +172,7 @@
      "name_ko": "Zigbee Manufacturer ID",
      "unit": "-",
      "value_type": "text",
-     "core": false,
+     "core": true,
      "typical": "",
      "na": ""
     },
@@ -196,7 +196,7 @@
     }
    ]
   },
-  "Thread": {
+  "Z-Wave": {
    "fields": [
     {
      "field_id": "antenna_type",
@@ -240,7 +240,7 @@
      "unit": "-",
      "value_type": "text",
      "core": true,
-     "typical": "2.4GHz (802.15.4)",
+     "typical": "서브GHz (지역별, 한국 920.9MHz)",
      "na": ""
     },
     {
@@ -249,7 +249,7 @@
      "unit": "-",
      "value_type": "text",
      "core": false,
-     "typical": "11-26",
+     "typical": "지역별",
      "na": ""
     },
     {
@@ -258,7 +258,7 @@
      "unit": "m",
      "value_type": "text",
      "core": false,
-     "typical": "실내 약 10-30m (메시 확장)",
+     "typical": "실내 약 30m (메시 확장)",
      "na": ""
     },
     {
@@ -276,375 +276,7 @@
      "unit": "-",
      "value_type": "enum",
      "core": true,
-     "typical": "보더라우터 필요",
-     "na": ""
-    },
-    {
-     "field_id": "control_path",
-     "name_ko": "제어 경로",
-     "unit": "-",
-     "value_type": "enum",
-     "core": true,
-     "typical": "로컬 (IPv6)",
-     "na": ""
-    },
-    {
-     "field_id": "security",
-     "name_ko": "보안",
-     "unit": "-",
-     "value_type": "text",
-     "core": false,
-     "typical": "DTLS, AES-128",
-     "na": ""
-    },
-    {
-     "field_id": "protocol_version",
-     "name_ko": "프로토콜 버전",
-     "unit": "-",
-     "value_type": "text",
-     "core": false,
-     "typical": "",
-     "na": ""
-    },
-    {
-     "field_id": "chipset_module",
-     "name_ko": "칩셋/모듈",
-     "unit": "-",
-     "value_type": "text",
-     "core": false,
-     "typical": "",
-     "na": ""
-    },
-    {
-     "field_id": "certification",
-     "name_ko": "인증",
-     "unit": "-",
-     "value_type": "text",
-     "core": false,
-     "typical": "",
-     "na": ""
-    },
-    {
-     "field_id": "battery_impact",
-     "name_ko": "배터리 영향",
-     "unit": "-",
-     "value_type": "enum",
-     "core": false,
-     "typical": "낮음 (절전형 말단 기기 매우 낮음)",
-     "na": ""
-    },
-    {
-     "field_id": "thread_role",
-     "name_ko": "Thread 역할",
-     "unit": "-",
-     "value_type": "enum",
-     "core": false,
-     "typical": "",
-     "na": ""
-    },
-    {
-     "field_id": "border_router",
-     "name_ko": "Thread 보더라우터",
-     "unit": "-",
-     "value_type": "enum",
-     "core": true,
-     "typical": "",
-     "na": ""
-    },
-    {
-     "field_id": "thread_version",
-     "name_ko": "Thread 버전",
-     "unit": "-",
-     "value_type": "text",
-     "core": false,
-     "typical": "",
-     "na": ""
-    }
-   ]
-  },
-  "Matter": {
-   "fields": [
-    {
-     "field_id": "antenna_type",
-     "name_ko": "안테나 형식",
-     "unit": "-",
-     "value_type": "enum",
-     "core": false,
-     "typical": "",
-     "na": "해당 없음 (전송계층 Wi-Fi/Thread 카드 참조)"
-    },
-    {
-     "field_id": "antenna_gain_dbi",
-     "name_ko": "안테나 게인",
-     "unit": "dBi",
-     "value_type": "number",
-     "core": false,
-     "typical": "",
-     "na": "해당 없음 (전송계층 Wi-Fi/Thread 카드 참조)"
-    },
-    {
-     "field_id": "antenna_count",
-     "name_ko": "안테나 수",
-     "unit": "개",
-     "value_type": "number",
-     "core": false,
-     "typical": "",
-     "na": "해당 없음 (전송계층 Wi-Fi/Thread 카드 참조)"
-    },
-    {
-     "field_id": "tx_power_dbm",
-     "name_ko": "송신 출력",
-     "unit": "dBm",
-     "value_type": "number",
-     "core": false,
-     "typical": "",
-     "na": "해당 없음 (전송계층 Wi-Fi/Thread 카드 참조)"
-    },
-    {
-     "field_id": "frequency_band",
-     "name_ko": "주파수 대역",
-     "unit": "-",
-     "value_type": "text",
-     "core": false,
-     "typical": "전송계층 따름 (Wi-Fi/Thread/Ethernet)",
-     "na": ""
-    },
-    {
-     "field_id": "channel",
-     "name_ko": "채널",
-     "unit": "-",
-     "value_type": "text",
-     "core": false,
-     "typical": "전송계층 따름",
-     "na": ""
-    },
-    {
-     "field_id": "typical_range_m",
-     "name_ko": "일반 도달 거리",
-     "unit": "m",
-     "value_type": "text",
-     "core": false,
-     "typical": "전송계층 따름",
-     "na": ""
-    },
-    {
-     "field_id": "mesh_role",
-     "name_ko": "메시 역할",
-     "unit": "-",
-     "value_type": "enum",
-     "core": false,
-     "typical": "전송계층 따름",
-     "na": ""
-    },
-    {
-     "field_id": "hub_required",
-     "name_ko": "허브 필요 여부",
-     "unit": "-",
-     "value_type": "enum",
-     "core": true,
-     "typical": "컨트롤러 필요",
-     "na": ""
-    },
-    {
-     "field_id": "control_path",
-     "name_ko": "제어 경로",
-     "unit": "-",
-     "value_type": "enum",
-     "core": true,
-     "typical": "로컬 우선",
-     "na": ""
-    },
-    {
-     "field_id": "security",
-     "name_ko": "보안",
-     "unit": "-",
-     "value_type": "text",
-     "core": true,
-     "typical": "CASE/PASE, 인증서 기반",
-     "na": ""
-    },
-    {
-     "field_id": "protocol_version",
-     "name_ko": "프로토콜 버전",
-     "unit": "-",
-     "value_type": "text",
-     "core": false,
-     "typical": "",
-     "na": ""
-    },
-    {
-     "field_id": "matter_version",
-     "name_ko": "Matter 버전",
-     "unit": "-",
-     "value_type": "text",
-     "core": false,
-     "typical": "",
-     "na": ""
-    },
-    {
-     "field_id": "chipset_module",
-     "name_ko": "칩셋/모듈",
-     "unit": "-",
-     "value_type": "text",
-     "core": false,
-     "typical": "",
-     "na": ""
-    },
-    {
-     "field_id": "certification",
-     "name_ko": "인증",
-     "unit": "-",
-     "value_type": "text",
-     "core": false,
-     "typical": "",
-     "na": ""
-    },
-    {
-     "field_id": "battery_impact",
-     "name_ko": "배터리 영향",
-     "unit": "-",
-     "value_type": "enum",
-     "core": false,
-     "typical": "전송계층 따름",
-     "na": ""
-    },
-    {
-     "field_id": "vendor_id",
-     "name_ko": "Matter Vendor ID (VID)",
-     "unit": "-",
-     "value_type": "text",
-     "core": false,
-     "typical": "",
-     "na": ""
-    },
-    {
-     "field_id": "product_id",
-     "name_ko": "Matter Product ID (PID)",
-     "unit": "-",
-     "value_type": "text",
-     "core": false,
-     "typical": "",
-     "na": ""
-    },
-    {
-     "field_id": "device_type_id",
-     "name_ko": "Matter 기기 타입 ID",
-     "unit": "-",
-     "value_type": "text",
-     "core": false,
-     "typical": "",
-     "na": ""
-    },
-    {
-     "field_id": "bridge",
-     "name_ko": "Matter 브리지",
-     "unit": "-",
-     "value_type": "enum",
-     "core": true,
-     "typical": "",
-     "na": ""
-    },
-    {
-     "field_id": "controller",
-     "name_ko": "Matter 컨트롤러",
-     "unit": "-",
-     "value_type": "enum",
-     "core": true,
-     "typical": "",
-     "na": ""
-    },
-    {
-     "field_id": "commissioning",
-     "name_ko": "커미셔닝 방식",
-     "unit": "-",
-     "value_type": "text",
-     "core": true,
-     "typical": "",
-     "na": ""
-    }
-   ]
-  },
-  "Matter over Thread": {
-   "fields": [
-    {
-     "field_id": "antenna_type",
-     "name_ko": "안테나 형식",
-     "unit": "-",
-     "value_type": "enum",
-     "core": false,
-     "typical": "",
-     "na": "해당 없음 (전송계층 Thread 카드 참조)"
-    },
-    {
-     "field_id": "antenna_gain_dbi",
-     "name_ko": "안테나 게인",
-     "unit": "dBi",
-     "value_type": "number",
-     "core": false,
-     "typical": "",
-     "na": "해당 없음 (전송계층 Thread 카드 참조)"
-    },
-    {
-     "field_id": "antenna_count",
-     "name_ko": "안테나 수",
-     "unit": "개",
-     "value_type": "number",
-     "core": false,
-     "typical": "",
-     "na": "해당 없음 (전송계층 Thread 카드 참조)"
-    },
-    {
-     "field_id": "tx_power_dbm",
-     "name_ko": "송신 출력",
-     "unit": "dBm",
-     "value_type": "number",
-     "core": false,
-     "typical": "",
-     "na": "해당 없음 (전송계층 Thread 카드 참조)"
-    },
-    {
-     "field_id": "frequency_band",
-     "name_ko": "주파수 대역",
-     "unit": "-",
-     "value_type": "text",
-     "core": true,
-     "typical": "2.4GHz (802.15.4)",
-     "na": ""
-    },
-    {
-     "field_id": "channel",
-     "name_ko": "채널",
-     "unit": "-",
-     "value_type": "text",
-     "core": false,
-     "typical": "11-26",
-     "na": ""
-    },
-    {
-     "field_id": "typical_range_m",
-     "name_ko": "일반 도달 거리",
-     "unit": "m",
-     "value_type": "text",
-     "core": false,
-     "typical": "실내 약 10-30m (메시 확장)",
-     "na": ""
-    },
-    {
-     "field_id": "mesh_role",
-     "name_ko": "메시 역할",
-     "unit": "-",
-     "value_type": "enum",
-     "core": false,
-     "typical": "라우터(중계)/말단 기기 (제품별)",
-     "na": ""
-    },
-    {
-     "field_id": "hub_required",
-     "name_ko": "허브 필요 여부",
-     "unit": "-",
-     "value_type": "enum",
-     "core": true,
-     "typical": "보더라우터+컨트롤러 필요",
+     "typical": "필요",
      "na": ""
     },
     {
@@ -661,31 +293,13 @@
      "name_ko": "보안",
      "unit": "-",
      "value_type": "text",
-     "core": true,
-     "typical": "Matter CASE/PASE + Thread DTLS",
+     "core": false,
+     "typical": "S2 (제품별 S0)",
      "na": ""
     },
     {
      "field_id": "protocol_version",
      "name_ko": "프로토콜 버전",
-     "unit": "-",
-     "value_type": "text",
-     "core": false,
-     "typical": "",
-     "na": ""
-    },
-    {
-     "field_id": "matter_version",
-     "name_ko": "Matter 버전",
-     "unit": "-",
-     "value_type": "text",
-     "core": false,
-     "typical": "",
-     "na": ""
-    },
-    {
-     "field_id": "thread_version",
-     "name_ko": "Thread 버전",
      "unit": "-",
      "value_type": "text",
      "core": false,
@@ -716,151 +330,48 @@
      "unit": "-",
      "value_type": "enum",
      "core": false,
-     "typical": "낮음",
+     "typical": "매우 낮음",
      "na": ""
     },
     {
-     "field_id": "vendor_id",
-     "name_ko": "Matter Vendor ID (VID)",
+     "field_id": "manufacturer_id",
+     "name_ko": "Z-Wave Manufacturer ID",
      "unit": "-",
      "value_type": "text",
-     "core": false,
+     "core": true,
+     "typical": "",
+     "na": ""
+    },
+    {
+     "field_id": "product_type_id",
+     "name_ko": "Z-Wave Product Type ID",
+     "unit": "-",
+     "value_type": "text",
+     "core": true,
      "typical": "",
      "na": ""
     },
     {
      "field_id": "product_id",
-     "name_ko": "Matter Product ID (PID)",
-     "unit": "-",
-     "value_type": "text",
-     "core": false,
-     "typical": "",
-     "na": ""
-    },
-    {
-     "field_id": "device_type_id",
-     "name_ko": "Matter 기기 타입 ID",
-     "unit": "-",
-     "value_type": "text",
-     "core": false,
-     "typical": "",
-     "na": ""
-    },
-    {
-     "field_id": "border_router",
-     "name_ko": "Thread 보더라우터 필요",
-     "unit": "-",
-     "value_type": "enum",
-     "core": true,
-     "typical": "",
-     "na": ""
-    }
-   ]
-  },
-  "Matter over Wi-Fi": {
-   "fields": [
-    {
-     "field_id": "antenna_type",
-     "name_ko": "안테나 형식",
-     "unit": "-",
-     "value_type": "enum",
-     "core": false,
-     "typical": "",
-     "na": "해당 없음 (전송계층 Wi-Fi 카드 참조)"
-    },
-    {
-     "field_id": "antenna_gain_dbi",
-     "name_ko": "안테나 게인",
-     "unit": "dBi",
-     "value_type": "number",
-     "core": false,
-     "typical": "",
-     "na": "해당 없음 (전송계층 Wi-Fi 카드 참조)"
-    },
-    {
-     "field_id": "antenna_count",
-     "name_ko": "안테나 수",
-     "unit": "개",
-     "value_type": "number",
-     "core": false,
-     "typical": "",
-     "na": "해당 없음 (전송계층 Wi-Fi 카드 참조)"
-    },
-    {
-     "field_id": "tx_power_dbm",
-     "name_ko": "송신 출력",
-     "unit": "dBm",
-     "value_type": "number",
-     "core": false,
-     "typical": "",
-     "na": "해당 없음 (전송계층 Wi-Fi 카드 참조)"
-    },
-    {
-     "field_id": "frequency_band",
-     "name_ko": "주파수 대역",
+     "name_ko": "Z-Wave Product ID",
      "unit": "-",
      "value_type": "text",
      "core": true,
-     "typical": "2.4/5GHz (제품별)",
+     "typical": "",
      "na": ""
     },
     {
-     "field_id": "channel",
-     "name_ko": "채널",
-     "unit": "-",
-     "value_type": "text",
-     "core": false,
-     "typical": "Wi-Fi 채널 따름",
-     "na": ""
-    },
-    {
-     "field_id": "typical_range_m",
-     "name_ko": "일반 도달 거리",
-     "unit": "m",
-     "value_type": "text",
-     "core": false,
-     "typical": "공유기 커버리지",
-     "na": ""
-    },
-    {
-     "field_id": "mesh_role",
-     "name_ko": "메시 역할",
-     "unit": "-",
-     "value_type": "enum",
-     "core": false,
-     "typical": "해당없음 (인프라)",
-     "na": ""
-    },
-    {
-     "field_id": "hub_required",
-     "name_ko": "허브 필요 여부",
-     "unit": "-",
-     "value_type": "enum",
-     "core": true,
-     "typical": "컨트롤러 필요 (허브 불필요)",
-     "na": ""
-    },
-    {
-     "field_id": "control_path",
-     "name_ko": "제어 경로",
-     "unit": "-",
-     "value_type": "enum",
-     "core": true,
-     "typical": "로컬 우선",
-     "na": ""
-    },
-    {
-     "field_id": "security",
-     "name_ko": "보안",
+     "field_id": "region_frequency",
+     "name_ko": "지역 주파수",
      "unit": "-",
      "value_type": "text",
      "core": true,
-     "typical": "Matter CASE/PASE + WPA2/WPA3",
+     "typical": "",
      "na": ""
     },
     {
-     "field_id": "protocol_version",
-     "name_ko": "프로토콜 버전",
+     "field_id": "command_classes",
+     "name_ko": "Command Classes",
      "unit": "-",
      "value_type": "text",
      "core": false,
@@ -868,74 +379,11 @@
      "na": ""
     },
     {
-     "field_id": "matter_version",
-     "name_ko": "Matter 버전",
+     "field_id": "zwave_version",
+     "name_ko": "Z-Wave 세대",
      "unit": "-",
      "value_type": "text",
      "core": false,
-     "typical": "",
-     "na": ""
-    },
-    {
-     "field_id": "chipset_module",
-     "name_ko": "칩셋/모듈",
-     "unit": "-",
-     "value_type": "text",
-     "core": false,
-     "typical": "",
-     "na": ""
-    },
-    {
-     "field_id": "certification",
-     "name_ko": "인증",
-     "unit": "-",
-     "value_type": "text",
-     "core": false,
-     "typical": "",
-     "na": ""
-    },
-    {
-     "field_id": "battery_impact",
-     "name_ko": "배터리 영향",
-     "unit": "-",
-     "value_type": "enum",
-     "core": false,
-     "typical": "높음 (상시전원 일반적)",
-     "na": ""
-    },
-    {
-     "field_id": "vendor_id",
-     "name_ko": "Matter Vendor ID (VID)",
-     "unit": "-",
-     "value_type": "text",
-     "core": false,
-     "typical": "",
-     "na": ""
-    },
-    {
-     "field_id": "product_id",
-     "name_ko": "Matter Product ID (PID)",
-     "unit": "-",
-     "value_type": "text",
-     "core": false,
-     "typical": "",
-     "na": ""
-    },
-    {
-     "field_id": "device_type_id",
-     "name_ko": "Matter 기기 타입 ID",
-     "unit": "-",
-     "value_type": "text",
-     "core": false,
-     "typical": "",
-     "na": ""
-    },
-    {
-     "field_id": "wifi_standard",
-     "name_ko": "Wi-Fi 규격",
-     "unit": "-",
-     "value_type": "text",
-     "core": true,
      "typical": "",
      "na": ""
     }
@@ -1116,6 +564,778 @@
     }
    ]
   },
+  "Matter": {
+   "fields": [
+    {
+     "field_id": "antenna_type",
+     "name_ko": "안테나 형식",
+     "unit": "-",
+     "value_type": "enum",
+     "core": false,
+     "typical": "",
+     "na": "해당 없음 (전송계층 Wi-Fi/Thread 카드 참조)"
+    },
+    {
+     "field_id": "antenna_gain_dbi",
+     "name_ko": "안테나 게인",
+     "unit": "dBi",
+     "value_type": "number",
+     "core": false,
+     "typical": "",
+     "na": "해당 없음 (전송계층 Wi-Fi/Thread 카드 참조)"
+    },
+    {
+     "field_id": "antenna_count",
+     "name_ko": "안테나 수",
+     "unit": "개",
+     "value_type": "number",
+     "core": false,
+     "typical": "",
+     "na": "해당 없음 (전송계층 Wi-Fi/Thread 카드 참조)"
+    },
+    {
+     "field_id": "tx_power_dbm",
+     "name_ko": "송신 출력",
+     "unit": "dBm",
+     "value_type": "number",
+     "core": false,
+     "typical": "",
+     "na": "해당 없음 (전송계층 Wi-Fi/Thread 카드 참조)"
+    },
+    {
+     "field_id": "frequency_band",
+     "name_ko": "주파수 대역",
+     "unit": "-",
+     "value_type": "text",
+     "core": false,
+     "typical": "전송계층 따름 (Wi-Fi/Thread/Ethernet)",
+     "na": ""
+    },
+    {
+     "field_id": "channel",
+     "name_ko": "채널",
+     "unit": "-",
+     "value_type": "text",
+     "core": false,
+     "typical": "전송계층 따름",
+     "na": ""
+    },
+    {
+     "field_id": "typical_range_m",
+     "name_ko": "일반 도달 거리",
+     "unit": "m",
+     "value_type": "text",
+     "core": false,
+     "typical": "전송계층 따름",
+     "na": ""
+    },
+    {
+     "field_id": "mesh_role",
+     "name_ko": "메시 역할",
+     "unit": "-",
+     "value_type": "enum",
+     "core": false,
+     "typical": "전송계층 따름",
+     "na": ""
+    },
+    {
+     "field_id": "hub_required",
+     "name_ko": "허브 필요 여부",
+     "unit": "-",
+     "value_type": "enum",
+     "core": true,
+     "typical": "컨트롤러 필요",
+     "na": ""
+    },
+    {
+     "field_id": "control_path",
+     "name_ko": "제어 경로",
+     "unit": "-",
+     "value_type": "enum",
+     "core": true,
+     "typical": "로컬 우선",
+     "na": ""
+    },
+    {
+     "field_id": "security",
+     "name_ko": "보안",
+     "unit": "-",
+     "value_type": "text",
+     "core": true,
+     "typical": "CASE/PASE, 인증서 기반",
+     "na": ""
+    },
+    {
+     "field_id": "protocol_version",
+     "name_ko": "프로토콜 버전",
+     "unit": "-",
+     "value_type": "text",
+     "core": false,
+     "typical": "",
+     "na": ""
+    },
+    {
+     "field_id": "matter_version",
+     "name_ko": "Matter 버전",
+     "unit": "-",
+     "value_type": "text",
+     "core": false,
+     "typical": "",
+     "na": ""
+    },
+    {
+     "field_id": "chipset_module",
+     "name_ko": "칩셋/모듈",
+     "unit": "-",
+     "value_type": "text",
+     "core": false,
+     "typical": "",
+     "na": ""
+    },
+    {
+     "field_id": "certification",
+     "name_ko": "인증",
+     "unit": "-",
+     "value_type": "text",
+     "core": false,
+     "typical": "",
+     "na": ""
+    },
+    {
+     "field_id": "battery_impact",
+     "name_ko": "배터리 영향",
+     "unit": "-",
+     "value_type": "enum",
+     "core": false,
+     "typical": "전송계층 따름",
+     "na": ""
+    },
+    {
+     "field_id": "vendor_id",
+     "name_ko": "Matter Vendor ID (VID)",
+     "unit": "-",
+     "value_type": "text",
+     "core": true,
+     "typical": "",
+     "na": ""
+    },
+    {
+     "field_id": "product_id",
+     "name_ko": "Matter Product ID (PID)",
+     "unit": "-",
+     "value_type": "text",
+     "core": true,
+     "typical": "",
+     "na": ""
+    },
+    {
+     "field_id": "device_type_id",
+     "name_ko": "Matter 기기 타입 ID",
+     "unit": "-",
+     "value_type": "text",
+     "core": false,
+     "typical": "",
+     "na": ""
+    },
+    {
+     "field_id": "bridge",
+     "name_ko": "Matter 브리지",
+     "unit": "-",
+     "value_type": "enum",
+     "core": true,
+     "typical": "",
+     "na": ""
+    },
+    {
+     "field_id": "controller",
+     "name_ko": "Matter 컨트롤러",
+     "unit": "-",
+     "value_type": "enum",
+     "core": true,
+     "typical": "",
+     "na": ""
+    },
+    {
+     "field_id": "commissioning",
+     "name_ko": "커미셔닝 방식",
+     "unit": "-",
+     "value_type": "text",
+     "core": true,
+     "typical": "",
+     "na": ""
+    },
+    {
+     "field_id": "multi_admin",
+     "name_ko": "멀티 어드민",
+     "unit": "",
+     "value_type": "bool",
+     "core": false,
+     "typical": "",
+     "na": ""
+    }
+   ]
+  },
+  "Matter over Wi-Fi": {
+   "fields": [
+    {
+     "field_id": "antenna_type",
+     "name_ko": "안테나 형식",
+     "unit": "-",
+     "value_type": "enum",
+     "core": false,
+     "typical": "",
+     "na": "해당 없음 (전송계층 Wi-Fi 카드 참조)"
+    },
+    {
+     "field_id": "antenna_gain_dbi",
+     "name_ko": "안테나 게인",
+     "unit": "dBi",
+     "value_type": "number",
+     "core": false,
+     "typical": "",
+     "na": "해당 없음 (전송계층 Wi-Fi 카드 참조)"
+    },
+    {
+     "field_id": "antenna_count",
+     "name_ko": "안테나 수",
+     "unit": "개",
+     "value_type": "number",
+     "core": false,
+     "typical": "",
+     "na": "해당 없음 (전송계층 Wi-Fi 카드 참조)"
+    },
+    {
+     "field_id": "tx_power_dbm",
+     "name_ko": "송신 출력",
+     "unit": "dBm",
+     "value_type": "number",
+     "core": false,
+     "typical": "",
+     "na": "해당 없음 (전송계층 Wi-Fi 카드 참조)"
+    },
+    {
+     "field_id": "frequency_band",
+     "name_ko": "주파수 대역",
+     "unit": "-",
+     "value_type": "text",
+     "core": true,
+     "typical": "2.4/5GHz (제품별)",
+     "na": ""
+    },
+    {
+     "field_id": "channel",
+     "name_ko": "채널",
+     "unit": "-",
+     "value_type": "text",
+     "core": false,
+     "typical": "Wi-Fi 채널 따름",
+     "na": ""
+    },
+    {
+     "field_id": "typical_range_m",
+     "name_ko": "일반 도달 거리",
+     "unit": "m",
+     "value_type": "text",
+     "core": false,
+     "typical": "공유기 커버리지",
+     "na": ""
+    },
+    {
+     "field_id": "mesh_role",
+     "name_ko": "메시 역할",
+     "unit": "-",
+     "value_type": "enum",
+     "core": false,
+     "typical": "해당없음 (인프라)",
+     "na": ""
+    },
+    {
+     "field_id": "hub_required",
+     "name_ko": "허브 필요 여부",
+     "unit": "-",
+     "value_type": "enum",
+     "core": true,
+     "typical": "컨트롤러 필요 (허브 불필요)",
+     "na": ""
+    },
+    {
+     "field_id": "control_path",
+     "name_ko": "제어 경로",
+     "unit": "-",
+     "value_type": "enum",
+     "core": true,
+     "typical": "로컬 우선",
+     "na": ""
+    },
+    {
+     "field_id": "security",
+     "name_ko": "보안",
+     "unit": "-",
+     "value_type": "text",
+     "core": true,
+     "typical": "Matter CASE/PASE + WPA2/WPA3",
+     "na": ""
+    },
+    {
+     "field_id": "protocol_version",
+     "name_ko": "프로토콜 버전",
+     "unit": "-",
+     "value_type": "text",
+     "core": false,
+     "typical": "",
+     "na": ""
+    },
+    {
+     "field_id": "matter_version",
+     "name_ko": "Matter 버전",
+     "unit": "-",
+     "value_type": "text",
+     "core": false,
+     "typical": "",
+     "na": ""
+    },
+    {
+     "field_id": "chipset_module",
+     "name_ko": "칩셋/모듈",
+     "unit": "-",
+     "value_type": "text",
+     "core": false,
+     "typical": "",
+     "na": ""
+    },
+    {
+     "field_id": "certification",
+     "name_ko": "인증",
+     "unit": "-",
+     "value_type": "text",
+     "core": false,
+     "typical": "",
+     "na": ""
+    },
+    {
+     "field_id": "battery_impact",
+     "name_ko": "배터리 영향",
+     "unit": "-",
+     "value_type": "enum",
+     "core": false,
+     "typical": "높음 (상시전원 일반적)",
+     "na": ""
+    },
+    {
+     "field_id": "vendor_id",
+     "name_ko": "Matter Vendor ID (VID)",
+     "unit": "-",
+     "value_type": "text",
+     "core": true,
+     "typical": "",
+     "na": ""
+    },
+    {
+     "field_id": "product_id",
+     "name_ko": "Matter Product ID (PID)",
+     "unit": "-",
+     "value_type": "text",
+     "core": true,
+     "typical": "",
+     "na": ""
+    },
+    {
+     "field_id": "device_type_id",
+     "name_ko": "Matter 기기 타입 ID",
+     "unit": "-",
+     "value_type": "text",
+     "core": false,
+     "typical": "",
+     "na": ""
+    },
+    {
+     "field_id": "wifi_standard",
+     "name_ko": "Wi-Fi 규격",
+     "unit": "-",
+     "value_type": "text",
+     "core": true,
+     "typical": "",
+     "na": ""
+    },
+    {
+     "field_id": "multi_admin",
+     "name_ko": "멀티 어드민",
+     "unit": "",
+     "value_type": "bool",
+     "core": false,
+     "typical": "",
+     "na": ""
+    }
+   ]
+  },
+  "Matter over Thread": {
+   "fields": [
+    {
+     "field_id": "antenna_type",
+     "name_ko": "안테나 형식",
+     "unit": "-",
+     "value_type": "enum",
+     "core": false,
+     "typical": "",
+     "na": "해당 없음 (전송계층 Thread 카드 참조)"
+    },
+    {
+     "field_id": "antenna_gain_dbi",
+     "name_ko": "안테나 게인",
+     "unit": "dBi",
+     "value_type": "number",
+     "core": false,
+     "typical": "",
+     "na": "해당 없음 (전송계층 Thread 카드 참조)"
+    },
+    {
+     "field_id": "antenna_count",
+     "name_ko": "안테나 수",
+     "unit": "개",
+     "value_type": "number",
+     "core": false,
+     "typical": "",
+     "na": "해당 없음 (전송계층 Thread 카드 참조)"
+    },
+    {
+     "field_id": "tx_power_dbm",
+     "name_ko": "송신 출력",
+     "unit": "dBm",
+     "value_type": "number",
+     "core": false,
+     "typical": "",
+     "na": "해당 없음 (전송계층 Thread 카드 참조)"
+    },
+    {
+     "field_id": "frequency_band",
+     "name_ko": "주파수 대역",
+     "unit": "-",
+     "value_type": "text",
+     "core": true,
+     "typical": "2.4GHz (802.15.4)",
+     "na": ""
+    },
+    {
+     "field_id": "channel",
+     "name_ko": "채널",
+     "unit": "-",
+     "value_type": "text",
+     "core": false,
+     "typical": "11-26",
+     "na": ""
+    },
+    {
+     "field_id": "typical_range_m",
+     "name_ko": "일반 도달 거리",
+     "unit": "m",
+     "value_type": "text",
+     "core": false,
+     "typical": "실내 약 10-30m (메시 확장)",
+     "na": ""
+    },
+    {
+     "field_id": "mesh_role",
+     "name_ko": "메시 역할",
+     "unit": "-",
+     "value_type": "enum",
+     "core": false,
+     "typical": "라우터(중계)/말단 기기 (제품별)",
+     "na": ""
+    },
+    {
+     "field_id": "hub_required",
+     "name_ko": "허브 필요 여부",
+     "unit": "-",
+     "value_type": "enum",
+     "core": true,
+     "typical": "보더라우터+컨트롤러 필요",
+     "na": ""
+    },
+    {
+     "field_id": "control_path",
+     "name_ko": "제어 경로",
+     "unit": "-",
+     "value_type": "enum",
+     "core": true,
+     "typical": "로컬",
+     "na": ""
+    },
+    {
+     "field_id": "security",
+     "name_ko": "보안",
+     "unit": "-",
+     "value_type": "text",
+     "core": true,
+     "typical": "Matter CASE/PASE + Thread DTLS",
+     "na": ""
+    },
+    {
+     "field_id": "protocol_version",
+     "name_ko": "프로토콜 버전",
+     "unit": "-",
+     "value_type": "text",
+     "core": false,
+     "typical": "",
+     "na": ""
+    },
+    {
+     "field_id": "matter_version",
+     "name_ko": "Matter 버전",
+     "unit": "-",
+     "value_type": "text",
+     "core": false,
+     "typical": "",
+     "na": ""
+    },
+    {
+     "field_id": "thread_version",
+     "name_ko": "Thread 버전",
+     "unit": "-",
+     "value_type": "text",
+     "core": false,
+     "typical": "",
+     "na": ""
+    },
+    {
+     "field_id": "chipset_module",
+     "name_ko": "칩셋/모듈",
+     "unit": "-",
+     "value_type": "text",
+     "core": false,
+     "typical": "",
+     "na": ""
+    },
+    {
+     "field_id": "certification",
+     "name_ko": "인증",
+     "unit": "-",
+     "value_type": "text",
+     "core": false,
+     "typical": "",
+     "na": ""
+    },
+    {
+     "field_id": "battery_impact",
+     "name_ko": "배터리 영향",
+     "unit": "-",
+     "value_type": "enum",
+     "core": false,
+     "typical": "낮음",
+     "na": ""
+    },
+    {
+     "field_id": "vendor_id",
+     "name_ko": "Matter Vendor ID (VID)",
+     "unit": "-",
+     "value_type": "text",
+     "core": true,
+     "typical": "",
+     "na": ""
+    },
+    {
+     "field_id": "product_id",
+     "name_ko": "Matter Product ID (PID)",
+     "unit": "-",
+     "value_type": "text",
+     "core": true,
+     "typical": "",
+     "na": ""
+    },
+    {
+     "field_id": "device_type_id",
+     "name_ko": "Matter 기기 타입 ID",
+     "unit": "-",
+     "value_type": "text",
+     "core": false,
+     "typical": "",
+     "na": ""
+    },
+    {
+     "field_id": "border_router",
+     "name_ko": "Thread 보더라우터 필요",
+     "unit": "-",
+     "value_type": "enum",
+     "core": true,
+     "typical": "",
+     "na": ""
+    },
+    {
+     "field_id": "multi_admin",
+     "name_ko": "멀티 어드민",
+     "unit": "",
+     "value_type": "bool",
+     "core": false,
+     "typical": "",
+     "na": ""
+    }
+   ]
+  },
+  "Thread": {
+   "fields": [
+    {
+     "field_id": "antenna_type",
+     "name_ko": "안테나 형식",
+     "unit": "-",
+     "value_type": "enum",
+     "core": true,
+     "typical": "",
+     "na": ""
+    },
+    {
+     "field_id": "antenna_gain_dbi",
+     "name_ko": "안테나 게인",
+     "unit": "dBi",
+     "value_type": "number",
+     "core": true,
+     "typical": "",
+     "na": ""
+    },
+    {
+     "field_id": "antenna_count",
+     "name_ko": "안테나 수",
+     "unit": "개",
+     "value_type": "number",
+     "core": false,
+     "typical": "",
+     "na": ""
+    },
+    {
+     "field_id": "tx_power_dbm",
+     "name_ko": "송신 출력",
+     "unit": "dBm",
+     "value_type": "number",
+     "core": true,
+     "typical": "",
+     "na": ""
+    },
+    {
+     "field_id": "frequency_band",
+     "name_ko": "주파수 대역",
+     "unit": "-",
+     "value_type": "text",
+     "core": true,
+     "typical": "2.4GHz (802.15.4)",
+     "na": ""
+    },
+    {
+     "field_id": "channel",
+     "name_ko": "채널",
+     "unit": "-",
+     "value_type": "text",
+     "core": false,
+     "typical": "11-26",
+     "na": ""
+    },
+    {
+     "field_id": "typical_range_m",
+     "name_ko": "일반 도달 거리",
+     "unit": "m",
+     "value_type": "text",
+     "core": false,
+     "typical": "실내 약 10-30m (메시 확장)",
+     "na": ""
+    },
+    {
+     "field_id": "mesh_role",
+     "name_ko": "메시 역할",
+     "unit": "-",
+     "value_type": "enum",
+     "core": false,
+     "typical": "라우터(중계)/말단 기기 (제품별)",
+     "na": ""
+    },
+    {
+     "field_id": "hub_required",
+     "name_ko": "허브 필요 여부",
+     "unit": "-",
+     "value_type": "enum",
+     "core": true,
+     "typical": "보더라우터 필요",
+     "na": ""
+    },
+    {
+     "field_id": "control_path",
+     "name_ko": "제어 경로",
+     "unit": "-",
+     "value_type": "enum",
+     "core": true,
+     "typical": "로컬 (IPv6)",
+     "na": ""
+    },
+    {
+     "field_id": "security",
+     "name_ko": "보안",
+     "unit": "-",
+     "value_type": "text",
+     "core": false,
+     "typical": "DTLS, AES-128",
+     "na": ""
+    },
+    {
+     "field_id": "protocol_version",
+     "name_ko": "프로토콜 버전",
+     "unit": "-",
+     "value_type": "text",
+     "core": false,
+     "typical": "",
+     "na": ""
+    },
+    {
+     "field_id": "chipset_module",
+     "name_ko": "칩셋/모듈",
+     "unit": "-",
+     "value_type": "text",
+     "core": false,
+     "typical": "",
+     "na": ""
+    },
+    {
+     "field_id": "certification",
+     "name_ko": "인증",
+     "unit": "-",
+     "value_type": "text",
+     "core": false,
+     "typical": "",
+     "na": ""
+    },
+    {
+     "field_id": "battery_impact",
+     "name_ko": "배터리 영향",
+     "unit": "-",
+     "value_type": "enum",
+     "core": false,
+     "typical": "낮음 (절전형 말단 기기 매우 낮음)",
+     "na": ""
+    },
+    {
+     "field_id": "thread_role",
+     "name_ko": "Thread 역할",
+     "unit": "-",
+     "value_type": "enum",
+     "core": false,
+     "typical": "",
+     "na": ""
+    },
+    {
+     "field_id": "border_router",
+     "name_ko": "Thread 보더라우터",
+     "unit": "-",
+     "value_type": "enum",
+     "core": true,
+     "typical": "",
+     "na": ""
+    },
+    {
+     "field_id": "thread_version",
+     "name_ko": "Thread 버전",
+     "unit": "-",
+     "value_type": "text",
+     "core": false,
+     "typical": "",
+     "na": ""
+    }
+   ]
+  },
   "Bluetooth": {
    "fields": [
     {
@@ -1258,7 +1478,7 @@
      "name_ko": "Bluetooth Company ID",
      "unit": "-",
      "value_type": "text",
-     "core": false,
+     "core": true,
      "typical": "",
      "na": ""
     },
@@ -1291,199 +1511,6 @@
     }
    ]
   },
-  "Z-Wave": {
-   "fields": [
-    {
-     "field_id": "antenna_type",
-     "name_ko": "안테나 형식",
-     "unit": "-",
-     "value_type": "enum",
-     "core": true,
-     "typical": "",
-     "na": ""
-    },
-    {
-     "field_id": "antenna_gain_dbi",
-     "name_ko": "안테나 게인",
-     "unit": "dBi",
-     "value_type": "number",
-     "core": true,
-     "typical": "",
-     "na": ""
-    },
-    {
-     "field_id": "antenna_count",
-     "name_ko": "안테나 수",
-     "unit": "개",
-     "value_type": "number",
-     "core": false,
-     "typical": "",
-     "na": ""
-    },
-    {
-     "field_id": "tx_power_dbm",
-     "name_ko": "송신 출력",
-     "unit": "dBm",
-     "value_type": "number",
-     "core": true,
-     "typical": "",
-     "na": ""
-    },
-    {
-     "field_id": "frequency_band",
-     "name_ko": "주파수 대역",
-     "unit": "-",
-     "value_type": "text",
-     "core": true,
-     "typical": "서브GHz (지역별, 한국 920.9MHz)",
-     "na": ""
-    },
-    {
-     "field_id": "channel",
-     "name_ko": "채널",
-     "unit": "-",
-     "value_type": "text",
-     "core": false,
-     "typical": "지역별",
-     "na": ""
-    },
-    {
-     "field_id": "typical_range_m",
-     "name_ko": "일반 도달 거리",
-     "unit": "m",
-     "value_type": "text",
-     "core": false,
-     "typical": "실내 약 30m (메시 확장)",
-     "na": ""
-    },
-    {
-     "field_id": "mesh_role",
-     "name_ko": "메시 역할",
-     "unit": "-",
-     "value_type": "enum",
-     "core": false,
-     "typical": "라우터(중계)/말단 기기 (제품별)",
-     "na": ""
-    },
-    {
-     "field_id": "hub_required",
-     "name_ko": "허브 필요 여부",
-     "unit": "-",
-     "value_type": "enum",
-     "core": true,
-     "typical": "필요",
-     "na": ""
-    },
-    {
-     "field_id": "control_path",
-     "name_ko": "제어 경로",
-     "unit": "-",
-     "value_type": "enum",
-     "core": true,
-     "typical": "로컬",
-     "na": ""
-    },
-    {
-     "field_id": "security",
-     "name_ko": "보안",
-     "unit": "-",
-     "value_type": "text",
-     "core": false,
-     "typical": "S2 (제품별 S0)",
-     "na": ""
-    },
-    {
-     "field_id": "protocol_version",
-     "name_ko": "프로토콜 버전",
-     "unit": "-",
-     "value_type": "text",
-     "core": false,
-     "typical": "",
-     "na": ""
-    },
-    {
-     "field_id": "chipset_module",
-     "name_ko": "칩셋/모듈",
-     "unit": "-",
-     "value_type": "text",
-     "core": false,
-     "typical": "",
-     "na": ""
-    },
-    {
-     "field_id": "certification",
-     "name_ko": "인증",
-     "unit": "-",
-     "value_type": "text",
-     "core": false,
-     "typical": "",
-     "na": ""
-    },
-    {
-     "field_id": "battery_impact",
-     "name_ko": "배터리 영향",
-     "unit": "-",
-     "value_type": "enum",
-     "core": false,
-     "typical": "매우 낮음",
-     "na": ""
-    },
-    {
-     "field_id": "manufacturer_id",
-     "name_ko": "Z-Wave Manufacturer ID",
-     "unit": "-",
-     "value_type": "text",
-     "core": false,
-     "typical": "",
-     "na": ""
-    },
-    {
-     "field_id": "product_type_id",
-     "name_ko": "Z-Wave Product Type ID",
-     "unit": "-",
-     "value_type": "text",
-     "core": false,
-     "typical": "",
-     "na": ""
-    },
-    {
-     "field_id": "product_id",
-     "name_ko": "Z-Wave Product ID",
-     "unit": "-",
-     "value_type": "text",
-     "core": false,
-     "typical": "",
-     "na": ""
-    },
-    {
-     "field_id": "region_frequency",
-     "name_ko": "지역 주파수",
-     "unit": "-",
-     "value_type": "text",
-     "core": true,
-     "typical": "",
-     "na": ""
-    },
-    {
-     "field_id": "command_classes",
-     "name_ko": "Command Classes",
-     "unit": "-",
-     "value_type": "text",
-     "core": false,
-     "typical": "",
-     "na": ""
-    },
-    {
-     "field_id": "zwave_version",
-     "name_ko": "Z-Wave 세대",
-     "unit": "-",
-     "value_type": "text",
-     "core": false,
-     "typical": "",
-     "na": ""
-    }
-   ]
-  },
   "LAN": {
    "fields": [
     {
@@ -1502,37 +1529,6 @@
      "value_type": "text",
      "core": true,
      "typical": "IPv4/IPv6 (제품별)",
-     "na": ""
-    }
-   ]
-  },
-  "IR": {
-   "fields": [
-    {
-     "field_id": "carrier_frequency",
-     "name_ko": "반송 주파수",
-     "unit": "kHz",
-     "value_type": "number",
-     "core": true,
-     "typical": "38 (일반적)",
-     "na": ""
-    },
-    {
-     "field_id": "code_set",
-     "name_ko": "코드셋",
-     "unit": "-",
-     "value_type": "text",
-     "core": true,
-     "typical": "",
-     "na": ""
-    },
-    {
-     "field_id": "ir_range",
-     "name_ko": "IR 도달 거리",
-     "unit": "m",
-     "value_type": "text",
-     "core": true,
-     "typical": "수 m, 시야선 필요",
      "na": ""
     }
    ]
@@ -1712,6 +1708,37 @@
      "value_type": "text",
      "core": true,
      "typical": "제조사 클라우드 연동",
+     "na": ""
+    }
+   ]
+  },
+  "IR": {
+   "fields": [
+    {
+     "field_id": "carrier_frequency",
+     "name_ko": "반송 주파수",
+     "unit": "kHz",
+     "value_type": "number",
+     "core": true,
+     "typical": "38 (일반적)",
+     "na": ""
+    },
+    {
+     "field_id": "code_set",
+     "name_ko": "코드셋",
+     "unit": "-",
+     "value_type": "text",
+     "core": true,
+     "typical": "",
+     "na": ""
+    },
+    {
+     "field_id": "ir_range",
+     "name_ko": "IR 도달 거리",
+     "unit": "m",
+     "value_type": "text",
+     "core": true,
+     "typical": "수 m, 시야선 필요",
      "na": ""
     }
    ]

@@ -19,6 +19,11 @@ let protoProfiles = {};
 try { protoProfiles = JSON.parse(readFileSync('datas/protocol-profiles.json', 'utf8')).protocols || {}; } catch { protoProfiles = {}; }
 
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+const PROTOCOL_SORT_ORDER = ['Zigbee', 'Z-Wave', 'Wi-Fi', 'Matter', 'Thread', 'Bluetooth', 'LAN', 'Galaxy Find Network', 'HCA', 'IR'];
+const protocolRank = name => { let v = String(name || '').toLowerCase(); if (v.includes('hca') || v.includes('home connectivity')) v = 'hca';
+  const i = PROTOCOL_SORT_ORDER.findIndex(l => v === l.toLowerCase() || v.startsWith(l.toLowerCase())); return i < 0 ? PROTOCOL_SORT_ORDER.length : i; };
+const sortProtocols = list => [...list].sort((a, b) => protocolRank(a) - protocolRank(b) || String(a).localeCompare(String(b), 'ko'));
 const productUrl = id => `${ORIGIN}/device/${id}.html`;
 const absImg = path => ORIGIN + '/' + String(path).split('/').map(encodeURIComponent).join('/');
 // 카탈로그 최종 갱신일을 lastmod로 쓴다. 전부 오늘 날짜로 찍으면 검색엔진이 무시한다.
@@ -30,9 +35,8 @@ if (existsSync('device')) rmSync('device', { recursive: true });
 mkdirSync('device', { recursive: true });
 if (redirect !== null) writeFileSync(redirectPath, redirect);
 
-// 프리렌더에서 제외할 필드: FCC ID는 노출하지 않고, manufacturer_name/model_id는
-// 프로토콜 식별자 자리에 브랜드·공장명이 섞인 감사 결과가 있어 정정 전까지 정적 본문에 싣지 않는다.
-const SKIP_SPEC_FIELDS = new Set(['fcc_id', 'manufacturer_name', 'model_id']);
+// 프리렌더에서 제외할 필드: FCC ID만 노출하지 않는다. manufacturer/model ID는 핵심 행으로 기본 노출한다.
+const SKIP_SPEC_FIELDS = new Set(['fcc_id']); // FCC ID만 노출 금지, manufacturer/model ID는 기본 노출
 const specValue = s => {
   const v = String(s.value ?? '');
   if (/^(true|false)$/i.test(v)) return /^true$/i.test(v) ? '지원' : '미지원';
@@ -263,7 +267,8 @@ function protocolCardIcons(name) {
       };
       const visible = list.filter(f => !heroRendered.has(f.field_id)
         && !(pcIsVersionField(f.field_id) && f.state === 'collected'));
-      const coreRows = visible.filter(f => f.core), restRows = visible.filter(f => !f.core);
+      const PC_ID_FIELDS = ['manufacturer_name', 'model_id', 'manufacturer_id', 'vendor_id', 'product_id', 'product_type_id', 'company_id'];
+      const coreRows = visible.filter(f => f.core).sort((a, b) => (PC_ID_FIELDS.indexOf(a.field_id) < 0 ? 99 : PC_ID_FIELDS.indexOf(a.field_id)) - (PC_ID_FIELDS.indexOf(b.field_id) < 0 ? 99 : PC_ID_FIELDS.indexOf(b.field_id))), restRows = visible.filter(f => !f.core);
       let body = '';
       if (hero.length) body += '<div class="pc-hero">' + hero.join('') + '</div>';
       const mainRows = coreRows.length ? coreRows : visible;
@@ -283,7 +288,7 @@ function prerender(p) {
     : p.smartthings_support?.status === 'community_edge_driver' ? '커뮤니티 Edge 드라이버 지원' : '';
   const fields = [
     row('브랜드', p.brand), row('모델명', p.model_name), row('모델코드', p.model_code),
-    row('카테고리', p.category), row('지원 프로토콜', (p.protocols || []).join(', ')),
+    row('카테고리', p.category), row('지원 프로토콜', sortProtocols(p.protocols || []).join(', ')),
     row('색상', colors), row('SmartThings', status),
     row('연결 방식', p.smartthings_support?.connection_type),
     row('허브 필요', p.smartthings_support ? (p.smartthings_support.requires_hub ? '필요' : '불필요') : ''),
@@ -293,7 +298,7 @@ function prerender(p) {
     .map(s => row(s.name_ko || s.field_id, specValue(s))).join('');
   const protoData = {}; (entry.protocols || []).forEach(g => { protoData[g.protocol] = g.fields || []; });
   // 프로토콜 카드: protocol-profiles.json 전체 항목을 프로파일 순서로. index.html loadDetailSpecs와 같은 규칙.
-  const protoCards = [...new Set([...(p.protocols || []), ...Object.keys(protoData)])].map(name => {
+  const protoCards = sortProtocols([...new Set([...(p.protocols || []), ...Object.keys(protoData)])]).map(name => {
     const profile = (protoProfiles[name] || {}).fields || [];
     const collected = {};
     (protoData[name] || []).forEach(f => { const v = String(f.value ?? '').trim(); if (!v) return;
@@ -330,7 +335,7 @@ function prerender(p) {
     + `<section class="flex flex-col justify-center"><p class="text-sm font-bold text-brand">${esc(p.brand || '')}</p>`
     + `<h1 class="mt-2 text-3xl tracking-tight text-slate-900 dark:text-white md:text-4xl">${esc(p.model_name)}</h1>`
     + (p.model_code ? `<p class="mt-4 text-lg font-bold text-slate-500 dark:text-slate-300">${esc(p.model_code)}</p>` : '')
-    + `<p class="mt-4 text-sm leading-relaxed text-slate-500 dark:text-slate-400">${esc(p.brand || '')} ${esc(p.model_name)}${p.model_code ? ' (' + esc(p.model_code) + ')' : ''}의 SmartThings 호환성, 지원 프로토콜(${(p.protocols || []).map(esc).join(', ')}), 색상·모델코드와 커뮤니티 리뷰를 확인하세요.</p>`
+    + `<p class="mt-4 text-sm leading-relaxed text-slate-500 dark:text-slate-400">${esc(p.brand || '')} ${esc(p.model_name)}${p.model_code ? ' (' + esc(p.model_code) + ')' : ''}의 SmartThings 호환성, 지원 프로토콜(${sortProtocols(p.protocols || []).map(esc).join(', ')}), 색상·모델코드와 커뮤니티 리뷰를 확인하세요.</p>`
     + `</section></div>`
     + `<section class="mt-10"><h2 class="mb-4 text-xl font-black text-slate-900 dark:text-white">제품 데이터</h2>`
     + `<dl class="divide-y divide-slate-100 rounded-3xl border border-slate-200 bg-white dark:divide-slate-800 dark:border-slate-700 dark:bg-slate-900">${fields}</dl></section>`

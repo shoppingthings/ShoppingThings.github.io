@@ -91,3 +91,14 @@
 - **커버리지:** Zigbee 240제품 중 manufacturer+model 둘 다 보유 31→80, 하나라도 보유 87→113. high 매칭 70제품(신규 model_id 31, 신규 manufacturer 44, 기존값과 diff 8은 fingerprint 값으로 교체, 예: Aqara→LUMI, SONOFF→eWeLink). 숫자 manufacturer code(16bit)는 fingerprint에 없어 CSA 별도 출처가 필요하므로 지어내지 않고 비워 둔다.
 - **capability:** 매칭 70 중 real_device 보유 1제품(aqara_knob_h1_wireless) 제외, 69제품 wholesale 교체(실변경 17, 나머지 52는 기존 집합과 동일해 근거만 fingerprint로 갱신). 시트 Product Capabilities edge_fingerprint 255→357행, type_profile 2,413→2,351행, real_device 238행/22제품 무변경.
 - **미매칭 170:** 변형 특정 불가 97(Hue EAN만 보유, SiHAS 구수 변형, Tuya _TZ 코드 공식 repo 부재 등), 공식 fingerprint 없음 38, 비엔드포인트 18, 기존 model_id가 공식 fingerprint에 없음 17. 이들을 추측으로 채우지 않는다.
+
+## 2026-12-31 지적 전수 수정 (프로토콜 소팅·ID 노출·스펙 위생·전원·Edge 확대)
+
+- **프로토콜 소팅 전역 통일: Zigbee > Z-Wave > Wi-Fi > Matter > Thread > 기타(Bluetooth > LAN > Galaxy Find Network > HCA > IR).** Matter over Wi-Fi/Thread는 Matter 순위에 둔다. 카드·칩·필터·상세·프리렌더 나열·specs 그룹·protocol-profiles 키·시트 Protocols/Protocol Specs 그룹·devices.json protocols 배열/마스터 목록 모두 같은 순서. 시트 Classification Rules R25에 기록. (원인: 카드 정렬 누락으로 멀티프로토콜 237개 중 112개 위반)
+- **ID 기본 노출:** Zigbee manufacturer/model/manufacturer ID, Matter vendor/product ID, Z-Wave manufacturer/product type/product ID, Bluetooth company ID는 접기 밖 핵심 행 맨 앞에 표시한다(generate-specs CORE_ID_FIELDS 강제, protocolCardHtml ID 우선 정렬). 프리렌더 SKIP은 fcc_id만 남긴다.
+- **플랫폼 기능 필드 삭제:** ai_automation/local_execution/local_control/local_automation(일괄 TRUE, 플랫폼 기능)은 값·정의 모두 삭제. 멀티 어드민은 Matter 프로토콜 속성(multi_admin, Matter/Matter over Thread/Wi-Fi 정의)으로 이동. 죽은 카테고리 정의 matter_bridge/matter_controller/thread_border_router/zwave_support와 protocols/supported_protocol 중복 정의 삭제(값은 프로토콜 등록으로 이관 후 삭제).
+- **"없음" 뭉개기 금지(R26):** socket 없음→일체형, actuator 없음→해당없음, 방수등급 미공개는 행 비움, 냉각은 팬/팬리스(자연대류) 정확 표기. SmartThings Station은 공식 매뉴얼상 팬이 있어 cooling_type=팬, fan_cooling=TRUE.
+- **전원/충전 공통 필드 8종:** power_input_port, charging_standard, input_voltage_current, adapter_spec, adapter_included, cable_included, usb_output, wireless_charge_power. 공식 스펙 근거 있는 값만 채우고 없으면 미공개. 기존 input_port/usb_connector/usb_c_pd는 공통 필드로 이관.
+- **한정 기기 수 분리:** max_zigbee_devices(Hub V4 150), max_lights(Hue Bridge Pro 150+)처럼 라벨을 정확히 쓴다. max_devices에 한정 수치를 넣지 않는다.
+- **Edge 확대:** Matter label 확정 매칭 24제품 vendor/product ID+프로파일 capability, Hue LAN 드라이버 30제품 프로파일 capability, edge_profile/edge_components/edge_preferences 스펙 기록. real_device 보유 제품 capability는 교체하지 않는다. 형제모델 추정 금지 유지.
+- **시트↔devices.json:** 시트가 원본. JSON에만 있던 프로토콜 173건 중 근거 확인 4건만 시트 반영, 169건은 JSON에서 제거(전송계층/일반명 중복 10, 커미셔닝 Bluetooth 3, 근거 없음/반대 프로토콜 156). 스펙행 이관 포함 시트 신규 프로토콜 등록 36건.

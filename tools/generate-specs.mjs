@@ -87,7 +87,8 @@ const FIELD_PROTOCOL = {
 const RETAIL_LABEL = { retail_manufacturer: '판매 제조사', retail_model_code: '판매 모델코드' };
 // protocol 표기 정규화: 수집 원본의 라디오/대역 단위 표기(wifi_5ghz 등)를 표준명으로 바꾼다.
 // 미등록 protocol·프로파일에 없는 field_id는 조용히 버리지 않고 실패시킨다.
-const PROTO_ORDER = ['Zigbee','Thread','Matter','Matter over Thread','Matter over Wi-Fi','Wi-Fi','Bluetooth','Z-Wave','LAN','IR','Galaxy Find Network','HCA'];
+const PROTO_ORDER = ['Zigbee','Z-Wave','Wi-Fi','Matter','Matter over Wi-Fi','Matter over Thread','Thread','Bluetooth','LAN','Galaxy Find Network','HCA','IR']; // Zigbee>Z-Wave>Wi-Fi>Matter>Thread>기타
+const CORE_ID_FIELDS = new Set(['manufacturer_name','model_id','manufacturer_id','vendor_id','product_id','product_type_id','company_id']); // ID는 접기 밖 핵심 행
 const PROTOCOL_ALIASES = {
   zigbee: ['Zigbee'], thread: ['Thread'], matter: ['Matter'],
   matter_over_thread: ['Matter over Thread'], 'matter over thread': ['Matter over Thread'],
@@ -186,7 +187,7 @@ for (const name of PROTO_ORDER) {
   const prev = new Map(((prevProfiles[name] || {}).fields || []).map((f) => [f.field_id, f]));
   profiles[name] = { fields: protocolSpecs.filter((r) => r.protocol === name).map((r) => ({
     field_id: r.field_id, name_ko: r.field_name_ko, unit: r.unit, value_type: r.value_type,
-    core: !!prev.get(r.field_id)?.core,
+    core: CORE_ID_FIELDS.has(r.field_id) || !!prev.get(r.field_id)?.core,
     typical: r.typical_value || prev.get(r.field_id)?.typical || '',
     na: prev.get(r.field_id)?.na || '',
   })) };
