@@ -400,8 +400,8 @@
     .glass { backdrop-filter: blur(14px) saturate(120%); }
 
 
-    /* 기기명: Pretendard 하나로 통일 (한글/영문/모델번호 혼합 시 폰트 섞임 방지) */
-    .font-name { font-weight: 700; letter-spacing: -0.01em; font-variant-numeric: tabular-nums; }
+    /* 제품명 등 헤딩 타이틀: Samsung Sharp Sans (한글 글리프 없으면 Pretendard 폴백), 본문은 Pretendard */
+    .font-name { font-family: 'SamsungSharpSans', "Pretendard Variable", Pretendard, sans-serif; font-weight: 700; letter-spacing: -0.01em; font-variant-numeric: tabular-nums; }
 
     /* 디바이스 타입 라디오 스트립 */
     .catalog-type-strip { display: flex; gap: 14px; overflow-x: auto; padding: 6px 4px 18px; margin: 0 -4px 6px; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
