@@ -2,7 +2,7 @@
 
 이 폴더는 **사이트를 이해하고 안전하게 변경하기 위한 별도 작업 공간**입니다. 실제 웹사이트 파일은 수정하지 않으며, 문서·검증 스크립트·배포 전 절차만 여기 있습니다.
 
-> **마지막 업데이트:** 2026-12-31 · 지적 전수 수정: 프로토콜 소팅(Zigbee>Z-Wave>Wi-Fi>Matter>Thread>기타) 전역 통일+ID 핵심 행 노출, AI자동화/로컬 일괄 TRUE 삭제·멀티어드민 Matter 이동, 없음 48건 정정(스테이션 팬), 전원 공통 필드 8종·값 93행, 기기수 150 분리, Matter 24제품 VID/PID+Hue LAN 30제품 Edge capability, 시트↔JSON 프로토콜 173건 판정(시트 반영 4·JSON 제거 169). 규칙은 AGENTS.md/SITE.md 2026-12-31 절, 시트 Classification Rules R25·R26, Work Log 참조
+> **마지막 업데이트:** 2026-12-31 · 지적 전수 수정: 프로토콜 소팅(Zigbee>Z-Wave>Wi-Fi>Matter>Thread>기타) 전역 통일+ID 핵심 행 노출, AI자동화/로컬 일괄 TRUE 삭제·멀티어드민 Matter 이동, 없음 48건 정정(스테이션 팬), 전원 공통 필드 8종·값 93행, 기기수 150 분리, Matter 24제품 VID/PID+Hue LAN 30제품 Edge capability, 시트↔JSON 프로토콜 173건 판정(시트 반영 4·JSON 제거 169). 규칙은 AGENTS.md/SITE.md 2026-12-31 절, 시트 Classification Rules R25·R26, Work Log 참조 · 2026-12-31 · 상세페이지 구조·디자인 수정: 프로토콜 아이콘만 표시+클릭 확장(프리렌더 동일), 텍스트 스케일 큰 쪽 통일(본문/라벨/값 17), 제품 스펙에 기기 타입명+SmartThings 아이콘, 제품 데이터 capability 행 제거, 삼성 충전 규격 필드(samsung_charging_standard) 신설·5제품 값+모니터 USB-C 65W 기존값 확인, Slopstrap 슬롭 전수 제거(그라데이션 텍스트/배경·글래스·글로우·시머·이모지·스트라이프·중첩 카드·벤토·저대비 회색·장식 배지·확대 호버·마퀴, #008DF7 유지), 하네스 슬롭 금지 목록 기록
 
 ## 먼저 읽기
 

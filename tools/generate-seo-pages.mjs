@@ -42,7 +42,7 @@ const specValue = s => {
   if (/^(true|false)$/i.test(v)) return /^true$/i.test(v) ? '지원' : '미지원';
   return v + (s.unit && s.unit !== '-' && !v.includes(s.unit) ? ' ' + s.unit : '');
 };
-const row = (k, v) => v ? `<div class="flex flex-col gap-1 px-5 py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"><dt class="shrink-0 text-sm font-bold text-slate-400">${esc(k)}</dt><dd class="text-sm font-semibold text-slate-800 dark:text-slate-100 sm:text-right">${esc(v)}</dd></div>` : '';
+const row = (k, v) => v ? `<div class="flex flex-col gap-1 px-5 py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"><dt class="shrink-0 text-base font-bold text-slate-600 dark:text-slate-300">${esc(k)}</dt><dd class="text-base font-semibold text-slate-800 dark:text-slate-100 sm:text-right">${esc(v)}</dd></div>` : '';
 const withUnit = (v, unit) => { const t = String(specValue({ value: v, unit: '' })); if (!unit || unit === '-' || t.includes(unit)) return t; if ((unit === 'm' || unit === '개') && !/^[\d.]/.test(t)) return t; return t + ' ' + unit; };
 
 
@@ -281,6 +281,23 @@ function protocolCardIcons(name) {
           + '<p class="pc-empty-sub">공개된 프로토콜 사양이 아직 없어요.</p></div>';
       return '<article class="pc-card">' + head + body + '</article>';
     }
+    // 프로토콜별 정보: 아이콘만 먼저 보이고, 아이콘을 누르면 그 프로토콜 카드가 펼쳐진다.
+    // index.html JS와 tools/generate-seo-pages.mjs 프리렌더가 동일 코드를 쓴다.
+    function protocolSectionHtml(cards, esc) {
+      if (!cards.length) return '';
+      const buttons = cards.map((c, i) => {
+        const inner = c.icons && c.icons.length
+          ? c.icons.map(ic => '<img src="' + esc(ic.src) + '" alt="" loading="lazy" onerror="this.remove()">').join('')
+          : esc(c.name); // 아이콘 자산이 없는 프로토콜(IR)만 이름으로 대체
+        return '<button type="button" class="pc-toggle' + (c.icons && c.icons.length > 1 ? ' is-multi' : '')
+          + '" data-pc-toggle="' + i + '" aria-expanded="false" aria-controls="pc-panel-' + i
+          + '" title="' + esc(c.name) + '" aria-label="' + esc(c.name) + ' 정보 펼치기">' + inner + '</button>';
+      }).join('');
+      const panels = cards.map((c, i) =>
+        '<div id="pc-panel-' + i + '" data-pc-panel="' + i + '" hidden>' + c.html + '</div>').join('');
+      return '<div class="pc-toggle-row" role="group" aria-label="프로토콜 선택">' + buttons + '</div>'
+        + '<div class="pc-panels">' + panels + '</div>';
+    }
 function prerender(p) {
   const img = (p.images || [])[0];
   const colors = (p.colors || []).map(c => [c.name, c.model_code].filter(Boolean).join(' ')).filter(Boolean).join(', ');
@@ -294,11 +311,15 @@ function prerender(p) {
     row('허브 필요', p.smartthings_support ? (p.smartthings_support.requires_hub ? '필요' : '불필요') : ''),
   ].join('');
   const entry = specs[p.device_id] || {};
+  const typeById = Object.fromEntries((data.device_types || []).map(t => [t.id, t]));
+  const typeList = (p.device_type_ids || []).map(id => typeById[id]).filter(Boolean);
+  const typeHtml = typeList.length ? `<div class="detail-type-list">` + typeList.map(t =>
+    `<span class="detail-type"><img src="images/icons/deviceprofiles/${esc(t.icon)}.png" alt="" loading="lazy" onerror="this.onerror=null;this.src='images/icons/deviceprofiles/${esc(t.icon)}.webp';this.onerror=()=>this.remove()">${esc(t.name)}</span>`).join('') + `</div>` : '';
   const specRows = (entry.specs || []).filter(s => !SKIP_SPEC_FIELDS.has(s.field_id))
     .map(s => row(s.name_ko || s.field_id, specValue(s))).join('');
   const protoData = {}; (entry.protocols || []).forEach(g => { protoData[g.protocol] = g.fields || []; });
   // 프로토콜 카드: protocol-profiles.json 전체 항목을 프로파일 순서로. index.html loadDetailSpecs와 같은 규칙.
-  const protoCards = sortProtocols([...new Set([...(p.protocols || []), ...Object.keys(protoData)])]).map(name => {
+  const protoCards = protocolSectionHtml(sortProtocols([...new Set([...(p.protocols || []), ...Object.keys(protoData)])]).map(name => {
     const profile = (protoProfiles[name] || {}).fields || [];
     const collected = {};
     (protoData[name] || []).forEach(f => { const v = String(f.value ?? '').trim(); if (!v) return;
@@ -315,33 +336,34 @@ function prerender(p) {
       .forEach(c => fields.push({ field_id: c.field_id, name_ko: c.name_ko || c.field_id, value: c.values.join('; '), unit: c.unit, core: true, state: 'collected' }));
     const target = profile.filter(f => !f.na).length;
     const confirmed = profile.filter(f => !f.na && collected[f.field_id]).length;
-    return protocolCardHtml(name, fields, esc, protocolCardIcons(name), 3, confirmed, target);
-  }).join('');
-  const chips = (entry.capabilities || []).map(c =>
-    `<span class="inline-flex items-center gap-1.5 rounded-full bg-brand/10 px-3 py-1.5 text-xs font-bold text-brand">${esc(c.name || c.id)}</span>`).join('');
+    return { name, icons: protocolCardIcons(name), html: protocolCardHtml(name, fields, esc, protocolCardIcons(name), 3, confirmed, target) };
+  }), esc);
+  const chips = (entry.capabilities || []).length
+    ? `<ul class="grid gap-x-6 gap-y-1.5 sm:grid-cols-2 lg:grid-cols-3">` + (entry.capabilities || []).map(c =>
+      `<li class="text-base font-medium text-slate-700 dark:text-slate-200">${esc(c.name || c.id)}</li>`).join('') + `</ul>` : '';
   const reviews = (p.community_reviews || []).slice(0, 12).map(r =>
-    `<li><a class="text-sm font-semibold text-slate-700 hover:text-brand dark:text-slate-200" href="${esc(r.url)}">${esc(r.title)}</a></li>`).join('');
+    `<li><a class="text-base font-semibold text-slate-700 hover:text-brand-dark dark:text-slate-200" href="${esc(r.url)}">${esc(r.title)}</a></li>`).join('');
   const related = data.devices
     .filter(q => q.device_id !== p.device_id && q.category === p.category &&
       (q.device_type_ids || []).some(t => (p.device_type_ids || []).includes(t)))
     .slice(0, 8)
-    .map(q => `<li><a class="text-sm font-semibold text-slate-700 hover:text-brand dark:text-slate-200" href="device/${esc(q.device_id)}.html">${esc(q.model_name)}</a></li>`).join('');
+    .map(q => `<li><a class="text-base font-semibold text-slate-700 hover:text-brand-dark dark:text-slate-200" href="device/${esc(q.device_id)}.html">${esc(q.model_name)}</a></li>`).join('');
   return `<article id="seo-prerender">`
-    + `<p class="mb-5"><a href="../?view=catalog" class="inline-flex items-center gap-2 rounded-full px-3 py-2 text-sm font-bold text-slate-500 hover:bg-white hover:shadow dark:text-slate-300 dark:hover:bg-slate-800">← 기기 목록</a></p>`
+    + `<p class="mb-5"><a href="../?view=catalog" class="inline-flex items-center gap-2 rounded-full px-3 py-2 text-base font-bold text-slate-600 hover:bg-white dark:text-slate-300 dark:hover:bg-slate-800">← 기기 목록</a></p>`
     + `<div class="grid gap-8 lg:grid-cols-2">`
     + `<section class="flex min-w-0 flex-col gap-3" aria-label="제품 이미지"><div class="relative w-full overflow-hidden rounded-3xl border border-slate-200 bg-white p-4 dark:border-slate-700 dark:bg-slate-900">`
     + (img ? `<img class="aspect-square w-full object-contain" src="${esc(img.split('/').map(encodeURIComponent).join('/'))}" alt="${esc(p.model_name)}">` : '')
     + `</div></section>`
-    + `<section class="flex flex-col justify-center"><p class="text-sm font-bold text-brand">${esc(p.brand || '')}</p>`
+    + `<section class="flex flex-col justify-center"><p class="text-base font-bold text-brand-dark dark:text-brand-light">${esc(p.brand || '')}</p>`
     + `<h1 class="mt-2 text-3xl tracking-tight text-slate-900 dark:text-white md:text-4xl">${esc(p.model_name)}</h1>`
     + (p.model_code ? `<p class="mt-4 text-lg font-bold text-slate-500 dark:text-slate-300">${esc(p.model_code)}</p>` : '')
-    + `<p class="mt-4 text-sm leading-relaxed text-slate-500 dark:text-slate-400">${esc(p.brand || '')} ${esc(p.model_name)}${p.model_code ? ' (' + esc(p.model_code) + ')' : ''}의 SmartThings 호환성, 지원 프로토콜(${sortProtocols(p.protocols || []).map(esc).join(', ')}), 색상·모델코드와 커뮤니티 리뷰를 확인하세요.</p>`
+    + `<p class="mt-4 text-base leading-relaxed text-slate-600 dark:text-slate-300">${esc(p.brand || '')} ${esc(p.model_name)}${p.model_code ? ' (' + esc(p.model_code) + ')' : ''}의 SmartThings 호환성, 지원 프로토콜(${sortProtocols(p.protocols || []).map(esc).join(', ')}), 색상·모델코드와 커뮤니티 리뷰를 확인하세요.</p>`
     + `</section></div>`
     + `<section class="mt-10"><h2 class="mb-4 text-xl font-black text-slate-900 dark:text-white">제품 데이터</h2>`
     + `<dl class="divide-y divide-slate-100 rounded-3xl border border-slate-200 bg-white dark:divide-slate-800 dark:border-slate-700 dark:bg-slate-900">${fields}</dl></section>`
-    + (specRows ? `<section class="mt-10"><h2 class="mb-4 text-xl font-black text-slate-900 dark:text-white">제품 스펙</h2><dl class="divide-y divide-slate-100 rounded-3xl border border-slate-200 bg-white dark:divide-slate-800 dark:border-slate-700 dark:bg-slate-900">${specRows}</dl></section>` : '')
-    + (protoCards ? `<section class="mt-10"><h2 class="mb-4 text-xl font-black text-slate-900 dark:text-white">프로토콜별 정보</h2><div class="grid gap-4 md:grid-cols-2">${protoCards}</div></section>` : '')
-    + (chips ? `<section class="mt-10"><h2 class="mb-4 text-xl font-black text-slate-900 dark:text-white">SmartThings에서 보이는 기능</h2><div class="flex flex-wrap gap-2">${chips}</div></section>` : '')
+    + ((specRows || typeHtml) ? `<section class="mt-10"><h2 class="mb-4 text-xl font-black text-slate-900 dark:text-white">제품 스펙</h2>${typeHtml}` + (specRows ? `<dl class="divide-y divide-slate-100 rounded-3xl border border-slate-200 bg-white dark:divide-slate-800 dark:border-slate-700 dark:bg-slate-900">${specRows}</dl>` : '') + `</section>` : '')
+    + (protoCards ? `<section class="mt-10"><h2 class="mb-4 text-xl font-black text-slate-900 dark:text-white">프로토콜별 정보</h2>${protoCards}</section>` : '')
+    + (chips ? `<section class="mt-10"><h2 class="mb-4 text-xl font-black text-slate-900 dark:text-white">SmartThings에서 보이는 기능</h2>${chips}</section>` : '')
     + (reviews ? `<section class="mt-10"><h2 class="mb-4 text-xl font-black text-slate-900 dark:text-white">커뮤니티 리뷰</h2><ul class="space-y-2">${reviews}</ul></section>` : '')
     + (related ? `<nav class="mt-10" aria-label="관련 제품"><h2 class="mb-4 text-xl font-black text-slate-900 dark:text-white">관련 제품</h2><ul class="space-y-2">${related}</ul></nav>` : '')
     + `</article>`;

@@ -9507,6 +9507,13 @@
     "confidence": "high"
    },
    {
+    "field_id": "samsung_charging_standard",
+    "name_ko": "삼성 충전 규격",
+    "value": "고속 충전 (WPC 기반 무선 충전) 9W 입력",
+    "unit": "",
+    "confidence": "medium"
+   },
+   {
     "field_id": "sleep_apnea",
     "name_ko": "수면무호흡 감지",
     "value": "TRUE",
@@ -9643,6 +9650,13 @@
     "confidence": "high"
    },
    {
+    "field_id": "samsung_charging_standard",
+    "name_ko": "삼성 충전 규격",
+    "value": "WPC 기반 무선 충전 4.5W 입력 (일반 충전)",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
     "field_id": "storage",
     "name_ko": "저장공간",
     "value": "8",
@@ -9743,6 +9757,13 @@
     "field_id": "os",
     "name_ko": "OS",
     "value": "Wear OS",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "samsung_charging_standard",
+    "name_ko": "삼성 충전 규격",
+    "value": "WPC 기반 무선 충전 4.5W 입력 (일반 충전)",
     "unit": "",
     "confidence": "high"
    },
@@ -39051,6 +39072,13 @@
     "confidence": "high"
    },
    {
+    "field_id": "samsung_charging_standard",
+    "name_ko": "삼성 충전 규격",
+    "value": "초고속 충전 (Super Fast Charging) 25W 입력; 고속 충전 (Adaptive Fast Charging) 15W 입력; 고속 무선 충전 2.0 (Fast Wireless Charging 2.0) 15W 입력",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
     "field_id": "smartthings_hub",
     "name_ko": "SmartThings 허브/제어",
     "value": "FALSE",
@@ -50621,6 +50649,13 @@
     "field_id": "retail_model_code",
     "name_ko": "판매 모델코드",
     "value": "EP-P9500",
+    "unit": "",
+    "confidence": "high"
+   },
+   {
+    "field_id": "samsung_charging_standard",
+    "name_ko": "삼성 충전 규격",
+    "value": "고속 무선 충전 2.0 (Fast Wireless Charging 2.0) 15W 출력 (25W 이상 PD 어댑터 필요); 고속 무선 충전 1.0 (Fast Wireless Charging 1.0) 7.5W 출력 (25W 미만 어댑터 사용 시)",
     "unit": "",
     "confidence": "high"
    },

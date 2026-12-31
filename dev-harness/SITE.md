@@ -190,3 +190,11 @@ npm run check         # 정적 파일 구조만
 - **한정 기기 수 분리:** max_zigbee_devices(Hub V4 150), max_lights(Hue Bridge Pro 150+)처럼 라벨을 정확히 쓴다. max_devices에 한정 수치를 넣지 않는다.
 - **Edge 확대:** Matter label 확정 매칭 24제품 vendor/product ID+프로파일 capability, Hue LAN 드라이버 30제품 프로파일 capability, edge_profile/edge_components/edge_preferences 스펙 기록. real_device 보유 제품 capability는 교체하지 않는다. 형제모델 추정 금지 유지.
 - **시트↔devices.json:** 시트가 원본. JSON에만 있던 프로토콜 173건 중 근거 확인 4건만 시트 반영, 169건은 JSON에서 제거(전송계층/일반명 중복 10, 커미셔닝 Bluetooth 3, 근거 없음/반대 프로토콜 156). 스펙행 이관 포함 시트 신규 프로토콜 등록 36건.
+
+## 12. 2026-12-31 상세페이지 구조·디자인
+
+- 프로토콜별 정보는 아이콘 버튼만 먼저 보이고 클릭하면 해당 카드가 펼쳐진다(한 번에 하나). 프리렌더도 같은 마크업이며 패널 본문은 HTML에 그대로 들어간다.
+- 텍스트 스케일: display 40/32, 섹션 22, 소제목 19, 본문/라벨/값 17, 보조 15, 캡션 13으로 통일한다.
+- 제품 스펙 섹션 머리에 기기 타입명과 SmartThings 기기 타입 아이콘을 표시한다. 제품 데이터에는 capability 행을 두지 않는다(기능 섹션과 중복).
+- 삼성 충전 규격은 `samsung_charging_standard` 필드(한글명+영문명/버전+최대W+입력/출력)로 표시한다.
+- 슬롭 요소(그라데이션·글래스·글로우·시머·이모지 아이콘·스트라이프·중첩 카드·벤토·저대비 회색·장식 배지·확대 호버 등)는 금지한다. 상세 목록은 AGENTS.md 2026-12-31 절, 색상은 `#008DF7` 단색을 유지한다.
