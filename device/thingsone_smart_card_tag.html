@@ -1017,7 +1017,7 @@
     let DEFAULT_PRESETS = [];
     let CATALOG_DEVICES = [];
     let CATALOG_LAST_UPDATED = '';
-    const PROTOCOL_SORT_ORDER = ['Zigbee', 'Z-Wave', 'Wi-Fi', 'Matter', 'Thread', 'Bluetooth', 'LAN', 'Galaxy Find Network', 'HCA', 'IR']; // Zigbee>Z-Wave>Wi-Fi>Matter>Thread>기타 (Matter over Wi-Fi/Thread는 Matter 순위)
+    const PROTOCOL_SORT_ORDER = ['Zigbee', 'Z-Wave', 'Wi-Fi', 'Matter', 'Thread', 'Bluetooth', 'LAN', 'Galaxy Find Network', 'HCA', 'IR', 'NFC', 'UWB', 'Aliro']; // Zigbee>Z-Wave>Wi-Fi>Matter>Thread>기타 (Matter over Wi-Fi/Thread는 Matter 순위)
     function protocolRank(name) {
       let value = String(name || '').toLowerCase();
       if (value.includes('hca') || value.includes('home connectivity')) value = 'hca';
@@ -2842,7 +2842,7 @@
     // 5) 값 표기 통일: 수집값 그대로, 일반값 "(일반)", 없으면 "미공개" 점선 칩, na는 해당 없음 문구.
     const PC_CORE_ORDER = ['manufacturer_name','model_id','manufacturer_id','vendor_id','product_id',
       'product_type_id','company_id','region_frequency','hub_required','control_path','mesh_role',
-      'thread_role','border_router','multi_admin','bridge','controller','antenna_type'];
+      'thread_role','border_router','multi_admin','icd_support','onboarding','bridge','controller','antenna_type'];
     const PC_REST_ORDER = ['security','channel','antenna_count','chipset_module','certification',
       'battery_impact','device_type','clusters','command_classes','services','appearance'];
     const pcTier = (order, id) => { const i = order.indexOf(id); return i < 0 ? 99 : i; };
