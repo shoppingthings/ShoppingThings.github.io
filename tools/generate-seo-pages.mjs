@@ -3,6 +3,9 @@
 // 주소창을 ?iotdevice= 로 바꾸지 않는다(구 링크는 index.html이 호환 처리).
 // 본문은 noscript가 아니라 실제 body에 제품 고유 내용을 정적으로 넣어 크롤러가 JS 없이 읽게 한다.
 // JS가 로드되면 상세 렌더링이 이 프리렌더 본문을 같은 화면으로 교체한다.
+// 2026-12-31: 프로토콜 카드는 protocol-profiles.json 전체 항목 표시(미공개·일반값 표기),
+// capability는 실측>fingerprint>WWST>상속 우선순위의 specs.json을 그대로 프리렌더한다.
+// specs.json만 바뀐 푸시는 워크플로 트리거에 걸리지 않으므로 이 파일 변경으로 재생성을 트리거한다.
 import { readFileSync, writeFileSync, mkdirSync, rmSync, existsSync } from 'fs';
 
 const ORIGIN = 'https://shoppingthings.github.io';

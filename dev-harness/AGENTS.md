@@ -69,3 +69,18 @@
 미리보기: http://localhost:4173/...
 남은 작업: <시트 접근 필요, 사용자 푸시 필요 등>
 ```
+
+
+## 2026-12-31 확정 규칙 (SEO·프로토콜·capability)
+
+- **대표 URL은 `device/<id>.html` 하나다.** 내부링크·canonical·og:url·JSON-LD url이 전부 이 URL을 가리킨다. 주소창을 `?iotdevice=`로 바꾸는 replaceState 금지, JS가 canonical을 쿼리 URL로 덮어쓰기 금지. 구 `?iotdevice=` 링크는 호환 동작만 유지하고 주소는 device 경로로 정규화한다.
+- **정적 프리렌더는 본 상세페이지와 동일해야 한다.** `tools/generate-seo-pages.mjs`가 body 안에 제품 고유 본문(제품 데이터·스펙·프로토콜 카드·capability·리뷰·관련 제품 링크)을 정적으로 넣고, JS 로드 후 상세 렌더링이 같은 화면으로 교체한다. noscript 껍데기나 CSS 없는 축소판 금지.
+- **프로토콜 정보는 프로토콜마다 카드로 묶는다.** 멀티프로토콜이면 카드 여러 개. 카드는 `datas/protocol-profiles.json`(12종 180필드) 전체 항목을 프로파일 순서로 표시하고, 값 없으면 항목을 숨기지 말고 "미공개", 프로토콜 일반값은 "(일반)" 표기, 확인 n/m 배지. Matter는 전송계층이 아니므로 안테나는 "해당 없음 (전송계층 카드 참조)".
+- **시트 Product Specs에는 `protocol` 열이 있다.** 같은 field_id라도 protocol 열로 구분한다(멀티프로토콜 제품의 안테나·식별자 등). 프로토콜 값 행은 protocol 열을 반드시 채운다.
+- **manufacturer 필드 의미:** `zigbee_manufacturer_name`/`zigbee_model_id`는 Zigbee fingerprint 값(LUMI, IKEA of Sweden 등) 전용이다. 브랜드·공장명·판매 제조사/모델코드는 `retail_manufacturer`/`retail_model_code`로 분리한다. 프로토콜 식별자 자리에 공장명을 넣지 않는다.
+- **capability 우선순위: 실측(real_device) > Edge fingerprint > WWST 근거 > type_profile 상속.** 상속분은 "예상"임을 화면에 명시한다. 실측/fingerprint로 교체할 때는 상속분을 wholesale 폐기하고 diff를 기록한다. 유형과 맞지 않는 상속(카메라의 battery/button 등)과 컴포넌트명(main, switch2 등)이 capability로 들어간 행은 제거한다.
+- **FCC ID는 사이트에 표시하지 않는다.** FCC는 안테나 게인·송신출력·칩셋 등 사양을 파는 조사 출처로만 쓰고, 시트에 근거로만 유지한다.
+- **Matter 표기는 인증/공식 근거가 있을 때만.** Wi-Fi 기기에 Matter를 붙이지 않는다. `Matter` 단독 표기는 over Thread/Wi-Fi를 특정할 수 있을 때 특정한다.
+- **시트 쓰기 계정 주의:** 카탈로그 시트 소유자는 dothesmartthings@gmail.com, Sheets 커넥터 연결 계정은 irungjangs@rusheight.com이라 편집 권한 부여 후에만 쓰기가 된다(2026-12-31 해결). 쓰기 403이면 계정 불일치부터 확인한다.
+- **워크플로 트리거 한계:** `.github/workflows/seo-pages.yml` 트리거 경로는 `datas/devices.json`, `tools/generate-seo-pages.mjs`뿐이다(GitHub App에 workflows 권한 없어 확장 불가, 403). index.html/specs.json/protocol-profiles.json만 바꾸면 정적 페이지 재생성이 안 돌므로, 그 경우 생성 스크립트나 devices.json에 의미 있는 변경을 함께 푸시해 재생성을 트리거한다.
+- **모든 작업은 시트 Work Log & Direction에 기록한다.** 무엇을 어떤 방향으로 했는지 같은 세션에 적는다.
