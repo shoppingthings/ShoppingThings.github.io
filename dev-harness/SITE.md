@@ -148,7 +148,7 @@ flowchart LR
 - 이 로컬 환경에는 `git` CLI가 없고 Node 18 / npm 9만 있습니다. 하네스는 npm 설치 없이 동작합니다.
 - `index.html`이 정본입니다. `index_1.html`, `index 261206.html`는 과거 스냅샷, `device.html`과 `device/index.html`은 리다이렉트입니다.
 - **`js/tutorial-controller.js`, `js/export-service.js`는 현재 HTML에서 로드되지 않습니다.** 실제 동작은 `index.html`의 인라인 `TutorialController`(6단계)와 `exportToPNG()`입니다. 두 파일은 이전 버전 프로토타입이므로 수정해도 화면에 반영되지 않습니다.
-- UI는 One UI 규격을 따릅니다. `one-ui-components.md`는 있으나 `claude.md`(`CLAUDE.md`)와 컴포넌트 문서가 가리키는 `one-ui-design-system.md`는 현재 없습니다(토큰 문서 누락).
+- UI는 One UI 디자인 시스템을 따릅니다. `one-ui-components.md`는 있으나 `claude.md`(`CLAUDE.md`)와 컴포넌트 문서가 가리키는 `one-ui-design-system.md`는 현재 없습니다(토큰 문서 누락).
 
 ## 9. 안전한 수정 원칙
 
@@ -196,7 +196,8 @@ npm run check         # 정적 파일 구조만
 - 프로토콜별 정보는 아이콘 버튼만 먼저 보이고 클릭하면 해당 카드가 펼쳐진다(한 번에 하나). 프리렌더도 같은 마크업이며 패널 본문은 HTML에 그대로 들어간다.
 - 텍스트 스케일: display 40/32, 섹션 22, 소제목 19, 본문/라벨/값 17, 보조 15, 캡션 13으로 통일한다.
 - 제품 스펙 섹션 머리에 기기 타입명과 SmartThings 기기 타입 아이콘을 표시한다. 제품 데이터에는 capability 행을 두지 않는다(기능 섹션과 중복).
-- 삼성 충전 규격은 `samsung_charging_standard` 필드(한글명+영문명/버전+최대W+입력/출력)로 표시한다.
+- 삼성 충전 표준은 `samsung_charging_standard` 필드(한글명+영문명/버전+최대W+입력/출력)로 표시한다.
+- 표준/규격 구분: 방식/명세는 표준(삼성 충전 표준·Wi-Fi 표준·충전 표준), 물리 형상·치수는 규격(소켓/플러그/어댑터/설치 규격). R27 참조.
 - 디자인 스타일은 원래 모습(그라데이션·글래스·칩·마퀴·둥근 반경 등)을 유지한다. 2027-01-01 사용자 정정으로 슬롭 지적은 폰트 사용법 한정이며, 폰트는 Pretendard Variable + 굵기 400/600/700 세 단계로 쓴다. 상세는 AGENTS.md 2026-12-31 절.
 
 ## 제품 스펙 그룹 (2027-01-01)

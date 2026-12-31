@@ -528,7 +528,7 @@
     },
     {
      "field_id": "wifi_standard",
-     "name_ko": "Wi-Fi 규격",
+     "name_ko": "Wi-Fi 표준",
      "unit": "-",
      "value_type": "text",
      "core": true,
@@ -968,7 +968,7 @@
     },
     {
      "field_id": "wifi_standard",
-     "name_ko": "Wi-Fi 규격",
+     "name_ko": "Wi-Fi 표준",
      "unit": "-",
      "value_type": "text",
      "core": true,

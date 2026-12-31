@@ -103,14 +103,15 @@
 - **Edge 확대:** Matter label 확정 매칭 24제품 vendor/product ID+프로파일 capability, Hue LAN 드라이버 30제품 프로파일 capability, edge_profile/edge_components/edge_preferences 스펙 기록. real_device 보유 제품 capability는 교체하지 않는다. 형제모델 추정 금지 유지.
 - **시트↔devices.json:** 시트가 원본. JSON에만 있던 프로토콜 173건 중 근거 확인 4건만 시트 반영, 169건은 JSON에서 제거(전송계층/일반명 중복 10, 커미셔닝 Bluetooth 3, 근거 없음/반대 프로토콜 156). 스펙행 이관 포함 시트 신규 프로토콜 등록 36건.
 
-## 2026-12-31 상세페이지 구조·디자인 (아이콘 토글·텍스트 스케일·폰트·삼성 충전 규격)
+## 2026-12-31 상세페이지 구조·디자인 (아이콘 토글·텍스트 스케일·폰트·삼성 충전 표준)
 
 - **프로토콜별 정보는 아이콘만 먼저 보인다.** 프로토콜 아이콘 버튼(`.pc-toggle`, 소팅 Zigbee>Z-Wave>Wi-Fi>Matter>Thread>기타)을 누르면 그 프로토콜 카드만 펼쳐지고 나머지는 접힌다(aria-expanded/controls, 패널 hidden). 아이콘 자산이 없는 프로토콜(IR)만 이름 텍스트로 대체한다. **아이콘 버튼 박스는 프로토콜과 무관하게 전부 동일(128×64px, flex 고정)** — 로고는 원본 비율 유지해 `object-fit: contain`으로 가운데 정렬하고, Matter over Thread/Wi-Fi 로고 2개 병기와 IR 텍스트 대체도 같은 박스를 쓴다. 로고 크기에 따라 버튼 너비가 달라지게 하지 않는다. index.html JS와 `tools/generate-seo-pages.mjs` 프리렌더는 동일 `protocolSectionHtml`/`protocolCardHtml` 코드를 쓴다.
 - **텍스트 스케일 (큰 쪽 통일):** display 40/32 · 섹션 제목 22(text-xl) · 소제목 19(text-lg) · 본문/라벨/값 17(text-base) · 보조 15(text-sm) · 캡션/눈금 13(text-xs). 상세페이지에서 이 밖의 임의 px 크기를 쓰지 않는다. 라벨을 값보다 작게 만들지 않는다.
 - **제품 스펙 섹션 머리에 기기 타입명 + SmartThings 기기 타입 아이콘**(`images/icons/deviceprofiles/<icon>.png`, webp 폴백)을 표시한다. 스펙이 카테고리 기준이라 어떤 타입 기준인지 먼저 밝힌다.
 - **제품 데이터 섹션에 capability 행을 넣지 않는다.** "SmartThings에서 보이는 기능" 섹션과 중복이다. capability는 알약 칩이 아니라 일반 목록으로 표시한다.
-- **삼성 충전 규격 필드 `samsung_charging_standard`(삼성 충전 규격):** Category Specs에 smartphone/watch/wireless_charger/hub/monitor 정의, 값 형식은 "한글명 (영문명 버전) 최대W 입력/출력", 복수는 세미콜론. Super Fast/Adaptive Fast/Fast Wireless 등 삼성 명명 규격만 넣고, 버전 없는 규격에 버전을 지어내지 않는다. USB-C PD 같은 일반 규격은 `charging_standard`/`usb_output`에 둔다. 공식 근거 있는 값만 채운다.
-- **디자인 스타일은 원래 모습 유지 (2027-01-01 사용자 정정):** Slopstrap 지적은 스타일이 아니라 폰트 사용법 한정이었다. 그라데이션·글래스·글로우·시머·이모지·스트라이프·중첩 카드·벤토·저대비 회색·장식 배지/칩·확대 호버·마퀴·큰 그림자·둥근 반경 등 원래 스타일을 슬롭이라는 이유로 제거하지 않는다. 2026-12-31 슬롭 전수 제거분은 2027-01-01에 원래대로 복원했다(연결 섹션 그라데이션+글래스, 반경 card 30/panel 28/chip 18, 방 UI 포함). 확정 변경(아이콘 토글·버튼 128×64 통일, 텍스트 스케일 큰 쪽, 기기 타입 표시, capability 중복 제거, 삼성 충전 규격)은 유지한다.
+- **삼성 충전 표준 필드 `samsung_charging_standard`(삼성 충전 표준):** Category Specs에 smartphone/watch/wireless_charger/hub/monitor 정의, 값 형식은 "한글명 (영문명 버전) 최대W 입력/출력", 복수는 세미콜론. Super Fast/Adaptive Fast/Fast Wireless 등 삼성 명명 표준만 넣고, 버전 없는 표준에 버전을 지어내지 않는다. USB-C PD 같은 일반 충전 표준은 `charging_standard`/`usb_output`에 둔다. 공식 근거 있는 값만 채운다.
+- **표준/규격 용어 구분 (2027-01-01 사용자 정정):** 프로토콜·충전 방식처럼 정해진 방식/명세는 '표준'이다(삼성 충전 표준, Wi-Fi 표준, 충전 표준, 충전 포트 표준). Qi를 '충전 규격'이라 하지 않듯 삼성 충전도 규격이 아니다. 소켓·플러그·어댑터·설치·배관·VESA처럼 물리 형상·치수·호환 형태는 '규격'을 유지한다(소켓 규격, 플러그 규격, AC/DC 어댑터 규격, 설치 규격/타공, 호스 규격). 시트 Classification Rules R27과 동일 기준.
+- **디자인 스타일은 원래 모습 유지 (2027-01-01 사용자 정정):** Slopstrap 지적은 스타일이 아니라 폰트 사용법 한정이었다. 그라데이션·글래스·글로우·시머·이모지·스트라이프·중첩 카드·벤토·저대비 회색·장식 배지/칩·확대 호버·마퀴·큰 그림자·둥근 반경 등 원래 스타일을 슬롭이라는 이유로 제거하지 않는다. 2026-12-31 슬롭 전수 제거분은 2027-01-01에 원래대로 복원했다(연결 섹션 그라데이션+글래스, 반경 card 30/panel 28/chip 18, 방 UI 포함). 확정 변경(아이콘 토글·버튼 128×64 통일, 텍스트 스케일 큰 쪽, 기기 타입 표시, capability 중복 제거, 삼성 충전 표준)은 유지한다.
 - **폰트 규칙:** 본문은 Pretendard Variable dynamic subset(jsDelivr v1.3.9, OFL), 폴백은 시스템 스택. 굵기는 400(본문/캡션)/600(라벨/버튼/칩)/700(제목/수치) 세 단계만 쓴다. Tailwind config에서 medium/semibold=600, bold/extrabold/black=700으로 잠가 단계가 새지 않게 한다. 작은 글자(xs/sm)에 bold를 쓰지 않는다(라벨은 semibold). CSS font-weight 800 금지. 자간은 본문 0, 19–22px −0.01em, 26px 이상 −0.02em, 숫자는 tabular-nums. SamsungSharpSans는 ShoppingThings 워드마크와 제품명 등 헤딩 타이틀(.font-name, 상세 h1·카드 제품명)에 쓴다(2027-01-01 사용자 정정). 본문·브랜드 언급·푸터는 Pretendard. 한글 글리프가 없으면 Pretendard로 폴백된다. Noto Sans KR 웹폰트 로딩은 하지 않는다(폴백 이름으로만 남김).
 
 ## 2027-01-01 제품 스펙 그룹 분할

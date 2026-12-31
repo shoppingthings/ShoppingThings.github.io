@@ -444,7 +444,7 @@
      },
      {
       "field_id": "wifi_standard",
-      "name_ko": "Wi-Fi 규격",
+      "name_ko": "Wi-Fi 표준",
       "value": "Wi-Fi 5 (802.11a/b/g/n/ac, 공식 문서상 2.4GHz만 사용)",
       "unit": "-",
       "confidence": "medium"
@@ -1166,7 +1166,7 @@
     "fields": [
      {
       "field_id": "wifi_standard",
-      "name_ko": "Wi-Fi 규격",
+      "name_ko": "Wi-Fi 표준",
       "value": "Wi-Fi 5 (802.11b/g/n/a/ac)",
       "unit": "-",
       "confidence": "high"
@@ -4039,7 +4039,7 @@
      },
      {
       "field_id": "wifi_standard",
-      "name_ko": "Wi-Fi 규격",
+      "name_ko": "Wi-Fi 표준",
       "value": "Wi-Fi 4 (802.11b/g/n)",
       "unit": "-",
       "confidence": "high"
@@ -4810,7 +4810,7 @@
     "fields": [
      {
       "field_id": "wifi_standard",
-      "name_ko": "Wi-Fi 규격",
+      "name_ko": "Wi-Fi 표준",
       "value": "Wi-Fi 4 (802.11b/g/n)",
       "unit": "-",
       "confidence": "high"
@@ -5022,7 +5022,7 @@
      },
      {
       "field_id": "wifi_standard",
-      "name_ko": "Wi-Fi 규격",
+      "name_ko": "Wi-Fi 표준",
       "value": "Wi-Fi 5 (802.11a/b/g/n/ac)",
       "unit": "-",
       "confidence": "high"
@@ -10131,7 +10131,7 @@
    },
    {
     "field_id": "samsung_charging_standard",
-    "name_ko": "삼성 충전 규격",
+    "name_ko": "삼성 충전 표준",
     "value": "고속 충전 (WPC 기반 무선 충전) 9W 입력",
     "unit": "",
     "confidence": "medium",
@@ -10216,7 +10216,7 @@
     "fields": [
      {
       "field_id": "wifi_standard",
-      "name_ko": "Wi-Fi 규격",
+      "name_ko": "Wi-Fi 표준",
       "value": "Wi-Fi 4 (802.11a/b/g/n)",
       "unit": "-",
       "confidence": "high"
@@ -10297,7 +10297,7 @@
    },
    {
     "field_id": "samsung_charging_standard",
-    "name_ko": "삼성 충전 규격",
+    "name_ko": "삼성 충전 표준",
     "value": "WPC 기반 무선 충전 4.5W 입력 (일반 충전)",
     "unit": "",
     "confidence": "high",
@@ -10422,7 +10422,7 @@
    },
    {
     "field_id": "samsung_charging_standard",
-    "name_ko": "삼성 충전 규격",
+    "name_ko": "삼성 충전 표준",
     "value": "WPC 기반 무선 충전 4.5W 입력 (일반 충전)",
     "unit": "",
     "confidence": "high",
@@ -29690,7 +29690,7 @@
     "fields": [
      {
       "field_id": "wifi_standard",
-      "name_ko": "Wi-Fi 규격",
+      "name_ko": "Wi-Fi 표준",
       "value": "Wi-Fi 4 (802.11b/g/n)",
       "unit": "-",
       "confidence": "medium"
@@ -29721,7 +29721,7 @@
      },
      {
       "field_id": "wifi_standard",
-      "name_ko": "Wi-Fi 규격",
+      "name_ko": "Wi-Fi 표준",
       "value": "Wi-Fi 4 (802.11b/g/n)",
       "unit": "-",
       "confidence": "medium"
@@ -42020,7 +42020,7 @@
    },
    {
     "field_id": "samsung_charging_standard",
-    "name_ko": "삼성 충전 규격",
+    "name_ko": "삼성 충전 표준",
     "value": "초고속 충전 (Super Fast Charging) 25W 입력; 고속 충전 (Adaptive Fast Charging) 15W 입력; 고속 무선 충전 2.0 (Fast Wireless Charging 2.0) 15W 입력",
     "unit": "",
     "confidence": "high",
@@ -44988,7 +44988,7 @@
     "fields": [
      {
       "field_id": "wifi_standard",
-      "name_ko": "Wi-Fi 규격",
+      "name_ko": "Wi-Fi 표준",
       "value": "Wi-Fi 5 (802.11ac)",
       "unit": "-",
       "confidence": "high"
@@ -45740,7 +45740,7 @@
     "fields": [
      {
       "field_id": "wifi_standard",
-      "name_ko": "Wi-Fi 규격",
+      "name_ko": "Wi-Fi 표준",
       "value": "Wi-Fi 5 (802.11ac)",
       "unit": "-",
       "confidence": "medium"
@@ -46343,7 +46343,7 @@
     "fields": [
      {
       "field_id": "wifi_standard",
-      "name_ko": "Wi-Fi 규격",
+      "name_ko": "Wi-Fi 표준",
       "value": "Wi-Fi 5 (802.11ac)",
       "unit": "-",
       "confidence": "high"
@@ -53852,7 +53852,7 @@
      },
      {
       "field_id": "wifi_standard",
-      "name_ko": "Wi-Fi 규격",
+      "name_ko": "Wi-Fi 표준",
       "value": "Wi-Fi 5 (802.11a/b/g/n/ac)",
       "unit": "-",
       "confidence": "high"
@@ -54496,7 +54496,7 @@
    },
    {
     "field_id": "samsung_charging_standard",
-    "name_ko": "삼성 충전 규격",
+    "name_ko": "삼성 충전 표준",
     "value": "고속 무선 충전 2.0 (Fast Wireless Charging 2.0) 15W 출력 (25W 이상 PD 어댑터 필요); 고속 무선 충전 1.0 (Fast Wireless Charging 1.0) 7.5W 출력 (25W 미만 어댑터 사용 시)",
     "unit": "",
     "confidence": "high",
@@ -54626,7 +54626,7 @@
      },
      {
       "field_id": "wifi_standard",
-      "name_ko": "Wi-Fi 규격",
+      "name_ko": "Wi-Fi 표준",
       "value": "Wi-Fi 5 (802.11a/b/g/n/ac)",
       "unit": "-",
       "confidence": "medium"
@@ -57520,7 +57520,7 @@
      },
      {
       "field_id": "wifi_standard",
-      "name_ko": "Wi-Fi 규격",
+      "name_ko": "Wi-Fi 표준",
       "value": "Wi-Fi 4 (802.11b/g/n)",
       "unit": "-",
       "confidence": "high"
@@ -57544,7 +57544,7 @@
     "fields": [
      {
       "field_id": "wifi_standard",
-      "name_ko": "Wi-Fi 규격",
+      "name_ko": "Wi-Fi 표준",
       "value": "Wi-Fi 4 (802.11b/g/n)",
       "unit": "-",
       "confidence": "high"
@@ -59740,7 +59740,7 @@
     "fields": [
      {
       "field_id": "wifi_standard",
-      "name_ko": "Wi-Fi 규격",
+      "name_ko": "Wi-Fi 표준",
       "value": "Wi-Fi 4 (802.11b/g/n)",
       "unit": "-",
       "confidence": "high"
@@ -59752,7 +59752,7 @@
     "fields": [
      {
       "field_id": "wifi_standard",
-      "name_ko": "Wi-Fi 규격",
+      "name_ko": "Wi-Fi 표준",
       "value": "Wi-Fi 4 (802.11b/g/n)",
       "unit": "-",
       "confidence": "high"
