@@ -74,7 +74,7 @@
      "unit": "-",
      "value_type": "enum",
      "core": false,
-     "typical": "라우터/엔드디바이스 (제품별)",
+     "typical": "라우터(중계)/말단 기기 (제품별)",
      "na": ""
     },
     {
@@ -83,7 +83,7 @@
      "unit": "-",
      "value_type": "enum",
      "core": true,
-     "typical": "필요 (코디네이터)",
+     "typical": "필요 (허브)",
      "na": ""
     },
     {
@@ -137,7 +137,7 @@
      "unit": "-",
      "value_type": "enum",
      "core": false,
-     "typical": "매우 낮음 (엔드디바이스 기준)",
+     "typical": "매우 낮음 (말단 기기 기준)",
      "na": ""
     },
     {
@@ -258,7 +258,7 @@
      "unit": "-",
      "value_type": "enum",
      "core": false,
-     "typical": "라우터/엔드디바이스 (제품별)",
+     "typical": "라우터(중계)/말단 기기 (제품별)",
      "na": ""
     },
     {
@@ -321,7 +321,7 @@
      "unit": "-",
      "value_type": "enum",
      "core": false,
-     "typical": "낮음 (Sleepy End Device 매우 낮음)",
+     "typical": "낮음 (절전형 말단 기기 매우 낮음)",
      "na": ""
     },
     {
@@ -617,7 +617,7 @@
      "unit": "-",
      "value_type": "enum",
      "core": false,
-     "typical": "라우터/엔드디바이스 (제품별)",
+     "typical": "라우터(중계)/말단 기기 (제품별)",
      "na": ""
     },
     {
@@ -1317,7 +1317,7 @@
      "unit": "-",
      "value_type": "enum",
      "core": false,
-     "typical": "라우터/엔드디바이스 (제품별)",
+     "typical": "라우터(중계)/말단 기기 (제품별)",
      "na": ""
     },
     {
