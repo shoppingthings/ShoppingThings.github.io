@@ -3165,8 +3165,7 @@
         "images/devices/air monitor plus/air monitor plus 009.avif"
       ],
       "protocols": [
-        "Wi-Fi",
-        "Matter"
+        "Wi-Fi"
       ],
       "cloud_protocols": [
         "Wi-Fi"
@@ -17853,12 +17852,9 @@
       "country": "China",
       "protocols": [
         "Wi-Fi",
-        "Matter over Wi-Fi",
         "Bluetooth"
       ],
-      "local_protocols": [
-        "Matter over Wi-Fi"
-      ],
+      "local_protocols": [],
       "cloud_protocols": [
         "Wi-Fi"
       ],
@@ -32760,12 +32756,9 @@
         "images/devices/samsung_bespoke_cube_air_infinite_line/samsung_bespoke_cube_air_infinite_line.png"
       ],
       "protocols": [
-        "Matter",
         "Wi-Fi"
       ],
-      "local_protocols": [
-        "Matter"
-      ],
+      "local_protocols": [],
       "cloud_protocols": [
         "Wi-Fi"
       ],
@@ -34982,11 +34975,11 @@
       "category": "허브/연결",
       "country": "South Korea",
       "protocols": [
-        "Matter over Thread",
+        "Matter",
         "Wi-Fi"
       ],
       "local_protocols": [
-        "Matter over Thread"
+        "Matter"
       ],
       "model_code": "STH-ETH-250",
       "smartthings_support": {
@@ -35691,12 +35684,9 @@
         "images/devices/samsung_windfree_cube_ax90r9880wfd/samsung_windfree_cube_ax90r9880wfd.png"
       ],
       "protocols": [
-        "Matter over Wi-Fi",
         "Wi-Fi"
       ],
-      "local_protocols": [
-        "Matter over Wi-Fi"
-      ],
+      "local_protocols": [],
       "cloud_protocols": [
         "Wi-Fi"
       ],
@@ -37279,8 +37269,7 @@
         "images/devices/samsung_soundbar_hw_s800d/samsung_soundbar_hw_s800d.png"
       ],
       "protocols": [
-        "Wi-Fi",
-        "Matter"
+        "Wi-Fi"
       ],
       "local_protocols": [
         "Wi-Fi"
@@ -37450,12 +37439,9 @@
       ],
       "protocols": [
         "Wi-Fi",
-        "Matter",
         "Bluetooth"
       ],
-      "local_protocols": [
-        "Matter"
-      ],
+      "local_protocols": [],
       "cloud_protocols": [
         "Wi-Fi"
       ],
@@ -38849,12 +38835,9 @@
         "images/devices/samsung_infinite_ai_air_purifier_100/samsung_infinite_ai_air_purifier_100.png"
       ],
       "protocols": [
-        "Matter",
         "Wi-Fi"
       ],
-      "local_protocols": [
-        "Matter"
-      ],
+      "local_protocols": [],
       "cloud_protocols": [
         "Wi-Fi"
       ],
@@ -40402,10 +40385,7 @@
       "category": "허브/연결",
       "country": "China",
       "protocols": [
-        "Matter over Wi-Fi"
-      ],
-      "local_protocols": [
-        "Matter over Wi-Fi"
+        "Wi-Fi"
       ],
       "model_code": "RM4 Pro / RM4 Mini",
       "smartthings_support": {
@@ -40431,7 +40411,10 @@
         "refresh"
       ],
       "purchase_links": [],
-      "category_specs": {}
+      "category_specs": {},
+      "cloud_protocols": [
+        "Wi-Fi"
+      ]
     },
     {
       "device_id": "daesung_dhr_160",

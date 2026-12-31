@@ -10,6 +10,8 @@ const data = JSON.parse(readFileSync('datas/devices.json', 'utf8'));
 const shell = readFileSync('index.html', 'utf8');
 let specs = {};
 try { specs = JSON.parse(readFileSync('datas/specs.json', 'utf8')); } catch { specs = {}; }
+let protoProfiles = {};
+try { protoProfiles = JSON.parse(readFileSync('datas/protocol-profiles.json', 'utf8')).protocols || {}; } catch { protoProfiles = {}; }
 
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const productUrl = id => `${ORIGIN}/device/${id}.html`;
@@ -26,13 +28,14 @@ if (redirect !== null) writeFileSync(redirectPath, redirect);
 // 프리렌더에서 제외할 필드: FCC ID는 노출하지 않고, manufacturer_name/model_id는
 // 프로토콜 식별자 자리에 브랜드·공장명이 섞인 감사 결과가 있어 정정 전까지 정적 본문에 싣지 않는다.
 const SKIP_SPEC_FIELDS = new Set(['fcc_id', 'manufacturer_name', 'model_id']);
-const RADIO = new Set(['Zigbee','Thread','Matter','Matter over Thread','Matter over Wi-Fi','Wi-Fi','Bluetooth','Z-Wave','Galaxy Find Network']);
 const specValue = s => {
   const v = String(s.value ?? '');
   if (/^(true|false)$/i.test(v)) return /^true$/i.test(v) ? '지원' : '미지원';
-  return v + (s.unit && s.unit !== '-' ? ' ' + s.unit : '');
+  return v + (s.unit && s.unit !== '-' && !v.includes(s.unit) ? ' ' + s.unit : '');
 };
-const row = (k, v) => v ? `<div class="flex items-start justify-between gap-4 px-5 py-3.5"><dt class="shrink-0 text-sm font-bold text-slate-400">${esc(k)}</dt><dd class="text-right text-sm font-semibold text-slate-800 dark:text-slate-100">${esc(v)}</dd></div>` : '';
+const row = (k, v) => v ? `<div class="flex flex-col gap-1 px-5 py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"><dt class="shrink-0 text-sm font-bold text-slate-400">${esc(k)}</dt><dd class="text-sm font-semibold text-slate-800 dark:text-slate-100 sm:text-right">${esc(v)}</dd></div>` : '';
+const unknownRow = k => `<div class="flex flex-col gap-1 px-5 py-3.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"><dt class="shrink-0 text-sm font-bold text-slate-400">${esc(k)}</dt><dd class="text-sm font-semibold text-slate-400 sm:text-right">미공개</dd></div>`;
+const withUnit = (v, unit) => { const t = String(specValue({ value: v, unit: '' })); if (!unit || unit === '-' || t.includes(unit)) return t; if ((unit === 'm' || unit === '개') && !/^[\d.]/.test(t)) return t; return t + ' ' + unit; };
 
 function prerender(p) {
   const img = (p.images || [])[0];
@@ -50,13 +53,28 @@ function prerender(p) {
   const specRows = (entry.specs || []).filter(s => !SKIP_SPEC_FIELDS.has(s.field_id))
     .map(s => row(s.name_ko || s.field_id, specValue(s))).join('');
   const protoData = {}; (entry.protocols || []).forEach(g => { protoData[g.protocol] = g.fields || []; });
+  // 프로토콜 카드: protocol-profiles.json 전체 항목을 프로파일 순서로. index.html loadDetailSpecs와 같은 규칙.
   const protoCards = [...new Set([...(p.protocols || []), ...Object.keys(protoData)])].map(name => {
-    const fields = [...(protoData[name] || [])];
-    if (RADIO.has(name) && !fields.some(f => f.field_id.startsWith('antenna')))
-      fields.push({ field_id: 'antenna_type', name_ko: '안테나', value: '미공개', unit: '' });
-    const body = fields.length ? fields.map(f => row(f.name_ko || f.field_id, specValue(f))).join('')
-      : '<p class="px-5 py-3.5 text-sm font-semibold text-slate-400">상세 정보 미공개</p>';
-    return `<article class="overflow-hidden rounded-3xl border border-slate-200 bg-white dark:border-slate-700 dark:bg-slate-900"><h3 class="border-b border-slate-100 px-5 py-3.5 text-sm font-black text-brand dark:border-slate-800">${esc(name)}</h3><dl class="divide-y divide-slate-100 dark:divide-slate-800">${body}</dl></article>`;
+    const profile = (protoProfiles[name] || {}).fields || [];
+    const collected = {};
+    (protoData[name] || []).forEach(f => { const v = String(f.value ?? '').trim(); if (!v) return;
+      if (!collected[f.field_id]) collected[f.field_id] = { ...f, values: [v] };
+      else if (!collected[f.field_id].values.includes(v)) collected[f.field_id].values.push(v); });
+    const allRows = profile.map(f => {
+      const c = collected[f.field_id];
+      if (c) return { core: !!f.core, html: row(f.name_ko, withUnit(c.values.join('; '), f.unit)) };
+      if (f.na) return { core: !!f.core, html: row(f.name_ko, f.na) };
+      if (f.typical) return { core: !!f.core, html: row(f.name_ko, withUnit(f.typical, f.unit) + ' (일반)') };
+      return { core: !!f.core, html: unknownRow(f.name_ko) };
+    });
+    Object.values(collected).filter(c => !profile.some(f => f.field_id === c.field_id))
+      .forEach(c => allRows.push({ core: true, html: row(c.name_ko || c.field_id, withUnit(c.values.join('; '), c.unit)) }));
+    const coreRows = allRows.filter(r => r.core), restRows = allRows.filter(r => !r.core);
+    const target = profile.filter(f => !f.na).length;
+    const confirmed = profile.filter(f => !f.na && collected[f.field_id]).length;
+    const body = (coreRows.length ? coreRows : allRows).map(r => r.html).join('')
+      + (coreRows.length && restRows.length ? `<details><summary class="cursor-pointer px-5 py-3.5 text-sm font-bold text-brand">나머지 ${restRows.length}개 항목 펼치기</summary><dl class="divide-y divide-slate-100 border-t border-slate-100 dark:divide-slate-800 dark:border-slate-800">${restRows.map(r => r.html).join('')}</dl></details>` : '');
+    return `<article class="overflow-hidden rounded-3xl border border-slate-200 bg-white dark:border-slate-700 dark:bg-slate-900"><h3 class="flex items-center justify-between gap-3 border-b border-slate-100 px-5 py-3.5 text-sm font-black text-brand dark:border-slate-800"><span>${esc(name)}</span><span class="shrink-0 rounded-full bg-brand/10 px-2.5 py-1 text-xs font-bold text-brand">확인 ${confirmed}/${target}</span></h3><dl class="divide-y divide-slate-100 dark:divide-slate-800">${body || '<p class="px-5 py-3.5 text-sm font-semibold text-slate-400">상세 정보 미공개</p>'}</dl></article>`;
   }).join('');
   const chips = (entry.capabilities || []).map(c =>
     `<span class="inline-flex items-center gap-1.5 rounded-full bg-brand/10 px-3 py-1.5 text-xs font-bold text-brand">${esc(c.name || c.id)}</span>`).join('');

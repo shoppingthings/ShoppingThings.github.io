@@ -85,26 +85,67 @@ const FIELD_PROTOCOL = {
   zwave_manufacturer_id: ['Z-Wave', 'manufacturer_id'],
 };
 const RETAIL_LABEL = { retail_manufacturer: '판매 제조사', retail_model_code: '판매 모델코드' };
-const specsById = new Map(); const protoById = new Map();
+// protocol 표기 정규화: 수집 원본의 라디오/대역 단위 표기(wifi_5ghz 등)를 표준명으로 바꾼다.
+// 미등록 protocol·프로파일에 없는 field_id는 조용히 버리지 않고 실패시킨다.
+const PROTO_ORDER = ['Zigbee','Thread','Matter','Matter over Thread','Matter over Wi-Fi','Wi-Fi','Bluetooth','Z-Wave','LAN','IR','Galaxy Find Network','HCA'];
+const PROTOCOL_ALIASES = {
+  zigbee: ['Zigbee'], thread: ['Thread'], matter: ['Matter'],
+  matter_over_thread: ['Matter over Thread'], 'matter over thread': ['Matter over Thread'],
+  matter_over_wifi: ['Matter over Wi-Fi'], matter_over_wi_fi: ['Matter over Wi-Fi'], 'matter over wi-fi': ['Matter over Wi-Fi'],
+  wifi: ['Wi-Fi'], 'wi-fi': ['Wi-Fi'], wifi_2_4ghz: ['Wi-Fi', '2.4GHz'], wifi_5ghz: ['Wi-Fi', '5GHz'],
+  'wifi 2.4ghz': ['Wi-Fi', '2.4GHz'], 'wifi 5ghz': ['Wi-Fi', '5GHz'],
+  bluetooth: ['Bluetooth'], bluetooth_le: ['Bluetooth'], ble: ['Bluetooth'],
+  'z-wave': ['Z-Wave'], z_wave: ['Z-Wave'], zwave: ['Z-Wave'],
+  lan: ['LAN'], ethernet: ['LAN'], ir: ['IR'], infrared: ['IR'],
+  galaxy_find_network: ['Galaxy Find Network'], 'galaxy find network': ['Galaxy Find Network'], hca: ['HCA'],
+};
+function normalizeProtocol(raw) {
+  const key = String(raw || '').trim().toLowerCase();
+  if (PROTO_ORDER.includes(raw.trim())) return [raw.trim(), ''];
+  return PROTOCOL_ALIASES[key] ? [PROTOCOL_ALIASES[key][0], PROTOCOL_ALIASES[key][1] || ''] : null;
+}
+// 프로파일 순서(시트 Protocol Specs 행 순서)대로 정렬하기 위한 인덱스
+const protoFieldOrder = new Map();
+for (const r of protocolSpecs) {
+  if (!protoFieldOrder.has(r.protocol)) protoFieldOrder.set(r.protocol, new Map());
+  const m = protoFieldOrder.get(r.protocol);
+  if (!m.has(r.field_id)) m.set(r.field_id, m.size);
+}
+const specsById = new Map(); const protoById = new Map(); const protoErrors = [];
 for (const r of productSpecs) {
   const product = productById.get(r.device_id);
   if (!product || !r.field_id || r.field_id === 'fcc_id') continue;
-  let protocol = (r.protocol || '').trim(); let fieldId = r.field_id;
+  let protocol = (r.protocol || '').trim(); let fieldId = r.field_id; let band = '';
   if (!protocol && FIELD_PROTOCOL[fieldId]) [protocol, fieldId] = FIELD_PROTOCOL[fieldId];
+  if (protocol) {
+    const norm = normalizeProtocol(protocol);
+    if (!norm) { protoErrors.push(`미등록 protocol "${protocol}" (${r.device_id}/${fieldId})`); continue; }
+    [protocol, band] = norm;
+    if (!protoDef.has(protocol + '::' + fieldId)) {
+      protoErrors.push(`프로파일에 없는 field_id "${fieldId}" (${r.device_id}/${protocol})`); continue;
+    }
+  }
   const def = protocol ? protoDef.get(protocol + '::' + fieldId) : resolveDef(product, fieldId);
+  const value = band && !String(r.value).startsWith(band) ? `${band}: ${r.value}` : r.value;
   const item = { field_id: fieldId, name_ko: RETAIL_LABEL[fieldId] || def?.field_name_ko || fieldId,
-    value: r.value, unit: def?.unit || '', confidence: r.confidence || 'medium' };
+    value, unit: def?.unit || '', confidence: r.confidence || 'medium' };
   if (protocol) {
     if (!protoById.has(r.device_id)) protoById.set(r.device_id, new Map());
     const m = protoById.get(r.device_id);
-    if (!m.has(protocol)) m.set(protocol, []);
-    m.get(protocol).push(item);
+    if (!m.has(protocol)) m.set(protocol, new Map());
+    const fm = m.get(protocol);
+    // 같은 (기기, protocol, field_id) 중복은 대역 접두를 유지하며 합친다(동일 값은 중복 제거).
+    if (!fm.has(fieldId)) fm.set(fieldId, item);
+    else if (!fm.get(fieldId).value.split('; ').includes(value)) fm.get(fieldId).value += '; ' + value;
   } else {
     if (!specsById.has(r.device_id)) specsById.set(r.device_id, []);
     specsById.get(r.device_id).push(item);
   }
 }
-const PROTO_ORDER = ['Zigbee','Thread','Matter','Matter over Thread','Matter over Wi-Fi','Wi-Fi','Bluetooth','Z-Wave','LAN','IR','Galaxy Find Network','HCA'];
+if (protoErrors.length) {
+  console.error('protocol 정규화/프로파일 검증 실패:\n' + [...new Set(protoErrors)].join('\n'));
+  process.exit(1);
+}
 
 const capsById = new Map();
 for (const r of productCaps) {
@@ -126,11 +167,34 @@ for (const id of [...new Set([...specsById.keys(), ...protoById.keys(), ...capsB
   const specs = (specsById.get(id) || []).sort((a, b) => a.field_id.localeCompare(b.field_id));
   const pm = protoById.get(id) || new Map();
   const protocols = PROTO_ORDER.filter((p) => pm.has(p)).map((p) => ({
-    protocol: p, fields: pm.get(p).sort((a, b) => a.field_id.localeCompare(b.field_id)),
+    protocol: p,
+    fields: [...pm.get(p).values()].sort((a, b) =>
+      (protoFieldOrder.get(p)?.get(a.field_id) ?? 999) - (protoFieldOrder.get(p)?.get(b.field_id) ?? 999)),
   }));
   const capabilities = [...(capsById.get(id)?.values() || [])].sort((a, b) => a.id.localeCompare(b.id));
   if (specs.length || protocols.length || capabilities.length) out[id] = { specs, protocols, capabilities };
 }
 
 writeFileSync('datas/specs.json', JSON.stringify(out, null, 1) + '\n');
+
+// datas/protocol-profiles.json: 시트 Protocol Specs 정의(순서 포함)에
+// 기존 파일의 typical(일반값)/core(핵심 행)/na(해당 없음) 표시를 보존해 다시 쓴다.
+let prevProfiles = {};
+try { prevProfiles = JSON.parse(readFileSync('datas/protocol-profiles.json', 'utf8')).protocols || {}; } catch { /* 없음 */ }
+const profiles = {};
+for (const name of PROTO_ORDER) {
+  const prev = new Map(((prevProfiles[name] || {}).fields || []).map((f) => [f.field_id, f]));
+  profiles[name] = { fields: protocolSpecs.filter((r) => r.protocol === name).map((r) => ({
+    field_id: r.field_id, name_ko: r.field_name_ko, unit: r.unit, value_type: r.value_type,
+    core: !!prev.get(r.field_id)?.core,
+    typical: r.typical_value || prev.get(r.field_id)?.typical || '',
+    na: prev.get(r.field_id)?.na || '',
+  })) };
+}
+writeFileSync('datas/protocol-profiles.json', JSON.stringify({
+  version: 1,
+  source: 'Protocol Specs 시트 정의 + typical 일반값/core/na 표시',
+  note: 'typical은 프로토콜 일반값이며 제품 실측이 아니다. na는 해당 없음/전송계층 참조.',
+  protocols: profiles,
+}, null, 1) + '\n');
 console.log(`specs.json: ${Object.keys(out).length}개 제품, 스펙 ${Object.values(out).reduce((n, e) => n + e.specs.length, 0)}건, 역량 ${Object.values(out).reduce((n, e) => n + e.capabilities.length, 0)}건`);
