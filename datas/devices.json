@@ -11958,7 +11958,7 @@
     "smart_plug"
    ],
    "brand": "SiHAS",
-   "model_name": "시하스 스마트 플러그 시즌2 CCM-300-WZ10 (Zigbee)",
+   "model_name": "시하스 스마트 플러그 시즌2 CCM-300-WZ10",
    "category": "센서/기타",
    "country": "South Korea",
    "images": [
@@ -12006,7 +12006,7 @@
     "smart_plug"
    ],
    "brand": "SiHAS",
-   "model_name": "시하스 노출형 4구 스마트 콘센트 WCM-300 (Zigbee)",
+   "model_name": "시하스 노출형 4구 스마트 콘센트 WCM-300",
    "category": "센서/기타",
    "country": "South Korea",
    "images": [
@@ -12219,7 +12219,7 @@
     "energy_monitoring"
    ],
    "brand": "SiHAS",
-   "model_name": "스마트 전력미터 PMM-300-W/Z 단상형 (Zigbee)",
+   "model_name": "스마트 전력미터 PMM-300-W/Z 단상형",
    "category": "센서/기타",
    "country": "South Korea",
    "images": [
@@ -12292,7 +12292,7 @@
     "energy_monitoring"
    ],
    "brand": "SiHAS",
-   "model_name": "스마트 전력미터 PMM-300-W/Z 3상형 (Zigbee)",
+   "model_name": "스마트 전력미터 PMM-300-W/Z 3상형",
    "category": "센서/기타",
    "country": "South Korea",
    "images": [
@@ -12365,7 +12365,7 @@
     "switch_dimmer"
    ],
    "brand": "SiHAS",
-   "model_name": "시하스 스마트 일괄소등 스위치 (Zigbee)",
+   "model_name": "시하스 스마트 일괄소등 스위치",
    "category": "조명/스위치",
    "country": "South Korea",
    "images": [
@@ -12412,7 +12412,7 @@
     "switch_dimmer"
    ],
    "brand": "SiHAS",
-   "model_name": "프리미엄 풀버튼 조명 스위치 SQM-300-W/Z (Zigbee)",
+   "model_name": "프리미엄 풀버튼 조명 스위치 SQM-300-W/Z",
    "category": "조명/스위치",
    "country": "South Korea",
    "images": [
@@ -12496,7 +12496,7 @@
     "switch_dimmer"
    ],
    "brand": "SiHAS",
-   "model_name": "스마트 버튼형 조명 스위치 SBM-300-WR/ZR (대용량) (Zigbee)",
+   "model_name": "스마트 버튼형 조명 스위치 SBM-300-WR/ZR (대용량)",
    "category": "조명/스위치",
    "country": "South Korea",
    "images": [
@@ -12543,7 +12543,7 @@
     "switch_dimmer"
    ],
    "brand": "SiHAS",
-   "model_name": "스마트 버튼형 조명 스위치 SBM-300-W/Z (Zigbee)",
+   "model_name": "스마트 버튼형 조명 스위치 SBM-300-W/Z",
    "category": "조명/스위치",
    "country": "South Korea",
    "images": [
@@ -13043,7 +13043,7 @@
     "valve"
    ],
    "brand": "SiHAS",
-   "model_name": "스마트 가스차단기 GCM-300W 시즌2 (WIFI 상시전원형)",
+   "model_name": "스마트 가스차단기 GCM-300W 시즌2 (상시전원형)",
    "category": "센서/기타",
    "country": "South Korea",
    "images": [
@@ -13137,7 +13137,7 @@
     "boiler"
    ],
    "brand": "SiHAS",
-   "model_name": "스마트 전기 난방 조절기 TCM-300 (Zigbee)",
+   "model_name": "스마트 전기 난방 조절기 TCM-300",
    "category": "센서/기타",
    "country": "South Korea",
    "images": [
@@ -13592,7 +13592,7 @@
     "presence_sensor"
    ],
    "brand": "SiHAS",
-   "model_name": "시하스 재실 센서 HPM-300-WZ (Zigbee)",
+   "model_name": "시하스 재실 센서 HPM-300-WZ",
    "category": "센서/기타",
    "country": "South Korea",
    "images": [
@@ -19544,7 +19544,7 @@
     "other"
    ],
    "brand": "Tuya",
-   "model_name": "투야 지그비 핑거봇 플러스 (Tuya Zigbee Fingerbot Plus)",
+   "model_name": "투야 지그비 핑거봇 플러스",
    "category": "센서/기타",
    "country": "China",
    "protocols": [
@@ -24548,7 +24548,7 @@
     "open_close_sensor"
    ],
    "brand": "IKEA",
-   "model_name": "이케아 MYGGBETT 도어/창문 센서 (Matter over Thread)",
+   "model_name": "이케아 MYGGBETT 도어/창문 센서",
    "category": "센서/기타",
    "country": "Sweden",
    "images": [
@@ -24653,7 +24653,7 @@
     "motion_sensor"
    ],
    "brand": "IKEA",
-   "model_name": "이케아 MYGGSPRAY 모션 센서 (Matter over Thread)",
+   "model_name": "이케아 MYGGSPRAY 모션 센서",
    "category": "센서/기타",
    "country": "Sweden",
    "images": [
@@ -24760,7 +24760,7 @@
     "air_quality_sensor"
    ],
    "brand": "IKEA",
-   "model_name": "이케아 ALPSTUGA 공기질 센서 (Matter over Thread)",
+   "model_name": "이케아 ALPSTUGA 공기질 센서",
    "category": "센서/기타",
    "country": "Sweden",
    "images": [
@@ -25014,7 +25014,7 @@
     "remote_button"
    ],
    "brand": "IKEA",
-   "model_name": "이케아 BILRESA 듀얼 버튼 리모컨 (Matter over Thread)",
+   "model_name": "이케아 BILRESA 듀얼 버튼 리모컨",
    "category": "센서/기타",
    "country": "Sweden",
    "images": [
@@ -25107,7 +25107,7 @@
     "remote_button"
    ],
    "brand": "IKEA",
-   "model_name": "이케아 BILRESA 스크롤 휠 리모컨 (Matter over Thread)",
+   "model_name": "이케아 BILRESA 스크롤 휠 리모컨",
    "category": "센서/기타",
    "country": "Sweden",
    "images": [
@@ -25332,7 +25332,7 @@
     "leak_sensor"
    ],
    "brand": "IKEA",
-   "model_name": "이케아 KLIPPBOK 누수 감지 센서 (Matter over Thread)",
+   "model_name": "이케아 KLIPPBOK 누수 감지 센서",
    "category": "센서/기타",
    "country": "Sweden",
    "images": [
@@ -25389,7 +25389,7 @@
     "temp_hum_sensor"
    ],
    "brand": "IKEA",
-   "model_name": "이케아 TIMMERFLOTTE 온습도 센서 (Matter over Thread)",
+   "model_name": "이케아 TIMMERFLOTTE 온습도 센서",
    "category": "센서/기타",
    "country": "Sweden",
    "images": [
@@ -25624,7 +25624,7 @@
     "lighting"
    ],
    "brand": "Govee",
-   "model_name": "Govee 크리스마스 2-in-1 스트링라이트 (Matter)",
+   "model_name": "Govee 크리스마스 2-in-1 스트링라이트",
    "category": "조명/스위치",
    "country": "China",
    "protocols": [
@@ -26181,7 +26181,7 @@
     "ceiling_light"
    ],
    "brand": "Govee",
-   "model_name": "Govee Sky 천장등 (Matter)",
+   "model_name": "Govee Sky 천장등",
    "category": "조명/스위치",
    "country": "China",
    "protocols": [
@@ -26223,7 +26223,7 @@
     "lighting"
    ],
    "brand": "SwitchBot",
-   "model_name": "스위치봇 RGBIC 와이어 네온 로프 조명 (Matter)",
+   "model_name": "스위치봇 RGBIC 와이어 네온 로프 조명",
    "category": "조명/스위치",
    "country": "China",
    "protocols": [
@@ -26267,7 +26267,7 @@
     "smart_plug"
    ],
    "brand": "IKEA",
-   "model_name": "이케아 TOFSMYGGA 실외용 스마트 플러그 (Matter over Thread)",
+   "model_name": "이케아 TOFSMYGGA 실외용 스마트 플러그",
    "category": "센서/기타",
    "country": "Sweden",
    "images": [
@@ -26313,7 +26313,7 @@
     "lighting"
    ],
    "brand": "IKEA",
-   "model_name": "이케아 VARMBLIXT 스마트 무드등 (Matter over Thread)",
+   "model_name": "이케아 VARMBLIXT 스마트 무드등",
    "category": "조명/스위치",
    "country": "Sweden",
    "images": [
@@ -26521,7 +26521,7 @@
     "switch_dimmer"
    ],
    "brand": "EZVIZ",
-   "model_name": "이지비즈 스마트 Wi-Fi 릴레이 T35W (Matter)",
+   "model_name": "이지비즈 스마트 Wi-Fi 릴레이 T35W",
    "category": "조명/스위치",
    "country": "China",
    "protocols": [
@@ -26739,7 +26739,7 @@
     "motion_sensor"
    ],
    "brand": "MultiIR",
-   "model_name": "MultiIR 무선 PIR 모션 센서 (Zigbee)",
+   "model_name": "MultiIR 무선 PIR 모션 센서",
    "category": "센서/기타",
    "country": "China",
    "protocols": [
@@ -26783,7 +26783,7 @@
     "remote_button"
    ],
    "brand": "MultiIR",
-   "model_name": "MultiIR 스마트 버튼 (Zigbee)",
+   "model_name": "MultiIR 스마트 버튼",
    "category": "센서/기타",
    "country": "China",
    "protocols": [
@@ -26816,7 +26816,7 @@
     "open_close_sensor"
    ],
    "brand": "MultiIR",
-   "model_name": "MultiIR 무선 도어/창문 센서 (Zigbee)",
+   "model_name": "MultiIR 무선 도어/창문 센서",
    "category": "센서/기타",
    "country": "China",
    "protocols": [
@@ -26871,7 +26871,7 @@
     "leak_sensor"
    ],
    "brand": "MultiIR",
-   "model_name": "MultiIR 무선 누수 감지 센서 (Zigbee)",
+   "model_name": "MultiIR 무선 누수 감지 센서",
    "category": "센서/기타",
    "country": "China",
    "protocols": [
@@ -26913,7 +26913,7 @@
     "smoke_detector"
    ],
    "brand": "MultiIR",
-   "model_name": "MultiIR 무선 연기 감지기 (Zigbee)",
+   "model_name": "MultiIR 무선 연기 감지기",
    "category": "센서/기타",
    "country": "China",
    "protocols": [
@@ -26956,7 +26956,7 @@
     "alarm"
    ],
    "brand": "MultiIR",
-   "model_name": "MultiIR 무선 사이렌 (Zigbee)",
+   "model_name": "MultiIR 무선 사이렌",
    "category": "센서/기타",
    "country": "China",
    "protocols": [
@@ -27620,7 +27620,7 @@
     "presence_sensor"
    ],
    "brand": "Meross",
-   "model_name": "메로스 스마트 재실 센서 MS600 (Matter over Wi-Fi)",
+   "model_name": "메로스 스마트 재실 센서 MS600",
    "category": "센서/기타",
    "country": "China",
    "images": [
@@ -27677,7 +27677,7 @@
     "presence_sensor"
    ],
    "brand": "Meross",
-   "model_name": "메로스 스마트 재실 센서 MS605 (Matter over Thread)",
+   "model_name": "메로스 스마트 재실 센서 MS605",
    "category": "센서/기타",
    "country": "China",
    "images": [
@@ -27824,7 +27824,7 @@
     "remote_button"
    ],
    "brand": "IKEA",
-   "model_name": "이케아 STYRBAR 리모컨 4버튼 (Zigbee)",
+   "model_name": "이케아 STYRBAR 리모컨 4버튼",
    "category": "센서/기타",
    "country": "Sweden",
    "images": [
@@ -28067,7 +28067,7 @@
     "smart_plug"
    ],
    "brand": "TP-Link",
-   "model_name": "티피링크 Tapo P110M 미니 스마트 Wi-Fi 플러그 (Matter)",
+   "model_name": "티피링크 Tapo P110M 미니 스마트 Wi-Fi 플러그",
    "category": "센서/기타",
    "country": "China",
    "protocols": [
@@ -28397,7 +28397,7 @@
     "smart_plug"
    ],
    "brand": "Hejhome",
-   "model_name": "헤이홈 스마트 플러그 Air (Matter)",
+   "model_name": "헤이홈 스마트 플러그 Air",
    "category": "센서/기타",
    "country": "South Korea",
    "protocols": [
@@ -28593,7 +28593,7 @@
     "air_quality_sensor"
    ],
    "brand": "SONOFF",
-   "model_name": "소노프 AirGuard CO2 공기질 모니터 SAWF-08P (Matter)",
+   "model_name": "소노프 AirGuard CO2 공기질 모니터 SAWF-08P",
    "category": "센서/기타",
    "country": "China",
    "images": [
@@ -29242,7 +29242,7 @@
     "curtain_blind"
    ],
    "brand": "EASYROLL",
-   "model_name": "이지롤 스마트 전동 블라인드 (Wi-Fi)",
+   "model_name": "이지롤 스마트 전동 블라인드",
    "category": "센서/기타",
    "country": "South Korea",
    "protocols": [
@@ -30768,7 +30768,7 @@
     "smart_plug"
    ],
    "brand": "IKEA",
-   "model_name": "이케아 TRETAKT 스마트 플러그 (Zigbee)",
+   "model_name": "이케아 TRETAKT 스마트 플러그",
    "category": "센서/기타",
    "country": "Sweden",
    "images": [
@@ -30858,7 +30858,7 @@
     "smart_plug"
    ],
    "brand": "IKEA",
-   "model_name": "이케아 INSPELNING 전력측정 스마트 플러그 (Zigbee)",
+   "model_name": "이케아 INSPELNING 전력측정 스마트 플러그",
    "category": "센서/기타",
    "country": "Sweden",
    "images": [
@@ -31636,7 +31636,7 @@
     "temp_hum_sensor"
    ],
    "brand": "Hejhome",
-   "model_name": "헤이홈 스마트 온습도계 (Zigbee)",
+   "model_name": "헤이홈 스마트 온습도계",
    "category": "센서/기타",
    "country": "South Korea",
    "protocols": [
@@ -31927,7 +31927,7 @@
     "lighting"
    ],
    "brand": "WiZ",
-   "model_name": "WiZ Connected 60W A19 스마트 컬러 전구 (Matter)",
+   "model_name": "WiZ Connected 60W A19 스마트 컬러 전구",
    "category": "조명/스위치",
    "country": "Netherlands",
    "protocols": [
@@ -35010,7 +35010,7 @@
     "smart_plug"
    ],
    "brand": "IKEA",
-   "model_name": "이케아 GRILLPLATS 스마트 플러그 (Matter over Thread)",
+   "model_name": "이케아 GRILLPLATS 스마트 플러그",
    "category": "센서/기타",
    "country": "Sweden",
    "images": [
@@ -35135,7 +35135,7 @@
     "smoke_detector"
    ],
    "brand": "Heiman",
-   "model_name": "Heiman Smart Smoke Sensor S1-M (Matter over Thread)",
+   "model_name": "Heiman Smart Smoke Sensor S1-M",
    "category": "센서/기타",
    "country": "China",
    "protocols": [
@@ -35962,7 +35962,7 @@
     "remote_button"
    ],
    "brand": "IKEA",
-   "model_name": "이케아 GRILLPLATS 스마트 플러그 + 리모컨 세트 (Matter over Thread)",
+   "model_name": "이케아 GRILLPLATS 스마트 플러그 + 리모컨 세트",
    "category": "센서/기타",
    "country": "Sweden",
    "images": [
@@ -36619,7 +36619,7 @@
     "lighting"
    ],
    "brand": "IKEA",
-   "model_name": "이케아 KAJPLATS LED 스마트 전구 E26 470lm (Matter over Thread)",
+   "model_name": "이케아 KAJPLATS LED 스마트 전구 E26 470lm",
    "category": "조명/스위치",
    "country": "Sweden",
    "images": [
@@ -36790,7 +36790,7 @@
     "lighting"
    ],
    "brand": "IKEA",
-   "model_name": "이케아 KAJPLATS LED 스마트 전구 E26 1521lm (Matter over Thread)",
+   "model_name": "이케아 KAJPLATS LED 스마트 전구 E26 1521lm",
    "category": "조명/스위치",
    "country": "Sweden",
    "images": [
@@ -36859,7 +36859,7 @@
     "lighting"
    ],
    "brand": "IKEA",
-   "model_name": "이케아 TRÅDFRI LED 스마트 전구 E26/E27 1055lm (Zigbee)",
+   "model_name": "이케아 TRÅDFRI LED 스마트 전구 E26/E27 1055lm",
    "category": "조명/스위치",
    "country": "Sweden",
    "images": [
@@ -38499,7 +38499,7 @@
     "tag_tracker"
    ],
    "brand": "SOLUM",
-   "model_name": "솔루엠 스마트태그 플러스 (UWB)",
+   "model_name": "솔루엠 스마트태그 플러스",
    "category": "센서/기타",
    "country": "South Korea",
    "protocols": [
@@ -39782,7 +39782,7 @@
     "smart_plug"
    ],
    "brand": "SiHAS",
-   "model_name": "시하스 스마트 플러그 시즌2 CCM-300-WZ10 (Wi-Fi)",
+   "model_name": "시하스 스마트 플러그 시즌2 CCM-300-WZ10",
    "category": "센서/기타",
    "country": "South Korea",
    "images": [
@@ -39828,7 +39828,7 @@
     "smart_plug"
    ],
    "brand": "SiHAS",
-   "model_name": "시하스 노출형 4구 스마트 콘센트 WCM-300 (Wi-Fi)",
+   "model_name": "시하스 노출형 4구 스마트 콘센트 WCM-300",
    "category": "센서/기타",
    "country": "South Korea",
    "images": [
@@ -39874,7 +39874,7 @@
     "energy_monitoring"
    ],
    "brand": "SiHAS",
-   "model_name": "스마트 전력미터 PMM-300-W/Z 단상형 (Wi-Fi)",
+   "model_name": "스마트 전력미터 PMM-300-W/Z 단상형",
    "category": "센서/기타",
    "country": "South Korea",
    "images": [
@@ -39920,7 +39920,7 @@
     "energy_monitoring"
    ],
    "brand": "SiHAS",
-   "model_name": "스마트 전력미터 PMM-300-W/Z 3상형 (Wi-Fi)",
+   "model_name": "스마트 전력미터 PMM-300-W/Z 3상형",
    "category": "센서/기타",
    "country": "South Korea",
    "images": [
@@ -39966,7 +39966,7 @@
     "switch_dimmer"
    ],
    "brand": "SiHAS",
-   "model_name": "시하스 스마트 일괄소등 스위치 (Wi-Fi)",
+   "model_name": "시하스 스마트 일괄소등 스위치",
    "category": "조명/스위치",
    "country": "South Korea",
    "images": [
@@ -40011,7 +40011,7 @@
     "switch_dimmer"
    ],
    "brand": "SiHAS",
-   "model_name": "프리미엄 풀버튼 조명 스위치 SQM-300-W/Z (Wi-Fi)",
+   "model_name": "프리미엄 풀버튼 조명 스위치 SQM-300-W/Z",
    "category": "조명/스위치",
    "country": "South Korea",
    "images": [
@@ -40056,7 +40056,7 @@
     "switch_dimmer"
    ],
    "brand": "SiHAS",
-   "model_name": "스마트 버튼형 조명 스위치 SBM-300-WR/ZR (대용량) (Wi-Fi)",
+   "model_name": "스마트 버튼형 조명 스위치 SBM-300-WR/ZR (대용량)",
    "category": "조명/스위치",
    "country": "South Korea",
    "images": [
@@ -40101,7 +40101,7 @@
     "switch_dimmer"
    ],
    "brand": "SiHAS",
-   "model_name": "스마트 버튼형 조명 스위치 SBM-300-W/Z (Wi-Fi)",
+   "model_name": "스마트 버튼형 조명 스위치 SBM-300-W/Z",
    "category": "조명/스위치",
    "country": "South Korea",
    "images": [
@@ -40146,7 +40146,7 @@
     "boiler"
    ],
    "brand": "SiHAS",
-   "model_name": "스마트 전기 난방 조절기 TCM-300 (Wi-Fi)",
+   "model_name": "스마트 전기 난방 조절기 TCM-300",
    "category": "센서/기타",
    "country": "South Korea",
    "images": [
@@ -40194,7 +40194,7 @@
     "presence_sensor"
    ],
    "brand": "SiHAS",
-   "model_name": "시하스 재실 센서 HPM-300-WZ (Wi-Fi)",
+   "model_name": "시하스 재실 센서 HPM-300-WZ",
    "category": "센서/기타",
    "country": "South Korea",
    "images": [
@@ -41609,7 +41609,7 @@
     "switch_dimmer"
    ],
    "brand": "HAOJAI",
-   "model_name": "HAOJAI 3키 디머 스위치 (Matter over Thread)",
+   "model_name": "HAOJAI 3키 디머 스위치",
    "category": "조명/스위치",
    "country": "China",
    "protocols": [
@@ -41653,7 +41653,7 @@
     "switch_dimmer"
    ],
    "brand": "HAOJAI",
-   "model_name": "HAOJAI 6키 디머 스위치 (Matter over Thread)",
+   "model_name": "HAOJAI 6키 디머 스위치",
    "category": "조명/스위치",
    "country": "China",
    "protocols": [
@@ -41825,7 +41825,7 @@
     "switch_dimmer"
    ],
    "brand": "Aqara",
-   "model_name": "아카라 스마트 스위치 H2 US (Matter over Thread)",
+   "model_name": "아카라 스마트 스위치 H2 US",
    "category": "조명/스위치",
    "country": "China",
    "protocols": [
@@ -41870,7 +41870,7 @@
     "lighting"
    ],
    "brand": "Philips WiZ",
-   "model_name": "필립스 위즈 그라디언트 라이트 바 (Matter over Wi-Fi)",
+   "model_name": "필립스 위즈 그라디언트 라이트 바",
    "category": "조명/스위치",
    "country": "Netherlands",
    "protocols": [
@@ -41913,7 +41913,7 @@
     "lighting"
    ],
    "brand": "Philips WiZ",
-   "model_name": "필립스 위즈 그라디언트 플로어 램프 (Matter over Wi-Fi)",
+   "model_name": "필립스 위즈 그라디언트 플로어 램프",
    "category": "조명/스위치",
    "country": "Netherlands",
    "protocols": [
