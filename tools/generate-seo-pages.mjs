@@ -77,6 +77,21 @@ function protocolCardIcons(name) {
     const PC_HERO_FIELDS = ['frequency_band', 'tx_power_dbm', 'antenna_gain_dbi', 'typical_range_m', 'ir_range'];
     const pcIsUnknown = v => /^(미공개|정보 없음|unknown|n\/a|-)$/i.test(String(v ?? '').trim());
     const pcIsVersionField = id => id === 'protocol_version' || id === 'wifi_standard' || /_version$/.test(id || '');
+    // 프로토콜 스펙표 공통 골격 (2027-01-01 기준, 하네스/시트 R28):
+    // 1) 헤더 = 로고 + 이름 + 버전 배지 딱 1곳. 버전은 헤더에만 있고 본문 행(핵심/접기)에
+    //    어떤 상태(수집/일반/미공개)로도 다시 나오지 않는다. 수집값 없으면 "버전 미공개" 배지.
+    // 2) 히어로 = 주파수/송신출력/안테나게인/도달거리 게이지 (수집값만).
+    // 3) 핵심 행(접기 밖) = 아래 PC_CORE_ORDER 순서 고정: 프로토콜 식별자 -> 허브/제어/메시 역할
+    //    -> 프로토콜 고유 핵심(multi_admin 등). 데이터의 core 플래그에 의존하지 않는다.
+    // 4) 나머지 전부 접기 안, PC_REST_ORDER 티어 순서. 핵심 행이 없어도 접기 규칙은 동일하다
+    //    (BLE/LAN/IR 포함 전 프로토콜 동일).
+    // 5) 값 표기 통일: 수집값 그대로, 일반값 "(일반)", 없으면 "미공개" 점선 칩, na는 해당 없음 문구.
+    const PC_CORE_ORDER = ['manufacturer_name','model_id','manufacturer_id','vendor_id','product_id',
+      'product_type_id','company_id','region_frequency','hub_required','control_path','mesh_role',
+      'thread_role','border_router','multi_admin','bridge','controller','antenna_type'];
+    const PC_REST_ORDER = ['security','channel','antenna_count','chipset_module','certification',
+      'battery_impact','device_type','clusters','command_classes','services','appearance'];
+    const pcTier = (order, id) => { const i = order.indexOf(id); return i < 0 ? 99 : i; };
     const pcSplitTop = s => { // 괄호 밖 ';'만 구간 구분자로 본다 (예: "5GHz: 2.2 (U-NII-3 max; U-NII-1 2.0)")
       const out = []; let depth = 0, cur = '';
       for (const ch of String(s)) {
@@ -171,15 +186,22 @@ function protocolCardIcons(name) {
         '<span>0</span><span>50</span><span>100</span><span>150 m</span>', esc);
     }
     function pcVersionBadge(name, fields) {
-      const parts = [];
-      for (const f of fields.filter(f => pcIsVersionField(f.field_id) && f.state === 'collected')) {
+      // 버전은 헤더 배지 1곳만. 전용 필드(zigbee_version 등)를 공통 protocol_version보다 우선하고,
+      // 같은 값 중복은 하나로 합친다. 수집값이 없으면 미공개로 명시한다.
+      const cands = fields.filter(f => pcIsVersionField(f.field_id) && f.state === 'collected')
+        .sort((a, b) => (a.field_id === 'protocol_version') - (b.field_id === 'protocol_version'));
+      const seen = new Set(), parts = [];
+      for (const f of cands) {
         let v = String(f.value ?? '').trim().replace(/\s*\([^)]*\)\s*$/, '').trim();
         if (!v || pcIsUnknown(v) || /^(true|false)$/i.test(v)) continue;
-        const base = String(name).split(' over ')[0];
+        const base = f.field_id === 'ble_version' ? 'BLE' : String(name).split(' over ')[0];
         if (!new RegExp('^' + base.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'i').test(v)) v = base + ' ' + v;
-        parts.push(v);
+        const key = v.toLowerCase().replace(/\s+/g, '');
+        if (seen.has(key)) continue;
+        seen.add(key); parts.push(v);
+        if (f.field_id !== 'protocol_version') break; // 전용 버전 하나면 충분, 공통 필드와 겹치지 않게
       }
-      return [...new Set(parts)].join(' · ');
+      return parts.length ? parts.join(' · ') : '버전 미공개';
     }
     // SmartThings 용어로 표시한다: 코디네이터→허브, 메시 역할은 허브/라우터(중계)/말단 기기.
     // 데이터 원본 표기가 달라도 화면은 허브/라우터(중계)/말단 기기로 통일된다.
@@ -215,7 +237,7 @@ function protocolCardIcons(name) {
       const h = headingLevel === 3 ? 'h3' : 'h4';
       const head = '<div class="pc-head">' + logoHtml
         + '<' + h + ' class="pc-name">' + esc(name) + '</' + h + '>'
-        + (version ? '<span class="pc-ver" title="프로토콜 버전">' + esc(version) + '</span>' : '')
+        + '<span class="pc-ver" title="프로토콜 버전">' + esc(version) + '</span>'
         + (target ? '<span class="pc-count" title="확인된 항목 수">확인 ' + confirmed + '/' + target + '</span>' : '') + '</div>';
       // 핵심 수치 히어로
       const hero = [];
@@ -269,15 +291,17 @@ function protocolCardIcons(name) {
         return '<div class="pc-row"><dt>' + esc(f.name_ko || f.field_id) + '</dt><dd'
           + (f.state === 'na' ? ' class="is-na"' : '') + '>' + dd + '</dd></div>';
       };
-      const visible = list.filter(f => !heroRendered.has(f.field_id)
-        && !(pcIsVersionField(f.field_id) && f.state === 'collected'));
-      const PC_ID_FIELDS = ['manufacturer_name', 'model_id', 'manufacturer_id', 'vendor_id', 'product_id', 'product_type_id', 'company_id'];
-      const coreRows = visible.filter(f => f.core).sort((a, b) => (PC_ID_FIELDS.indexOf(a.field_id) < 0 ? 99 : PC_ID_FIELDS.indexOf(a.field_id)) - (PC_ID_FIELDS.indexOf(b.field_id) < 0 ? 99 : PC_ID_FIELDS.indexOf(b.field_id))), restRows = visible.filter(f => !f.core);
+      // 버전 행은 상태와 무관하게 본문에서 전부 뺀다 (헤더 배지가 유일한 자리).
+      const visible = list.filter(f => !heroRendered.has(f.field_id) && !pcIsVersionField(f.field_id));
+      const coreRows = visible.filter(f => PC_CORE_ORDER.includes(f.field_id))
+        .sort((a, b) => pcTier(PC_CORE_ORDER, a.field_id) - pcTier(PC_CORE_ORDER, b.field_id));
+      const restRows = visible.filter(f => !PC_CORE_ORDER.includes(f.field_id))
+        .map((f, i) => [f, i]).sort((a, b) => pcTier(PC_REST_ORDER, a[0].field_id) - pcTier(PC_REST_ORDER, b[0].field_id) || a[1] - b[1])
+        .map(x => x[0]);
       let body = '';
       if (hero.length) body += '<div class="pc-hero">' + hero.join('') + '</div>';
-      const mainRows = coreRows.length ? coreRows : visible;
-      if (mainRows.length) body += '<dl class="pc-rows">' + mainRows.map(rowHtml).join('') + '</dl>';
-      if (coreRows.length && restRows.length)
+      if (coreRows.length) body += '<dl class="pc-rows">' + coreRows.map(rowHtml).join('') + '</dl>';
+      if (restRows.length)
         body += '<details class="pc-more"><summary>나머지 ' + restRows.length + '개 항목 펼치기</summary>'
           + '<dl class="pc-rows">' + restRows.map(rowHtml).join('') + '</dl></details>';
       if (!hero.length && !visible.length)
