@@ -60,7 +60,7 @@ const PROTOCOL_ICON_FILES = {
   'galaxy find network': 'icon_galaxyfindnetwork.svg'
 };
 function protocolCardIcons(name) {
-  const lower = String(name).trim().toLowerCase();
+  const lower = String(name).replace(' (전송계층 미확정)','').trim().toLowerCase();
   const names = lower === 'matter over thread' ? ['Matter', 'Thread']
     : (lower === 'matter over wi-fi' || lower === 'matter over wifi') ? ['Matter', 'Wi-Fi'] : [name];
   return names.map(n => {
@@ -74,6 +74,24 @@ function protocolCardIcons(name) {
     // ---- 프로토콜 카드 (index.html JS와 tools/generate-seo-pages.mjs 프리렌더가 동일 코드 사용) ----
     // 로고는 원본 비율 그대로(object-fit:contain, 높이만 고정) 흰 타일 위에 올린다.
     // 버전 필드(protocol_version, *_version)에 값이 있으면 헤더 배지로 올리고 본문 행에서는 뺀다.
+    // Matter 단독 표기 금지 (R28): 전송계층으로 확정 분류한다. 시트 Products/Product Protocols가
+    // 원본이고 아래 맵은 devices.json 재Export 전까지의 표시 보정이다. 근거 없는 제품은 미확정으로 남긴다.
+    const PC_MATTER_TRANSPORT = {
+      both: ['smartthings_hub_v3','smartthings_station','thingsone_smart_home_hub_v4','smartthings_dongle','aeotec_smart_home_hub','aqara_hub_m3','google_nest_hub','samsung_soundbar_hw_q990c','smartthings_hub_v4','zemismart_m1_hub','samsung_neo_qled_kq75qnc95afxkr','ikea_dirigera_hub','samsung_soundbar_hw_q990f','samsung_neo_qled_qnf95_2025'],
+      wifi: ['aqara_camera_g3','tplink_tapo_l535e','wiz_matter_a19_60w_color','philips_wiz_a60_rgb_matter_8_5w','smartthings_hub_v2','samsung_bespoke_ai_combo_wd90h25ahy','dreame_x50_master','samsung_bespoke_ai_combo_wd80h25bhs'],
+      remove: ['nanoleaf_essentials_bulb_3pack','aqara_door_sensor_p2','nanoleaf_essentials_bulb','switchbot_hub2','meross_smart_plug_matter','eve_energy_matter','tplink_tapo_t315'],
+    };
+    function pcNormalizeMatter(deviceId, names) {
+      const out = [];
+      for (const n of names) {
+        if (n !== 'Matter') { out.push(n); continue; }
+        if (PC_MATTER_TRANSPORT.both.includes(deviceId)) out.push('Matter over Wi-Fi', 'Matter over Thread');
+        else if (PC_MATTER_TRANSPORT.wifi.includes(deviceId)) out.push('Matter over Wi-Fi');
+        else if (PC_MATTER_TRANSPORT.remove.includes(deviceId)) continue;
+        else out.push('Matter (전송계층 미확정)');
+      }
+      return [...new Set(out)];
+    }
     const PC_HERO_FIELDS = ['frequency_band', 'tx_power_dbm', 'antenna_gain_dbi', 'typical_range_m', 'ir_range'];
     const pcIsUnknown = v => /^(미공개|정보 없음|unknown|n\/a|-)$/i.test(String(v ?? '').trim());
     const pcIsVersionField = id => id === 'protocol_version' || id === 'wifi_standard' || /_version$/.test(id || '');
@@ -376,7 +394,7 @@ function prerender(p) {
     : p.smartthings_support?.status === 'community_edge_driver' ? '커뮤니티 Edge 드라이버 지원' : '';
   const fields = [
     row('브랜드', p.brand), row('모델명', p.model_name), row('모델코드', p.model_code),
-    row('카테고리', p.category), row('지원 프로토콜', sortProtocols(p.protocols || []).join(', ')),
+    row('카테고리', p.category), row('지원 프로토콜', sortProtocols(pcNormalizeMatter(p.device_id, p.protocols || [])).join(', ')),
     row('색상', colors), row('SmartThings', status),
     row('연결 방식', p.smartthings_support?.connection_type),
     row('허브 필요', p.smartthings_support ? (p.smartthings_support.requires_hub ? '필요' : '불필요') : ''),
@@ -390,8 +408,8 @@ function prerender(p) {
     esc, s => row(s.name_ko || s.field_id, specValue(s)));
   const protoData = {}; (entry.protocols || []).forEach(g => { protoData[g.protocol] = g.fields || []; });
   // 프로토콜 카드: protocol-profiles.json 전체 항목을 프로파일 순서로. index.html loadDetailSpecs와 같은 규칙.
-  const protoCards = protocolSectionHtml(sortProtocols([...new Set([...(p.protocols || []), ...Object.keys(protoData)])]).map(name => {
-    const profile = (protoProfiles[name] || {}).fields || [];
+  const protoCards = protocolSectionHtml(sortProtocols(pcNormalizeMatter(p.device_id, [...new Set([...(p.protocols || []), ...Object.keys(protoData)])])).map(name => {
+    const profile = (protoProfiles[name.replace(' (전송계층 미확정)', '')] || {}).fields || [];
     const collected = {};
     (protoData[name] || []).forEach(f => { const v = String(f.value ?? '').trim(); if (!v) return;
       if (!collected[f.field_id]) collected[f.field_id] = { ...f, values: [v] };
